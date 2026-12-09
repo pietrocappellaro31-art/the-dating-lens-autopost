@@ -2,35 +2,48 @@ name: TDL publish
 
 # Publishes approved, due Reels from posts.json to @thedatinglens_.
 # Paused unless the repo variable PUBLISH_ENABLED=true (or posts.json "publishing_enabled": true).
-# Slots are Eastern times (07:00, 11:00, 17:00, 21:00 ET; 4 Reels/day). GitHub may delay scheduled runs, so we run every
-# 20 minutes; publish.py's caps, one-Reel-per-run rule and 8 h grace window make extra or late runs harmless.
+# Slots are Eastern times (07:00, 11:00, 17:00, 21:00 ET; 4 Reels/day).
+# Two independent triggers, because GitHub cron can be hours late or silent on new repos:
+#   * cron every 20 minutes
+#   * a self-chaining "chain" run that sleeps until the next slot, publishes, then dispatches the next chain run
+# publish.py's caps, one-Reel-per-run rule, state machine and 8 h grace window make duplicate or late runs harmless.
 on:
   schedule:
     - cron: "*/20 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "dryrun = validate only; selftest = identity + one unpublished container; publish = publish what is due now"
+        description: "dryrun = validate only; selftest = identity + one unpublished container; publish = publish what is due now; chain = wait for next slot, publish, re-dispatch"
         type: choice
         default: dryrun
-        options: [dryrun, selftest, publish]
+        options: [dryrun, selftest, publish, chain]
 
 permissions:
   contents: write   # only to commit publishing state back to posts.json
 
-concurrency:
-  group: tdl-state          # shared with produce.yml so state pushes never race
-  cancel-in-progress: false
+env:
+  IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
+  META_API_VERSION: ${{ vars.META_API_VERSION }}
+  IG_USER_ID: ${{ vars.IG_USER_ID }}
+  PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
 
 jobs:
+  wait:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'chain'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build/next_slot.py
+
   publish:
+    needs: wait
+    if: always() && (needs.wait.result == 'success' || needs.wait.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
-      META_API_VERSION: ${{ vars.META_API_VERSION }}
-      IG_USER_ID: ${{ vars.IG_USER_ID }}
-      PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
+    concurrency:
+      group: tdl-state          # shared with produce.yml so state pushes never race
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,7 +62,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python publish.py --selftest
       - name: Publish what is due
-        if: github.event_name == 'schedule' || inputs.mode == 'publish'
+        if: github.event_name == 'schedule' || inputs.mode == 'publish' || inputs.mode == 'chain'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           STATE_PUSH: "1"
@@ -57,3 +70,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python publish.py
+
+  rechain:
+    needs: [wait, publish]
+    if: always() && github.event_name == 'workflow_dispatch' && inputs.mode == 'chain' && needs.wait.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch the next chain run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=chain

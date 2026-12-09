@@ -74,6 +74,8 @@ jobs:
           ls -R _media | head -40
 
       - name: Narrate, render, QC, queue
+        env:
+          PYTHONUNBUFFERED: "1"
         run: python build/produce.py --media-dir _media --per-day 4 --buffer-days 3 --max-new "${{ inputs.max_new || '12' }}"
 
       - name: Safety scan
