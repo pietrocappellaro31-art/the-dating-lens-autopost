@@ -1,0 +1,388 @@
+[
+  {
+    "id": "joel2017",
+    "citation": "Joel, S., Eastwick, P. W., & Finkel, E. J. (2017). Is romantic desire predictable? Machine learning applied to initial romantic attraction. Psychological Science, 28(10), 1478-1489.",
+    "doi": "10.1177/0956797617714580",
+    "design": "Speed-dating + machine learning (random forests)",
+    "sample": "Two speed-dating samples; >100 pre-event self-report measures",
+    "findings": "Pre-event traits/preferences predicted how much people desired others in general and were desired in general, but not unique pair-level desire.",
+    "limitations": "Speed-dating context, early attraction only; does not address long-term compatibility.",
+    "supports": "Who you will click with is hard to predict from checklists.",
+    "doesNotSupport": "That preferences don't matter at all; that compatibility is random.",
+    "topics": [
+      "ideal-partner lists",
+      "chemistry vs compatibility",
+      "why you can't predict a spark"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "montoya2008",
+    "citation": "Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. Journal of Social and Personal Relationships, 25(6), 889-922.",
+    "doi": "10.1177/0265407508096700",
+    "design": "Meta-analysis",
+    "sample": "313 studies",
+    "findings": "Actual similarity predicted attraction in no-interaction and short-interaction studies but not in existing relationships; perceived similarity predicted attraction across contexts.",
+    "limitations": "Mostly lab studies; correlational within relationships.",
+    "supports": "Feeling similar matters a lot; real overlap is worth checking deliberately.",
+    "doesNotSupport": "That opposites attract; that similarity guarantees success.",
+    "topics": [
+      "opposites attract myth",
+      "perceived vs actual similarity",
+      "shared values"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "tidwell2013",
+    "citation": "Tidwell, N. D., Eastwick, P. W., & Finkel, E. J. (2013). Perceived, not actual, similarity predicts initial attraction in a live romantic context: Evidence from the speed-dating paradigm. Personal Relationships, 20(2), 199-215.",
+    "doi": "10.1111/j.1475-6811.2012.01405.x",
+    "design": "Speed-dating study",
+    "sample": "Participants met ~12 partners for 4 min each",
+    "findings": "Perceived, but not actual, similarity predicted romantic liking after speed dates.",
+    "limitations": "Single context, 4-minute dates, initial attraction only.",
+    "supports": "The feeling of 'we're so alike' can come before evidence; check it over time.",
+    "doesNotSupport": "That actual similarity never matters later.",
+    "topics": [
+      "we have so much in common",
+      "first-date illusions"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "eastwick2007",
+    "citation": "Eastwick, P. W., Finkel, E. J., Mochon, D., & Ariely, D. (2007). Selective versus unselective romantic desire: Not all reciprocity is created equal. Psychological Science, 18(4), 317-319.",
+    "doi": "10.1111/j.1467-9280.2007.01897.x",
+    "design": "Speed-dating study",
+    "sample": "Speed-dating participants",
+    "findings": "Desire uniquely targeted at one partner was reciprocated; indiscriminate desire for everyone was associated with being desired less.",
+    "limitations": "Correlational; speed-dating sample.",
+    "supports": "Specific, genuine interest lands better than generic charm.",
+    "doesNotSupport": "That you should hide interest; that one signal proves mutual interest.",
+    "topics": [
+      "specific interest",
+      "reciprocity",
+      "why generic compliments fall flat"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "whitchurch2011",
+    "citation": "Whitchurch, E. R., Wilson, T. D., & Gilbert, D. T. (2011). 'He loves me, he loves me not...': Uncertainty can increase romantic attraction. Psychological Science, 22(2), 172-175.",
+    "doi": "10.1177/0956797610393745",
+    "design": "Lab experiment",
+    "sample": "Small sample of female undergraduates viewing Facebook profiles",
+    "findings": "Women thought about and were more attracted to men whose liking for them was uncertain, in the short term.",
+    "limitations": "Small, single-gender sample; hypothetical profiles; short-term attraction only.",
+    "supports": "Uncertainty can create a brief spike of interest (stated honestly as counter-evidence).",
+    "doesNotSupport": "That playing games builds relationships or trust.",
+    "topics": [
+      "mind games",
+      "mixed signals",
+      "why uncertainty feels exciting"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "montoya2018",
+    "citation": "Montoya, R. M., Kershaw, C., & Prosser, J. L. (2018). A meta-analytic investigation of the relation between interpersonal attraction and enacted behavior. Psychological Bulletin, 144(7), 673-709.",
+    "doi": "10.1037/bul0000148",
+    "design": "Meta-analysis",
+    "sample": "Many studies of attraction and behaviour",
+    "findings": "Attraction is associated with approach behaviours such as communication, helping and nonverbal approach.",
+    "limitations": "Correlational; behaviour types vary across studies.",
+    "supports": "Interest usually shows up in behaviour, not only words.",
+    "doesNotSupport": "That any single behaviour proves attraction.",
+    "topics": [
+      "signs of interest",
+      "actions vs words"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "aron1997",
+    "citation": "Aron, A., Melinat, E., Aron, E. N., Vallone, R. D., & Bator, R. J. (1997). The experimental generation of interpersonal closeness: A procedure and some preliminary findings. Personality and Social Psychology Bulletin, 23(4), 363-377.",
+    "doi": "",
+    "design": "Lab experiments",
+    "sample": "Pairs of strangers, ~45-minute structured sessions",
+    "findings": "Escalating, reciprocal self-disclosure tasks produced greater post-interaction closeness than small talk in Study 1.",
+    "limitations": "Lab closeness is not long-term love; later studies found no effects for some moderators.",
+    "supports": "Gradual, mutual openness builds closeness faster than small talk.",
+    "doesNotSupport": "That 36 questions make anyone fall in love.",
+    "topics": [
+      "36 questions",
+      "beyond small talk",
+      "date conversation depth"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "sprecher2013",
+    "citation": "Sprecher, S., Treger, S., Wondra, J. D., Hilaire, N., & Wallpe, K. (2013). Taking turns: Reciprocal self-disclosure promotes liking in initial interactions. Journal of Experimental Social Psychology, 49, 860-866.",
+    "doi": "",
+    "design": "Experiment",
+    "sample": "Unacquainted student pairs, video interactions",
+    "findings": "Turn-taking reciprocal disclosure produced more liking, closeness and enjoyment than one-way disclosure.",
+    "limitations": "Student sample; structured tasks.",
+    "supports": "Conversation works best as back-and-forth, not monologues.",
+    "doesNotSupport": "That you should never talk at length about yourself.",
+    "topics": [
+      "conversation balance",
+      "interview dates",
+      "monologue dating"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "collins1994",
+    "citation": "Collins, N. L., & Miller, L. C. (1994). Self-disclosure and liking: A meta-analytic review. Psychological Bulletin, 116(3), 457-475.",
+    "doi": "10.1037/0033-2909.116.3.457",
+    "design": "Meta-analysis",
+    "sample": "Disclosure-liking studies",
+    "findings": "People who disclose more intimately tend to be liked more; people disclose more to those they like; people like others more after disclosing to them. Moderators matter.",
+    "limitations": "Effects depend on context, timing and type of disclosure.",
+    "supports": "Appropriate openness builds liking.",
+    "doesNotSupport": "That oversharing early is always good.",
+    "topics": [
+      "vulnerability timing",
+      "oversharing vs openness"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "huang2017",
+    "citation": "Huang, K., Yeomans, M., Brooks, A. W., Minson, J., & Gino, F. (2017). It doesn't hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 113(3), 430-452.",
+    "doi": "10.1037/pspi0000097",
+    "design": "Experiments + field (speed dating), NLP coding",
+    "sample": "Online chats and speed daters",
+    "findings": "Asking more questions, especially follow-up questions, increased liking; speed daters who asked more follow-ups got more second-date agreements. People don't anticipate this.",
+    "limitations": "Effect is about responsiveness; question quality matters.",
+    "supports": "Follow-up questions signal listening and increase liking.",
+    "doesNotSupport": "That interrogating someone works; that any question counts.",
+    "topics": [
+      "follow-up questions",
+      "how to be interesting",
+      "first-date conversation"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "boothby2018",
+    "citation": "Boothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756.",
+    "doi": "10.1177/0956797618783714",
+    "design": "5 studies incl. lab, dorm-mates, workshop",
+    "sample": "Strangers, first-year students, adults",
+    "findings": "After conversations, people systematically underestimate how much partners liked them; the gap persisted for months among roommates.",
+    "limitations": "Not specific to dating; average effect.",
+    "supports": "Post-date overthinking often underestimates how it went.",
+    "doesNotSupport": "That everyone liked you; that you can skip asking.",
+    "topics": [
+      "post-date anxiety",
+      "liking gap",
+      "overthinking after a date"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "gable2004",
+    "citation": "Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. Journal of Personality and Social Psychology, 87(2), 228-245.",
+    "doi": "10.1037/0022-3514.87.2.228",
+    "design": "4 studies incl. diaries",
+    "sample": "Couples and individuals",
+    "findings": "Sharing good news (capitalization) and receiving enthusiastic, engaged (active-constructive) responses was linked to more positive affect and better relationship quality.",
+    "limitations": "Largely correlational; established couples.",
+    "supports": "How someone reacts to your good news is a green flag to watch.",
+    "doesNotSupport": "That reactions to bad news don't matter.",
+    "topics": [
+      "green flag: celebrates you",
+      "active-constructive responding"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "hazan1987",
+    "citation": "Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology, 52(3), 511-524.",
+    "doi": "10.1037/0022-3514.52.3.511",
+    "design": "Questionnaire studies",
+    "sample": "Newspaper and student samples",
+    "findings": "Adult romantic love can be described in attachment terms; secure, avoidant and anxious styles differed in love experiences.",
+    "limitations": "Self-report, categorical measure (later replaced by dimensions).",
+    "supports": "Attachment patterns shape how people experience closeness.",
+    "doesNotSupport": "Diagnosing a date's attachment style from one behaviour.",
+    "topics": [
+      "attachment basics",
+      "anxious vs avoidant",
+      "why closeness feels scary"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "finkel2012",
+    "citation": "Finkel, E. J., Eastwick, P. W., Karney, B. R., Reis, H. T., & Sprecher, S. (2012). Online dating: A critical analysis from the perspective of psychological science. Psychological Science in the Public Interest, 13(1), 3-66.",
+    "doi": "10.1177/1529100612436522",
+    "design": "Review",
+    "sample": "400+ studies reviewed",
+    "findings": "Online dating expands access, but browsing many profiles can encourage treating partners as commodities; little evidence that matching algorithms work.",
+    "limitations": "Pre-2012 apps; landscape has changed.",
+    "supports": "Profiles are poor predictors; meeting sooner gives better information.",
+    "doesNotSupport": "That apps are bad; that algorithms never help.",
+    "topics": [
+      "swipe fatigue",
+      "profile vs person",
+      "meet sooner"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "rosenfeld2019",
+    "citation": "Rosenfeld, M. J., Thomas, R. J., & Hausen, S. (2019). Disintermediating your friends: How online dating in the United States displaces other ways of meeting. PNAS, 116(36), 17753-17758.",
+    "doi": "",
+    "design": "Nationally representative survey (2017)",
+    "sample": "US adults",
+    "findings": "For heterosexual US couples, meeting online became the most common way to meet, overtaking meeting through friends around 2013.",
+    "limitations": "US only; heterosexual couples; data to 2017.",
+    "supports": "Online meeting is mainstream; no stigma needed.",
+    "doesNotSupport": "That online relationships are better or worse.",
+    "topics": [
+      "is online dating normal",
+      "where couples meet"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "reis2011",
+    "citation": "Reis, H. T., Maniaci, M. R., Caprariello, P. A., Eastwick, P. W., & Finkel, E. J. (2011). Familiarity does indeed promote attraction in live interaction. Journal of Personality and Social Psychology, 101(3), 557-570.",
+    "doi": "",
+    "design": "Two experiments",
+    "sample": "Previously unacquainted same-sex pairs",
+    "findings": "More interaction increased attraction, via comfort, satisfaction and perceived knowledge; debated by Norton et al. (2011), later integrated (Finkel et al., 2015).",
+    "limitations": "Same-sex pairs, not romantic; contested.",
+    "supports": "Comfort grows with time together; don't judge everything on date one.",
+    "doesNotSupport": "That repeated exposure makes anyone like you.",
+    "topics": [
+      "second-date rule",
+      "slow burn attraction"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "freedman2019",
+    "citation": "Freedman, G., Powell, D. N., Le, B., & Williams, K. D. (2019). Ghosting and destiny: Implicit theories of relationships predict beliefs about ghosting. Journal of Social and Personal Relationships, 36(3), 905-924.",
+    "doi": "10.1177/0265407517748791",
+    "design": "Two online surveys",
+    "sample": "N=554 (MTurk) and N=747 (Prolific)",
+    "findings": "Stronger destiny beliefs were associated with more positive views of ghosting, stronger intentions to ghost and past ghosting.",
+    "limitations": "Correlational, self-report online samples.",
+    "supports": "Ghosting relates partly to beliefs about relationships, not only to you.",
+    "doesNotSupport": "That being ghosted says nothing; that ghosters are bad people.",
+    "topics": [
+      "why people ghost",
+      "soulmate beliefs"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "knee1998",
+    "citation": "Knee, C. R. (1998). Implicit theories of relationships: Assessment and prediction of romantic relationship initiation, coping, and longevity. Journal of Personality and Social Psychology, 74(2), 360-370.",
+    "doi": "",
+    "design": "Longitudinal + questionnaire",
+    "sample": "Dating students",
+    "findings": "Destiny belief tied longevity more strongly to initial satisfaction and was linked to avoidant coping; growth belief linked to relationship-focused coping.",
+    "limitations": "Student sample; self-report.",
+    "supports": "'Meant to be' thinking can make early friction feel fatal.",
+    "doesNotSupport": "That destiny beliefs are always harmful.",
+    "topics": [
+      "soulmate vs growth mindset",
+      "first conflict"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "carrere1999",
+    "citation": "Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process, 38(3), 293-301.",
+    "doi": "10.1111/j.1545-5300.1999.00293.x",
+    "design": "Longitudinal observational",
+    "sample": "124 newlywed couples, 6-year follow-up",
+    "findings": "Affect in the first 3 minutes of a conflict discussion predicted marital outcome over 6 years.",
+    "limitations": "Married couples; specific coding system; prediction ≠ cause.",
+    "supports": "How a difficult conversation starts matters.",
+    "doesNotSupport": "That one argument dooms a relationship.",
+    "topics": [
+      "harsh start-up",
+      "how to raise a concern",
+      "conflict green flags"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "gross2003",
+    "citation": "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362.",
+    "doi": "",
+    "design": "5 studies",
+    "sample": "Students and adults",
+    "findings": "Habitual reappraisal was associated with better interpersonal functioning and well-being; habitual suppression with worse.",
+    "limitations": "Correlational individual-difference data.",
+    "supports": "Reframing feelings tends to work better than bottling them up.",
+    "doesNotSupport": "That you should never hide emotion.",
+    "topics": [
+      "emotional regulation on dates",
+      "after rejection"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "le2010",
+    "citation": "Le, B., Dove, N. L., Agnew, C. R., Korn, M. S., & Mutso, A. A. (2010). Predicting nonmarital romantic relationship dissolution: A meta-analytic synthesis. Personal Relationships, 17(3), 377-390.",
+    "doi": "10.1111/j.1475-6811.2010.01285.x",
+    "design": "Meta-analysis",
+    "sample": "137 studies, 37,761 participants",
+    "findings": "Relationship-level variables (e.g., commitment, love, satisfaction) predicted breakup better than individual-difference variables.",
+    "limitations": "Non-marital, mostly Western samples.",
+    "supports": "What happens between two people predicts more than personality checklists.",
+    "doesNotSupport": "That personality never matters.",
+    "topics": [
+      "what predicts breakups",
+      "commitment signals"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  },
+  {
+    "id": "baumeister1993",
+    "citation": "Baumeister, R. F., Wotman, S. R., & Stillwell, A. M. (1993). Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation. Journal of Personality and Social Psychology, 64(3), 377-394.",
+    "doi": "10.1037/0022-3514.64.3.377",
+    "design": "Narrative accounts comparison",
+    "sample": "Would-be lovers and rejectors",
+    "findings": "Unrequited love was distressing for both sides; would-be lovers often believed they'd been led on and that rejection was never made clear; rejectors felt guilty and found persistence intrusive.",
+    "limitations": "Retrospective narratives.",
+    "supports": "Clear, kind rejection helps both sides; persistence after a no feels intrusive.",
+    "doesNotSupport": "That rejectors don't care.",
+    "topics": [
+      "how to reject kindly",
+      "taking a no",
+      "persistence is not romance"
+    ],
+    "verified": true,
+    "verifiedOn": "2026-12-08"
+  }
+]
