@@ -1,5 +1,8 @@
 {
-  "account": "thedatinglens_",
-  "timezone_note": "slot_utc is UTC; slots are chosen from America/New_York times by build/schedule.py",
+  "brand": "the-dating-lens",
+  "expected_handle": "thedatinglens_",
+  "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/main/",
+  "publishing_enabled": false,
+  "selftest_image": "media/selftest.jpg",
   "posts": []
 }
