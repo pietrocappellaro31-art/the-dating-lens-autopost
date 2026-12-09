@@ -24,7 +24,7 @@ def main():
     due_now = any(t <= now for t in future)
     upcoming = [t for t in future if t > now]
     if os.environ.get("PUBLISH_ENABLED", "").lower() != "true":
-        wait = MAX_WAIT                          # paused: just keep the chain alive cheaply
+        wait = 1800                              # paused: re-check every 30 min so enabling takes effect fast
     elif due_now:
         wait = 600                               # something is late or retrying; never spin
     elif upcoming:
