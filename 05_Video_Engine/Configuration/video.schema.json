@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The Dating Lens video record",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "title",
+    "series",
+    "language",
+    "format",
+    "targetDurationSeconds",
+    "brandPalette",
+    "beats",
+    "sources",
+    "caption",
+    "hashtags",
+    "approvalStatus"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TDL-[0-9]{4}$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "series": {
+      "enum": [
+        "The Attraction Principle",
+        "The Psychology of Dating",
+        "The Compatibility Lens",
+        "The Green Flag Series",
+        "The Red Flag Series",
+        "The Communication Lab",
+        "The Dating Case Study",
+        "The Self-Awareness Series",
+        "The Post-Date Reflection"
+      ]
+    },
+    "seriesNumber": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "language": {
+      "const": "en"
+    },
+    "format": {
+      "enum": [
+        "conceptual_psychology",
+        "behavioral_dynamics",
+        "practical_communication",
+        "reflection_product"
+      ]
+    },
+    "pillar": {
+      "type": "string"
+    },
+    "targetDurationSeconds": {
+      "type": "number",
+      "minimum": 15,
+      "maximum": 90
+    },
+    "brandPalette": {
+      "enum": [
+        "champagne",
+        "monochrome",
+        "emerald",
+        "crimson",
+        "blue"
+      ]
+    },
+    "experimentGroup": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "string"
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "say",
+          "show",
+          "visual"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "say": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Exactly what the narrator speaks. Never contains production notes."
+          },
+          "show": {
+            "type": "string",
+            "minLength": 1,
+            "description": "On-screen text. Wrap emphasis words in *asterisks*; use | for a line break."
+          },
+          "role": {
+            "enum": [
+              "hook",
+              "scenario",
+              "principle",
+              "application",
+              "takeaway",
+              "cta"
+            ]
+          },
+          "visual": {
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "none",
+                  "circles",
+                  "arrows",
+                  "messages",
+                  "checklist",
+                  "lens"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "citation",
+          "supports"
+        ],
+        "properties": {
+          "citation": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "supports": {
+            "type": "string"
+          },
+          "verified": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "caption": {
+      "type": "string"
+    },
+    "hashtags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[A-Za-z0-9]+$"
+      },
+      "maxItems": 8
+    },
+    "cta": {
+      "type": "string"
+    },
+    "voiceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "voiceSpeed": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "approvalStatus": {
+      "enum": [
+        "draft",
+        "in_review",
+        "approved",
+        "rejected",
+        "scheduled",
+        "published"
+      ]
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "scheduledFor": {
+      "type": "string"
+    },
+    "ideaId": {
+      "type": "string"
+    }
+  }
+}

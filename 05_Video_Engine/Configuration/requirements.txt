@@ -1,0 +1,7 @@
+# Isolated in 05_Video_Engine/.venv — never installed into system Python.
+kokoro>=0.9.4        # Apache-2.0, local TTS (pulls torch + misaki)
+soundfile>=0.12
+numpy>=1.26
+pillow>=10.0
+scipy>=1.11
+jsonschema>=4.20

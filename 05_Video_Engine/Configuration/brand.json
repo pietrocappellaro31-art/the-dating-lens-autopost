@@ -1,0 +1,100 @@
+{
+  "_comment": "Central brand configuration. Narrator voice stays null until the founder approves one from the auditions.",
+  "brand": "The Dating Lens",
+  "tagline": "Understand attraction. Date with clarity.",
+  "instagramHandle": "@thedatinglens_",
+  "colors": {
+    "background": "#080808",
+    "text": "#FFFFFF",
+    "secondary": "#A0A0A0",
+    "gold": "#E0AE5E",
+    "goldLight": "#F2CD86",
+    "goldGlow": "#FCE7B0",
+    "champagne": "#D4B985",
+    "crimson": "#E45A5E",
+    "emerald": "#55C995",
+    "blue": "#789EFF"
+  },
+  "palettes": {
+    "champagne": {
+      "accent": "gold",
+      "accent2": "goldLight"
+    },
+    "monochrome": {
+      "accent": "text",
+      "accent2": "secondary"
+    },
+    "emerald": {
+      "accent": "emerald",
+      "accent2": "gold"
+    },
+    "crimson": {
+      "accent": "crimson",
+      "accent2": "gold"
+    },
+    "blue": {
+      "accent": "blue",
+      "accent2": "gold"
+    }
+  },
+  "fonts": {
+    "_comment": "First existing path wins. setup_mac.sh downloads Inter and Playfair Display (SIL OFL) into 01_Brand/Typography/fonts.",
+    "sansBold": [
+      "01_Brand/Typography/fonts/Inter-Bold.ttf",
+      "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf",
+      "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+    ],
+    "sansSemi": [
+      "01_Brand/Typography/fonts/Inter-SemiBold.ttf",
+      "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf",
+      "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+    ],
+    "sansRegular": [
+      "01_Brand/Typography/fonts/Inter-Regular.ttf",
+      "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
+      "/System/Library/Fonts/Supplemental/Arial.ttf"
+    ],
+    "serifItalic": [
+      "01_Brand/Typography/fonts/PlayfairDisplay-Italic.ttf",
+      "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Italic.ttf",
+      "/System/Library/Fonts/Supplemental/Georgia Italic.ttf"
+    ],
+    "serifCaps": [
+      "01_Brand/Typography/fonts/PlayfairDisplay-Regular.ttf",
+      "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Regular.ttf",
+      "/System/Library/Fonts/Supplemental/Georgia.ttf"
+    ]
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 18,
+    "preset": "medium"
+  },
+  "safeZone": {
+    "_comment": "px on 1080x1920. Keeps text clear of IG/TikTok/YT top bar, bottom caption/CTA area and right-side buttons.",
+    "top": 220,
+    "bottom": 480,
+    "left": 90,
+    "right": 170
+  },
+  "audio": {
+    "targetLUFS": -14.0,
+    "truePeak": -1.0,
+    "musicGainDb": -24,
+    "sampleRate": 48000
+  },
+  "narrator": {
+    "voiceId": "am_michael",
+    "speed": 1.0,
+    "lang": "a",
+    "approvedBy": "Pietro Cappellaro",
+    "approvedOn": "2026-12-09"
+  },
+  "timingFallback": {
+    "wordsPerSecond": 2.45,
+    "commaPause": 0.22,
+    "sentencePause": 0.45
+  }
+}
