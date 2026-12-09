@@ -1,48 +1,59 @@
-name: publish
+name: TDL publish
+
+# Publishes approved, due Reels from posts.json to @thedatinglens_.
+# Paused unless the repo variable PUBLISH_ENABLED=true (or posts.json "publishing_enabled": true).
+# Slots are Eastern times (07:00 … 23:00 ET). GitHub may delay scheduled runs, so we run every
+# 20 minutes; publish.py's caps, one-Reel-per-run rule and 8 h grace window make extra or late runs harmless.
 on:
   schedule:
-    - cron: "7,37 * * * *"        # every 30 min; GitHub may start runs a few minutes late
+    - cron: "*/20 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "dryrun (no network) | selftest (checks token, publishes nothing) | publish"
-        default: dryrun
+        description: "dryrun = validate only; selftest = identity + one unpublished container; publish = publish what is due now"
         type: choice
+        default: dryrun
         options: [dryrun, selftest, publish]
+
 permissions:
-  contents: write
+  contents: write   # only to commit publishing state back to posts.json
+
 concurrency:
-  group: publish
+  group: tdl-instagram-publish
   cancel-in-progress: false
+
 jobs:
-  run:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    env:
+      IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
+      META_API_VERSION: ${{ vars.META_API_VERSION }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Safety scan
         run: python build/verify_public.py
-      - name: Run publisher
+      - name: Dry run (no network, no token)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'dryrun'
+        run: python publish.py --dryrun
+      - name: Self-test (publishes nothing)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'selftest'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
-          META_API_VERSION: ${{ vars.META_API_VERSION || 'v26.0' }}
-          EXPECTED_USERNAME: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
-          RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+        run: python publish.py --selftest
+      - name: Publish what is due
+        if: github.event_name == 'schedule' || inputs.mode == 'publish'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          STATE_PUSH: "1"
         run: |
-          MODE="${{ github.event.inputs.mode }}"
-          if [ -z "$MODE" ]; then MODE=publish; fi
-          python publish.py --$MODE
-      - name: Save publishing state
-        if: always()
-        run: |
-          if ! git diff --quiet posts.json; then
-            git config user.name "tdl-autopost"
-            git config user.email "actions@users.noreply.github.com"
-            git add posts.json
-            git commit -m "state: $(date -u +%FT%TZ)"
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python publish.py
