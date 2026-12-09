@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0036",
+  "version": 1,
+  "title": "Raise a Concern Without a Fight",
+  "series": "The Communication Lab",
+  "seriesNumber": 8,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "How to bring something up without starting a fight.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "How to bring something up without starting a fight.",
+      "show": "Bring it up|*without a fight.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In research on couples, how a conflict conversation started predicted how things went over the years.",
+      "show": "How it *starts*|predicts a lot.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Soft start",
+          "Harsh start"
+        ],
+        "tag": "NEWLYWED STUDY · 1999"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A harsh start sounds like: you never text back. It invites defence.",
+      "show": "*You never...*|invites defence.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "You never text back."
+          }
+        ],
+        "tag": "HARSH"
+      }
+    },
+    {
+      "role": "application",
+      "say": "A softer start: describe the moment, say how you felt, ask for one thing.",
+      "show": "Moment. Feeling.|*One request.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "When I didn't hear back Friday, I felt unsure. Could you give me a quick heads-up next time?"
+          }
+        ],
+        "tag": "SOFT"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Start gently, and you're more likely to be heard.",
+      "show": "Start gently.|*Get heard.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process, 38(3), 293-301.",
+      "supports": "How a difficult conversation starts matters.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1545-5300.1999.00293.x"
+    }
+  ],
+  "caption": "How to bring something up without starting a fight: describe the moment, name the feeling, ask for one thing.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-054",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

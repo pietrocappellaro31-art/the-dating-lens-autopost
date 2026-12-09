@@ -1,0 +1,116 @@
+{
+  "id": "TDL-0008",
+  "version": 1,
+  "title": "Confidence vs Arrogance",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Confidence and self-awareness",
+  "targetDurationSeconds": 36,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "The difference between confidence and arrogance.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Confidence and arrogance can look alike from far away. Up close, they're opposites.",
+      "show": "Confidence vs *arrogance.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.6,
+        "labels": [
+          "CONFIDENCE",
+          "ARROGANCE"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Arrogance needs to win the conversation. Confidence is comfortable not winning it.",
+      "show": "Arrogance needs to *win.*|Confidence doesn't.",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Arrogance talks about itself to prove something. Confidence asks about you because it's curious.",
+      "show": "Confidence is|*curious about you.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "application",
+      "say": "On a date, confidence sounds like: I don't know, tell me. Or: I was wrong about that.",
+      "show": "'I don't know — *tell me.*'",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I've never been. Tell me what I'm missing."
+          }
+        ],
+        "tag": "CONFIDENT"
+      }
+    },
+    {
+      "role": "application",
+      "say": "This isn't research-backed. It's a practical lens: confidence leaves room for the other person.",
+      "show": "Confidence leaves|*room for them.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4,
+        "glow": true,
+        "tag": "PRACTICAL GUIDANCE"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Arrogance takes up space. Confidence makes space.",
+      "show": "Confidence *makes space.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (no specific study). Framed on-screen as practical guidance.",
+      "supports": "Professional judgment; not presented as research.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "The difference between confidence and arrogance. Arrogance takes up space. Confidence makes space.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-16 17:00 ET",
+  "ideaId": "IDEA-081",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

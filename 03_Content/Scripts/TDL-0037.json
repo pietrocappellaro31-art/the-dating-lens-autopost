@@ -1,0 +1,104 @@
+{
+  "id": "TDL-0037",
+  "version": 1,
+  "title": "Go Deeper Than Small Talk",
+  "series": "The Communication Lab",
+  "seriesNumber": 9,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Three questions that go deeper than small talk.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Three questions that go deeper than small talk.",
+      "show": "Deeper than|*small talk.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Where are you from?",
+          "What do you do?"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a 1997 study, strangers who answered gradually more personal questions felt closer than pairs making small talk.",
+      "show": "Gradual depth|builds *closeness.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.5,
+        "glow": true,
+        "tag": "CLOSENESS STUDY · 1997"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "The key word is gradually. And both people share, not just one.",
+      "show": "*Gradually.*|And *both* share.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: what are you looking forward to? What's something you're proud of? What made today good?",
+      "show": "Looking forward to?|Proud of?|*Made today good?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Looking forward to",
+          "Proud of",
+          "Today's highlight"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Depth is a staircase, not a jump.",
+      "show": "A staircase,|*not a jump.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Aron, A., Melinat, E., Aron, E. N., Vallone, R. D., & Bator, R. J. (1997). The experimental generation of interpersonal closeness: A procedure and some preliminary findings. Personality and Social Psychology Bulletin, 23(4), 363-377.",
+      "supports": "Gradual, mutual openness builds closeness faster than small talk.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Three questions that go deeper than small talk. Depth works best gradually, with both people sharing.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-056",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

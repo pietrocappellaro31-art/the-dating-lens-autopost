@@ -1,0 +1,126 @@
+{
+  "id": "TDL-0035",
+  "version": 1,
+  "title": "Respond to Good News Like This",
+  "series": "The Communication Lab",
+  "seriesNumber": 7,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "One way of reacting to good news builds closeness.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "There's one way to react to good news that builds closeness.",
+      "show": "One reaction|builds *closeness.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I got the job!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on sharing good news found that engaged, enthusiastic responses went with better relationships.",
+      "show": "Engaged *enthusiasm*|matters.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Enthusiastic",
+          "Engaged",
+          "Curious"
+        ],
+        "tag": "GOOD NEWS STUDY · 2004"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Not just 'nice'. Real interest: questions, excitement, replaying the moment with them.",
+      "show": "Not *nice.*|*Interested.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I got the job!"
+          },
+          {
+            "from": "me",
+            "text": "Nice."
+          }
+        ],
+        "tag": "FLAT"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: that's huge. How did you find out? What are you most excited about?",
+      "show": "How did you|*find out?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I got the job!"
+          },
+          {
+            "from": "me",
+            "text": "That's huge! How did you find out?"
+          }
+        ],
+        "tag": "ENGAGED"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Celebrating well is a relationship skill.",
+      "show": "Celebrating well|is a *skill.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. Journal of Personality and Social Psychology, 87(2), 228-245.",
+      "supports": "How someone reacts to your good news is a green flag to watch.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/0022-3514.87.2.228"
+    }
+  ],
+  "caption": "One way of reacting to good news builds closeness: engaged, curious enthusiasm. Not just 'nice'.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-053",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

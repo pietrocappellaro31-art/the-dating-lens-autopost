@@ -1,0 +1,115 @@
+{
+  "id": "TDL-0043",
+  "version": 1,
+  "title": "When They Cancel Twice",
+  "series": "The Dating Case Study",
+  "seriesNumber": 7,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Dating Case Study",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "Case study: they've cancelled twice.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Case study: they've cancelled on you twice.",
+      "show": "They've cancelled|*twice.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "So sorry, something came up again!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A large review found attraction tends to show up in approach behaviour, like making contact and making time.",
+      "show": "Attraction shows up|as *approach.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "labels": [
+          "THEM",
+          "YOU"
+        ],
+        "tag": "META-ANALYSIS · 2018"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Life happens, and no single behaviour proves anything. The detail that matters: did they reschedule?",
+      "show": "Did they|*reschedule?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Apologised",
+          "Offered a new date",
+          "Followed through"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Make one clear offer, then let them lead the next plan.",
+      "show": "One clear offer.|Then *let them lead.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "No worries. If you'd still like to meet, send me a day that works."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Interest usually finds a time.",
+      "show": "Interest usually|*finds a time.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Montoya, R. M., Kershaw, C., & Prosser, J. L. (2018). A meta-analytic investigation of the relation between interpersonal attraction and enacted behavior. Psychological Bulletin, 144(7), 673-709.",
+      "supports": "Interest usually shows up in behaviour, not only words.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/bul0000148"
+    }
+  ],
+  "caption": "Case study: they've cancelled twice. Interest usually shows up as making time, so make one clear offer and let them lead.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datinglife",
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-078",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "TDL-0026",
+  "version": 1,
+  "title": "Why We Like People Who Like Us",
+  "series": "The Psychology of Dating",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Psychology of Dating",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "We tend to like people who clearly like us. That's not weakness.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "We tend to like people who clearly like us. That's not weakness.",
+      "show": "We like people|who *like us.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "labels": [
+          "YOU",
+          "THEM"
+        ],
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In speed dating, desire aimed at one specific person tended to be returned.",
+      "show": "Specific interest|*gets returned.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "SPEED-DATING STUDY · 2007"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "People who were keen on almost everyone were actually desired less.",
+      "show": "Keen on everyone?|Desired *less.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Everyone: maybe",
+          "You: yes"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So show interest in this person, for reasons that are about them.",
+      "show": "Interest in *them,*|for *their* reasons.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I loved how you talked about your sister's bakery."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Being clearly chosen feels good. That's human.",
+      "show": "Being *chosen*|feels good.",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Eastwick, P. W., Finkel, E. J., Mochon, D., & Ariely, D. (2007). Selective versus unselective romantic desire: Not all reciprocity is created equal. Psychological Science, 18(4), 317-319.",
+      "supports": "Specific, genuine interest lands better than generic charm.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1467-9280.2007.01897.x"
+    }
+  ],
+  "caption": "We tend to like people who clearly like us. Specific interest tends to be returned; interest in everyone, less so.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingpsychology",
+    "#attraction",
+    "#datingtips",
+    "#relationshipadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Psychology of Dating",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-022",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "TDL-0019",
+  "version": 1,
+  "title": "Know Your Pattern",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "reflection_product",
+  "pillar": "Confidence and self-awareness",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "If every relationship ends the same way, look at the pattern.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "If your relationships keep ending the same way, look at the pattern, not just the people.",
+      "show": "Same ending?|Look at the *pattern.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Relationship 1",
+          "Relationship 2",
+          "Relationship 3"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Attachment research suggests people differ in how comfortable they are with closeness and how much they worry about rejection.",
+      "show": "Comfort with *closeness.*|Worry about *rejection.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "tag": "ATTACHMENT RESEARCH"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Those patterns aren't fixed labels or diagnoses. They're tendencies you can notice.",
+      "show": "Tendencies,|not *labels.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6
+      }
+    },
+    {
+      "role": "application",
+      "say": "Ask: when things got close, did I pull away or hold on tighter?",
+      "show": "Did I *pull away*|or *hold on tighter?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "When things got close, I…",
+          "When I felt unsure, I…",
+          "When conflict came, I…"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "You can't change your past relationships. You can notice your part in the next one.",
+      "show": "Notice *your part.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology, 52(3), 511-524.",
+      "doi": "10.1037/0022-3514.52.3.511",
+      "supports": "Attachment patterns shape how people experience closeness.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "If every relationship ends the same way, look at the pattern. You can't change your past relationships. You can notice your part in the next one.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-20 07:00 ET",
+  "ideaId": "IDEA-082",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

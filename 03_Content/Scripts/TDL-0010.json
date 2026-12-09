@@ -1,0 +1,123 @@
+{
+  "id": "TDL-0010",
+  "version": 1,
+  "title": "Feeling Similar vs Being Similar",
+  "series": "The Attraction Principle",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 34,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Feeling alike and being alike are two different things.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Feeling alike and being alike are two different things.",
+      "show": "*Feeling* alike.|*Being* alike.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.3,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "Ten minutes in, you're sure: we have so much in common.",
+      "show": "'We have *so much*|in common.'",
+      "visual": {
+        "type": "circles",
+        "gap": 1.1,
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a speed-dating study, perceived similarity predicted romantic liking. Actual similarity, measured beforehand, did not.",
+      "show": "*Perceived* similarity|predicted liking.|Actual didn't.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.1,
+        "tag": "SPEED-DATING · 2013"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A larger meta-analysis found the same pattern in established relationships: feeling similar mattered more than measured similarity.",
+      "show": "Feeling similar|*matters most.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4,
+        "tag": "META-ANALYSIS · 2008"
+      }
+    },
+    {
+      "role": "application",
+      "say": "So enjoy the feeling, then check it over time. Values, habits, plans.",
+      "show": "Enjoy the feeling.|Then *check it.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Values",
+          "Habits",
+          "Plans"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "The feeling starts the connection. Time tests it.",
+      "show": "*Time tests it.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Tidwell, N. D., Eastwick, P. W., & Finkel, E. J. (2013). Perceived, not actual, similarity predicts initial attraction in a live romantic context: Evidence from the speed-dating paradigm. Personal Relationships, 20(2), 199-215.",
+      "doi": "10.1111/j.1475-6811.2012.01405.x",
+      "supports": "The feeling of 'we're so alike' can come before evidence; check it over time.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "citation": "Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. Journal of Social and Personal Relationships, 25(6), 889-922.",
+      "doi": "10.1177/0265407508096700",
+      "supports": "Feeling similar matters a lot; real overlap is worth checking deliberately.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Feeling alike and being alike are two different things. The feeling starts the connection. Time tests it.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-17 07:00 ET",
+  "ideaId": "IDEA-003",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "TDL-0045",
+  "version": 1,
+  "title": "Be Curious, Not Impressive",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 5,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Stop trying to be impressive. Be curious.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Stop trying so hard to be impressive on dates. Be curious.",
+      "show": "Stop *impressing.*|Be *curious.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Job title",
+          "Travel list",
+          "Best stories"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research found people expect talking about themselves to win more liking than asking questions.",
+      "show": "We think *talking*|wins people over.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "TALKING",
+          "ASKING"
+        ],
+        "tag": "QUESTION STUDY · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "But asking, especially follow-up questions, is what actually increased liking.",
+      "show": "*Asking* is what|increased liking.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "glow": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Swap one story for one question. What's been the best part of your week?",
+      "show": "Swap one story|for *one question.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "What's been the best part of your week?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "People remember how interested you were.",
+      "show": "They remember|*your interest.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Huang, K., Yeomans, M., Brooks, A. W., Minson, J., & Gino, F. (2017). It doesn't hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 113(3), 430-452.",
+      "supports": "Follow-up questions signal listening and increase liking.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/pspi0000097"
+    }
+  ],
+  "caption": "Stop trying to be impressive. Be curious. Asking, especially follow-ups, is what actually builds liking.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#selfawareness",
+    "#datingadvice",
+    "#emotionalintelligence",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-088",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

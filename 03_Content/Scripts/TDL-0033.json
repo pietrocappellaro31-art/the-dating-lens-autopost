@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0033",
+  "version": 1,
+  "title": "Describe, Don't Label",
+  "series": "The Red Flag Series",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Red Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "Stop labelling your dates. Describe the behaviour instead.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Stop putting clinical labels on your dates. Describe the behaviour instead.",
+      "show": "Don't *label.*|Describe.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Label",
+          "Behaviour"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance. A label feels certain, but you can't verify it from a few dates.",
+      "show": "A label feels *certain.*|It isn't.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4,
+        "labels": [
+          "LABEL",
+          "FACTS"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A description you can check. They cancelled twice and didn't reschedule.",
+      "show": "A description|you can *check.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Can't make it tonight, sorry!"
+          }
+        ],
+        "tag": "SECOND CANCEL"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Descriptions also tell you what to do. Here, it's: stop making plans for them.",
+      "show": "Descriptions tell you|*what to do.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What happened",
+          "How often",
+          "My next step"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "You don't need a label to make a decision.",
+      "show": "No label needed|to *decide.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "caption": "Stop labelling your dates. Describe the behaviour instead: it's checkable, and it tells you what to do next.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#redflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#boundaries",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Red Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-045",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

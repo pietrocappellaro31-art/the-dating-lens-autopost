@@ -1,0 +1,113 @@
+{
+  "id": "TDL-0022",
+  "version": 1,
+  "title": "The Liking Gap",
+  "series": "The Psychology of Dating",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Psychology of Dating",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "They probably liked you more than you think.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "They probably liked you more than you think.",
+      "show": "They liked you|*more than you think.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "labels": [
+          "YOU",
+          "THEM"
+        ],
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a 2018 study, people who had just met consistently underestimated how much their partner liked them.",
+      "show": "We underestimate|how much we're *liked.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "How it went",
+          "What they thought"
+        ],
+        "tag": "CONVERSATION STUDY · 2018"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Researchers called it the liking gap. In one sample, it lasted for months between new roommates.",
+      "show": "The *liking gap.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "YOU THINK",
+          "THEY FELT"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So after a date, don't treat your inner critic as the final review.",
+      "show": "Your inner critic|isn't *the review.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Awkward pause",
+          "Bad joke",
+          "They still smiled"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "If you want to know how it went, ask for a second date. That's the real answer.",
+      "show": "Want to know?|*Ask.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Boothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756.",
+      "supports": "Post-date overthinking often underestimates how it went.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1177/0956797618783714"
+    }
+  ],
+  "caption": "They probably liked you more than you think. People who just met tend to underestimate how much the other person liked them.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingpsychology",
+    "#attraction",
+    "#datingtips",
+    "#relationshipadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Psychology of Dating",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-017",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

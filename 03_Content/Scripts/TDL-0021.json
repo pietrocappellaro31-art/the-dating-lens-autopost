@@ -1,0 +1,113 @@
+{
+  "id": "TDL-0021",
+  "version": 1,
+  "title": "The Slow-Burn Attraction",
+  "series": "The Attraction Principle",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 38,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Not every attraction starts on date one.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Not every attraction starts on date one.",
+      "show": "Not every attraction|starts on *date one.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "The first date was fine. Pleasant. No fireworks.",
+      "show": "Pleasant.|*No fireworks.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In experiments on live interaction, more time together increased liking, partly because people felt more comfortable and felt they knew each other.",
+      "show": "More time together|→ *more comfort.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "tag": "EXPERIMENTS · 2011"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "That research was debated, and it doesn't mean anyone will grow on you. But comfort often needs more than one hour.",
+      "show": "Comfort often needs|*more than an hour.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4
+      }
+    },
+    {
+      "role": "application",
+      "say": "If you felt safe, curious and respected, a second date is a fair experiment.",
+      "show": "Safe. Curious. Respected.|*Second date.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Felt safe",
+          "Felt curious",
+          "Felt respected"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Fireworks fade fast. Slow burns can surprise you.",
+      "show": "Slow burns|*can surprise you.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Reis, H. T., Maniaci, M. R., Caprariello, P. A., Eastwick, P. W., & Finkel, E. J. (2011). Familiarity does indeed promote attraction in live interaction. Journal of Personality and Social Psychology, 101(3), 557-570.",
+      "supports": "Comfort grows with time together; don't judge everything on date one.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Not every attraction starts on date one. Fireworks fade fast. Slow burns can surprise you.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-20 21:00 ET",
+  "ideaId": "IDEA-006",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

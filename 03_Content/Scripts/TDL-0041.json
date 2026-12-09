@@ -1,0 +1,114 @@
+{
+  "id": "TDL-0041",
+  "version": 1,
+  "title": "Great Chat, Awkward Date",
+  "series": "The Dating Case Study",
+  "seriesNumber": 5,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Dating Case Study",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Case study: amazing texting, awkward in person.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Case study: the texting was amazing, but in person it felt awkward.",
+      "show": "Great chat.|*Awkward date.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Haha you're hilarious"
+          },
+          {
+            "from": "me",
+            "text": "Can't wait to meet!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A major review of online dating noted that profiles and messages leave out a lot of what matters face to face.",
+      "show": "Messages leave out|*a lot.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Voice",
+          "Timing",
+          "Presence"
+        ],
+        "tag": "ONLINE DATING REVIEW · 2012"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Texting lets you edit. In person, you're both nervous and live.",
+      "show": "Texting is *edited.*|Dates are *live.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "TEXT",
+          "IN PERSON"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If you liked them, one awkward hour isn't the verdict. A relaxed second date tells you more.",
+      "show": "One awkward hour|isn't *the verdict.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.7
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "And next time, meet a little sooner.",
+      "show": "Next time,|*meet sooner.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Finkel, E. J., Eastwick, P. W., Karney, B. R., Reis, H. T., & Sprecher, S. (2012). Online dating: A critical analysis from the perspective of psychological science. Psychological Science in the Public Interest, 13(1), 3-66.",
+      "supports": "Profiles are poor predictors; meeting sooner gives better information.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1177/1529100612436522"
+    }
+  ],
+  "caption": "Case study: amazing texting, awkward in person. Messages leave out a lot, so meet sooner and don't judge on one nervous hour.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datinglife",
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-071",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

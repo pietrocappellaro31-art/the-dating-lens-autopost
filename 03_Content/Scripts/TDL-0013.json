@@ -1,0 +1,111 @@
+{
+  "id": "TDL-0013",
+  "version": 1,
+  "title": "They Ask Follow-Up Questions",
+  "series": "The Green Flag Series",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Red flags and green flags",
+  "targetDurationSeconds": 29,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Green flag: they remember, and they ask more.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Green flag: they remember what you said, and they ask more.",
+      "show": "They *remember*.|They *ask more.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "How did the presentation go? You said you were nervous."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on conversation found that follow-up questions signal responsiveness, and responsive question-askers are better liked.",
+      "show": "Follow-ups signal|*responsiveness.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "How did the presentation go?"
+          }
+        ],
+        "tag": "HARVARD · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Responsiveness means feeling understood, valued and cared for. It's one of the strongest signs someone is paying attention.",
+      "show": "Feeling *understood.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Notice it: did they bring back something you mentioned last time?",
+      "show": "Did they|*bring it back?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Remembered a detail",
+          "Asked a follow-up",
+          "Listened before replying"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Attention isn't loud. It's remembered.",
+      "show": "Attention is|*remembered.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Huang, K., Yeomans, M., Brooks, A. W., Minson, J., & Gino, F. (2017). It doesn't hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 113(3), 430-452.",
+      "doi": "10.1037/pspi0000097",
+      "supports": "Follow-up questions signal listening and increase liking.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Green flag: they remember, and they ask more. Attention isn't loud. It's remembered.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-18 07:00 ET",
+  "ideaId": "IDEA-028",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

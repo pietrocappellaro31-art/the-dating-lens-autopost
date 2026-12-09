@@ -1,0 +1,122 @@
+{
+  "id": "TDL-0023",
+  "version": 1,
+  "title": "The Second Question",
+  "series": "The Attraction Principle",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "The most attractive question is the second one.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "The most attractive question on a date is the second one.",
+      "show": "The most attractive question|is *the second one.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I just got back from Lisbon."
+          },
+          {
+            "from": "me",
+            "text": "Oh nice."
+          }
+        ],
+        "tag": "FIRST TRY"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on question-asking found that follow-up questions in particular increased liking.",
+      "show": "Follow-up questions|increase *liking.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Ask",
+          "Listen",
+          "Follow up"
+        ],
+        "tag": "QUESTION STUDY · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In speed dating, people who asked more follow-ups got more second-date yeses.",
+      "show": "More follow-ups,|more *second dates.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "glow": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "A follow-up proves you heard the first answer. What made you pick Lisbon?",
+      "show": "It proves|you *heard them.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I just got back from Lisbon."
+          },
+          {
+            "from": "me",
+            "text": "What made you pick Lisbon?"
+          }
+        ],
+        "tag": "SECOND TRY"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Curiosity isn't a technique. It's attention you can see.",
+      "show": "Curiosity is|*attention you can see.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Huang, K., Yeomans, M., Brooks, A. W., Minson, J., & Gino, F. (2017). It doesn't hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 113(3), 430-452.",
+      "supports": "Follow-up questions signal listening and increase liking.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/pspi0000097"
+    }
+  ],
+  "caption": "The most attractive question is the second one. Follow-up questions show you were actually listening.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingpsychology",
+    "#attraction",
+    "#datingtips",
+    "#relationshipadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-016",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

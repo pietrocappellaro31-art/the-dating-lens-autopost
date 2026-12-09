@@ -1,0 +1,106 @@
+{
+  "id": "TDL-0044",
+  "version": 1,
+  "title": "Reframe, Don't Suppress",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "After rejection, reframe it. Don't bottle it.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "After a rejection, reframe it. Don't just bottle it up.",
+      "show": "Reframe it.|*Don't bottle it.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Bottle it",
+          "Reframe it"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on emotion regulation found people who habitually reframe situations tended to do better socially and emotionally.",
+      "show": "Reframing went with|*better wellbeing.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.0,
+        "tag": "EMOTION REGULATION · 2003"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Habitually hiding feelings went with worse outcomes.",
+      "show": "Habitual hiding|went with *worse.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Reframe: they weren't rejecting all of me. They were saying we weren't a fit.",
+      "show": "Not *all of me.*|Not *a fit.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Not a fit doesn't mean not enough."
+          }
+        ],
+        "tag": "REFRAME"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "You can feel the sting and still tell yourself a truer story.",
+      "show": "Feel it,|then tell *a truer story.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362.",
+      "supports": "Reframing feelings tends to work better than bottling them up.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "After rejection, reframe it instead of bottling it up. 'Not a fit' isn't 'not enough'.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#selfawareness",
+    "#datingadvice",
+    "#emotionalintelligence",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-083",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

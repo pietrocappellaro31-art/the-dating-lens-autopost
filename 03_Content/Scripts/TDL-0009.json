@@ -1,0 +1,120 @@
+{
+  "id": "TDL-0009",
+  "version": 1,
+  "title": "Seven Questions After a First Date",
+  "series": "The Post-Date Reflection",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "reflection_product",
+  "pillar": "Reflection and product promotion",
+  "targetDurationSeconds": 41,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Seven questions to ask yourself after a first date.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Seven questions to ask yourself after a first date.",
+      "show": "Seven questions|*after a first date.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Did I feel at ease?",
+          "Did they ask about me?",
+          "Did I like who I was?"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "One reason to ask: research on the liking gap shows people underestimate how much their conversation partners liked them.",
+      "show": "You were probably|*liked more* than you think.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.8,
+        "tag": "LIKING GAP · 2018"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Did I feel at ease? Did they ask about me? Did I like who I was around them?",
+      "show": "At ease? Curious?|*Myself?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Did I feel at ease?",
+          "Did they ask about me?",
+          "Did I like who I was?"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Did the conversation go both ways? Was anything said that I need to clarify? Do I want to know more?",
+      "show": "Both ways? Clarify?|*Want to know more?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Two-way conversation?",
+          "Anything to clarify?",
+          "Want to know more?"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "And the seventh: What do I still not know? Because one date is a first draft.",
+      "show": "What do I|*still not know?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What do I still not know?"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Reflect on the connection, not your performance.",
+      "show": "Reflect on the *connection.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Boothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756.",
+      "doi": "10.1177/0956797618783714",
+      "supports": "Post-date overthinking often underestimates how it went.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Seven questions to ask yourself after a first date. Reflect on the connection, not your performance.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Post-Date Reflection",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-16 21:00 ET",
+  "ideaId": "IDEA-091",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

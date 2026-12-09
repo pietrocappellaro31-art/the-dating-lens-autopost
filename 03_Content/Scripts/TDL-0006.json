@@ -1,0 +1,136 @@
+{
+  "id": "TDL-0006",
+  "version": 1,
+  "title": "They Celebrate Your Good News",
+  "series": "The Green Flag Series",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Red flags and green flags",
+  "targetDurationSeconds": 42,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Watch how someone reacts to your good news.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Want an underrated green flag? Watch how someone reacts to your good news.",
+      "show": "Watch how they react|to your *good news.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I got the job!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "You share something exciting. They say: nice. And change the subject.",
+      "show": "'Nice.'|*Subject changed.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I got the job!"
+          },
+          {
+            "from": "them",
+            "text": "nice"
+          }
+        ],
+        "tag": "FLAT"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Relationship researchers found that enthusiastic, engaged responses to good news were linked to more positive feelings and better relationship quality.",
+      "show": "Engaged responses to good news|link to *better relationships.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I got the job!"
+          }
+        ],
+        "tag": "RESEARCH · 2004"
+      }
+    },
+    {
+      "role": "application",
+      "say": "The green flag sounds like curiosity: That's huge. How did you find out? What are you most excited about?",
+      "show": "That's huge —|*how did you find out?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I got the job!"
+          },
+          {
+            "from": "them",
+            "text": "That's huge!! How did you find out? What are you most excited about?"
+          }
+        ],
+        "tag": "ENGAGED"
+      }
+    },
+    {
+      "role": "application",
+      "say": "And it works both ways. Be that person for them too.",
+      "show": "Be that person|*for them too.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Anyone can show up for the bad days. Notice who shows up for the good ones.",
+      "show": "Notice who shows up|for the *good days.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. Journal of Personality and Social Psychology, 87(2), 228-245.",
+      "doi": "10.1037/0022-3514.87.2.228",
+      "supports": "How someone reacts to your good news is a green flag to watch.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Watch how someone reacts to your good news. Anyone can show up for the bad days. Notice who shows up for the good ones.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-15 21:00 ET",
+  "ideaId": "IDEA-027",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "TDL-0030",
+  "version": 1,
+  "title": "Pressure After a No",
+  "series": "The Red Flag Series",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Red Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "Red flag: pressure after you've said no.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Red flag: pressure after you've already said no.",
+      "show": "Red flag:|pressure *after a no.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm not up for it tonight."
+          },
+          {
+            "from": "them",
+            "text": "Come on, just one drink."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on unrequited love found that people being pursued often felt the persistence as intrusive.",
+      "show": "Persistence felt|*intrusive.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Guilt",
+          "Discomfort",
+          "Intrusion"
+        ],
+        "tag": "UNREQUITED LOVE STUDY · 1993"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A small no is a test of respect. How they react tells you how bigger noes will go.",
+      "show": "A small no|is a *respect test.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "A healthy reply sounds like this: no problem, another time.",
+      "show": "Healthy reply:|*no problem.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm not up for it tonight."
+          },
+          {
+            "from": "them",
+            "text": "No problem. Another time."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Respect isn't how they act when you say yes.",
+      "show": "Respect shows|*after a no.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Baumeister, R. F., Wotman, S. R., & Stillwell, A. M. (1993). Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation. Journal of Personality and Social Psychology, 64(3), 377-394.",
+      "supports": "Clear, kind rejection helps both sides; persistence after a no feels intrusive.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/0022-3514.64.3.377"
+    }
+  ],
+  "caption": "Red flag: pressure after you've said no. How someone handles a small no tells you how bigger ones will go.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#redflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#boundaries",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Red Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-036",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

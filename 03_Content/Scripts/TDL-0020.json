@@ -1,0 +1,103 @@
+{
+  "id": "TDL-0020",
+  "version": 1,
+  "title": "Did I Feel Like Myself?",
+  "series": "The Post-Date Reflection",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "reflection_product",
+  "pillar": "Reflection and product promotion",
+  "targetDurationSeconds": 33,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "One post-date question beats all the others.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "One post-date question beats all the others: did I feel like myself?",
+      "show": "Did I feel|*like myself?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Did I feel like myself?"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Not did they like me. Not was I impressive. Did I feel free to be who I am?",
+      "show": "Not *impressive.*|*Myself.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4,
+        "glow": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Signs you did: you laughed naturally, you disagreed without fear, you didn't rehearse.",
+      "show": "Laughed naturally.|*Disagreed without fear.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Laughed naturally",
+          "Disagreed without fear",
+          "Didn't rehearse"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "This is practical guidance, not a study. But it's the question that protects you from performing your way into the wrong relationship.",
+      "show": "Don't *perform*|your way in.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4,
+        "tag": "PRACTICAL GUIDANCE"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "The right connection lets you exhale.",
+      "show": "The right connection|*lets you exhale.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (no specific study). Framed on-screen as practical guidance.",
+      "supports": "Professional judgment; not presented as research.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "One post-date question beats all the others. The right connection lets you exhale.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Post-Date Reflection",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-20 17:00 ET",
+  "ideaId": "IDEA-092",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

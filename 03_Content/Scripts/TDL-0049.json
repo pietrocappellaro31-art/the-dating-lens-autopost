@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0049",
+  "version": 1,
+  "title": "Do I Want a Second Date?",
+  "series": "The Post-Date Reflection",
+  "seriesNumber": 6,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Post-Date Reflection",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Want a second date? Ask why, honestly.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Do you want a second date? Ask yourself why, honestly.",
+      "show": "Second date?|Ask *why.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Them",
+          "The feeling",
+          "Not being alone"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Sometimes we want the feeling of being wanted, not the person.",
+      "show": "The *person,*|or the *feeling?*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "THEM",
+          "FEELING"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try finishing this sentence: I want to see them again because they...",
+      "show": "*Because they...*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Because they made me laugh and listened."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If the answer is about them, great. If it's only about you, notice that.",
+      "show": "About *them?*|Or only *you?*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Honest reasons make better second dates.",
+      "show": "Honest reasons,|*better second dates.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "caption": "Want a second date? Ask yourself why, honestly. Finish the sentence: because they...\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingadvice",
+    "#selfreflection",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Post-Date Reflection",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-099",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

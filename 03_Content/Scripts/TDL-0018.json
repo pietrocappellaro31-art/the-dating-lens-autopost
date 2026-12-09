@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0018",
+  "version": 1,
+  "title": "Why a Delayed Reply Doesn't Tell You Everything",
+  "series": "The Communication Lab",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Communication and conversation",
+  "targetDurationSeconds": 26,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "A slow reply doesn't tell you everything.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "A slow reply doesn't tell you everything.",
+      "show": "A slow reply|doesn't tell you *everything.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "How was your day?"
+          }
+        ],
+        "tag": "4 HOURS"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Reply speed depends on work, stress, habits and phone use. One delay is weak evidence.",
+      "show": "One delay is|*weak evidence.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Work",
+          "Stress",
+          "Habits"
+        ],
+        "tag": "PRACTICAL GUIDANCE"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Patterns are stronger evidence: consistent effort, questions back, plans that happen.",
+      "show": "*Patterns* are stronger|evidence.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Instead of decoding timestamps, look at the conversation when it happens. Is it engaged?",
+      "show": "Look at *engagement,*|not timestamps.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Sorry, crazy day! How was your presentation?"
+          }
+        ],
+        "tag": "ENGAGED"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Read the pattern, not the clock.",
+      "show": "Read the *pattern,*|not the clock.",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (no specific study). Framed on-screen as practical guidance.",
+      "supports": "Professional judgment; not presented as research.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "A slow reply doesn't tell you everything. Read the pattern, not the clock.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-19 21:00 ET",
+  "ideaId": "IDEA-049",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

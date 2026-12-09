@@ -1,0 +1,165 @@
+{
+  "id": "TDL-0003",
+  "version": 1,
+  "title": "How to Express Interest Without Playing Games",
+  "series": "The Communication Lab",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Communication and conversation",
+  "targetDurationSeconds": 52,
+  "brandPalette": "blue",
+  "experimentGroup": "prototype",
+  "hook": "Waiting three hours to reply isn't a strategy.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Waiting three hours to reply isn't a strategy.",
+      "show": "Waiting three hours|to reply isn't a *strategy.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "That was fun tonight"
+          }
+        ],
+        "tag": "+3H"
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "Most games are just ways of hiding interest so you never risk being turned down.",
+      "show": "Most games hide interest|so you never risk|*a no.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "That was fun tonight"
+          },
+          {
+            "from": "me",
+            "text": "haha yeah"
+          }
+        ],
+        "tag": "VAGUE"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "To be fair, one small study found that uncertainty can briefly increase attraction. But a brief spike isn't the same as building trust.",
+      "show": "Uncertainty can|spike *interest.*|It won't *build trust.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "haha yeah"
+          }
+        ],
+        "tag": "ONE STUDY · SHORT-TERM"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Clear interest gives the other person something easy to respond to.",
+      "show": "Clear interest is|*easy to answer.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "That was fun tonight"
+          },
+          {
+            "from": "me",
+            "text": "I had a great time too. The record store was my favourite part."
+          }
+        ],
+        "tag": "CLEAR"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try three things. Say what you enjoyed. Make it specific. Then offer a real plan.",
+      "show": "Say what you *enjoyed.*|Make it *specific.*|Offer a *real plan.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What you enjoyed",
+          "Something specific",
+          "A real plan"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Like this: I'd love to do it again. Want to get coffee on Saturday morning?",
+      "show": "*Saturday coffee?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'd love to do it again. Coffee on Saturday morning?"
+          },
+          {
+            "from": "them",
+            "text": "Yes! 10am?"
+          }
+        ],
+        "tag": "A REAL PLAN"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "If they say no, you've learned something honest, early. That's not losing. That's clarity.",
+      "show": "A clear no, early,|is not losing.|It's *clarity.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Whitchurch, E. R., Wilson, T. D., & Gilbert, D. T. (2011). \"He loves me, he loves me not...\": Uncertainty can increase romantic attraction. Psychological Science, 22(2), 172-175.",
+      "doi": "10.1177/0956797610393745",
+      "supports": "In a single lab study with women viewing Facebook profiles, uncertainty about a man's liking increased attraction in the short term. Included to present counter-evidence honestly; it does not show games build relationships.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "citation": "Montoya, R. M., Kershaw, C., & Prosser, J. L. (2018). A meta-analytic investigation of the relation between interpersonal attraction and enacted behavior. Psychological Bulletin, 144(7), 673-709.",
+      "doi": "10.1037/bul0000148",
+      "supports": "Attraction is associated with approach behaviours such as communication and helping. Background support for expressing interest openly; correlational.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Games mostly protect us from hearing no. Clear interest gives the other person something easy to say yes to: what you enjoyed, something specific, and a real plan.\n\nSources in comments. Educational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#communication",
+    "#textingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Prototype draft"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

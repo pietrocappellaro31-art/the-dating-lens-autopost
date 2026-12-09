@@ -1,0 +1,127 @@
+{
+  "id": "TDL-0014",
+  "version": 1,
+  "title": "Asking Someone Out Clearly",
+  "series": "The Communication Lab",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Communication and conversation",
+  "targetDurationSeconds": 37,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "'We should hang out sometime' isn't an invitation.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "We should hang out sometime is not an invitation.",
+      "show": "'We should hang out|sometime'|isn't an *invitation.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "we should hang out sometime"
+          }
+        ],
+        "tag": "VAGUE"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Vague invites protect you from rejection. They also make it hard to say yes.",
+      "show": "Vague protects *you.*|Clear helps *them.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "A clear invitation has three parts: what, when, and an easy way out.",
+      "show": "What. When.|An *easy way out.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What",
+          "When",
+          "An easy way out"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Like this: There's a jazz bar I love. Want to go Thursday at eight? Totally fine if not.",
+      "show": "*Thursday at eight?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "There's a jazz bar I love. Want to go Thursday at 8? Totally fine if not."
+          },
+          {
+            "from": "them",
+            "text": "I'd love that"
+          }
+        ],
+        "tag": "CLEAR"
+      }
+    },
+    {
+      "role": "application",
+      "say": "This is practical guidance, not a study. But clarity is kind, and it's easy to answer.",
+      "show": "Clarity is *kind.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.4,
+        "glow": true,
+        "tag": "PRACTICAL GUIDANCE"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Clear invitations get clear answers. That's the point.",
+      "show": "Clear asks get|*clear answers.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (no specific study). Framed on-screen as practical guidance.",
+      "supports": "Professional judgment; not presented as research.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "'We should hang out sometime' isn't an invitation. Clear invitations get clear answers. That's the point.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-18 17:00 ET",
+  "ideaId": "IDEA-048",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

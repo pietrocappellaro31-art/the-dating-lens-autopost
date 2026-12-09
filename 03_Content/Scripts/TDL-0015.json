@@ -1,0 +1,114 @@
+{
+  "id": "TDL-0015",
+  "version": 1,
+  "title": "Why Specific Interest Beats Generic Charm",
+  "series": "The Attraction Principle",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "behavioral_dynamics",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 30,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Being interested in everyone makes you less interesting to anyone.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Being interested in everyone makes you less interesting to anyone.",
+      "show": "Interested in *everyone*?",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "labels": [
+          "YOU",
+          "EVERYONE"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In speed dating, people who desired everyone were desired less. Interest aimed at one specific person tended to be returned.",
+      "show": "Specific interest|tends to be *returned.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "SPEED-DATING · 2007"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Generic charm reads as a script. Specific interest reads as attention.",
+      "show": "Generic reads as a *script.*|Specific reads as *attention.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "you're so beautiful"
+          },
+          {
+            "from": "me",
+            "text": "I loved how you described your grandmother's garden."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Swap a copy-paste compliment for something only they could receive.",
+      "show": "Say something only|*they* could receive.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Something they said",
+          "Something they care about",
+          "Something you noticed"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Be specific. It's the most honest way to say I'm paying attention.",
+      "show": "*Be specific.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Eastwick, P. W., Finkel, E. J., Mochon, D., & Ariely, D. (2007). Selective versus unselective romantic desire: Not all reciprocity is created equal. Psychological Science, 18(4), 317-319.",
+      "doi": "10.1111/j.1467-9280.2007.01897.x",
+      "supports": "Specific, genuine interest lands better than generic charm.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Being interested in everyone makes you less interesting to anyone. Be specific. It's the most honest way to say I'm paying attention.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-18 21:00 ET",
+  "ideaId": "IDEA-005",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

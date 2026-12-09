@@ -1,0 +1,113 @@
+{
+  "id": "TDL-0017",
+  "version": 1,
+  "title": "Plans, Not Just Compliments",
+  "series": "The Green Flag Series",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "behavioral_dynamics",
+  "pillar": "Red flags and green flags",
+  "targetDurationSeconds": 23,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Compliments are nice. Plans are interest.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Compliments are nice. Plans are interest.",
+      "show": "Compliments are nice.|*Plans are interest.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Compliments",
+          "Plans"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A large meta-analysis found attraction is associated with approach behaviours: communicating, helping, moving closer.",
+      "show": "Attraction shows in|*approach behaviour.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "META-ANALYSIS · 2018"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Words are easy. Follow-through takes effort, and effort is where interest shows up.",
+      "show": "Interest shows up|in *follow-through.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Suggests a time",
+          "Confirms the plan",
+          "Shows up"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Notice who turns we should into an actual Thursday.",
+      "show": "Who turns 'we should'|into *Thursday?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "We should get dinner"
+          },
+          {
+            "from": "them",
+            "text": "How's Thursday at 7?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Interest has a calendar.",
+      "show": "Interest has|*a calendar.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Montoya, R. M., Kershaw, C., & Prosser, J. L. (2018). A meta-analytic investigation of the relation between interpersonal attraction and enacted behavior. Psychological Bulletin, 144(7), 673-709.",
+      "doi": "10.1037/bul0000148",
+      "supports": "Interest usually shows up in behaviour, not only words.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Compliments are nice. Plans are interest. Interest has a calendar.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-19 17:00 ET",
+  "ideaId": "IDEA-029",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "TDL-0031",
+  "version": 1,
+  "title": "Jokes That Always Land on You",
+  "series": "The Red Flag Series",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Red Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "Red flag: jokes that always land on you.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Red flag: the jokes always seem to land on you.",
+      "show": "Red flag: the jokes|always *land on you.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Relax, I'm only joking."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In research on newlywed conflict, harsh and negative starts predicted worse outcomes years later.",
+      "show": "Harsh starts predicted|*worse outcomes.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Sarcasm",
+          "Eye-rolling",
+          "Put-downs"
+        ],
+        "tag": "NEWLYWED STUDY · 1999"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Teasing that keeps putting you down isn't banter. It's a pattern.",
+      "show": "Repeated put-downs|are a *pattern.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "labels": [
+          "THEM",
+          "YOU"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Test it once: tell them it stung, and watch what they do next.",
+      "show": "Say it stung.|Watch *what's next.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "That joke stung a bit."
+          },
+          {
+            "from": "them",
+            "text": "Sorry, I didn't mean it that way."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Good humour includes you. It doesn't aim at you.",
+      "show": "Good humour|*includes you.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process, 38(3), 293-301.",
+      "supports": "How a difficult conversation starts matters.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1545-5300.1999.00293.x"
+    }
+  ],
+  "caption": "Red flag: jokes that always land on you. Say it stung once, then watch what they do with that.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#redflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#boundaries",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Red Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-038",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

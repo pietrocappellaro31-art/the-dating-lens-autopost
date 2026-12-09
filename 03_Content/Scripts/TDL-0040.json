@@ -1,0 +1,114 @@
+{
+  "id": "TDL-0040",
+  "version": 1,
+  "title": "Two People, Two Timelines",
+  "series": "The Dating Case Study",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Dating Case Study",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Case study: one person wants to move fast, the other slow.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Case study: one of you wants to move fast, the other wants to go slow.",
+      "show": "Fast and slow.|*Two timelines.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4,
+        "labels": [
+          "FAST",
+          "SLOW"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "Sam wants to be exclusive after three weeks. Jo likes Sam, but wants more time.",
+      "show": "Sam: *exclusive.*|Jo: *more time.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Should we make this official?"
+          },
+          {
+            "from": "me",
+            "text": "I like you. I'd like a bit more time."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A meta-analysis found relationship factors, like commitment and satisfaction, predicted breakups better than personality traits.",
+      "show": "What's *between you*|predicts more.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Commitment",
+          "Satisfaction",
+          "Closeness"
+        ],
+        "tag": "META-ANALYSIS · 2010"
+      }
+    },
+    {
+      "role": "application",
+      "say": "So talk about the pace itself. Ask what each step means to each of you.",
+      "show": "Talk about|*the pace itself.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Different speeds aren't a dealbreaker. Not talking about them can be.",
+      "show": "Not talking about it|*is the risk.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Le, B., Dove, N. L., Agnew, C. R., Korn, M. S., & Mutso, A. A. (2010). Predicting nonmarital romantic relationship dissolution: A meta-analytic synthesis. Personal Relationships, 17(3), 377-390.",
+      "supports": "What happens between two people predicts more than personality checklists.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1475-6811.2010.01285.x"
+    }
+  ],
+  "caption": "Case study: one person wants to move fast, the other slow. Different speeds aren't a dealbreaker; silence about them can be.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datinglife",
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-069",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

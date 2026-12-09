@@ -1,0 +1,122 @@
+{
+  "id": "TDL-0004",
+  "version": 1,
+  "title": "You Can't Predict a Spark From a Checklist",
+  "series": "The Attraction Principle",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 40,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Your ideal-partner list is worse at predicting chemistry than you think.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Your ideal partner list is worse at predicting chemistry than you think.",
+      "show": "Your ideal list|predicts chemistry|*worse than you think.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Tall",
+          "Ambitious",
+          "Loves travel"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a 2017 speed-dating study, researchers measured more than a hundred traits and preferences before anyone met.",
+      "show": "100+ traits|measured *before*|anyone met.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Traits",
+          "Preferences",
+          "Personality"
+        ],
+        "tag": "SPEED-DATING STUDY · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Those answers predicted who was generally popular. They could not predict which two specific people would click.",
+      "show": "They predicted *popularity.*|Not *who would click.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So keep your values. Loosen your checklist.",
+      "show": "Keep your *values.*|Loosen your *checklist.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Values: keep",
+          "Surface traits: loosen"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Give a second date to someone who made you feel at ease, even if they don't match the list.",
+      "show": "Ease on a date|is *real data.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "glow": true
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "The list describes who you imagine. The date shows you who's actually there.",
+      "show": "The date shows you|*who's actually there.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Joel, S., Eastwick, P. W., & Finkel, E. J. (2017). Is romantic desire predictable? Machine learning applied to initial romantic attraction. Psychological Science, 28(10), 1478-1489.",
+      "doi": "10.1177/0956797617714580",
+      "supports": "Who you will click with is hard to predict from checklists.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Your ideal-partner list is worse at predicting chemistry than you think. The list describes who you imagine. The date shows you who's actually there.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-15 07:00 ET",
+  "ideaId": "IDEA-002",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

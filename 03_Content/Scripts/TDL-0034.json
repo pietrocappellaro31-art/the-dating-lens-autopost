@@ -1,0 +1,114 @@
+{
+  "id": "TDL-0034",
+  "version": 1,
+  "title": "How to Say No Kindly",
+  "series": "The Communication Lab",
+  "seriesNumber": 6,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "There's a kind way to say no. Vagueness isn't it.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "There's a kind way to say no. Vagueness isn't it.",
+      "show": "A kind no|isn't *a vague one.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Haha maybe, things are busy!"
+          }
+        ],
+        "tag": "VAGUE"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In research on unrequited love, people who were turned down often felt it was never made clear.",
+      "show": "They felt it was|*never made clear.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Confusion",
+          "Hope",
+          "Hurt"
+        ],
+        "tag": "UNREQUITED LOVE STUDY · 1993"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "And the people saying no often felt guilty and stuck.",
+      "show": "The rejector felt|*guilty and stuck.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Be short, warm and clear. Thank them, say no, don't leave a door half-open.",
+      "show": "Short. Warm.|*Clear.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I really enjoyed meeting you, but I don't feel a romantic connection. I wish you the best."
+          }
+        ],
+        "tag": "CLEAR"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Clarity is the kind part.",
+      "show": "Clarity is|*the kind part.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Baumeister, R. F., Wotman, S. R., & Stillwell, A. M. (1993). Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation. Journal of Personality and Social Psychology, 64(3), 377-394.",
+      "supports": "Clear, kind rejection helps both sides; persistence after a no feels intrusive.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/0022-3514.64.3.377"
+    }
+  ],
+  "caption": "There's a kind way to say no, and vagueness isn't it. Short, warm and clear helps both people.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-050",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

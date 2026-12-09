@@ -1,0 +1,104 @@
+{
+  "id": "TDL-0028",
+  "version": 1,
+  "title": "Consistency Over Intensity",
+  "series": "The Green Flag Series",
+  "seriesNumber": 7,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Green Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Consistency is more attractive than intensity.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Consistency is more attractive than intensity.",
+      "show": "*Consistency*|beats intensity.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Shows up",
+          "Follows through",
+          "Same person"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is a practical lens, not a study. Intensity tells you how someone feels today.",
+      "show": "Intensity is|*today's* feeling.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.2,
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Consistency tells you what it will be like next month.",
+      "show": "Consistency is|*next month.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.8
+      }
+    },
+    {
+      "role": "application",
+      "say": "Look for the boring proof: they reply, they plan, they show up as the same person.",
+      "show": "The *boring* proof|is the good proof.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Replies",
+          "Plans",
+          "Shows up"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Fireworks are fun. A steady light lets you see.",
+      "show": "A steady light|*lets you see.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "caption": "Consistency is more attractive than intensity. Intensity is today's feeling. Consistency is next month.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#greenflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-032",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

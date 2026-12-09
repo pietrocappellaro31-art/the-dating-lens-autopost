@@ -1,0 +1,105 @@
+{
+  "id": "TDL-0024",
+  "version": 1,
+  "title": "Comfort Is Attractive",
+  "series": "The Attraction Principle",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Comfort is an underrated form of chemistry.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Comfort is an underrated form of chemistry.",
+      "show": "Comfort is|underrated *chemistry.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.5,
+        "labels": [
+          "YOU",
+          "THEM"
+        ],
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In 2011 experiments, strangers who interacted more liked each other more.",
+      "show": "More time together,|more *liking.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.7,
+        "tag": "LIVE INTERACTION STUDIES · 2011"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Part of the reason was comfort: feeling at ease, and feeling like you know the person better.",
+      "show": "Feeling *at ease.*|Knowing them *better.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Comfort",
+          "Satisfaction",
+          "Feeling known"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So don't write someone off just because date one felt calm instead of electric.",
+      "show": "Calm isn't|*a failed date.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Sometimes the spark is quiet. It still counts.",
+      "show": "Quiet sparks|*still count.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Reis, H. T., Maniaci, M. R., Caprariello, P. A., Eastwick, P. W., & Finkel, E. J. (2011). Familiarity does indeed promote attraction in live interaction. Journal of Personality and Social Psychology, 101(3), 557-570.",
+      "supports": "Comfort grows with time together; don't judge everything on date one.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Comfort is an underrated form of chemistry. More time together tends to build ease, and ease builds liking.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingpsychology",
+    "#attraction",
+    "#datingtips",
+    "#relationshipadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-018",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

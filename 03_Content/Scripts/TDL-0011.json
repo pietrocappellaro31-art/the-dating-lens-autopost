@@ -1,0 +1,136 @@
+{
+  "id": "TDL-0011",
+  "version": 1,
+  "title": "Ghosted After a Great Date",
+  "series": "The Dating Case Study",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "Dating scenarios and case studies",
+  "targetDurationSeconds": 36,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "You were ghosted after a great date.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "You were ghosted after what felt like a great date.",
+      "show": "Ghosted after|a *great date.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Had a great time tonight!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "You replay every moment, looking for the mistake.",
+      "show": "You replay *every moment.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Had a great time tonight!"
+          }
+        ],
+        "tag": "NO REPLY"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Two things from research. First: people tend to underestimate how much others liked them after a conversation.",
+      "show": "You were probably|*liked more* than you think.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.8,
+        "tag": "LIKING GAP · 2018"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Second: people who believe relationships are simply meant to be find ghosting more acceptable. Their exit style isn't your scorecard.",
+      "show": "Their exit style|isn't *your scorecard.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true,
+        "tag": "GHOSTING STUDY · 2019"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Don't chase with five messages. One kind follow-up, then move on.",
+      "show": "*One* kind follow-up.|Then move on.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Had a great time tonight!"
+          },
+          {
+            "from": "me",
+            "text": "No pressure — would love to see you again if you're up for it."
+          }
+        ],
+        "tag": "ONE FOLLOW-UP"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Silence tells you about their capacity for clarity, not your worth.",
+      "show": "Silence isn't|*a verdict on you.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Freedman, G., Powell, D. N., Le, B., & Williams, K. D. (2019). Ghosting and destiny: Implicit theories of relationships predict beliefs about ghosting. Journal of Social and Personal Relationships, 36(3), 905-924.",
+      "doi": "10.1177/0265407517748791",
+      "supports": "Ghosting relates partly to beliefs about relationships, not only to you.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "citation": "Boothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756.",
+      "doi": "10.1177/0956797618783714",
+      "supports": "Post-date overthinking often underestimates how it went.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "You were ghosted after a great date. Silence tells you about their capacity for clarity, not your worth.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-17 17:00 ET",
+  "ideaId": "IDEA-067",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "TDL-0029",
+  "version": 1,
+  "title": "The Conversation Goes Both Ways",
+  "series": "The Green Flag Series",
+  "seriesNumber": 8,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Green Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Green flag: the conversation goes both ways.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Green flag: the conversation goes both ways.",
+      "show": "Green flag:|it goes *both ways.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a 2013 study, strangers who took turns sharing liked each other more than when one person did all the sharing.",
+      "show": "Taking *turns*|builds liking.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "TURN-TAKING STUDY · 2013"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Back and forth felt closer and more enjoyable than one long monologue.",
+      "show": "A rally,|not *a speech.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Notice whether they ask about you, and whether you ask about them.",
+      "show": "Do they ask?|Do *you* ask?",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Enough about me. What about you?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Good conversation isn't a performance. It's an exchange.",
+      "show": "Not a performance.|*An exchange.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Sprecher, S., Treger, S., Wondra, J. D., Hilaire, N., & Wallpe, K. (2013). Taking turns: Reciprocal self-disclosure promotes liking in initial interactions. Journal of Experimental Social Psychology, 49, 860-866.",
+      "supports": "Conversation works best as back-and-forth, not monologues.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Green flag: the conversation goes both ways. Taking turns builds more closeness than one-way sharing.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#greenflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-033",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

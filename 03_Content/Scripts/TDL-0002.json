@@ -1,0 +1,137 @@
+{
+  "id": "TDL-0002",
+  "version": 1,
+  "title": "The Difference Between Interest and Reciprocity",
+  "series": "The Green Flag Series",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "behavioral_dynamics",
+  "pillar": "Red flags and green flags",
+  "targetDurationSeconds": 55,
+  "brandPalette": "emerald",
+  "experimentGroup": "prototype",
+  "hook": "Interest is a feeling. Reciprocity is a pattern.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Interest is a feeling. Reciprocity is a pattern.",
+      "show": "Interest is a *feeling.*|Reciprocity is a *pattern.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "none",
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "You plan the dates. You start the conversations. You keep things moving.",
+      "show": "You plan.|You start.|You *keep it moving.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "They seem happy when you show up. But nothing comes back the other way.",
+      "show": "They seem happy.|But nothing|*comes back.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true,
+        "tag": "ONE DIRECTION"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Researchers studying speed dating found that interest aimed at you specifically was mutual far more often than general, everyone-is-great enthusiasm.",
+      "show": "Interest aimed *at you*|tends to be|*mutual.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "SPEED-DATING RESEARCH"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Reciprocity looks like effort moving in both directions. They ask questions back. They suggest the next plan. They remember what you said.",
+      "show": "Questions *back.*|Plans *suggested.*|Details *remembered.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Asks questions back",
+          "Suggests the next plan",
+          "Remembers what you said"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So for the next few weeks, stop measuring how much you like them, and notice what returns.",
+      "show": "Stop measuring|how much you like them.|*Notice what returns.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Some people are slower or shyer. One quiet week is not a verdict. A consistent pattern is information.",
+      "show": "One quiet week|is not a verdict.|A pattern is *information.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "BE FAIR"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "You can't build something mutual on effort that only moves one way.",
+      "show": "Mutual needs effort|in *both directions.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Eastwick, P. W., Finkel, E. J., Mochon, D., & Ariely, D. (2007). Selective versus unselective romantic desire: Not all reciprocity is created equal. Psychological Science, 18(4), 317-319.",
+      "doi": "10.1111/j.1467-9280.2007.01897.x",
+      "supports": "In speed dating, desire that was unique to a particular partner was reciprocated, whereas indiscriminate desire for everyone was associated with being desired less. Correlational; speed-dating sample.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Liking someone is a feeling. Reciprocity is something you can observe: questions asked back, plans suggested, details remembered. Watch the pattern, not one quiet week.\n\nSources in comments. Educational content, not therapy.",
+  "hashtags": [
+    "#greenflags",
+    "#datingadvice",
+    "#relationshippsychology",
+    "#healthyrelationships",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Prototype draft"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

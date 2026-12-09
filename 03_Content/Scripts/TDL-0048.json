@@ -1,0 +1,104 @@
+{
+  "id": "TDL-0048",
+  "version": 1,
+  "title": "What Do I Still Not Know?",
+  "series": "The Post-Date Reflection",
+  "seriesNumber": 5,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Post-Date Reflection",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "The most useful post-date question: what don't I know yet?",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "The most useful question after a date: what don't I know yet?",
+      "show": "What don't I|*know yet?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Values",
+          "Plans",
+          "How they handle stress"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on familiarity found that more time together built comfort and a sense of knowing each other.",
+      "show": "Time builds|*knowing.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "glow": true,
+        "tag": "LIVE INTERACTION STUDIES · 2011"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "One date gives you a sample, not the whole picture.",
+      "show": "One date is|*a sample.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4
+      }
+    },
+    {
+      "role": "application",
+      "say": "List two things you'd want to learn on date two, and go find out.",
+      "show": "Two things|to *learn next.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What matters to them?",
+          "How do they spend Sundays?"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Curiosity keeps you from deciding too early.",
+      "show": "Curiosity stops you|deciding *too early.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Reis, H. T., Maniaci, M. R., Caprariello, P. A., Eastwick, P. W., & Finkel, E. J. (2011). Familiarity does indeed promote attraction in live interaction. Journal of Personality and Social Psychology, 101(3), 557-570.",
+      "supports": "Comfort grows with time together; don't judge everything on date one.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "The most useful post-date question: what don't I know yet? One date is a sample, not the whole picture.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingadvice",
+    "#selfreflection",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Post-Date Reflection",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-095",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

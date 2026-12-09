@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0032",
+  "version": 1,
+  "title": "Red Flag or Bad Day?",
+  "series": "The Red Flag Series",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Red Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "One bad moment isn't a pattern. Here's how to tell.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "One bad moment isn't a pattern. Here's how to tell the difference.",
+      "show": "Bad moment|or *pattern?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Once",
+          "Twice",
+          "Every time"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A bad day usually comes with ownership.",
+      "show": "A bad day comes|with *ownership.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Sorry I was short earlier. Rough day."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A pattern repeats, and the explanation is always somebody else's fault.",
+      "show": "A pattern repeats|and *blames.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Repeats",
+          "Blames",
+          "No repair"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Ask yourself: did they notice, did they repair, did it happen again?",
+      "show": "Noticed? Repaired?|*Happened again?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Noticed",
+          "Repaired",
+          "Changed"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Everyone has bad moments. Not everyone repairs them.",
+      "show": "Not everyone|*repairs them.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "caption": "One bad moment isn't a pattern. Ask: did they notice, did they repair, did it happen again?\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#redflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#boundaries",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Red Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-043",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0038",
+  "version": 1,
+  "title": "Compliments That Land",
+  "series": "The Communication Lab",
+  "seriesNumber": 10,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "The best compliments are specific.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "The best compliments are specific.",
+      "show": "The best compliments|are *specific.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "You're so cool."
+          }
+        ],
+        "tag": "GENERIC"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Speed-dating research found that interest aimed at one particular person was more likely to be returned.",
+      "show": "Interest in *one person*|gets returned.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "tag": "SPEED-DATING STUDY · 2007"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Generic praise could be said to anyone. Specific praise could only be about them.",
+      "show": "Could it be|said to *anyone?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Generic: anyone",
+          "Specific: only them"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: I love how you light up when you talk about your students.",
+      "show": "Name *what* you noticed.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I love how you light up when you talk about your students."
+          }
+        ],
+        "tag": "SPECIFIC"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "A specific compliment says: I was paying attention.",
+      "show": "It says:|*I was paying attention.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Eastwick, P. W., Finkel, E. J., Mochon, D., & Ariely, D. (2007). Selective versus unselective romantic desire: Not all reciprocity is created equal. Psychological Science, 18(4), 317-319.",
+      "supports": "Specific, genuine interest lands better than generic charm.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1467-9280.2007.01897.x"
+    }
+  ],
+  "caption": "The best compliments are specific. Generic praise could be about anyone; specific praise is about them.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-057",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

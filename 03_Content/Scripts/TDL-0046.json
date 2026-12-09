@@ -1,0 +1,110 @@
+{
+  "id": "TDL-0046",
+  "version": 1,
+  "title": "What Rejection Isn't",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 6,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "Rejection is information, not a verdict on your worth.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Rejection is information. It is not a verdict on your worth.",
+      "show": "Information,|*not a verdict.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "About fit",
+          "Not about worth"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on unrequited love found the people saying no often felt guilty, and found it hard to do.",
+      "show": "Saying no|is *hard too.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "fade": true,
+        "tag": "UNREQUITED LOVE STUDY · 1993"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Their no usually reflects their feelings, their timing and their life, not a ranking of you.",
+      "show": "Their feelings.|Their *timing.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Their feelings",
+          "Their timing",
+          "Their life"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Ask one useful question: what did I learn about what I want?",
+      "show": "What did I learn|about *what I want?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Noted: I want someone who plans ahead."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "One person's no is not everyone's answer.",
+      "show": "One no is not|*everyone's answer.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Baumeister, R. F., Wotman, S. R., & Stillwell, A. M. (1993). Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation. Journal of Personality and Social Psychology, 64(3), 377-394.",
+      "supports": "Clear, kind rejection helps both sides; persistence after a no feels intrusive.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/0022-3514.64.3.377"
+    }
+  ],
+  "caption": "Rejection is information, not a verdict on your worth. One person's no is not everyone's answer.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#selfawareness",
+    "#datingadvice",
+    "#emotionalintelligence",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-090",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

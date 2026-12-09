@@ -1,0 +1,115 @@
+{
+  "id": "TDL-0039",
+  "version": 1,
+  "title": "Listening vs Waiting to Talk",
+  "series": "The Communication Lab",
+  "seriesNumber": 11,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Are you listening, or waiting to talk?",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "On a date, are you listening, or just waiting to talk?",
+      "show": "Listening,|or *waiting to talk?*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on conversation found that asking follow-up questions made people like the asker more.",
+      "show": "Follow-ups made people|*like the asker more.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Question",
+          "Follow-up",
+          "Liking"
+        ],
+        "tag": "QUESTION STUDY · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "People also didn't expect it. They thought talking about themselves would impress more.",
+      "show": "We *underestimate*|asking.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "TALKING",
+          "ASKING"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Next date, catch one detail and ask about it before telling your own story.",
+      "show": "Catch one detail.|*Ask about it.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "I've been learning pottery."
+          },
+          {
+            "from": "me",
+            "text": "What got you into it?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Being interested is more attractive than being interesting.",
+      "show": "*Interested*|beats interesting.",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Huang, K., Yeomans, M., Brooks, A. W., Minson, J., & Gino, F. (2017). It doesn't hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 113(3), 430-452.",
+      "supports": "Follow-up questions signal listening and increase liking.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1037/pspi0000097"
+    }
+  ],
+  "caption": "Are you listening, or waiting to talk? Follow-up questions make people like you more, and most of us underestimate that.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#datingadvice",
+    "#datingtips",
+    "#relationshippsychology",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-063",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "TDL-0005",
+  "version": 1,
+  "title": "The Third-Date Fade",
+  "series": "The Dating Case Study",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "behavioral_dynamics",
+  "pillar": "Dating scenarios and case studies",
+  "targetDurationSeconds": 41,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Three great dates, then silence.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Three great dates, then silence. What happened?",
+      "show": "Three great dates.|Then *silence.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "You texted after the third date. A short reply, then nothing.",
+      "show": "A short reply.|Then *nothing.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true,
+        "tag": "DAY 4"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on ghosting found that people who believe relationships are simply meant to be, or not, see ghosting as more acceptable.",
+      "show": "'Meant to be' thinking|makes ghosting|feel *acceptable.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way",
+        "fade": true,
+        "tag": "GHOSTING STUDY · 2019"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "That doesn't excuse it. But it means the silence often reflects their way of ending things, not a verdict on you.",
+      "show": "Their exit style|is not a *verdict on you.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.6
+      }
+    },
+    {
+      "role": "application",
+      "say": "Send one clear, kind message. Then let their response, or their silence, be the answer.",
+      "show": "One clear message.|Then let silence|*be the answer.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I enjoyed our dates. If you're not feeling it, no hard feelings — just let me know."
+          }
+        ],
+        "tag": "ONE MESSAGE"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "You can't control how someone leaves. You can control how you close the door.",
+      "show": "Close the door|*with dignity.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Freedman, G., Powell, D. N., Le, B., & Williams, K. D. (2019). Ghosting and destiny: Implicit theories of relationships predict beliefs about ghosting. Journal of Social and Personal Relationships, 36(3), 905-924.",
+      "doi": "10.1177/0265407517748791",
+      "supports": "Ghosting relates partly to beliefs about relationships, not only to you.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Three great dates, then silence. You can't control how someone leaves. You can control how you close the door.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-15 17:00 ET",
+  "ideaId": "IDEA-066",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

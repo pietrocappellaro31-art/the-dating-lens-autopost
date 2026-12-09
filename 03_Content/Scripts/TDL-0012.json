@@ -1,0 +1,105 @@
+{
+  "id": "TDL-0012",
+  "version": 1,
+  "title": "Do Opposites Really Attract?",
+  "series": "The Psychology of Dating",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 32,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Do opposites really attract?",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Do opposites really attract? The research mostly says no.",
+      "show": "Do opposites|*really attract?*",
+      "visual": {
+        "type": "circles",
+        "gap": 3.0,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "A meta-analysis of over three hundred studies found that similarity, not opposition, predicted attraction, especially perceived similarity.",
+      "show": "Similarity, not opposition,|*predicts attraction.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.3,
+        "tag": "313 STUDIES · 2008"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Differences in hobbies or personality can be exciting. Differences in core values tend to become friction.",
+      "show": "Different hobbies: *fun.*|Different values: *friction.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6
+      }
+    },
+    {
+      "role": "application",
+      "say": "Ask about direction early: what someone wants their life to look like in five years.",
+      "show": "Ask about|*direction.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Where do you want to live?",
+          "What matters most in your week?",
+          "What does a good life look like?"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Complementary is great. Opposite on what matters most is hard.",
+      "show": "Complement, yes.|Opposite on values? *Hard.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. Journal of Social and Personal Relationships, 25(6), 889-922.",
+      "doi": "10.1177/0265407508096700",
+      "supports": "Feeling similar matters a lot; real overlap is worth checking deliberately.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Do opposites really attract? Complementary is great. Opposite on what matters most is hard.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Psychology of Dating",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-17 21:00 ET",
+  "ideaId": "IDEA-004",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

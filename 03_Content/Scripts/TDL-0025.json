@@ -1,0 +1,106 @@
+{
+  "id": "TDL-0025",
+  "version": 1,
+  "title": "Why 'The One' Thinking Backfires",
+  "series": "The Psychology of Dating",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Psychology of Dating",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Believing in 'the one' can make normal problems feel fatal.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Believing in the one can make normal problems feel fatal.",
+      "show": "Believing in *the one*|can make problems|feel *fatal.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "labels": [
+          "YOU",
+          "THE ONE"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Psychologists call it a destiny belief: a relationship is either meant to be, or it isn't.",
+      "show": "*Destiny* belief:|meant to be or not.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Meant to be",
+          "Not meant to be"
+        ],
+        "tag": "IMPLICIT THEORIES · 1998"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "The opposite is a growth belief: good relationships are built by working through problems.",
+      "show": "*Growth* belief:|built together.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research found growth beliefs went with working on problems, and destiny beliefs with avoiding them.",
+      "show": "Growth: *work on it.*|Destiny: *avoid it.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Growth: repair",
+          "Destiny: retreat"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Your first disagreement isn't a sign. It's a skill test.",
+      "show": "A disagreement|is a *skill test.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Knee, C. R. (1998). Implicit theories of relationships: Assessment and prediction of romantic relationship initiation, coping, and longevity. Journal of Personality and Social Psychology, 74(2), 360-370.",
+      "supports": "'Meant to be' thinking can make early friction feel fatal.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Believing in 'the one' can make normal problems feel fatal. Growth thinking treats friction as something to work through.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingpsychology",
+    "#attraction",
+    "#datingtips",
+    "#relationshipadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Psychology of Dating",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-019",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

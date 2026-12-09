@@ -1,0 +1,160 @@
+{
+  "id": "TDL-0001",
+  "version": 1,
+  "title": "Attraction Is Not Compatibility",
+  "series": "The Compatibility Lens",
+  "seriesNumber": 1,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Psychology of attraction",
+  "targetDurationSeconds": 58,
+  "brandPalette": "champagne",
+  "experimentGroup": "prototype",
+  "hook": "Attraction is not compatibility.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Attraction is not compatibility.",
+      "show": "Attraction is *not*|compatibility.",
+      "visual": {
+        "type": "circles",
+        "gap": 3.2,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "You meet someone, and within minutes it feels electric.",
+      "show": "Within minutes,|it feels *electric.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.3,
+        "pulse": true,
+        "labels": [
+          "YOU",
+          "THEM"
+        ]
+      }
+    },
+    {
+      "role": "scenario",
+      "say": "So you assume the rest will take care of itself.",
+      "show": "So you assume|the rest will|*take care of itself.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.05,
+        "pulse": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In one speed-dating study, answers to more than a hundred questions about traits and preferences couldn't predict which two people would click.",
+      "show": "100+ questions|couldn't predict|*who would click.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.0,
+        "tag": "SPEED-DATING STUDY · 2017"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Attraction tells you that something sparked. It doesn't tell you how two lives will fit.",
+      "show": "Attraction says|*something sparked.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.9,
+        "glow": true
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Compatibility lives in the overlap: values, how you handle conflict, what you each want next.",
+      "show": "Compatibility lives|in the *overlap.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.05,
+        "glow": true,
+        "overlapLabels": [
+          "VALUES",
+          "CONFLICT",
+          "DIRECTION"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "So after the next great date, ask one more question.",
+      "show": "After the next|great date,|ask *one more* question.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.05,
+        "glow": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Not just, do I like them? But, what do we actually share?",
+      "show": "Not just|“Do I like them?”|*What do we share?*",
+      "visual": {
+        "type": "circles",
+        "gap": 0.9,
+        "glow": true,
+        "overlapLabels": [
+          "SHARED?"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Chemistry can start the story. The overlap decides whether it lasts.",
+      "show": "Chemistry starts it.|The overlap|*decides if it lasts.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Joel, S., Eastwick, P. W., & Finkel, E. J. (2017). Is romantic desire predictable? Machine learning applied to initial romantic attraction. Psychological Science, 28(10), 1478-1489.",
+      "doi": "10.1177/0956797617714580",
+      "supports": "Measures of 100+ traits and preferences collected before speed dating predicted people's general tendency to desire and be desired, but not unique desire between specific pairs.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "citation": "Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. Journal of Social and Personal Relationships, 25(6), 889-922.",
+      "doi": "10.1177/0265407508096700",
+      "supports": "Actual similarity predicts attraction in no-interaction settings but much less in existing relationships; perceived similarity predicts attraction across contexts. Supports 'overlap matters' framed as a reflection prompt, not a guarantee.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "Chemistry tells you something sparked. It doesn't tell you how two lives fit. Next time a date feels electric, ask one more question: what do we actually share?\n\nSources in comments. Educational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#compatibility",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Compatibility Lens",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Prototype draft"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

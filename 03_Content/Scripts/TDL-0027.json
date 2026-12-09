@@ -1,0 +1,107 @@
+{
+  "id": "TDL-0027",
+  "version": 1,
+  "title": "Calm During Small Disagreements",
+  "series": "The Green Flag Series",
+  "seriesNumber": 6,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Green Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "The first small disagreement is valuable information.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Your first small disagreement is valuable information.",
+      "show": "The first disagreement|is *information.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "In a study of newlyweds, the first three minutes of a conflict conversation predicted how they did years later.",
+      "show": "The first *3 minutes*|of a conflict.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Tone",
+          "Start",
+          "Response"
+        ],
+        "tag": "NEWLYWED STUDY · 1999"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "That doesn't mean one argument decides anything. It means the way you start matters.",
+      "show": "How you *start*|matters.",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way",
+        "fade": true
+      }
+    },
+    {
+      "role": "application",
+      "say": "Green flag: they stay curious when you disagree. No eye-rolling, no scorekeeping.",
+      "show": "Green flag:|curious, not *cutting.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Okay, I see it differently. Tell me why it matters to you."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Small disagreements show you how big ones might feel.",
+      "show": "Small ones show you|the *big ones.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process, 38(3), 293-301.",
+      "supports": "How a difficult conversation starts matters.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1111/j.1545-5300.1999.00293.x"
+    }
+  ],
+  "caption": "The first small disagreement is valuable information. Watch how it starts, not just how it ends.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#greenflags",
+    "#healthyrelationships",
+    "#datingadvice",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-031",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

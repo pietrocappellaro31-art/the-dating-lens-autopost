@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0047",
+  "version": 1,
+  "title": "Facts vs the Story",
+  "series": "The Post-Date Reflection",
+  "seriesNumber": 4,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "The Post-Date Reflection",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "After a date, separate what happened from the story you tell.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "After a date, separate what happened from the story you're telling yourself.",
+      "show": "What happened|vs *the story.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.4,
+        "labels": [
+          "FACTS",
+          "STORY"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on the liking gap shows our stories about conversations often run more negative than reality.",
+      "show": "Our stories run|*more negative.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "They hated me",
+          "I was boring"
+        ],
+        "tag": "LIKING GAP · 2018"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Write two columns. Facts: they laughed, stayed late, asked about my sister.",
+      "show": "Facts: laughed,|stayed late, *asked.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Laughed",
+          "Stayed late",
+          "Asked questions"
+        ],
+        "tag": "FACTS"
+      }
+    },
+    {
+      "role": "application",
+      "say": "Story: they were just being polite. Now ask which column has evidence.",
+      "show": "Which column|has *evidence?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Just being polite?"
+        ],
+        "tag": "STORY"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Facts first. Stories later.",
+      "show": "Facts first.|*Stories later.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Boothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756.",
+      "supports": "Post-date overthinking often underestimates how it went.",
+      "verified": true,
+      "verifiedOn": "2026-12-08",
+      "doi": "10.1177/0956797618783714"
+    }
+  ],
+  "caption": "After a date, separate what happened from the story you tell. Our stories often run more negative than the facts.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingadvice",
+    "#selfreflection",
+    "#datingtips",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Post-Date Reflection",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-093",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "Backlog draft written by Claude"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "TDL-0016",
+  "version": 1,
+  "title": "The Friend Who Might Be More",
+  "series": "The Dating Case Study",
+  "seriesNumber": 3,
+  "language": "en",
+  "format": "conceptual_psychology",
+  "pillar": "Dating scenarios and case studies",
+  "targetDurationSeconds": 41,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "When a friendship might be more.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "What if the person you're falling for is already your friend?",
+      "show": "Falling for|*a friend?*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.6,
+        "labels": [
+          "YOU",
+          "FRIEND"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "Research on live interaction found that more time together increased liking, through comfort and feeling you know someone.",
+      "show": "Time together builds|*comfort* and *liking.*",
+      "visual": {
+        "type": "circles",
+        "gap": 1.3,
+        "glow": true,
+        "tag": "EXPERIMENTS · 2011"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "That comfort is a real foundation. It isn't automatically romantic interest on their side.",
+      "show": "Comfort isn't|*automatically* romance.",
+      "visual": {
+        "type": "circles",
+        "gap": 1.5
+      }
+    },
+    {
+      "role": "application",
+      "say": "Test gently. Suggest a plan that feels a little more like a date, and see how they respond.",
+      "show": "Suggest something|a little *more like a date.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "There's a new wine bar. Want to try it, just us?"
+          }
+        ],
+        "tag": "GENTLE TEST"
+      }
+    },
+    {
+      "role": "application",
+      "say": "If you say how you feel, give them room: no pressure, our friendship matters either way.",
+      "show": "Give them *room.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I've started to like you as more than a friend. No pressure, our friendship matters either way."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Honesty with an exit door protects both the feeling and the friendship.",
+      "show": "Honesty with|*an exit door.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Reis, H. T., Maniaci, M. R., Caprariello, P. A., Eastwick, P. W., & Finkel, E. J. (2011). Familiarity does indeed promote attraction in live interaction. Journal of Personality and Social Psychology, 101(3), 557-570.",
+      "supports": "Comfort grows with time together; don't judge everything on date one.",
+      "verified": true,
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "caption": "When a friendship might be more. Honesty with an exit door protects both the feeling and the friendship.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#relationshippsychology",
+    "#datingtips",
+    "#healthydating",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "2026-12-19 07:00 ET",
+  "ideaId": "IDEA-068",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "Week-1 batch draft (overnight session)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}
