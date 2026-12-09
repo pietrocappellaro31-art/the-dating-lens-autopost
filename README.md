@@ -17,7 +17,7 @@ Ported from the founder's proven **italian-before-italy-autopost** publisher.
 | Checks | `.github/workflows/check.yml`: safety scan, offline tests, dry run |
 
 **Cadence:** Eastern test slots (07:00 … 23:00 ET). `--per-day 3` gives 07:00, 17:00 and 21:00; 6/day adds 11:00, 15:00 and 19:00; 9/day uses all of them.
-**Hard caps:** 9 Reels per Eastern day and 63 per week. A slot more than 8 h late, or from an earlier Eastern day, becomes `missed` and is never dumped later.
+**Hard caps:** 4 Reels per Eastern day (07:00, 11:00, 17:00, 21:00 ET) and 28 per week. A slot more than 8 h late, or from an earlier Eastern day, becomes `missed` and is never dumped later.
 
 ## Safety switches
 - Paused unless repo variable **`PUBLISH_ENABLED=true`**. Paused runs touch no network and never need the token.
@@ -51,3 +51,14 @@ python build/verify_public.py
 python publish.py --dryrun
 python publish.py --selftest   # needs IG_ACCESS_TOKEN in the environment
 ```
+
+## Full automation (since 2026-12-09)
+
+The founder delegated script approval to Claude. Nobody needs to touch anything day to day:
+
+1. **Scripts.** Claude writes new scripts from the verified research library (`02_Research/…/research_db.json`) and commits them as drafts in `03_Content/Scripts/`.
+2. **Approval gate** (`build/approve.py`, gate v1). A draft is approved only if it passes every check: length, on-screen text limits, every cited study in the verified library, no research claim without a study, no diagnostic labels, manipulation tactics, overclaims, sexual content, minors, clinical topics or gender generalisations, and the disclaimer is in the caption. `produce.py` re-runs the gate before rendering.
+3. **Production** (`.github/workflows/produce.yml`, twice a day). Kokoro narration (am_michael @ 1.00) → render → QC → media pushed to the `media` branch → Reels queued in `posts.json` so 3 days (12 Reels) are always ahead. Each Reel's YouTube Shorts package is in `youtube/<ID>/` on the `media` branch.
+4. **Publishing** (`.github/workflows/publish.yml`, every 20 min). 4 Reels a day at 07:00, 11:00, 17:00 and 21:00 Eastern.
+
+**Emergency stop:** set the repo variable `PUBLISH_ENABLED` to `false` (Settings → Secrets and variables → Actions → Variables).

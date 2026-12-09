@@ -1,7 +1,7 @@
 {
   "brand": "the-dating-lens",
   "expected_handle": "thedatinglens_",
-  "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/main/",
+  "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/media/",
   "publishing_enabled": false,
   "selftest_image": "media/selftest.jpg",
   "posts": []
