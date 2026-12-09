@@ -2,7 +2,7 @@ name: TDL publish
 
 # Publishes approved, due Reels from posts.json to @thedatinglens_.
 # Paused unless the repo variable PUBLISH_ENABLED=true (or posts.json "publishing_enabled": true).
-# Slots are Eastern times (07:00 … 23:00 ET). GitHub may delay scheduled runs, so we run every
+# Slots are Eastern times (07:00, 11:00, 17:00, 21:00 ET; 4 Reels/day). GitHub may delay scheduled runs, so we run every
 # 20 minutes; publish.py's caps, one-Reel-per-run rule and 8 h grace window make extra or late runs harmless.
 on:
   schedule:
@@ -19,7 +19,7 @@ permissions:
   contents: write   # only to commit publishing state back to posts.json
 
 concurrency:
-  group: tdl-instagram-publish
+  group: tdl-state          # shared with produce.yml so state pushes never race
   cancel-in-progress: false
 
 jobs:

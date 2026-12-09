@@ -1,0 +1,99 @@
+name: TDL produce
+
+# Fully automatic daily production (founder delegated script approval to Claude's gate on 2026-12-09):
+#   approve drafts that pass build/approve.py -> Kokoro narration (am_michael @ 1.00) -> render -> QC
+#   -> media to the `media` branch (served by raw.githubusercontent.com) -> queue in posts.json (4/day).
+# Free: public-repo Actions minutes, Kokoro runs on the runner's CPU.
+on:
+  schedule:
+    - cron: "17 3,15 * * *"      # twice a day; a no-op when 3 days are already queued
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "max Reels to render this run"
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdl-state
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: 05_Video_Engine/Configuration/requirements.txt
+
+      - name: System tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg fonts-inter >/dev/null
+
+      - name: Python packages (CPU torch + Kokoro)
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r 05_Video_Engine/Configuration/requirements.txt
+
+      - name: Cache Kokoro model + fonts
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            01_Brand/Typography/fonts
+          key: tdl-model-fonts-v1
+
+      - name: Brand fonts (SIL OFL)
+        run: |
+          F=01_Brand/Typography/fonts; mkdir -p $F
+          if [ ! -f $F/Inter-Bold.ttf ]; then
+            T=$(mktemp -d)
+            curl -fsSL -o $T/inter.zip https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
+            unzip -q -o $T/inter.zip -d $T/inter
+            for w in Bold SemiBold Regular Medium; do find $T/inter -name "Inter-$w.ttf" -exec cp {} $F/ \; -quit; done
+          fi
+          G=https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay
+          [ -f $F/PlayfairDisplay-Italic.ttf ] || curl -fsSL -o $F/PlayfairDisplay-Italic.ttf "$G/PlayfairDisplay-Italic%5Bwght%5D.ttf"
+          [ -f $F/PlayfairDisplay-Regular.ttf ] || curl -fsSL -o $F/PlayfairDisplay-Regular.ttf "$G/PlayfairDisplay%5Bwght%5D.ttf"
+          ls $F
+
+      - name: Approval gate (Claude, delegated)
+        run: python build/approve.py --approve
+
+      - name: Current media branch
+        run: |
+          mkdir -p _media
+          if git fetch -q --depth 1 origin media; then git archive FETCH_HEAD | tar -x -C _media; fi
+          ls -R _media | head -40
+
+      - name: Narrate, render, QC, queue
+        run: python build/produce.py --media-dir _media --per-day 4 --buffer-days 3 --max-new "${{ inputs.max_new || '12' }}"
+
+      - name: Safety scan
+        run: python build/verify_public.py
+
+      - name: Publish media branch, then queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_INDEX_FILE=$RUNNER_TEMP/media.index
+          (cd _media && git --git-dir=../.git --work-tree=. add -A)
+          tree=$(git write-tree)
+          commit=$(git commit-tree "$tree" -m "media $(date -u +%FT%TZ)")
+          git push -f origin "$commit:refs/heads/media"
+          unset GIT_INDEX_FILE
+          git add posts.json build/captions 03_Content/Scripts
+          if git diff --cached --quiet; then echo "nothing to queue"; exit 0; fi
+          git commit -q -m "produce: queue Reels $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
+
+      - name: Pre-flight (publisher dry run on the new queue)
+        run: python publish.py --dryrun
