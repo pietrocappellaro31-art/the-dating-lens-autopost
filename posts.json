@@ -4,5 +4,294 @@
   "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/media/",
   "publishing_enabled": false,
   "selftest_image": "media/selftest.jpg",
-  "posts": []
+  "posts": [
+    {
+      "id": "TDL-0001-v1",
+      "type": "reel",
+      "content_id": "TDL-0001",
+      "title": "Attraction Is Not Compatibility",
+      "series": "The Compatibility Lens",
+      "palette": "champagne",
+      "experiment": "prototype",
+      "scheduled_utc": "2026-12-10T02:00:00Z",
+      "media": [
+        "media/TDL-0001.mp4"
+      ],
+      "cover": "media/TDL-0001_cover.jpg",
+      "caption_file": "build/captions/TDL-0001.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0001",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0001.mp4": "685fb9c743e62c2149ef7c806faa39f3a4abfdcaef3e69deb593321101ba38ea",
+        "media/TDL-0001_cover.jpg": "a6cd5b3e20f6e9a499ad8158c5550627c709039e99184d82d80572f12b2e6f49",
+        "caption": "c690d17149308515150c0eb98c2df674c1b6e48c9a2c989718354b4b34916e06"
+      }
+    },
+    {
+      "id": "TDL-0002-v1",
+      "type": "reel",
+      "content_id": "TDL-0002",
+      "title": "The Difference Between Interest and Reciprocity",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "prototype",
+      "scheduled_utc": "2026-12-10T12:00:00Z",
+      "media": [
+        "media/TDL-0002.mp4"
+      ],
+      "cover": "media/TDL-0002_cover.jpg",
+      "caption_file": "build/captions/TDL-0002.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0002",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0002.mp4": "6c681fda42f8cc8a8eb134f0e48780d9de3d3b967c071b36385aaf587072af53",
+        "media/TDL-0002_cover.jpg": "6a3478279a77036344f15e0ecd33c19ce2cddd5282b4f249b15d690000c83bd5",
+        "caption": "5b2fa1c572072c1486bc6399401b436d02f377c4c6f1a4ebf9144d78bf10a1a5"
+      }
+    },
+    {
+      "id": "TDL-0003-v1",
+      "type": "reel",
+      "content_id": "TDL-0003",
+      "title": "How to Express Interest Without Playing Games",
+      "series": "The Communication Lab",
+      "palette": "blue",
+      "experiment": "prototype",
+      "scheduled_utc": "2026-12-10T16:00:00Z",
+      "media": [
+        "media/TDL-0003.mp4"
+      ],
+      "cover": "media/TDL-0003_cover.jpg",
+      "caption_file": "build/captions/TDL-0003.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0003",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0003.mp4": "b950d0e1e78d90ec7482218615fce2bffc1d5548ecded3ebcd28a48e09a17eae",
+        "media/TDL-0003_cover.jpg": "bd88755ebe5d79de0ce882be24e4e7e19ad169fff20688118ccbb3df41893f48",
+        "caption": "d52af0bf13b1b1d39909eeb467816433f7f20bee6a046ed5e41fd651a2eaec26"
+      }
+    },
+    {
+      "id": "TDL-0004-v1",
+      "type": "reel",
+      "content_id": "TDL-0004",
+      "title": "You Can't Predict a Spark From a Checklist",
+      "series": "The Attraction Principle",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-10T22:00:00Z",
+      "media": [
+        "media/TDL-0004.mp4"
+      ],
+      "cover": "media/TDL-0004_cover.jpg",
+      "caption_file": "build/captions/TDL-0004.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0004",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0004.mp4": "dfd8c612eabb9fcca55dc31baf17fe7bb4f6a25e8c9efb5ead8ee06863886ed9",
+        "media/TDL-0004_cover.jpg": "c7be1c3b50b0dfaa716357334f09b892becfc8a0ad7e5fe137756f7fd1440d1b",
+        "caption": "e21f5a4c3a75316beb17ff887ff3376288d1306478ad7c578d8474387939f069"
+      }
+    },
+    {
+      "id": "TDL-0005-v1",
+      "type": "reel",
+      "content_id": "TDL-0005",
+      "title": "The Third-Date Fade",
+      "series": "The Dating Case Study",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-11T02:00:00Z",
+      "media": [
+        "media/TDL-0005.mp4"
+      ],
+      "cover": "media/TDL-0005_cover.jpg",
+      "caption_file": "build/captions/TDL-0005.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0005",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0005.mp4": "c028d5d8516312f2613b26ba07bf8e8588b210b6cc00db96b42998d7cf1fdb9a",
+        "media/TDL-0005_cover.jpg": "813b15b1cd97f64aa9ab053e75827ddf3fced7b4fd922f591e34da4c8c109d8c",
+        "caption": "a926f273de5ed36544d7c8a8a0a0b4939d1565afcc207d14f7964fe39899be88"
+      }
+    },
+    {
+      "id": "TDL-0006-v1",
+      "type": "reel",
+      "content_id": "TDL-0006",
+      "title": "They Celebrate Your Good News",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-11T12:00:00Z",
+      "media": [
+        "media/TDL-0006.mp4"
+      ],
+      "cover": "media/TDL-0006_cover.jpg",
+      "caption_file": "build/captions/TDL-0006.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0006",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0006.mp4": "5c4867536e7ad9743a15067633eaa97843f4b07a31b5a59b78923a3d0b4880e3",
+        "media/TDL-0006_cover.jpg": "69b7bfc5484025110060d0255a9dcedadf5fe484d1c04a20ee06a7c22df407bc",
+        "caption": "19a984670fbe55a1b72945bee137f64994fdaac5c2ee1062d58d7040f1deed44"
+      }
+    },
+    {
+      "id": "TDL-0007-v1",
+      "type": "reel",
+      "content_id": "TDL-0007",
+      "title": "The Follow-Up Question Formula",
+      "series": "The Communication Lab",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-11T16:00:00Z",
+      "media": [
+        "media/TDL-0007.mp4"
+      ],
+      "cover": "media/TDL-0007_cover.jpg",
+      "caption_file": "build/captions/TDL-0007.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0007",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0007.mp4": "420383947789262314fbfd33fdaf1953a49f412068141bbf88d5fd2f8b9f7a3b",
+        "media/TDL-0007_cover.jpg": "32c2acc6a8dda378bd34414636fcb2642968e8d3dbcfad63e1fa4baff329d12d",
+        "caption": "e6bae12022cf5504459b09604d5cd133c5dc300d4903bda82df625b1df063134"
+      }
+    },
+    {
+      "id": "TDL-0008-v1",
+      "type": "reel",
+      "content_id": "TDL-0008",
+      "title": "Confidence vs Arrogance",
+      "series": "The Self-Awareness Series",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-11T22:00:00Z",
+      "media": [
+        "media/TDL-0008.mp4"
+      ],
+      "cover": "media/TDL-0008_cover.jpg",
+      "caption_file": "build/captions/TDL-0008.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0008",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0008.mp4": "5ab9a80b11e0a08e961fe4697bb6ca9e5dc60e6fc2dcd5e2a0b43917460eecec",
+        "media/TDL-0008_cover.jpg": "aaa344d6b05c8d5b9264928b41799268f4f8509f6175fcb483d845c50fff5242",
+        "caption": "a22463cb8761e7d3b0ee211b0589542b8204f0539f96567a49a343001361194d"
+      }
+    },
+    {
+      "id": "TDL-0009-v1",
+      "type": "reel",
+      "content_id": "TDL-0009",
+      "title": "Seven Questions After a First Date",
+      "series": "The Post-Date Reflection",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-12T02:00:00Z",
+      "media": [
+        "media/TDL-0009.mp4"
+      ],
+      "cover": "media/TDL-0009_cover.jpg",
+      "caption_file": "build/captions/TDL-0009.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0009",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0009.mp4": "3f55400e034140e45a293db0a78864c70af80d593830ac91a488c8652c11c0bf",
+        "media/TDL-0009_cover.jpg": "e863b08fcb2f5b1f152237fdd978f07b8fb472bdc3c6d2b20999a1167e62f5e5",
+        "caption": "5ed2732770a8af707b6849fa63abe55544b79a2479b948c76104f27d94f364d4"
+      }
+    },
+    {
+      "id": "TDL-0010-v1",
+      "type": "reel",
+      "content_id": "TDL-0010",
+      "title": "Feeling Similar vs Being Similar",
+      "series": "The Attraction Principle",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-12T12:00:00Z",
+      "media": [
+        "media/TDL-0010.mp4"
+      ],
+      "cover": "media/TDL-0010_cover.jpg",
+      "caption_file": "build/captions/TDL-0010.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0010",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0010.mp4": "cdb0267d997b8d4db078b30c1dd5f42a6d95243d8cb2339038306a720391e0b8",
+        "media/TDL-0010_cover.jpg": "d47da418f9a264a658cd4f238bcb03b30642f422ec194dd32b4e2de93e904d64",
+        "caption": "e000afa394b16391f2fc776c7ad8b2f5c6a147aed13cd0a2770abc5672a18db5"
+      }
+    },
+    {
+      "id": "TDL-0011-v1",
+      "type": "reel",
+      "content_id": "TDL-0011",
+      "title": "Ghosted After a Great Date",
+      "series": "The Dating Case Study",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-12T16:00:00Z",
+      "media": [
+        "media/TDL-0011.mp4"
+      ],
+      "cover": "media/TDL-0011_cover.jpg",
+      "caption_file": "build/captions/TDL-0011.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0011",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0011.mp4": "54b20c44d3bad76a0a6c71712cdc0b1a5d4d586c56d9b772b56b8b8fabc69b7b",
+        "media/TDL-0011_cover.jpg": "039f464f9f1a17fa272b884374d3dd603f3790d71669f038c6b7b1d1a03e59a4",
+        "caption": "a49de961381b580a85cb12452b0e55a09959b3f8613361209fd4f8a9e355e11a"
+      }
+    },
+    {
+      "id": "TDL-0012-v1",
+      "type": "reel",
+      "content_id": "TDL-0012",
+      "title": "Do Opposites Really Attract?",
+      "series": "The Psychology of Dating",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-12T22:00:00Z",
+      "media": [
+        "media/TDL-0012.mp4"
+      ],
+      "cover": "media/TDL-0012_cover.jpg",
+      "caption_file": "build/captions/TDL-0012.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0012",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0012.mp4": "113d40b7f3ce2e9e6d2ba883c687c3870600e27c2201ae9178eb963da02cad2d",
+        "media/TDL-0012_cover.jpg": "df94c9cff6af2959000a614003f6496af390eed5ab22a6666ba65f295b3c1c55",
+        "caption": "96e730719c8e13e63ca0d29c19ebdf413279db43ae892eff21966f5bb5222090"
+      }
+    }
+  ]
 }
