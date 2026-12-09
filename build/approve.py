@@ -25,7 +25,7 @@ WORDS_MIN, WORDS_MAX = 40, 130          # ~17-55 s at am_michael 1.0 (~2.4 words
 BEAT_WORDS_MAX = 32
 SHOW_LINES_MAX, SHOW_CHARS_MAX = 3, 30
 VISUALS = {"none", "circles", "arrows", "messages", "checklist", "lens"}
-PALETTES = {"champagne", "emerald", "blue", "gold", "noir"}
+PALETTES = {"champagne", "monochrome", "emerald", "crimson", "blue"}   # brand.json palettes
 DISCLAIMER = "Educational content, not therapy."
 
 BANNED = [  # (pattern, reason)
@@ -57,6 +57,14 @@ def check(rec, approved_titles=()):
             p.append(f"missing {f}")
     if p:
         return p
+    try:
+        import jsonschema
+        schema = json.loads((ROOT / "05_Video_Engine" / "Configuration" / "video.schema.json").read_text())
+        jsonschema.validate(rec, schema)
+    except ImportError:
+        pass
+    except Exception as e:                      # jsonschema.ValidationError
+        p.append(f"schema: {str(e).splitlines()[0][:120]}")
     if not re.fullmatch(r"TDL-\d{4}", rec["id"]):
         p.append("bad id")
     if rec["brandPalette"] not in PALETTES:
