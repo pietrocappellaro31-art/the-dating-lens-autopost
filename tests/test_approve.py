@@ -33,11 +33,11 @@ class Gate(unittest.TestCase):
         self.assertTrue(any("not in verified research library" in p for p in approve.check(r)))
 
     def test_research_claim_needs_study(self):
-        r = self.rec(sources=[{"citation": "Practical guidance (not a research claim).", "verified": True}])
+        r = self.rec(sources=[{"citation": "Practical guidance (not a research claim).", "supports": "framing", "verified": True}])
         self.assertTrue(any("cites no verified study" in p for p in approve.check(r)))
 
     def test_honest_caveat_allowed(self):
-        r = self.rec(sources=[{"citation": "Practical guidance (not a research claim).", "verified": True}])
+        r = self.rec(sources=[{"citation": "Practical guidance (not a research claim).", "supports": "framing", "verified": True}])
         r["beats"] = [b for b in r["beats"] if not approve.RESEARCH_WORDS.search(b["say"])]
         r["beats"].append({"say": "This is practical guidance, not a study.", "show": "Practical *guidance.*", "visual": {"type": "lens"}})
         self.assertEqual(approve.check(r), [])
