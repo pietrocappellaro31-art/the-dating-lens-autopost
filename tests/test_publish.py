@@ -1,8 +1,10 @@
+import hashlib
 import json
 import os
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -10,131 +12,161 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import publish  # noqa: E402
 
+H = lambda b: hashlib.sha256(b).hexdigest()
+CAPTION = "Attraction is not compatibility.\n\n#thedatinglens"
+VIDEO = b"video-bytes"
+
 
 def post(i, slot, **kw):
-    d = {"id": f"TDL-{i:04d}", "slot_utc": slot, "video": "media/x.mp4", "approved": True, "state": "queued", "caption": "c"}
+    d = {"id": f"TDL-{i:04d}-v1", "type": "reel", "content_id": f"TDL-{i:04d}", "scheduled_utc": slot,
+         "media": [f"media/TDL-{i:04d}.mp4"], "caption_file": f"build/captions/TDL-{i:04d}.txt",
+         "status": "approved", "approval_id": f"founder-2026-12-09-TDL-{i:04d}", "ai_generated": True,
+         "audio_kind": "synthetic_narration",
+         "asset_hashes": {f"media/TDL-{i:04d}.mp4": H(VIDEO), "caption": H(CAPTION.encode())}}
     d.update(kw)
     return d
 
 
-class Choose(unittest.TestCase):
-    def t(self, s):
-        return publish.parse_utc(s)
+def manifest(posts, **kw):
+    m = {"brand": "the-dating-lens", "expected_handle": "thedatinglens_",
+         "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/main/",
+         "publishing_enabled": False, "selftest_image": "media/selftest.jpg", "posts": posts}
+    m.update(kw)
+    return m
 
-    def test_nothing_due_before_slot(self):
-        p, why = publish.choose({"posts": [post(1, "2026-12-10T12:00:00Z")]}, self.t("2026-12-10T11:50:00Z"))
-        self.assertIsNone(p)
 
-    def test_due_in_window(self):
-        p, _ = publish.choose({"posts": [post(1, "2026-12-10T12:00:00Z")]}, self.t("2026-12-10T12:07:00Z"))
-        self.assertEqual(p["id"], "TDL-0001")
+T = lambda s: datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(timezone.utc)
 
-    def test_stale_marked_missed_not_dumped(self):
-        data = {"posts": [post(1, "2026-12-10T08:00:00Z")]}
-        p, _ = publish.choose(data, self.t("2026-12-10T12:07:00Z"))
-        self.assertIsNone(p)
-        self.assertEqual(data["posts"][0]["state"], "missed")
 
-    def test_unapproved_never_published(self):
-        p, _ = publish.choose({"posts": [post(1, "2026-12-10T12:00:00Z", approved=False)]}, self.t("2026-12-10T12:07:00Z"))
-        self.assertIsNone(p)
+class Selection(unittest.TestCase):
+    def test_not_due_before_slot(self):
+        due, missed = publish.select_due(manifest([post(1, "2026-12-14T17:00:00Z")]), T("2026-12-14T16:50:00Z"))
+        self.assertEqual((due, missed), ([], []))
 
-    def test_unknown_freezes(self):
-        data = {"posts": [post(1, "2026-12-10T11:00:00Z", state="unknown", published_at="2026-12-10T11:07:00Z"),
-                          post(2, "2026-12-10T12:00:00Z")]}
-        p, why = publish.choose(data, self.t("2026-12-10T12:07:00Z"))
-        self.assertIsNone(p)
-        self.assertIn("frozen", why)
+    def test_due_within_grace(self):
+        due, _ = publish.select_due(manifest([post(1, "2026-12-14T12:00:00Z")]), T("2026-12-14T15:00:00Z"))
+        self.assertEqual(len(due), 1)
+
+    def test_missed_after_grace_never_dumped(self):
+        due, missed = publish.select_due(manifest([post(1, "2026-12-14T12:00:00Z")]), T("2026-12-14T20:30:00Z"))
+        self.assertEqual((len(due), len(missed)), (0, 1))
+
+    def test_missed_from_earlier_eastern_day(self):
+        # 23:00 ET slot on the 14th, run at 01:00 ET on the 15th -> missed (different Eastern day)
+        due, missed = publish.select_due(manifest([post(1, "2026-12-15T04:00:00Z")]), T("2026-12-15T06:00:00Z"))
+        self.assertEqual((len(due), len(missed)), (0, 1))
 
     def test_daily_cap(self):
-        posts = [post(i, f"2026-12-10T{12 + i:02d}:00:00Z", state="published", published_at=f"2026-12-10T{12 + i:02d}:05:00Z")
-                 for i in range(9)]
-        posts.append(post(99, "2026-12-10T21:30:00Z"))
-        p, why = publish.choose({"posts": posts}, publish.parse_utc("2026-12-10T21:37:00Z"))
-        self.assertIsNone(p)
-        self.assertIn("daily cap", why)
+        posts = [post(i, f"2026-12-14T{12 + i:02d}:00:00Z", status="published", published_id=str(i),
+                      published_at_utc=f"2026-12-14T{12 + i:02d}:05:00+00:00") for i in range(9)]
+        posts.append(post(99, "2026-12-14T21:30:00Z"))
+        due, _ = publish.select_due(manifest(posts), T("2026-12-14T21:40:00Z"))
+        self.assertEqual(due, [])
 
-    def test_one_per_run_earliest_first(self):
-        data = {"posts": [post(2, "2026-12-10T12:30:00Z"), post(1, "2026-12-10T12:00:00Z")]}
-        p, _ = publish.choose(data, self.t("2026-12-10T12:37:00Z"))
-        self.assertEqual(p["id"], "TDL-0001")
+    def test_unknown_outcome_freezes(self):
+        posts = [post(1, "2026-12-14T12:00:00Z", status="needs_reconciliation"), post(2, "2026-12-14T13:00:00Z")]
+        due, _ = publish.select_due(manifest(posts), T("2026-12-14T13:10:00Z"))
+        self.assertEqual(due, [])
 
-
-class EasternDay(unittest.TestCase):
-    def test_winter_and_summer(self):
-        self.assertEqual(str(publish.eastern_day(publish.parse_utc("2026-12-11T03:30:00Z"))), "2026-12-10")
-        self.assertEqual(str(publish.eastern_day(publish.parse_utc("2026-07-11T03:30:00Z"))), "2026-07-10")
-        self.assertEqual(str(publish.eastern_day(publish.parse_utc("2026-07-11T04:30:00Z"))), "2026-07-11")
+    def test_unapproved_ignored(self):
+        due, _ = publish.select_due(manifest([post(1, "2026-12-14T12:00:00Z", status="draft")]), T("2026-12-14T12:10:00Z"))
+        self.assertEqual(due, [])
 
 
-class PublishFlow(unittest.TestCase):
+class Validation(unittest.TestCase):
+    def test_valid(self):
+        self.assertEqual(publish.validate_manifest(manifest([post(1, "2026-12-14T12:00:00Z")])), [])
+
+    def test_ai_flag_required(self):
+        probs = publish.validate_manifest(manifest([post(1, "2026-12-14T12:00:00Z", ai_generated=False)]))
+        self.assertTrue(any("ai_generated" in p for p in probs))
+
+    def test_wrong_media_host(self):
+        probs = publish.validate_manifest(manifest([], media_base="https://example.com/"))
+        self.assertTrue(probs)
+
+    def test_path_traversal(self):
+        probs = publish.validate_post(post(1, "2026-12-14T12:00:00Z", media=["../secret.mp4"]))
+        self.assertTrue(any("not allowed" in p for p in probs))
+
+
+class Flow(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        root = Path(self.tmp.name)
-        (root / "media").mkdir()
-        (root / "media" / "x.mp4").write_bytes(b"video")
-        self.posts = root / "posts.json"
-        self.posts.write_text(json.dumps({"posts": [post(1, "2026-12-10T12:00:00Z")]}))
-        self.p1 = mock.patch.object(publish, "POSTS", self.posts)
-        self.p2 = mock.patch.object(publish, "ROOT", root)
-        self.p1.start(); self.p2.start()
-        os.environ.update({"TDL_NOW": "2026-12-10T12:07:00Z", "RAW_BASE": "https://raw.example/x", "IG_ACCESS_TOKEN": "t"})
+        here = Path(self.tmp.name)
+        (here / "build" / "captions").mkdir(parents=True)
+        (here / "build" / "captions" / "TDL-0001.txt").write_text(CAPTION + "\n")
+        self.p_here = mock.patch.object(publish, "HERE", str(here))
+        self.p_here.start()
+        self.m = manifest([post(1, "2026-12-14T12:00:00Z")])
+        self.now = T("2026-12-14T12:20:00Z")
+        os.environ["IG_ACCESS_TOKEN"] = "secret-token-value"
+        os.environ.pop("PUBLISH_ENABLED", None)
 
     def tearDown(self):
-        self.p1.stop(); self.p2.stop(); self.tmp.cleanup()
-        for k in ("TDL_NOW", "PUBLISH_ENABLED", "IG_ACCESS_TOKEN", "RAW_BASE"):
+        self.p_here.stop()
+        self.tmp.cleanup()
+        for k in ("IG_ACCESS_TOKEN", "PUBLISH_ENABLED", "IG_USER_ID"):
             os.environ.pop(k, None)
 
-    def fake_api(self, calls, username="thedatinglens_"):
-        def f(method, path, token, params=None, version=None):
+    def graph(self, calls, username="thedatinglens_"):
+        def f(path, params=None, method="GET"):
             calls.append((method, path, dict(params or {})))
-            if path == "me":
-                return {"user_id": "178", "username": username, "account_type": "MEDIA_CREATOR"}
-            if path.endswith("/media"):
+            if path == "me/accounts":
+                return {"data": [{"instagram_business_account": {"id": "178", "username": username}}]}
+            if path.endswith("content_publishing_limit"):
+                return {"data": [{"quota_usage": 0, "config": {"quota_total": 100}}]}
+            if path == "178/media":
                 return {"id": "C1"}
             if path == "C1":
                 return {"status_code": "FINISHED"}
-            if path.endswith("/media_publish"):
+            if path == "178/media_publish":
                 return {"id": "M1"}
             raise AssertionError(path)
         return f
 
-    def test_paused_by_default(self):
-        calls = []
-        with mock.patch.object(publish, "api", self.fake_api(calls)):
-            publish.main(["--publish"])
-        self.assertEqual(calls, [])
-        self.assertEqual(json.loads(self.posts.read_text())["posts"][0]["state"], "queued")
+    def run_publish(self, calls, username="thedatinglens_"):
+        states = []
+        with mock.patch.object(publish, "call_graph", self.graph(calls, username)), \
+             mock.patch.object(publish, "_fetch", lambda url: VIDEO):
+            rc = publish.run_publish(self.m, self.now, persist_fn=lambda msg: states.append(msg))
+        return rc, states
 
-    def test_publishes_when_enabled(self):
+    def test_paused_by_default_touches_nothing(self):
+        calls = []
+        rc, _ = self.run_publish(calls)
+        self.assertEqual((rc, calls), (0, []))
+
+    def test_publishes_with_ai_flag_and_persists_before_publish(self):
         os.environ["PUBLISH_ENABLED"] = "true"
         calls = []
-        with mock.patch.object(publish, "api", self.fake_api(calls)):
-            rc = publish.main(["--publish"])
+        rc, states = self.run_publish(calls)
         self.assertEqual(rc, 0)
-        st = json.loads(self.posts.read_text())["posts"][0]
-        self.assertEqual((st["state"], st["media_id"]), ("published", "M1"))
-        media_call = next(c for c in calls if c[1].endswith("/media"))
-        self.assertEqual(media_call[2]["media_type"], "REELS")
-        self.assertTrue(media_call[2]["video_url"].endswith("media/x.mp4"))
+        p = self.m["posts"][0]
+        self.assertEqual((p["status"], p["published_id"]), ("published", "M1"))
+        create = next(c for c in calls if c[1] == "178/media")
+        self.assertEqual(create[2]["media_type"], "REELS")
+        self.assertEqual(create[2]["is_ai_generated"], "true")
+        self.assertLess(states.index("TDL-0001-v1 publish_pending"), states.index("TDL-0001-v1 published"))
 
-    def test_wrong_account_refused(self):
+    def test_wrong_account_stops(self):
         os.environ["PUBLISH_ENABLED"] = "true"
         calls = []
-        with mock.patch.object(publish, "api", self.fake_api(calls, username="someoneelse")):
-            rc = publish.main(["--publish"])
+        rc, _ = self.run_publish(calls, username="someoneelse")
         self.assertEqual(rc, 1)
         self.assertFalse(any(c[1].endswith("media_publish") for c in calls))
 
-    def test_checksum_mismatch_blocks(self):
+    def test_tampered_video_blocked(self):
         os.environ["PUBLISH_ENABLED"] = "true"
-        d = json.loads(self.posts.read_text()); d["posts"][0]["video_sha256"] = "0" * 64
-        self.posts.write_text(json.dumps(d))
         calls = []
-        with mock.patch.object(publish, "api", self.fake_api(calls)):
-            rc = publish.main(["--publish"])
-        self.assertEqual(rc, 1)
-        self.assertEqual(calls, [])
+        with mock.patch.object(publish, "call_graph", self.graph(calls)), \
+             mock.patch.object(publish, "_fetch", lambda url: b"different"):
+            publish.run_publish(self.m, self.now, persist_fn=lambda msg: None)
+        self.assertNotEqual(self.m["posts"][0]["status"], "published")
+        self.assertFalse(any(c[1].endswith("media_publish") for c in calls))
+
+    def test_token_redacted(self):
+        self.assertNotIn("secret-token-value", publish.redact("error with secret-token-value inside"))
 
 
 if __name__ == "__main__":
