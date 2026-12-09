@@ -1,0 +1,17 @@
+name: token-reminder
+# Instagram long-lived tokens last ~60 days. This run FAILS (GitHub emails you) from day 50 on,
+# so you remember to paste a fresh token. Set repo variable TOKEN_SET_ON=YYYY-MM-DD when you paste one.
+on:
+  schedule:
+    - cron: "17 13 * * 1"
+  workflow_dispatch:
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          SET="${{ vars.TOKEN_SET_ON }}"
+          if [ -z "$SET" ]; then echo "TOKEN_SET_ON not set yet"; exit 0; fi
+          AGE=$(( ( $(date -u +%s) - $(date -u -d "$SET" +%s) ) / 86400 ))
+          echo "Token age: $AGE days"
+          if [ "$AGE" -ge 50 ]; then echo "::error::Instagram token is $AGE days old — generate a new one and update IG_ACCESS_TOKEN"; exit 1; fi
