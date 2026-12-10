@@ -40,8 +40,16 @@ def log(msg):
         f.write(line + "\n")
 
 
+OUTRO = "Follow for more."
+
+
 def load(vid):
-    return json.loads(script_path(vid).read_text())
+    """Loads a script; every Reel's narration ends with the spoken outro "Follow for more." (founder, 2026-12-09)."""
+    rec = json.loads(script_path(vid).read_text())
+    last = rec["beats"][-1]
+    if "follow for more" not in last["say"].lower():
+        last["say"] = last["say"].rstrip() + " " + OUTRO
+    return rec
 
 
 def all_ids():
