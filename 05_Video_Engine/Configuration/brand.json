@@ -82,7 +82,7 @@
   "audio": {
     "targetLUFS": -14.0,
     "truePeak": -1.0,
-    "musicGainDb": -24,
+    "musicGainDb": -12,
     "sampleRate": 48000
   },
   "narrator": {
