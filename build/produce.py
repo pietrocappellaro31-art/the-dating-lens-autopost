@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
 import approve                      # noqa: E402
+sys.path.insert(0, str(ROOT / "05_Video_Engine" / "Source_Code"))
 from schedule import build_caption  # noqa: E402
 
 POSTS = ROOT / "posts.json"
@@ -70,6 +71,33 @@ def render(cid, log):
     if rep["status"] == "FAIL" or not narrated:
         return None, f"QC {rep['status']}, narration={'yes' if narrated else 'NO'}"
     return rep, "ok"
+
+
+def refresh_covers(media_dir, posts, recs_by_id, log):
+    """Re-make the designed cover for every Reel not yet published, so template upgrades reach the queue."""
+    from tdl.cover import COVER_VERSION, make_cover
+    from tdl.common import load_brand
+    from tdl.render import Fonts
+    brand = load_brand()
+    fonts = Fonts(brand)
+    n = 0
+    for p in posts:
+        if p.get("status") not in ("approved", "retryable_error") or not p.get("cover"):
+            continue
+        rec = recs_by_id.get(p["content_id"])
+        if not rec:
+            continue
+        out = media_dir / p["cover"]
+        make_cover(rec, fonts, out, brand)
+        h = sha(out.read_bytes())
+        if p["asset_hashes"].get(p["cover"]) != h or p.get("cover_version") != COVER_VERSION:
+            p["asset_hashes"][p["cover"]] = h
+            p["cover_version"] = COVER_VERSION
+            if p.get("status") == "retryable_error" and "hash" in (p.get("last_error") or ""):
+                p["status"], p["last_error"] = "approved", None
+            n += 1
+    log(f"covers refreshed: {n}")
+    return n
 
 
 def prune(media_dir, posts, now):
@@ -169,6 +197,8 @@ def main(argv=None):
         log(f"QUEUED {cid} '{rec['title']}' at {slot} ({rep['status']})")
 
     posts.sort(key=lambda p: p["scheduled_utc"])
+    if not a.dry:
+        refresh_covers(media_dir, posts, {r["id"]: r for _, r in recs}, log)
     removed = prune(media_dir, posts, now)
     log(f"pruned {removed} old media files")
     if not a.dry:
