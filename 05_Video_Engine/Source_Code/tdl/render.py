@@ -224,9 +224,6 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
                     continue
                 frame.alpha_composite(with_alpha(p["spr"], k * out_a), (p["x"], p["y"] + int((1 - k) * 18)))
         rgb = frame.convert("RGB")
-        if not cover_saved and t >= cover_t:
-            rgb.save(vdir / f"{record['id']}_cover.jpg", quality=92)
-            cover_saved = True
         enc.stdin.write(rgb.tobytes())
         if fi % 300 == 0:
             log(f"  frame {fi}/{nframes}")
@@ -238,6 +235,8 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-shortest", "-movflags", "+faststart", str(final)], check=True)
     silent.unlink()
+    from .cover import make_cover          # designed grid cover (replaces the old mid-animation frame grab)
+    make_cover(record, fonts, vdir / f"{record['id']}_cover.jpg", brand)
     meta = {"id": record["id"], "version": record["version"], "duration": dur, "frames": nframes,
             "timingSource": tl["source"], "narration": bool(narration), "audioTargetLUFS": target,
             "renderSeconds": round(render_s, 1), "srtCues": n_srt, "palette": record["brandPalette"]}
