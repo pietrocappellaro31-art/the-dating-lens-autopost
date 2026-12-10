@@ -33,6 +33,7 @@ EASTERN = ZoneInfo("America/New_York")
 SLOTS_ET = ["07:00", "11:00", "17:00", "21:00", "09:00", "13:00", "15:00", "19:00", "23:00"]  # first N used for N/day
 FINISHED = ("published", "missed", "blocked")
 KEEP_DAYS = 14
+RENDER_VERSION = 2       # v2: audible original music bed + spoken "Follow for more." outro (2026-12-09)
 MIN_LEAD = dt.timedelta(hours=2)        # rendering a batch can take ~1 h
 
 
@@ -71,6 +72,33 @@ def render(cid, log):
     if rep["status"] == "FAIL" or not narrated:
         return None, f"QC {rep['status']}, narration={'yes' if narrated else 'NO'}"
     return rep, "ok"
+
+
+def rerender_outdated(media_dir, posts, log, limit=12):
+    """Re-render queued Reels made with an older engine version, soonest first."""
+    todo = sorted((p for p in posts if p.get("status") in ("approved", "retryable_error")
+                   and p.get("render_version") != RENDER_VERSION), key=lambda p: p["scheduled_utc"])[:limit]
+    done = 0
+    for p in todo:
+        cid = p["content_id"]
+        rep, why = render(cid, log)
+        if not rep:
+            log(f"::warning::re-render of {cid} failed ({why}); keeping the previous version")
+            continue
+        vdir = DRAFTS / cid
+        vid_rel = p["media"][0]
+        shutil.copy2(vdir / f"{cid}.mp4", media_dir / vid_rel)
+        p["asset_hashes"][vid_rel] = sha((media_dir / vid_rel).read_bytes())
+        p["render_version"] = RENDER_VERSION
+        for yt in (ROOT / "07_Distribution" / "YouTube").glob(f"*/{cid}"):
+            dest = media_dir / "youtube" / cid
+            shutil.rmtree(dest, ignore_errors=True)
+            shutil.copytree(yt, dest, ignore=shutil.ignore_patterns("*.mp4"))
+        if p.get("status") == "retryable_error" and "hash" in (p.get("last_error") or ""):
+            p["status"], p["last_error"] = "approved", None
+        done += 1
+        log(f"RE-RENDERED {cid} (engine v{RENDER_VERSION})")
+    log(f"re-rendered {done} queued Reels")
 
 
 def refresh_covers(media_dir, posts, recs_by_id, log):
@@ -191,13 +219,14 @@ def main(argv=None):
             "series": rec.get("series"), "palette": rec.get("brandPalette"), "experiment": rec.get("experimentGroup"),
             "scheduled_utc": slot, "media": [vid_rel], "cover": cov_rel, "caption_file": cap_rel,
             "status": "approved", "approval_id": f"claude-gate{approve.GATE}-{appr.get('date', now.date().isoformat())}-{cid}",
-            "ai_generated": True, "audio_kind": "synthetic_narration",
+            "ai_generated": True, "audio_kind": "synthetic_narration", "render_version": RENDER_VERSION,
             "asset_hashes": {vid_rel: sha(mp4.read_bytes()), cov_rel: sha(cover.read_bytes()), "caption": sha(caption.encode())}})
         made += 1
         log(f"QUEUED {cid} '{rec['title']}' at {slot} ({rep['status']})")
 
     posts.sort(key=lambda p: p["scheduled_utc"])
     if not a.dry:
+        rerender_outdated(media_dir, posts, log)
         refresh_covers(media_dir, posts, {r["id"]: r for _, r in recs}, log)
     removed = prune(media_dir, posts, now)
     log(f"pruned {removed} old media files")

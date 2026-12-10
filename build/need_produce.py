@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MIN_AHEAD = 8
 COVER_VERSION = 2   # keep in step with tdl/cover.py
+RENDER_VERSION = 2  # keep in step with build/produce.py
 
 
 def main():
@@ -18,8 +19,9 @@ def main():
     posts = json.loads((ROOT / "posts.json").read_text())["posts"]
     pending = [p for p in posts if p.get("status") in ("approved", "retryable_error")]
     ahead = [p for p in pending if dt.datetime.fromisoformat(p["scheduled_utc"].replace("Z", "+00:00")) > now]
-    stale = [p["content_id"] for p in pending if p.get("cover") and p.get("cover_version") != COVER_VERSION]
-    print(f"{len(ahead)} queued ahead; {len(stale)} covers on an old template")
+    stale = [p["content_id"] for p in pending if (p.get("cover") and p.get("cover_version") != COVER_VERSION)
+             or p.get("render_version") != RENDER_VERSION]
+    print(f"{len(ahead)} queued ahead; {len(stale)} Reels on an old cover or render version")
     return 0 if (len(ahead) < MIN_AHEAD or stale) else 1
 
 
