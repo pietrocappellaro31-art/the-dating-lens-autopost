@@ -113,7 +113,7 @@
       ],
       "cover": "media/TDL-0004_cover.jpg",
       "caption_file": "build/captions/TDL-0004.txt",
-      "status": "container_created",
+      "status": "publish_pending",
       "approval_id": "claude-gatev1-2026-12-09-TDL-0004",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
