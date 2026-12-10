@@ -35,6 +35,8 @@ def generate_pad(path, duration, sr=48000, seed=7):
     fade[-n_out:] = np.linspace(1, 0, n_out) ** 2
     y = y * fade
     y = y / (np.abs(y).max() + 1e-9) * 0.5
+    y = y * 0.55 + _melody(t, sr, rng) * fade      # audible on phone speakers, which can't reproduce the low drone
+    y = y / (np.abs(y).max() + 1e-9) * 0.6
     stereo = np.stack([y, np.roll(y, int(0.011 * sr))], axis=1)
     data = (stereo * 32767).astype(np.int16)
     with wave.open(str(path), "wb") as w:
@@ -42,6 +44,27 @@ def generate_pad(path, duration, sr=48000, seed=7):
         w.setsampwidth(2)
         w.setframerate(sr)
         w.writeframes(data.tobytes())
+
+
+def _melody(t, sr, rng):
+    """Slow, soft electric-piano arpeggio in D major pentatonic (original; synthesised here)."""
+    notes = [293.66, 369.99, 440.0, 493.88, 587.33, 659.25, 739.99]   # D4 F#4 A4 B4 D5 E5 F#5
+    pattern = [0, 2, 4, 2, 1, 3, 5, 3, 0, 2, 4, 6, 5, 3, 2, 1]
+    step = 0.48                                                        # ~125 bpm eighths, unhurried
+    out = np.zeros_like(t)
+    n = int(len(t) / sr / step)
+    L = int(2.4 * sr)
+    tt = np.arange(L) / sr
+    env = (1 - np.exp(-tt * 180)) * np.exp(-tt * 2.6)
+    for k in range(n):
+        f = notes[pattern[k % len(pattern)]]
+        tone = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 4)
+                + 0.12 * np.sin(2 * np.pi * 3 * f * tt) * np.exp(-tt * 7))
+        vel = 0.7 + 0.3 * rng.random() if k % 4 else 1.0
+        i0 = int(k * step * sr)
+        seg = tone * env * vel
+        out[i0:i0 + L] += seg[:max(0, min(L, len(out) - i0))]
+    return out / (np.abs(out).max() + 1e-9)
 
 
 def loudnorm_filter(src_args, filt_prefix, target, tp):
@@ -61,7 +84,7 @@ def build_mix(narration, pad, out_wav, brand, duration):
         src = ["-i", str(narration), "-i", str(pad)]
         pre = (f"[0:a]aresample={sr},apad,atrim=0:{duration},asplit=2[v][sc];"
                f"[1:a]aresample={sr},volume={a['musicGainDb']}dB,atrim=0:{duration}[m];"
-               f"[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[md];"
+               f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=30:release=400[md];"
                f"[v][md]amix=inputs=2:normalize=0,")
         target = a["targetLUFS"]
     else:
