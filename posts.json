@@ -358,6 +358,58 @@
       },
       "cover_version": 2,
       "render_version": 2
+    },
+    {
+      "id": "TDL-0014-v1",
+      "type": "reel",
+      "content_id": "TDL-0014",
+      "title": "Asking Someone Out Clearly",
+      "series": "The Communication Lab",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-13T12:00:00Z",
+      "media": [
+        "media/TDL-0014.mp4"
+      ],
+      "cover": "media/TDL-0014_cover.jpg",
+      "caption_file": "build/captions/TDL-0014.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0014",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0014.mp4": "622f3ce09fcddb5fcfd66f629900fe5a95a668169708aa9dacfd0da40736b9e0",
+        "media/TDL-0014_cover.jpg": "9cd89ca18ab5c3c77d0d7763776ab4666f121178579f6314ea7c3440b6f6b7c5",
+        "caption": "879f3ffa6d68490119a6ac73f55498d5a49164e3e64e6bc8b8efe793b089df95"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0015-v1",
+      "type": "reel",
+      "content_id": "TDL-0015",
+      "title": "Why Specific Interest Beats Generic Charm",
+      "series": "The Attraction Principle",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-13T16:00:00Z",
+      "media": [
+        "media/TDL-0015.mp4"
+      ],
+      "cover": "media/TDL-0015_cover.jpg",
+      "caption_file": "build/captions/TDL-0015.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0015",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0015.mp4": "ed2ab29ae7913bc865aa96d346eb3ed6c1cc457bff34847bafbef129ee49bdd8",
+        "media/TDL-0015_cover.jpg": "509fbe8da0c0356dbe677b41080dab55c7462ad1f99f688f4061030b9ff69e75",
+        "caption": "fadd5df14c9821bd860d129db3e1019ddccf1b509e5c2511a9e04730fdd4e5f0"
+      },
+      "cover_version": 2
     }
   ]
 }
