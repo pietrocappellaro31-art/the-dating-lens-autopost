@@ -55,9 +55,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0002.mp4": "6c681fda42f8cc8a8eb134f0e48780d9de3d3b967c071b36385aaf587072af53",
-        "media/TDL-0002_cover.jpg": "6a3478279a77036344f15e0ecd33c19ce2cddd5282b4f249b15d690000c83bd5",
+        "media/TDL-0002_cover.jpg": "a4c72fca156495805e23a1d23d4bb2531c36023be2e9e244cabb3989fae2c3ca",
         "caption": "5b2fa1c572072c1486bc6399401b436d02f377c4c6f1a4ebf9144d78bf10a1a5"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0003-v1",
@@ -79,9 +80,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0003.mp4": "b950d0e1e78d90ec7482218615fce2bffc1d5548ecded3ebcd28a48e09a17eae",
-        "media/TDL-0003_cover.jpg": "bd88755ebe5d79de0ce882be24e4e7e19ad169fff20688118ccbb3df41893f48",
+        "media/TDL-0003_cover.jpg": "fc7193e19c19684db0caf037882ae23d5cfb68e2c77afc892bade1955191fc9d",
         "caption": "d52af0bf13b1b1d39909eeb467816433f7f20bee6a046ed5e41fd651a2eaec26"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0004-v1",
@@ -103,9 +105,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0004.mp4": "dfd8c612eabb9fcca55dc31baf17fe7bb4f6a25e8c9efb5ead8ee06863886ed9",
-        "media/TDL-0004_cover.jpg": "c7be1c3b50b0dfaa716357334f09b892becfc8a0ad7e5fe137756f7fd1440d1b",
+        "media/TDL-0004_cover.jpg": "2832832d0ce40930827ebd2283826e232848ab82e4b8490f17230456d7b7d405",
         "caption": "e21f5a4c3a75316beb17ff887ff3376288d1306478ad7c578d8474387939f069"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0005-v1",
@@ -127,9 +130,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0005.mp4": "c028d5d8516312f2613b26ba07bf8e8588b210b6cc00db96b42998d7cf1fdb9a",
-        "media/TDL-0005_cover.jpg": "813b15b1cd97f64aa9ab053e75827ddf3fced7b4fd922f591e34da4c8c109d8c",
+        "media/TDL-0005_cover.jpg": "82777079dec2f9f57356a20a51c3c4ce1ac83e6589d1575e2980842003783135",
         "caption": "a926f273de5ed36544d7c8a8a0a0b4939d1565afcc207d14f7964fe39899be88"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0006-v1",
@@ -151,9 +155,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0006.mp4": "5c4867536e7ad9743a15067633eaa97843f4b07a31b5a59b78923a3d0b4880e3",
-        "media/TDL-0006_cover.jpg": "69b7bfc5484025110060d0255a9dcedadf5fe484d1c04a20ee06a7c22df407bc",
+        "media/TDL-0006_cover.jpg": "96bf8d61cf87785a028617a2a93b805463a568af3f85a6574a0ff8c07042712c",
         "caption": "19a984670fbe55a1b72945bee137f64994fdaac5c2ee1062d58d7040f1deed44"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0007-v1",
@@ -175,9 +180,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0007.mp4": "420383947789262314fbfd33fdaf1953a49f412068141bbf88d5fd2f8b9f7a3b",
-        "media/TDL-0007_cover.jpg": "32c2acc6a8dda378bd34414636fcb2642968e8d3dbcfad63e1fa4baff329d12d",
+        "media/TDL-0007_cover.jpg": "83d7c1e2fab5397bed15eb0ac0e94d6ce5dec271d2c55cb15f3ec796a2e09a03",
         "caption": "e6bae12022cf5504459b09604d5cd133c5dc300d4903bda82df625b1df063134"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0008-v1",
@@ -199,9 +205,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0008.mp4": "5ab9a80b11e0a08e961fe4697bb6ca9e5dc60e6fc2dcd5e2a0b43917460eecec",
-        "media/TDL-0008_cover.jpg": "aaa344d6b05c8d5b9264928b41799268f4f8509f6175fcb483d845c50fff5242",
+        "media/TDL-0008_cover.jpg": "914daeb2f5f4a23c3248e32c40f40ded9e5886452b6fc14dc8c425a5f3b7b53b",
         "caption": "a22463cb8761e7d3b0ee211b0589542b8204f0539f96567a49a343001361194d"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0009-v1",
@@ -223,9 +230,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0009.mp4": "3f55400e034140e45a293db0a78864c70af80d593830ac91a488c8652c11c0bf",
-        "media/TDL-0009_cover.jpg": "e863b08fcb2f5b1f152237fdd978f07b8fb472bdc3c6d2b20999a1167e62f5e5",
+        "media/TDL-0009_cover.jpg": "9715e9c6c1ff02ca8006c862cd9961651b528aaf1ac251c8ceb646fadaf879d3",
         "caption": "5ed2732770a8af707b6849fa63abe55544b79a2479b948c76104f27d94f364d4"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0010-v1",
@@ -247,9 +255,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0010.mp4": "cdb0267d997b8d4db078b30c1dd5f42a6d95243d8cb2339038306a720391e0b8",
-        "media/TDL-0010_cover.jpg": "d47da418f9a264a658cd4f238bcb03b30642f422ec194dd32b4e2de93e904d64",
+        "media/TDL-0010_cover.jpg": "12339ffe2207267e9fe8bc35efd95f00cc806808babf6b55d9112c3754bc9ba8",
         "caption": "e000afa394b16391f2fc776c7ad8b2f5c6a147aed13cd0a2770abc5672a18db5"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0011-v1",
@@ -271,9 +280,10 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0011.mp4": "54b20c44d3bad76a0a6c71712cdc0b1a5d4d586c56d9b772b56b8b8fabc69b7b",
-        "media/TDL-0011_cover.jpg": "039f464f9f1a17fa272b884374d3dd603f3790d71669f038c6b7b1d1a03e59a4",
+        "media/TDL-0011_cover.jpg": "a7a379e50420171123bb8694c8ee77ca19e90ed5d8cb8b9d905e43bd6514ac21",
         "caption": "a49de961381b580a85cb12452b0e55a09959b3f8613361209fd4f8a9e355e11a"
-      }
+      },
+      "cover_version": 2
     },
     {
       "id": "TDL-0012-v1",
@@ -295,9 +305,35 @@
       "audio_kind": "synthetic_narration",
       "asset_hashes": {
         "media/TDL-0012.mp4": "113d40b7f3ce2e9e6d2ba883c687c3870600e27c2201ae9178eb963da02cad2d",
-        "media/TDL-0012_cover.jpg": "df94c9cff6af2959000a614003f6496af390eed5ab22a6666ba65f295b3c1c55",
+        "media/TDL-0012_cover.jpg": "718c114157cdb61be06aba011921b3f693ea8a8abe0d0a4a5d0c0fc38c28b423",
         "caption": "96e730719c8e13e63ca0d29c19ebdf413279db43ae892eff21966f5bb5222090"
-      }
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0013-v1",
+      "type": "reel",
+      "content_id": "TDL-0013",
+      "title": "They Ask Follow-Up Questions",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-13T02:00:00Z",
+      "media": [
+        "media/TDL-0013.mp4"
+      ],
+      "cover": "media/TDL-0013_cover.jpg",
+      "caption_file": "build/captions/TDL-0013.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0013",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "asset_hashes": {
+        "media/TDL-0013.mp4": "05a5a2c20e0350cb736cc59186f05aebfa4255c76ac4870f5eb59ff4c89448df",
+        "media/TDL-0013_cover.jpg": "c0e3a7cade1244e847699b81a1c12feac7fca2e067f3b7462464303bf2c21112",
+        "caption": "49c24a4e209bea00370c5ddf872f039ed7bff11e8158342b48c46f44b2401cd8"
+      },
+      "cover_version": 2
     }
   ]
 }
