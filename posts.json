@@ -177,7 +177,7 @@
       ],
       "cover": "media/TDL-0006_cover.jpg",
       "caption_file": "build/captions/TDL-0006.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-gatev1-2026-12-09-TDL-0006",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -187,7 +187,10 @@
         "caption": "19a984670fbe55a1b72945bee137f64994fdaac5c2ee1062d58d7040f1deed44"
       },
       "cover_version": 2,
-      "render_version": 2
+      "render_version": 2,
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-11T12:01:41+00:00",
+      "container_id": "18125548570755953"
     },
     {
       "id": "TDL-0007-v1",
