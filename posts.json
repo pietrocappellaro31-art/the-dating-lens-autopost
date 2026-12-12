@@ -562,6 +562,110 @@
         "caption": "b13403d744fdcddbfcd077a2878833fb356980d6268618bfe2a10e3345c09dcb"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0017-v1",
+      "type": "reel",
+      "content_id": "TDL-0017",
+      "title": "Plans, Not Just Compliments",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-14T22:00:00Z",
+      "media": [
+        "media/TDL-0017.mp4"
+      ],
+      "cover": "media/TDL-0017_cover.jpg",
+      "caption_file": "build/captions/TDL-0017.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0017",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0017.mp4": "96fe66b00f7ccf3ae0ce66b0920973d206d9387cad8a6eb56a951091c4b20827",
+        "media/TDL-0017_cover.jpg": "077d47f40fb177986f36e397a2224a3f770acdb5f71eda2dcf230243e4dd59f6",
+        "caption": "4b10b2d25fea1bdeaba7163292e07698aae0630f829c237171a517b73665b454"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0021-v1",
+      "type": "reel",
+      "content_id": "TDL-0021",
+      "title": "The Slow-Burn Attraction",
+      "series": "The Attraction Principle",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-15T02:00:00Z",
+      "media": [
+        "media/TDL-0021.mp4"
+      ],
+      "cover": "media/TDL-0021_cover.jpg",
+      "caption_file": "build/captions/TDL-0021.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0021",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0021.mp4": "38a38fdd1765d35f5faaf121ff017d7d9a759c74ce352843a3ede02ec55b9e0c",
+        "media/TDL-0021_cover.jpg": "9373ea640ccaa1dc2b576367ff3d5d35a77f059d19315716d028fdce31469297",
+        "caption": "217c0a81fa8f309158dd46654f7d1ccb04c0a78aacbdc5bbce3f1d241fdee04a"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0022-v1",
+      "type": "reel",
+      "content_id": "TDL-0022",
+      "title": "The Liking Gap",
+      "series": "The Psychology of Dating",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-15T12:00:00Z",
+      "media": [
+        "media/TDL-0022.mp4"
+      ],
+      "cover": "media/TDL-0022_cover.jpg",
+      "caption_file": "build/captions/TDL-0022.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0022",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0022.mp4": "354082181684e3cfcd2fb6dc9cf40a84ef3fbd48f0aa7bb4acd04774f8c7c6dc",
+        "media/TDL-0022_cover.jpg": "7060be024e4673ce595094a20bc7da8bd6d40b44129ba24d99bc4349354a2b5c",
+        "caption": "8a3027d46fee8a652ce07d6551a89b5b9beb55bf611672dc2fcb391e1c053539"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0023-v1",
+      "type": "reel",
+      "content_id": "TDL-0023",
+      "title": "The Second Question",
+      "series": "The Attraction Principle",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-15T16:00:00Z",
+      "media": [
+        "media/TDL-0023.mp4"
+      ],
+      "cover": "media/TDL-0023_cover.jpg",
+      "caption_file": "build/captions/TDL-0023.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0023",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 2,
+      "asset_hashes": {
+        "media/TDL-0023.mp4": "5cc2bd432846d874f9775ee4e327b2b51c2a495c5b4b717a0988937bb454a9be",
+        "media/TDL-0023_cover.jpg": "3fcea430a10dbc81a256c154fb984a1cb93cf0084402e33eb329ed4a7559adef",
+        "caption": "d09041a29896c0e7b7449923ff5e398c1e33d1450d81eaf547a3bcfbca2e9abc"
+      },
+      "cover_version": 2
     }
   ]
 }
