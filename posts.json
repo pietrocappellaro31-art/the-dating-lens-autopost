@@ -501,9 +501,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0016",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0016.mp4": "0cb0d79fc8d30fc5bbc1610270c97930159ca8b05d849a9a38c854d44f67dad4",
+        "media/TDL-0016.mp4": "08f2d6e15389b4671e88d85d3e8ffe7d11ac2bd30f2c7c9e6fa29c8df2665da7",
         "media/TDL-0016_cover.jpg": "2a341ed085e2c804808be2c2efc6357f64e56574af5ea5bb910f102167f0cff8",
         "caption": "fd7feeac170e86c29b9182f493afbc90f0b67a56a26a7af8f5866b381f429f31"
       },
@@ -527,9 +527,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0018",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0018.mp4": "e7d57baf61e57e8efb691a0204ff08316d2b9539ea6238131374856d45cab85c",
+        "media/TDL-0018.mp4": "4174a8866675ec85e184e12ac6a8a830b6b46e31a73665e33adf37cd5b27fc0e",
         "media/TDL-0018_cover.jpg": "3986bcef8049bce733352203b55dccc89e8c18f031480a1ec7b1e8de3491354d",
         "caption": "de6f28cb3ad67b80a7d1073bb66158eac6413472c30d3e1e3c6115e0952c9942"
       },
@@ -553,9 +553,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0019",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0019.mp4": "f3fb9b444f9bab3896c15a28d18b480684cecfc81e87aec37860f8c00533eddd",
+        "media/TDL-0019.mp4": "803f82e3a969167eeb20fa98d67640637874e4a330f94567a5088ed1da8c9d1c",
         "media/TDL-0019_cover.jpg": "72b3697ec02bae197ed04b16230fa47568a2d5a06b1b7904f7d548647003f4c0",
         "caption": "f482972bda8404703940365d6285f40016ca6937b65149afbdfa2f8c9c6f8c78"
       },
@@ -579,9 +579,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0020",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0020.mp4": "3fcd9c6134e44b453d37260c6ede1baf6774996d1c74223703e1be80493516b7",
+        "media/TDL-0020.mp4": "964565b6fe73cb7f76358aac088887475c3ca6dfc1d4a769c165e83b0f858be9",
         "media/TDL-0020_cover.jpg": "6257121e3e082475f5af3617f721f02cb683a9f4e8acf7f3f2d0e41955f98444",
         "caption": "b13403d744fdcddbfcd077a2878833fb356980d6268618bfe2a10e3345c09dcb"
       },
@@ -631,9 +631,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0021",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0021.mp4": "27313072a9627ededfeadf91d6784dcaba556c2bd906226366c48c76dc04bdf7",
+        "media/TDL-0021.mp4": "6db7ca343236f93443966974b8eb66c21a98fe081efc1874bc1afd63874572df",
         "media/TDL-0021_cover.jpg": "9373ea640ccaa1dc2b576367ff3d5d35a77f059d19315716d028fdce31469297",
         "caption": "217c0a81fa8f309158dd46654f7d1ccb04c0a78aacbdc5bbce3f1d241fdee04a"
       },
@@ -657,9 +657,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0022",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0022.mp4": "1884616af1dbb0f0a3a5402ac3876dc6e610bb9b8bd87c153c5460fe2e6f7efd",
+        "media/TDL-0022.mp4": "4ba79ff503a9f7e127ee6c98d6b56cc1e3280762f3877f44b8830d542fdbef4e",
         "media/TDL-0022_cover.jpg": "7060be024e4673ce595094a20bc7da8bd6d40b44129ba24d99bc4349354a2b5c",
         "caption": "8a3027d46fee8a652ce07d6551a89b5b9beb55bf611672dc2fcb391e1c053539"
       },
@@ -683,9 +683,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0023",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0023.mp4": "c03a86955daa4451f70f074051d2e7df9bacc3c27edd6c2925f12674147d91e9",
+        "media/TDL-0023.mp4": "109a9694aefb9a37649cec25d0ba761199ec6a7ec67ba6d1f55ea9d87cde2d7d",
         "media/TDL-0023_cover.jpg": "3fcea430a10dbc81a256c154fb984a1cb93cf0084402e33eb329ed4a7559adef",
         "caption": "d09041a29896c0e7b7449923ff5e398c1e33d1450d81eaf547a3bcfbca2e9abc"
       },
@@ -709,9 +709,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0024",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0024.mp4": "2e989d0bfbc4ca4f2b4dbe934ff30461a03c334bc54647c23c81f09e6f9d33e1",
+        "media/TDL-0024.mp4": "ea0f11744af4dbae645f18813e3ea7389c429b15cb9ecf81a9015fb3961f482d",
         "media/TDL-0024_cover.jpg": "4a3efc7ad9b2aba494bfa532889decab583f79034e1ed1788eb967c7e7b958f3",
         "caption": "d3ee6edf1b17d589bfaf4cc565792fade97c03d18e8cf832da2b0cc0116f9425"
       },
@@ -735,11 +735,63 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0025",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 5,
+      "render_version": 8,
       "asset_hashes": {
-        "media/TDL-0025.mp4": "cf8f40e48b8359e25cb3339a1b55a730c954dcef338dffbf5ae887acdb2d9fb2",
+        "media/TDL-0025.mp4": "af1009f9e0e470b728a27236fe99a721e572277d4e742aa487977d6dd0a9710d",
         "media/TDL-0025_cover.jpg": "f321a69aeb750a5309004e7a225c9b19b1e0a28ccd507403dbfb8febebba2d80",
         "caption": "b7898dccb2881af6481112b229f35fd7b818c406be5576d6309c393e1eb23b41"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0026-v1",
+      "type": "reel",
+      "content_id": "TDL-0026",
+      "title": "Why We Like People Who Like Us",
+      "series": "The Psychology of Dating",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-16T12:00:00Z",
+      "media": [
+        "media/TDL-0026.mp4"
+      ],
+      "cover": "media/TDL-0026_cover.jpg",
+      "caption_file": "build/captions/TDL-0026.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0026",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0026.mp4": "652fbe2f62f47b95158ba627f35c96cd6b19d0fac31a9bf5bff485920711ba6d",
+        "media/TDL-0026_cover.jpg": "91c7b73cb8f8bc26dec0c7658ee030d3d19635026279847bb0bcded9bd3b90ff",
+        "caption": "ed489452c4d0c87dbd0a7dad3f2cb29f9d4a397fe8f3eee51c1b0e04fbcff158"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0027-v1",
+      "type": "reel",
+      "content_id": "TDL-0027",
+      "title": "Calm During Small Disagreements",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-16T16:00:00Z",
+      "media": [
+        "media/TDL-0027.mp4"
+      ],
+      "cover": "media/TDL-0027_cover.jpg",
+      "caption_file": "build/captions/TDL-0027.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0027",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0027.mp4": "f3b13f8525c69ec3099f5e7d59e63050ba6fe430c57783b0d63e0ad51ebb0d62",
+        "media/TDL-0027_cover.jpg": "b03b4d2ee6471b25e8e99b7a3a4a141bc37fa61ac86354771b3edc0aa25657fc",
+        "caption": "b2e308f58da8eae40cf24000de743aab5346746cd066708da48b121245067e9b"
       },
       "cover_version": 2
     }
