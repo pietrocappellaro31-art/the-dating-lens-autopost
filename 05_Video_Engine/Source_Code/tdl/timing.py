@@ -47,10 +47,23 @@ def build_timeline(record, brand):
             t += d + cfg["sentencePause"]
         duration = beats[-1]["end"] + TAIL
         source = "estimate"
+    outro = None
+    last = beats[-1]["words"]
+    for k in range(len(last) - 1, -1, -1):          # the spoken "Follow (for more.)" drives the Follow outro
+        if _norm(last[k]["word"]) == "follow":
+            from .motion import FollowOutro
+            ft = last[k]["start"]
+            outro = {"start": round(max(beats[-1]["start"] + 0.6, ft - FollowOutro.TAP), 3), "follow_t": ft}
+            duration = max(duration, outro["start"] + FollowOutro.DUR + 0.4)
+            break
     for i, b in enumerate(beats):
         b["next_start"] = beats[i + 1]["start"] if i + 1 < len(beats) else duration
     segments = build_segments(beats, duration)
-    return {"beats": beats, "segments": segments, "duration": round(duration, 3), "source": source}
+    if outro:                                         # the outro card says it; no caption for "Follow for more."
+        segments = [sg for sg in segments if sg["start"] < outro["start"] - 0.05]
+        if segments:
+            segments[-1]["next_start"] = outro["start"]
+    return {"beats": beats, "segments": segments, "outro": outro, "duration": round(duration, 3), "source": source}
 
 
 WORD_LEAD = 0.05     # a word appears this long before it is heard

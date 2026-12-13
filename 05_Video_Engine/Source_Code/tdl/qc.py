@@ -33,11 +33,14 @@ def long_silences(path, min_len=1.2):
     return [float(x) for x in re.findall(r"silence_duration: ([\d.]+)", err)]
 
 
-def safe_zone_violations(path, brand, samples=12):
-    """Counts bright pixels outside the safe zone in sampled frames (excludes background glow)."""
+def safe_zone_violations(path, brand, samples=12, until=None):
+    """Counts bright pixels outside the safe zone in sampled frames (excludes background glow).
+    `until`: ignore frames from this time on (the full-screen Follow outro is meant to fill the frame)."""
     sz = brand["safeZone"]
     W, H = brand["video"]["width"], brand["video"]["height"]
     dur = float(probe(path)["format"]["duration"])
+    if until:
+        dur = min(dur, until)
     bad = 0
     for k in range(samples):
         t = dur * (k + 0.5) / samples
@@ -105,7 +108,9 @@ def check(record, mp4, meta):
     if meta["narration"]:
         sil = long_silences(mp4)
         add("no long silences", not sil, f"{len(sil)} gaps > 1.2s")
-    v = safe_zone_violations(mp4, brand)
+    tlp = mp4.parent / "timeline.json"
+    outro_t = (json.loads(tlp.read_text()).get("outro") or {}).get("start") if tlp.exists() else None
+    v = safe_zone_violations(mp4, brand, until=outro_t)
     add("safe-zone compliance", v < 500, f"{v} bright px outside safe zone across 12 frames")
     add("caption file (SRT)", (mp4.parent / f"{record['id']}.srt").exists())
     add("cover image", (mp4.parent / f"{record['id']}_cover.jpg").exists())

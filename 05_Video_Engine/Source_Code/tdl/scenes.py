@@ -35,6 +35,25 @@ def glow_sprite(radius, hexcol, strength=1.0):
     return im.filter(ImageFilter.GaussianBlur(radius / 2.2))
 
 
+def message_times(items):
+    """When each chat bubble appears (beat-relative s); incoming messages get a typing indicator first.
+    Returns list of (dots_start or None, bubble_t). Shared with sfx.py so sounds land on the pop."""
+    out, t = [], 0.1
+    for it in items:
+        if it.get("from") == "me":
+            out.append((None, t))
+            t += 0.6
+        else:
+            out.append((t, t + 0.5))
+            t += 1.05
+    return out
+
+
+def _back(k, s=1.6):
+    k = max(0.0, min(1.0, k)) - 1
+    return 1 + (s + 1) * k ** 3 + s * k ** 2
+
+
 class Painter:
     def __init__(self, brand, fonts, palette):
         self.b = brand
@@ -152,10 +171,21 @@ class Painter:
         items = s.get("items", [])
         maxw = int(self.st.w * 0.80)
         y = 40
+        times = message_times(items)
         for i, it in enumerate(items):
-            k = ease_out((bt - i * 0.55) / 0.35) * alpha
+            dots_t, pop_t = times[i]
+            if dots_t is not None and dots_t <= bt < pop_t + 0.05:
+                # typing indicator: three dots bouncing in a small bubble
+                tk = ease_out((bt - dots_t) / 0.2) * alpha
+                bx, by = 20, y
+                d.rounded_rectangle([bx * SS, by * SS, (bx + 150) * SS, (by + 84) * SS], radius=36 * SS, fill=_rgba("#1A1A1A", 255 * tk))
+                for j in range(3):
+                    hop = abs(math.sin((bt - dots_t) * 9 - j * 0.9)) * 10
+                    cx = bx + 40 + j * 35
+                    d.ellipse([(cx - 9) * SS, (by + 42 - 9 - hop) * SS, (cx + 9) * SS, (by + 42 + 9 - hop) * SS], fill=_rgba(self.c["secondary"], 255 * tk))
+            k = ease_out((bt - pop_t) / 0.3) * alpha
             if k <= 0:
-                continue
+                break
             # wrap
             words, lines, cur = it["text"].split(), [], ""
             for w in words:
@@ -170,7 +200,7 @@ class Painter:
             bw, bh = tw + 64, 62 * len(lines) + 40
             me = it["from"] == "me"
             x = self.st.w - 20 - bw if me else 20
-            yy = y + (1 - k) * 24
+            yy = y + (1 - _back((bt - pop_t) / 0.35)) * 40
             fill = _rgba("#1A1A1A", 255 * k) if not me else _rgba("#0F0F0F", 255 * k)
             outline = _rgba(self.accent, 255 * k) if me else None
             d.rounded_rectangle([x * SS, yy * SS, (x + bw) * SS, (yy + bh) * SS], radius=30 * SS, fill=fill, outline=outline, width=3 * SS)

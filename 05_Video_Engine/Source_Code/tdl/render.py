@@ -156,6 +156,10 @@ def visual_state(beats, i, t):
     return out
 
 
+def smooth01(t):
+    return ease_in_out(max(0.0, min(1.0, t)))
+
+
 def render(record, out_dir=None, preview_scale=1.0, log=print):
     brand = load_brand()
     W, H, FPS = brand["video"]["width"], brand["video"]["height"], brand["video"]["fps"]
@@ -168,13 +172,18 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     fonts = Fonts(brand)
     painter = Painter(brand, fonts, record["brandPalette"])
     st = Stage(brand)
-    bg = make_background(brand, W, H, st)
-    grains = grain_frames(W, H)
+    from .motion import FollowOutro, LivingBackground, camera, caption_variants, paste_alpha, word_state
+    living = LivingBackground(brand, painter.accent, W, H)
+    outro = tl.get("outro")
+    follow = FollowOutro(brand, fonts, W, H) if outro else None
     head = header_sprite(record, fonts, brand, painter)
     segs = tl["segments"]
     layouts = [layout_beat(sg, fonts, brand, painter.accent) for sg in segs]
+    for lay in layouts:
+        for p in lay:
+            p["var"], p["pad"] = caption_variants(p["spr"])
     (vdir / "timeline.json").write_text(json.dumps({"duration": dur, "source": tl["source"],
-        "beats": [{k: b[k] for k in ("start", "end", "say", "show")} for b in beats]}, indent=2))
+        "outro": tl.get("outro"), "beats": [{k: b[k] for k in ("start", "end", "say", "show")} for b in beats]}, indent=2))
     n_srt = timing.write_srt(tl, vdir / f"{record['id']}.srt")
 
     # ---- audio
@@ -209,32 +218,39 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
         t = fi / FPS
         while bi + 1 < len(beats) and t >= beats[bi + 1]["start"]:
             bi += 1
-        arr = bg + grains[fi % len(grains)]
-        frame = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
+        frame = Image.fromarray(living.frame(t)).convert("RGBA")
         frame.alpha_composite(with_alpha(head, ease_out(t / 0.6)), (0, 210))
-        # graphics
+        in_outro = outro is not None and t >= outro["start"]
+        # graphics, with a slow push-in during each beat and a zoom-through between beats
         for vis, state, a, bt in visual_state(beats, bi, t):
             if a <= 0.01:
                 continue
             g = painter.draw(vis, state, t, bt, a, cta=record.get("cta"))
+            bdur = max(0.8, beats[bi]["end"] - beats[bi]["start"])
+            entering = bt < 0.45 and bi > 0
+            if vis is beats[bi]["visual"]:
+                k = smooth01(bt / 0.45) if entering else 1.0
+                sc = lerp(0.9, 1.0, k) * (1 + 0.045 * smooth01(bt / (bdur + 0.5)))
+                g = camera(g, sc, blur=(1 - k) * 10 if entering else 0)
+            else:                                   # the previous beat's visual flies past the camera
+                o = 1 - a
+                g = camera(g, 1 + 0.14 * o, blur=o * 12)
             frame.alpha_composite(g, (st.x0, st.y0))
-        # text: the spoken phrase now (and the previous one fading out), word by word in sync with the voice
+        # text: the spoken phrase now (and the previous one leaving), word by word in sync with the voice
         while si + 1 < len(segs) and t >= segs[si + 1]["start"]:
             si += 1
         for j in (si - 1, si):
-            if j < 0:
+            if j < 0 or j >= len(segs):
                 continue
             b = segs[j]
-            out_a = 1.0
-            if j < len(segs) - 1:
-                out_a = 1 - ease_in_out((t - (b["next_start"] - 0.12)) / 0.12)
-            if out_a <= 0.01:
-                continue
+            t_out = b["next_start"] - 0.16 if j < len(segs) - 1 or outro else None
             for p in layouts[j]:
-                k = ease_out((t - p["t"]) / 0.16)
-                if k <= 0:
+                a, dy, blur_i, _ = word_state(t, p["t"], t_out)
+                if a <= 0.01:
                     continue
-                frame.alpha_composite(with_alpha(p["spr"], k * out_a), (p["x"], p["y"] + int((1 - k) * 18)))
+                paste_alpha(frame, p["var"][blur_i], p["x"] - p["pad"], p["y"] - p["pad"] + dy, a)
+        if in_outro:
+            follow.draw(frame, t - outro["start"])
         rgb = frame.convert("RGB")
         enc.stdin.write(rgb.tobytes())
         if fi % 300 == 0:
