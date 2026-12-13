@@ -5,3 +5,4 @@ numpy>=1.26
 pillow>=10.0
 scipy>=1.11
 jsonschema>=4.20
+opencv-python-headless>=4.9   # motion layer: perspective tilt, fast background (engine v7+)
