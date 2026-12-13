@@ -210,27 +210,55 @@ class Painter:
             y += bh + 60
 
     def checklist(self, layer, s, alpha, bt):
+        """Roll list (ref 3): items scroll up one by one; the active item is bright with a gold arrow and a check,
+        the others sit above/below, dimmed and soft."""
         d = ImageDraw.Draw(layer)
-        font = self.f.get("semi", 56 * SS)
-        for i, txt in enumerate(s.get("items", [])):
-            k = ease_out((bt - 0.3 - i * 0.9) / 0.4) * alpha
+        items = s.get("items", [])
+        n = len(items)
+        if not n:
+            return
+        pos = 0.0                                     # continuous index of the active item
+        for i in range(1, n):
+            pos += ease_out((bt - 0.3 - i * 0.9) / 0.35)
+        cy0 = self.st.h * 0.42
+        gap = 118
+        for i, txt in enumerate(items):
+            rel = i - pos
+            if abs(rel) > 2.2:
+                continue
+            k = ease_out((bt - 0.15 - max(0, i - 1) * 0.9) / 0.35) * alpha if i > 0 else ease_out(bt / 0.35) * alpha
             if k <= 0:
                 continue
-            y = 60 + i * 135
-            x = 40
-            cx, cy, r = x + 30, y + 30, 30
-            d.ellipse([(cx - r) * SS, (cy - r) * SS, (cx + r) * SS, (cy + r) * SS], outline=_rgba(self.accent, 255 * k), width=4 * SS)
+            act = max(0.0, 1 - abs(rel))              # 1 = the active row
+            size = int(54 + 16 * act)
+            font = self.f.get("semi" if act < 0.5 else "bold", size * SS)
+            y = cy0 + rel * gap
+            col = self.c["text"]
+            a = k * (0.28 + 0.72 * act)
+            x = 110
+            d.text((x * SS, y * SS), txt, font=font, fill=_rgba(col, 255 * a), anchor="lm")
+            if act > 0.05:
+                ax = 50 - (1 - act) * 20
+                d.line([((ax - 18) * SS, y * SS), ((ax + 14) * SS, y * SS)], fill=_rgba(self.accent, 255 * act * k), width=5 * SS)
+                d.polygon([((ax + 22) * SS, y * SS), ((ax + 8) * SS, (y - 12) * SS), ((ax + 8) * SS, (y + 12) * SS)], fill=_rgba(self.accent, 255 * act * k))
             ck = ease_out((bt - 0.5 - i * 0.9) / 0.35)
             if ck > 0:
-                p1, p2, p3 = (cx - 13, cy + 1), (cx - 3, cy + 11), (cx + 14, cy - 10)
-                if ck < 0.5:
-                    q = ck / 0.5
-                    pts = [p1, (p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q)]
-                else:
-                    q = (ck - 0.5) / 0.5
-                    pts = [p1, p2, (p2[0] + (p3[0] - p2[0]) * q, p2[1] + (p3[1] - p2[1]) * q)]
-                d.line([(px * SS, py * SS) for px, py in pts], fill=_rgba(self.accent, 255 * k), width=5 * SS, joint="curve")
-            d.text(((x + 92) * SS, cy * SS), txt, font=font, fill=_rgba(self.c["text"], 255 * k), anchor="lm")
+                tw = font.getlength(txt) / SS
+                cx, cyy = x + tw + 46, y
+                p1, p2, p3 = (cx - 13, cyy + 1), (cx - 3, cyy + 11), (cx + 14, cyy - 10)
+                q = min(1, ck)
+                pts = [p1, (p1[0] + (p2[0] - p1[0]) * min(1, q * 2), p1[1] + (p2[1] - p1[1]) * min(1, q * 2))]
+                if q > 0.5:
+                    q2 = (q - 0.5) / 0.5
+                    pts = [p1, p2, (p2[0] + (p3[0] - p2[0]) * q2, p2[1] + (p3[1] - p2[1]) * q2)]
+                d.line([(px * SS, py * SS) for px, py in pts], fill=_rgba(self.accent, 255 * k * (0.35 + 0.65 * act)), width=5 * SS, joint="curve")
+        # soft focus on the rows that aren't active: blur bands above and below the active row
+        band = int(gap * 0.55 * SS)
+        top = int((cy0 - band / SS) * SS)
+        for (y0, y1) in ((0, max(0, top)), (int((cy0 + band / SS) * SS), layer.height)):
+            if y1 - y0 > 4:
+                reg = layer.crop((0, y0, layer.width, y1)).filter(ImageFilter.GaussianBlur(5 * SS))
+                layer.paste(reg, (0, y0))
 
     def lens(self, layer, s, alpha, bt, cta):
         """Brand end card: the logo's interlocking rings with a lit centre."""

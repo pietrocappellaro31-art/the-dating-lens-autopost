@@ -279,3 +279,31 @@ class FollowOutro:
             ax = ax2
         paste_alpha(frame, av, ax - av.width / 2, ay - av.height / 2, a)
         return frame
+
+
+# --------------------------------------------------------------------------- v8 (reference 3: type hierarchy, rolls, 3D)
+def tilt(layer, ang, alpha=1.0):
+    """3D-ish Y-axis tilt of a stage layer (perspective warp), used on entrances. ang in degrees."""
+    if abs(ang) < 0.3:
+        return layer
+    w, h = layer.size
+    a = math.radians(ang)
+    dx = w * (1 - math.cos(a)) / 2
+    dz = h * 0.18 * math.sin(abs(a))
+    src = np.float32([[0, 0], [w, 0], [w, h], [0, h]])
+    if ang > 0:      # right edge further away
+        dst = np.float32([[dx, 0], [w - dx, dz], [w - dx, h - dz], [dx, h]])
+    else:
+        dst = np.float32([[dx, dz], [w - dx, 0], [w - dx, h], [dx, h - dz]])
+    M = cv2.getPerspectiveTransform(src, dst)
+    arr = cv2.warpPerspective(np.asarray(layer), M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    out = Image.fromarray(arr, "RGBA")
+    if alpha < 0.999:
+        out.putalpha(out.getchannel("A").point(lambda v: int(v * alpha)))
+    return out
+
+
+def scaled(spr, sc):
+    if abs(sc - 1) < 0.01:
+        return spr
+    return spr.resize((max(1, int(spr.width * sc)), max(1, int(spr.height * sc))), Image.BILINEAR)

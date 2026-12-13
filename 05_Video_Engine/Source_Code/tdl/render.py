@@ -1,3 +1,4 @@
+import math
 """Frame renderer: structured record -> 1080x1920 H.264/AAC MP4 + SRT + cover."""
 import json
 import subprocess
@@ -47,7 +48,7 @@ def grain_frames(W, H, n=1, amp=3.0, seed=3):
     return [rng.normal(0, amp, (H, W, 1)).astype(np.float32) for _ in range(n)]
 
 
-def layout_beat(beat, fonts, brand, accent):
+def layout_beat(beat, fonts, brand, accent, boost=1.0):
     """Pre-render each on-screen token to a sprite and place it."""
     sz = brand["safeZone"]
     W = brand["video"]["width"]
@@ -69,6 +70,7 @@ def layout_beat(beat, fonts, brand, accent):
         return line + 1, fb, fe, space
 
     scale = 1.0
+    scale = boost                       # hook phrases are set bigger: type hierarchy (ref 3)
     for base, emsz in ((108, 124), (98, 112), (90, 104)):
         n, fb, fe, space = wrap(scale, base, emsz)
         if n <= {108: 2, 98: 3, 90: 4}[base]:
@@ -92,7 +94,7 @@ def layout_beat(beat, fonts, brand, accent):
         spr = Image.new("RGBA", (bb[2] - bb[0] + 4, bb[3] - bb[1] + 4), (0, 0, 0, 0))
         ImageDraw.Draw(spr).text((-bb[0] + 2, -bb[1] + 2), t["text"], font=f, fill=(*(col_em if t["em"] else col_txt), 255), anchor="ls")
         baseline = y + line_h * (t["wline"] + 0.8)
-        placed.append({"spr": spr, "x": int(x + bb[0] - 2), "y": int(baseline + bb[1] - 2), "t": t["t"]})
+        placed.append({"spr": spr, "x": int(x + bb[0] - 2), "y": int(baseline + bb[1] - 2), "t": t["t"], "em": t["em"]})
         x += f.getlength(t["text"]) + space
     return placed
 
@@ -172,13 +174,13 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     fonts = Fonts(brand)
     painter = Painter(brand, fonts, record["brandPalette"])
     st = Stage(brand)
-    from .motion import FollowOutro, LivingBackground, camera, caption_variants, paste_alpha, word_state
+    from .motion import FollowOutro, LivingBackground, camera, caption_variants, paste_alpha, scaled, tilt, word_state
     living = LivingBackground(brand, painter.accent, W, H)
     outro = tl.get("outro")
     follow = FollowOutro(brand, fonts, W, H) if outro else None
     head = header_sprite(record, fonts, brand, painter)
     segs = tl["segments"]
-    layouts = [layout_beat(sg, fonts, brand, painter.accent) for sg in segs]
+    layouts = [layout_beat(sg, fonts, brand, painter.accent, boost=1.3 if sg["beat"] is beats[0] else 1.0) for sg in segs]
     for lay in layouts:
         for p in lay:
             p["var"], p["pad"] = caption_variants(p["spr"])
@@ -229,9 +231,11 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
             bdur = max(0.8, beats[bi]["end"] - beats[bi]["start"])
             entering = bt < 0.45 and bi > 0
             if vis is beats[bi]["visual"]:
-                k = smooth01(bt / 0.45) if entering else 1.0
+                k = smooth01(bt / 0.5) if entering else 1.0
                 sc = lerp(0.9, 1.0, k) * (1 + 0.045 * smooth01(bt / (bdur + 0.5)))
                 g = camera(g, sc, blur=(1 - k) * 10 if entering else 0)
+                if entering and vis.get("type") in ("messages", "checklist"):
+                    g = tilt(g, 24 * (1 - k))           # cards swing in with depth
             else:                                   # the previous beat's visual flies past the camera
                 o = 1 - a
                 g = camera(g, 1 + 0.14 * o, blur=o * 12)
@@ -244,11 +248,35 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
                 continue
             b = segs[j]
             t_out = b["next_start"] - 0.16 if j < len(segs) - 1 or outro else None
-            for p in layouts[j]:
+            beat_end = j + 1 >= len(segs) or segs[j + 1]["beat"] is not b["beat"]
+            lay = layouts[j]
+            zt = 0.0
+            if beat_end and t_out is not None and t > t_out:      # scene change: the phrase zooms through the lens
+                zt = smooth01((t - t_out) / 0.26)
+            if zt > 0:
+                bx = (min(p["x"] for p in lay) + max(p["x"] + p["spr"].width for p in lay)) / 2
+                by = (min(p["y"] for p in lay) + max(p["y"] + p["spr"].height for p in lay)) / 2
+                zsc = 1 + 0.7 * zt
+                for p in lay:
+                    v = scaled(p["var"][0 if zt > 0.35 else 1], zsc)
+                    px = bx + (p["x"] - p["pad"] - bx) * zsc
+                    py = by + (p["y"] - p["pad"] - by) * zsc
+                    paste_alpha(frame, v, px, py, 1 - zt)
+                continue
+            for p in lay:
                 a, dy, blur_i, _ = word_state(t, p["t"], t_out)
                 if a <= 0.01:
                     continue
-                paste_alpha(frame, p["var"][blur_i], p["x"] - p["pad"], p["y"] - p["pad"] + dy, a)
+                spr = p["var"][blur_i]
+                x, y = p["x"] - p["pad"], p["y"] - p["pad"] + dy
+                if p.get("em"):                                     # emphasis words land with a pop
+                    pk = (t - p["t"]) / 0.4
+                    if 0 < pk < 1:
+                        sc = 1 + 0.35 * math.sin(math.pi * min(1, pk)) * (1 - pk)
+                        spr = scaled(spr, sc)
+                        x -= (spr.width - p["var"][blur_i].width) / 2
+                        y -= (spr.height - p["var"][blur_i].height) / 2
+                paste_alpha(frame, spr, x, y, a)
         if in_outro:
             follow.draw(frame, t - outro["start"])
         rgb = frame.convert("RGB")
