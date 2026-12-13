@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MIN_AHEAD = 8
 COVER_VERSION = 2   # keep in step with tdl/cover.py
-RENDER_VERSION = 5  # keep in step with build/produce.py
+RENDER_VERSION = 7  # keep in step with build/produce.py
 
 
 def main():
