@@ -1,7 +1,7 @@
 name: TDL produce
 
 # Fully automatic daily production (founder delegated script approval to Claude's gate on 2026-12-09):
-#   approve drafts that pass build/approve.py -> Kokoro narration (am_michael @ 1.00) -> render -> QC
+#   approve drafts that pass build/approve.py -> Kokoro narration (af_heart @ 1.00) -> render -> QC
 #   -> media to the `media` branch (served by raw.githubusercontent.com) -> queue in posts.json (4/day).
 # Free: public-repo Actions minutes, Kokoro runs on the runner's CPU.
 on:
@@ -63,6 +63,20 @@ jobs:
           [ -f $F/PlayfairDisplay-Italic.ttf ] || curl -fsSL -o $F/PlayfairDisplay-Italic.ttf "$G/PlayfairDisplay-Italic%5Bwght%5D.ttf"
           [ -f $F/PlayfairDisplay-Regular.ttf ] || curl -fsSL -o $F/PlayfairDisplay-Regular.ttf "$G/PlayfairDisplay%5Bwght%5D.ttf"
           ls $F
+
+      - name: Music library (decrypt Pixabay tracks; falls back to composed music without the key)
+        env:
+          MUSIC_KEY: ${{ secrets.MUSIC_KEY }}
+        run: |
+          mkdir -p 04_Audio/Music_Library/prepared
+          if [ -n "$MUSIC_KEY" ]; then
+            for f in 04_Audio/encrypted/*.enc; do
+              openssl enc -d -aes-256-cbc -pbkdf2 -iter 100000 -pass env:MUSIC_KEY -in "$f" -out "04_Audio/Music_Library/prepared/$(basename "$f" .enc)"
+            done
+            echo "music library: $(ls 04_Audio/Music_Library/prepared | wc -l) tracks"
+          else
+            echo "::warning::MUSIC_KEY secret not set; using the composed music bed"
+          fi
 
       - name: Approval gate (Claude, delegated)
         run: python build/approve.py --approve
