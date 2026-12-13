@@ -21,7 +21,7 @@ RESEARCH = ROOT / "02_Research" / "Psychology_Studies" / "research_db.json"
 GATE = "v1"
 APPROVER = "Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)"
 
-WORDS_MIN, WORDS_MAX = 40, 130          # ~17-55 s at am_michael 1.0 (~2.4 words/s)
+WORDS_MIN, WORDS_MAX = 40, 130          # ~17-55 s at af_heart 1.0 (~2.4 words/s)
 BEAT_WORDS_MAX = 32
 SHOW_LINES_MAX, SHOW_CHARS_MAX = 3, 30
 VISUALS = {"none", "circles", "arrows", "messages", "checklist", "lens"}
@@ -151,7 +151,7 @@ def main(argv=None):
             continue
         if a.approve and rec.get("approvalStatus") != "approved":
             rec["approvalStatus"] = "approved"
-            rec["voiceId"], rec["voiceSpeed"] = None, None      # brand narrator (am_michael @ 1.00)
+            rec["voiceId"], rec["voiceSpeed"] = None, None      # brand narrator (af_heart @ 1.00)
             rec.setdefault("history", []).append({"version": rec.get("version", 1), "date": dt.date.today().isoformat(),
                                                   "note": f"approved by {APPROVER}", "gate": GATE})
             f.write_text(json.dumps(rec, indent=2, ensure_ascii=False) + "\n")
