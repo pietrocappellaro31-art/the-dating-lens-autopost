@@ -171,7 +171,8 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     bg = make_background(brand, W, H, st)
     grains = grain_frames(W, H)
     head = header_sprite(record, fonts, brand, painter)
-    layouts = [layout_beat(b, fonts, brand, painter.accent) for b in beats]
+    segs = tl["segments"]
+    layouts = [layout_beat(sg, fonts, brand, painter.accent) for sg in segs]
     (vdir / "timeline.json").write_text(json.dumps({"duration": dur, "source": tl["source"],
         "beats": [{k: b[k] for k in ("start", "end", "say", "show")} for b in beats]}, indent=2))
     n_srt = timing.write_srt(tl, vdir / f"{record['id']}.srt")
@@ -180,9 +181,17 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     narration = vdir / "narration.wav"
     narration = narration if narration.exists() else None
     pad = vdir / "music_pad.wav"
-    audio.generate_pad(pad, dur + 0.5, brand["audio"]["sampleRate"])
+    from .library import make_bed               # v5: Pixabay library track matched to the series mood
+    track = make_bed(record, pad, dur)
+    if not track:                                 # no library available: original composed bed
+        from .music import generate_track
+        generate_track(pad, dur + 0.5, record["id"])
+    log(f"  music: {track['id'] + ' from ' + str(track['start']) + 's' if track else 'composed bed (no library)'}")
     mix = vdir / "mix.wav"
-    target = audio.build_mix(narration, pad, mix, brand, dur)
+    from .sfx import build_sfx
+    fx = vdir / "sfx.wav"
+    build_sfx(fx, tl, segs, dur)
+    target = audio.build_mix(narration, pad, mix, brand, dur, sfx=fx)
 
     # ---- video
     silent = vdir / "_video.mp4"
@@ -195,6 +204,7 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     cover_saved = False
     t0 = time.time()
     bi = 0
+    si = 0
     for fi in range(nframes):
         t = fi / FPS
         while bi + 1 < len(beats) and t >= beats[bi + 1]["start"]:
@@ -208,18 +218,20 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
                 continue
             g = painter.draw(vis, state, t, bt, a, cta=record.get("cta"))
             frame.alpha_composite(g, (st.x0, st.y0))
-        # text: current beat (and the previous one fading out)
-        for j in (bi - 1, bi):
+        # text: the spoken phrase now (and the previous one fading out), word by word in sync with the voice
+        while si + 1 < len(segs) and t >= segs[si + 1]["start"]:
+            si += 1
+        for j in (si - 1, si):
             if j < 0:
                 continue
-            b = beats[j]
+            b = segs[j]
             out_a = 1.0
-            if j < len(beats) - 1:
-                out_a = 1 - ease_in_out((t - (b["next_start"] - 0.22)) / 0.22)
+            if j < len(segs) - 1:
+                out_a = 1 - ease_in_out((t - (b["next_start"] - 0.12)) / 0.12)
             if out_a <= 0.01:
                 continue
             for p in layouts[j]:
-                k = ease_out((t - p["t"]) / 0.28)
+                k = ease_out((t - p["t"]) / 0.16)
                 if k <= 0:
                     continue
                 frame.alpha_composite(with_alpha(p["spr"], k * out_a), (p["x"], p["y"] + int((1 - k) * 18)))
@@ -239,6 +251,6 @@ def render(record, out_dir=None, preview_scale=1.0, log=print):
     make_cover(record, fonts, vdir / f"{record['id']}_cover.jpg", brand)
     meta = {"id": record["id"], "version": record["version"], "duration": dur, "frames": nframes,
             "timingSource": tl["source"], "narration": bool(narration), "audioTargetLUFS": target,
-            "renderSeconds": round(render_s, 1), "srtCues": n_srt, "palette": record["brandPalette"]}
+            "renderSeconds": round(render_s, 1), "music": track["id"] if track else "composed", "srtCues": n_srt, "palette": record["brandPalette"]}
     (vdir / "render_meta.json").write_text(json.dumps(meta, indent=2))
     return final, meta

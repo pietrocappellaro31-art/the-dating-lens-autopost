@@ -77,15 +77,19 @@ def loudnorm_filter(src_args, filt_prefix, target, tp):
             f":measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
 
 
-def build_mix(narration, pad, out_wav, brand, duration):
+def build_mix(narration, pad, out_wav, brand, duration, sfx=None):
     a = brand["audio"]
     sr = a["sampleRate"]
     if narration:
-        src = ["-i", str(narration), "-i", str(pad)]
+        src = ["-i", str(narration), "-i", str(pad)] + (["-i", str(sfx)] if sfx else [])
         pre = (f"[0:a]aresample={sr},apad,atrim=0:{duration},asplit=2[v][sc];"
                f"[1:a]aresample={sr},volume={a['musicGainDb']}dB,atrim=0:{duration}[m];"
-               f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=30:release=400[md];"
-               f"[v][md]amix=inputs=2:normalize=0,")
+               f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=30:release=400[md];")
+        if sfx:
+            pre += (f"[2:a]aresample={sr},volume={a.get('sfxGainDb', -6)}dB,apad,atrim=0:{duration}[fx];"
+                    f"[v][md][fx]amix=inputs=3:normalize=0,")
+        else:
+            pre += "[v][md]amix=inputs=2:normalize=0,"
         target = a["targetLUFS"]
     else:
         # music-only preview: keep it quiet so nobody mistakes it for a finished mix

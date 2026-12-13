@@ -47,16 +47,41 @@ def build_timeline(record, brand):
             t += d + cfg["sentencePause"]
         duration = beats[-1]["end"] + TAIL
         source = "estimate"
-    # on-screen tokens reveal across the first ~75% of each beat
     for i, b in enumerate(beats):
-        toks = parse_show(b["show"])
-        span = max(0.4, (b["end"] - b["start"]) * 0.75)
-        n = max(1, len(toks))
-        for k, tok in enumerate(toks):
-            tok["t"] = b["start"] + span * k / n
-        b["tokens"] = toks
         b["next_start"] = beats[i + 1]["start"] if i + 1 < len(beats) else duration
-    return {"beats": beats, "duration": round(duration, 3), "source": source}
+    segments = build_segments(beats, duration)
+    return {"beats": beats, "segments": segments, "duration": round(duration, 3), "source": source}
+
+
+WORD_LEAD = 0.05     # a word appears this long before it is heard
+SEG_MAX = 7          # words on screen at once
+
+
+def _norm(w):
+    return re.sub(r"[^\w']", "", w.lower()).replace("’", "'")
+
+
+def build_segments(beats, duration):
+    """On-screen text = the spoken words, in short phrases, each word revealed exactly when it is said.
+
+    Emphasis (gold italic) comes from the *starred* words of the beat's `show` line."""
+    segs = []
+    for b in beats:
+        em = {_norm(t["text"]) for t in parse_show(b["show"]) if t["em"]}
+        words = b["words"]
+        chunk = []
+        for k, w in enumerate(words):
+            chunk.append(w)
+            end_sentence = w["word"].endswith((".", "?", "!"))
+            soft = w["word"].endswith((",", ";", ":")) and len(chunk) >= 3
+            if len(chunk) >= SEG_MAX or end_sentence or soft or k == len(words) - 1:
+                segs.append({"beat": b, "tokens": [{"text": x["word"], "em": _norm(x["word"]) in em, "line": 0,
+                                                    "t": max(0.0, x["start"] - WORD_LEAD)} for x in chunk],
+                             "start": max(0.0, chunk[0]["start"] - WORD_LEAD)})
+                chunk = []
+    for i, s in enumerate(segs):
+        s["next_start"] = segs[i + 1]["start"] if i + 1 < len(segs) else duration
+    return segs
 
 
 def parse_show(show):

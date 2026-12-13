@@ -39,7 +39,11 @@ def synth(pipe, text, voice, speed):
         a = res.audio
         a = a.detach().cpu().numpy() if hasattr(a, "detach") else np.asarray(a)
         for tok in (res.tokens or []):
-            if getattr(tok, "start_ts", None) is None or not re.search(r"\w", tok.text):
+            if not re.search(r"\w", tok.text):
+                if words and tok.text.strip():           # keep punctuation on the word before it (for on-screen text)
+                    words[-1]["word"] += tok.text.strip()
+                continue
+            if getattr(tok, "start_ts", None) is None:
                 continue
             words.append({"word": tok.text, "start": round(offset + tok.start_ts, 3), "end": round(offset + tok.end_ts, 3)})
         chunks.append(a.astype(np.float32))
