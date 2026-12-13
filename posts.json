@@ -437,9 +437,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0014",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0014.mp4": "622f3ce09fcddb5fcfd66f629900fe5a95a668169708aa9dacfd0da40736b9e0",
+        "media/TDL-0014.mp4": "08b076a0105c40c3555ca7c72b47531ef6c660785eb994287dc95c3ba6d72782",
         "media/TDL-0014_cover.jpg": "9cd89ca18ab5c3c77d0d7763776ab4666f121178579f6314ea7c3440b6f6b7c5",
         "caption": "879f3ffa6d68490119a6ac73f55498d5a49164e3e64e6bc8b8efe793b089df95"
       },
@@ -463,9 +463,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0015",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0015.mp4": "ed2ab29ae7913bc865aa96d346eb3ed6c1cc457bff34847bafbef129ee49bdd8",
+        "media/TDL-0015.mp4": "62f91885f610fe17409e2e21ea88fa0a7fd3d2e8dd7940a56b8981a9829e8f93",
         "media/TDL-0015_cover.jpg": "509fbe8da0c0356dbe677b41080dab55c7462ad1f99f688f4061030b9ff69e75",
         "caption": "fadd5df14c9821bd860d129db3e1019ddccf1b509e5c2511a9e04730fdd4e5f0"
       },
@@ -489,9 +489,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0016",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0016.mp4": "e4629d044df32070deed829d42bc150828df22f3b0216e975ceb3fe5d5129372",
+        "media/TDL-0016.mp4": "0cb0d79fc8d30fc5bbc1610270c97930159ca8b05d849a9a38c854d44f67dad4",
         "media/TDL-0016_cover.jpg": "2a341ed085e2c804808be2c2efc6357f64e56574af5ea5bb910f102167f0cff8",
         "caption": "fd7feeac170e86c29b9182f493afbc90f0b67a56a26a7af8f5866b381f429f31"
       },
@@ -515,9 +515,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0018",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0018.mp4": "dc54f11d0359694618374b8a652f1dfa4e2f953b824d7969b9d0682a80397a22",
+        "media/TDL-0018.mp4": "e7d57baf61e57e8efb691a0204ff08316d2b9539ea6238131374856d45cab85c",
         "media/TDL-0018_cover.jpg": "3986bcef8049bce733352203b55dccc89e8c18f031480a1ec7b1e8de3491354d",
         "caption": "de6f28cb3ad67b80a7d1073bb66158eac6413472c30d3e1e3c6115e0952c9942"
       },
@@ -541,9 +541,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0019",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0019.mp4": "d0eadaa4181f0626d6663eda353f34e89dae6362b03c774a3584d06c997e7ee2",
+        "media/TDL-0019.mp4": "f3fb9b444f9bab3896c15a28d18b480684cecfc81e87aec37860f8c00533eddd",
         "media/TDL-0019_cover.jpg": "72b3697ec02bae197ed04b16230fa47568a2d5a06b1b7904f7d548647003f4c0",
         "caption": "f482972bda8404703940365d6285f40016ca6937b65149afbdfa2f8c9c6f8c78"
       },
@@ -567,9 +567,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0020",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0020.mp4": "dbaddbfbfcbf1166def417496b5ce7d04fdd6e080f5373582d75fe1e2e4c5be3",
+        "media/TDL-0020.mp4": "3fcd9c6134e44b453d37260c6ede1baf6774996d1c74223703e1be80493516b7",
         "media/TDL-0020_cover.jpg": "6257121e3e082475f5af3617f721f02cb683a9f4e8acf7f3f2d0e41955f98444",
         "caption": "b13403d744fdcddbfcd077a2878833fb356980d6268618bfe2a10e3345c09dcb"
       },
@@ -593,9 +593,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0017",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0017.mp4": "96fe66b00f7ccf3ae0ce66b0920973d206d9387cad8a6eb56a951091c4b20827",
+        "media/TDL-0017.mp4": "a0a3b2689514259436b2c1b97bd33a64c8d0f26fd9a24ccf941f464db291baee",
         "media/TDL-0017_cover.jpg": "077d47f40fb177986f36e397a2224a3f770acdb5f71eda2dcf230243e4dd59f6",
         "caption": "4b10b2d25fea1bdeaba7163292e07698aae0630f829c237171a517b73665b454"
       },
@@ -619,9 +619,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0021",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0021.mp4": "38a38fdd1765d35f5faaf121ff017d7d9a759c74ce352843a3ede02ec55b9e0c",
+        "media/TDL-0021.mp4": "27313072a9627ededfeadf91d6784dcaba556c2bd906226366c48c76dc04bdf7",
         "media/TDL-0021_cover.jpg": "9373ea640ccaa1dc2b576367ff3d5d35a77f059d19315716d028fdce31469297",
         "caption": "217c0a81fa8f309158dd46654f7d1ccb04c0a78aacbdc5bbce3f1d241fdee04a"
       },
@@ -645,9 +645,9 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0022",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0022.mp4": "354082181684e3cfcd2fb6dc9cf40a84ef3fbd48f0aa7bb4acd04774f8c7c6dc",
+        "media/TDL-0022.mp4": "1884616af1dbb0f0a3a5402ac3876dc6e610bb9b8bd87c153c5460fe2e6f7efd",
         "media/TDL-0022_cover.jpg": "7060be024e4673ce595094a20bc7da8bd6d40b44129ba24d99bc4349354a2b5c",
         "caption": "8a3027d46fee8a652ce07d6551a89b5b9beb55bf611672dc2fcb391e1c053539"
       },
@@ -671,11 +671,63 @@
       "approval_id": "claude-gatev1-2026-12-09-TDL-0023",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
-      "render_version": 2,
+      "render_version": 5,
       "asset_hashes": {
-        "media/TDL-0023.mp4": "5cc2bd432846d874f9775ee4e327b2b51c2a495c5b4b717a0988937bb454a9be",
+        "media/TDL-0023.mp4": "c03a86955daa4451f70f074051d2e7df9bacc3c27edd6c2925f12674147d91e9",
         "media/TDL-0023_cover.jpg": "3fcea430a10dbc81a256c154fb984a1cb93cf0084402e33eb329ed4a7559adef",
         "caption": "d09041a29896c0e7b7449923ff5e398c1e33d1450d81eaf547a3bcfbca2e9abc"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0024-v1",
+      "type": "reel",
+      "content_id": "TDL-0024",
+      "title": "Comfort Is Attractive",
+      "series": "The Attraction Principle",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-15T22:00:00Z",
+      "media": [
+        "media/TDL-0024.mp4"
+      ],
+      "cover": "media/TDL-0024_cover.jpg",
+      "caption_file": "build/captions/TDL-0024.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0024",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 5,
+      "asset_hashes": {
+        "media/TDL-0024.mp4": "2e989d0bfbc4ca4f2b4dbe934ff30461a03c334bc54647c23c81f09e6f9d33e1",
+        "media/TDL-0024_cover.jpg": "4a3efc7ad9b2aba494bfa532889decab583f79034e1ed1788eb967c7e7b958f3",
+        "caption": "d3ee6edf1b17d589bfaf4cc565792fade97c03d18e8cf832da2b0cc0116f9425"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0025-v1",
+      "type": "reel",
+      "content_id": "TDL-0025",
+      "title": "Why 'The One' Thinking Backfires",
+      "series": "The Psychology of Dating",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-16T02:00:00Z",
+      "media": [
+        "media/TDL-0025.mp4"
+      ],
+      "cover": "media/TDL-0025_cover.jpg",
+      "caption_file": "build/captions/TDL-0025.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0025",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 5,
+      "asset_hashes": {
+        "media/TDL-0025.mp4": "cf8f40e48b8359e25cb3339a1b55a730c954dcef338dffbf5ae887acdb2d9fb2",
+        "media/TDL-0025_cover.jpg": "f321a69aeb750a5309004e7a225c9b19b1e0a28ccd507403dbfb8febebba2d80",
+        "caption": "b7898dccb2881af6481112b229f35fd7b818c406be5576d6309c393e1eb23b41"
       },
       "cover_version": 2
     }
