@@ -864,6 +864,32 @@
         "caption": "5849ffdac7c3c254cb9df760bb4ae34661891ca4a67c6da61ee750698006c710"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0030-v1",
+      "type": "reel",
+      "content_id": "TDL-0030",
+      "title": "Pressure After a No",
+      "series": "The Red Flag Series",
+      "palette": "crimson",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-17T12:00:00Z",
+      "media": [
+        "media/TDL-0030.mp4"
+      ],
+      "cover": "media/TDL-0030_cover.jpg",
+      "caption_file": "build/captions/TDL-0030.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0030",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0030.mp4": "47f2e1293692ce5385aa7974855de73ca30dc1474c85fee593312525697283b0",
+        "media/TDL-0030_cover.jpg": "d5ab91b616e73233bacce0b812f229ae16fd296329e1abe5eef47a8b0bbfa1c6",
+        "caption": "65d26173044235aa69a79c3aef0f7d3164840cf1c79aeb34109cbdc6b5c67d76"
+      },
+      "cover_version": 2
     }
   ]
 }
