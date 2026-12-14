@@ -832,6 +832,32 @@
         "caption": "fb9c42b92f7a43cac13fe69c717fce36ae6c59c7f91a616234595fddf086358b"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0029-v1",
+      "type": "reel",
+      "content_id": "TDL-0029",
+      "title": "The Conversation Goes Both Ways",
+      "series": "The Green Flag Series",
+      "palette": "emerald",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-17T02:00:00Z",
+      "media": [
+        "media/TDL-0029.mp4"
+      ],
+      "cover": "media/TDL-0029_cover.jpg",
+      "caption_file": "build/captions/TDL-0029.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0029",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0029.mp4": "7f14e2ad901c8a3d80896d25c2964a2f38bb52bb11b54ba2f200a4223ad93750",
+        "media/TDL-0029_cover.jpg": "f9eba8a0d36a177ada73caeafb1c1594904140f6db047c913620e7275dbfa325",
+        "caption": "5849ffdac7c3c254cb9df760bb4ae34661891ca4a67c6da61ee750698006c710"
+      },
+      "cover_version": 2
     }
   ]
 }
