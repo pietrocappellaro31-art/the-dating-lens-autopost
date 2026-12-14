@@ -896,6 +896,32 @@
         "caption": "65d26173044235aa69a79c3aef0f7d3164840cf1c79aeb34109cbdc6b5c67d76"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0031-v1",
+      "type": "reel",
+      "content_id": "TDL-0031",
+      "title": "Jokes That Always Land on You",
+      "series": "The Red Flag Series",
+      "palette": "crimson",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-17T16:00:00Z",
+      "media": [
+        "media/TDL-0031.mp4"
+      ],
+      "cover": "media/TDL-0031_cover.jpg",
+      "caption_file": "build/captions/TDL-0031.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0031",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0031.mp4": "56adb341d53f2b068550aed097f828e7d387d9b2bad8c3b945bf205622ab2227",
+        "media/TDL-0031_cover.jpg": "1aebafe80c427d3005b5e44a1efa1dd175082c84984bbbf8d6e80329acde2512",
+        "caption": "c629bb4f65f4065a7b4394e5c3ee3996b88bad61fba68cb0e171a9c9d7e580a7"
+      },
+      "cover_version": 2
     }
   ]
 }
