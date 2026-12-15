@@ -952,6 +952,136 @@
         "caption": "c629bb4f65f4065a7b4394e5c3ee3996b88bad61fba68cb0e171a9c9d7e580a7"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0032-v1",
+      "type": "reel",
+      "content_id": "TDL-0032",
+      "title": "Red Flag or Bad Day?",
+      "series": "The Red Flag Series",
+      "palette": "crimson",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-17T22:00:00Z",
+      "media": [
+        "media/TDL-0032.mp4"
+      ],
+      "cover": "media/TDL-0032_cover.jpg",
+      "caption_file": "build/captions/TDL-0032.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0032",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0032.mp4": "cc67faa85bbd9b4fafcb999b068fada54e2ffebc93c9c96f943e65c48e15ab03",
+        "media/TDL-0032_cover.jpg": "d86ce8d83552bea34a4ca728baf3bc467583c757f4be640b081f74032fd8e620",
+        "caption": "b424a0517dc342024c32e22447ef65a2ed3559237c638050a709a9fd4ede3093"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0033-v1",
+      "type": "reel",
+      "content_id": "TDL-0033",
+      "title": "Describe, Don't Label",
+      "series": "The Red Flag Series",
+      "palette": "monochrome",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-18T02:00:00Z",
+      "media": [
+        "media/TDL-0033.mp4"
+      ],
+      "cover": "media/TDL-0033_cover.jpg",
+      "caption_file": "build/captions/TDL-0033.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0033",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0033.mp4": "c4a4ca6d124f4096bf8d5a4b4ff28d3837232dd3d7f5e9dc78f541c9a4e43a63",
+        "media/TDL-0033_cover.jpg": "8e0da2319f4db86d4e67b173b6aa697e5fd7c398bd3766ae693a6e7c76e6e612",
+        "caption": "4e53686162f73b65d07edfa8855b675ec957499084d2f66d92c7dbbdd0065163"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0034-v1",
+      "type": "reel",
+      "content_id": "TDL-0034",
+      "title": "How to Say No Kindly",
+      "series": "The Communication Lab",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-18T12:00:00Z",
+      "media": [
+        "media/TDL-0034.mp4"
+      ],
+      "cover": "media/TDL-0034_cover.jpg",
+      "caption_file": "build/captions/TDL-0034.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0034",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0034.mp4": "8e8cddac40efe04fcc615fd5ea4e257e71529c18d64049df80821760026d51ef",
+        "media/TDL-0034_cover.jpg": "c5c7afd4e3385107f7511ce859075763a94e90337786c5ce19cecafb7da3bdce",
+        "caption": "3139736df9f25ed45d47849b35695b8aced2050c8662882e17b52aaea3444960"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0036-v1",
+      "type": "reel",
+      "content_id": "TDL-0036",
+      "title": "Raise a Concern Without a Fight",
+      "series": "The Communication Lab",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-18T16:00:00Z",
+      "media": [
+        "media/TDL-0036.mp4"
+      ],
+      "cover": "media/TDL-0036_cover.jpg",
+      "caption_file": "build/captions/TDL-0036.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0036",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0036.mp4": "665096bae9ba35b682b63411a52425128d252cafff8bbdaf83951e2888cc9fec",
+        "media/TDL-0036_cover.jpg": "71903b23906a898c3569cde0c2464b831ba34d4002b2f64863e1b966346fadd0",
+        "caption": "c2b26e21cbdca1af7af970b2340282b98e020017de294a7ace37f86bdbe04b75"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0037-v1",
+      "type": "reel",
+      "content_id": "TDL-0037",
+      "title": "Go Deeper Than Small Talk",
+      "series": "The Communication Lab",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-18T22:00:00Z",
+      "media": [
+        "media/TDL-0037.mp4"
+      ],
+      "cover": "media/TDL-0037_cover.jpg",
+      "caption_file": "build/captions/TDL-0037.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0037",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0037.mp4": "d49555dfbdcb8abafe51d658a1d23d351ae11418370d75bfa28ecb99fb479f37",
+        "media/TDL-0037_cover.jpg": "3d4e4ebc9bb3cf2e594d7e22b210e345b926fae65158adbac9c80f8a994f6917",
+        "caption": "7e88712fd4e550077e8d61f0d3f5a57e68d3eebe741338e1e7775026f78dc1de"
+      },
+      "cover_version": 2
     }
   ]
 }
