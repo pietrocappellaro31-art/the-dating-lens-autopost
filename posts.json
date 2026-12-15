@@ -721,7 +721,7 @@
       ],
       "cover": "media/TDL-0023_cover.jpg",
       "caption_file": "build/captions/TDL-0023.txt",
-      "status": "container_created",
+      "status": "retryable_error",
       "approval_id": "claude-gatev1-2026-12-09-TDL-0023",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -734,7 +734,8 @@
       "cover_version": 2,
       "attempts": 1,
       "last_attempt_utc": "2026-12-15T16:01:42+00:00",
-      "container_id": "18126539167755953"
+      "container_id": "18126539167755953",
+      "last_error": "container ended as ERROR"
     },
     {
       "id": "TDL-0024-v1",
