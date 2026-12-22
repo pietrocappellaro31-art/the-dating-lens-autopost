@@ -56,7 +56,7 @@ POLL_SECONDS = 10
 POLL_ATTEMPTS = {"reel": 60, "selftest": 30}
 HTTP_TIMEOUT = 60
 ALLOWED_MEDIA_HOST = "raw.githubusercontent.com"
-AUDIO_KINDS = ("synthetic_narration",)
+AUDIO_KINDS = ("synthetic_narration", "original_music")   # original_music: premium films (films/), composed in code, no narration
 OPEN_STATES = ("container_created", "publish_pending")
 FINAL_STATES = ("published",)
 STOP_MARKERS = ("API access blocked", "5258005", "temporarily blocked", "unusual activity",
@@ -186,7 +186,7 @@ def validate_post(post):
         p.append(f"audio_kind must be one of {AUDIO_KINDS}")
     if post["status"] in ("approved",) + OPEN_STATES + FINAL_STATES:
         if post.get("ai_generated") is not True:
-            p.append("ai_generated must be true (synthetic narration) before approval")
+            p.append("ai_generated must be true before approval")
         if "PLACEHOLDER" in post["approval_id"]:
             p.append("approval_id is a placeholder")
         needed = media + ([post["cover"]] if post.get("cover") else []) + ["caption"]
