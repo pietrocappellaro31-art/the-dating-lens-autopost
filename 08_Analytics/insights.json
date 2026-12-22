@@ -1,0 +1,1108 @@
+{
+  "collected_at_utc": "2026-12-22T13:08:08Z",
+  "source": "Instagram Graph API (read-only insights)",
+  "reels": [
+    {
+      "content_id": "TDL-0001",
+      "title": "Attraction Is Not Compatibility",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-10T03:03:35+00:00",
+      "media_id": "18364126372174282",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0002",
+      "title": "The Difference Between Interest and Reciprocity",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-10T12:03:08+00:00",
+      "media_id": "18102857177430396",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0003",
+      "title": "How to Express Interest Without Playing Games",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-10T16:02:47+00:00",
+      "media_id": "18098691227702201",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0004",
+      "title": "You Can't Predict a Spark From a Checklist",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-10T22:02:28+00:00",
+      "media_id": "17995254027083003",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0005",
+      "title": "The Third-Date Fade",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-11T02:02:23+00:00",
+      "media_id": "18402921313206637",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0006",
+      "title": "They Celebrate Your Good News",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-11T12:02:26+00:00",
+      "media_id": "18092630678280264",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0007",
+      "title": "The Follow-Up Question Formula",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-11T16:02:27+00:00",
+      "media_id": "17929862367203538",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0008",
+      "title": "Confidence vs Arrogance",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-11T22:02:25+00:00",
+      "media_id": "18132478255886840",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0009",
+      "title": "Seven Questions After a First Date",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-12T02:02:50+00:00",
+      "media_id": "17921381865544096",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0010",
+      "title": "Feeling Similar vs Being Similar",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-12T12:02:27+00:00",
+      "media_id": "18155631223552725",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0011",
+      "title": "Ghosted After a Great Date",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-12T16:02:27+00:00",
+      "media_id": "17923854984522489",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0012",
+      "title": "Do Opposites Really Attract?",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-12T22:02:27+00:00",
+      "media_id": "18188823535426136",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0013",
+      "title": "They Ask Follow-Up Questions",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-13T02:02:55+00:00",
+      "media_id": "18070320977514117",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0014",
+      "title": "Asking Someone Out Clearly",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-13T12:02:28+00:00",
+      "media_id": "18051806162828533",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0015",
+      "title": "Why Specific Interest Beats Generic Charm",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-13T16:02:50+00:00",
+      "media_id": "18365979679220225",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0016",
+      "title": "The Friend Who Might Be More",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-13T22:04:00+00:00",
+      "media_id": "18128234453290593",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0018",
+      "title": "Why a Delayed Reply Doesn't Tell You Everything",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-14T02:02:30+00:00",
+      "media_id": "18123846632001259",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0019",
+      "title": "Know Your Pattern",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-14T12:02:36+00:00",
+      "media_id": "18363440035217220",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0020",
+      "title": "Did I Feel Like Myself?",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-14T16:02:28+00:00",
+      "media_id": "18118825097613891",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0017",
+      "title": "Plans, Not Just Compliments",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-14T22:02:29+00:00",
+      "media_id": "18139066801795324",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0021",
+      "title": "The Slow-Burn Attraction",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T02:02:34+00:00",
+      "media_id": "18039754220677589",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0022",
+      "title": "The Liking Gap",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T12:02:36+00:00",
+      "media_id": "18152128840562149",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0023",
+      "title": "The Second Question",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T16:13:13+00:00",
+      "media_id": "18154849912563494",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0024",
+      "title": "Comfort Is Attractive",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T22:02:46+00:00",
+      "media_id": "18092879075302921",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0025",
+      "title": "Why 'The One' Thinking Backfires",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T02:02:36+00:00",
+      "media_id": "18447831424176790",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0026",
+      "title": "Why We Like People Who Like Us",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T12:02:28+00:00",
+      "media_id": "17933790216426835",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0027",
+      "title": "Calm During Small Disagreements",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T16:02:49+00:00",
+      "media_id": "18056813681819884",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0028",
+      "title": "Consistency Over Intensity",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T22:02:31+00:00",
+      "media_id": "18108168965531740",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0029",
+      "title": "The Conversation Goes Both Ways",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T02:02:22+00:00",
+      "media_id": "17983590731917951",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0030",
+      "title": "Pressure After a No",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T12:02:27+00:00",
+      "media_id": "17967517314270957",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0031",
+      "title": "Jokes That Always Land on You",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T16:02:33+00:00",
+      "media_id": "18109692653632511",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0032",
+      "title": "Red Flag or Bad Day?",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T22:02:36+00:00",
+      "media_id": "18093075410299554",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0033",
+      "title": "Describe, Don't Label",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T02:02:33+00:00",
+      "media_id": "18110461697356965",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0034",
+      "title": "How to Say No Kindly",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T12:02:35+00:00",
+      "media_id": "18117829127335707",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0036",
+      "title": "Raise a Concern Without a Fight",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T16:03:15+00:00",
+      "media_id": "18140323259504257",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0037",
+      "title": "Go Deeper Than Small Talk",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T22:02:43+00:00",
+      "media_id": "18113477918250240",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0038",
+      "title": "Compliments That Land",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-19T02:03:11+00:00",
+      "media_id": "18135599038916808",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    },
+    {
+      "content_id": "TDL-0040",
+      "title": "Two People, Two Timelines",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-19T12:02:34+00:00",
+      "media_id": "18019939808756569",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      }
+    }
+  ]
+}
