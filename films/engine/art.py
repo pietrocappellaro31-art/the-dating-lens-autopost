@@ -61,6 +61,17 @@ def finish(img, grain=1.0, vignette=0.22):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 # ---------------------------------------------------------------- typography: large, readable, controlled line breaks
+# ---- typography standard (founder, 2026-12-22): calm, readable, never shouting ----------------------------------
+# Sizes in px on the 1080x1920 frame. A film uses at most two sizes at once (lead + emphasis); hero is for one short phrase.
+TYPE = dict(label=24, cta_lead=50, lead=56, cta=66, emphasis=82, hero=112)
+# Text-safe area for Reels (Instagram UI: top bar, right action rail, caption block at the bottom).
+TEXT_SAFE = dict(top=280, bottom=1240, left=100, right=980)   # centred lines are at most 820 px wide
+TEXT_MAX_W = 820
+def fit(s, size, face="SemiBold", max_w=TEXT_MAX_W):
+    """largest size <= size at which s fits max_w (so long lines shrink instead of crowding the margins)."""
+    f = skia.Font(TF[face], size)
+    w = f.measureText(s)
+    return size if w <= max_w else max(20, int(size * max_w / w))
 def text_line(cv, s, x, y, size, col, a=1.0, face="SemiBold", align="center", track=0.0, shadow=0.0):
     f = skia.Font(TF[face], size); f.setSubpixel(True); f.setEdging(skia.Font.Edging.kSubpixelAntiAlias)
     w = f.measureText(s) + track * max(0, len(s) - 1)

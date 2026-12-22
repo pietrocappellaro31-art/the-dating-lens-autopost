@@ -15,7 +15,7 @@ FILM = None
 
 def src_sha(film_dir):
     h = hashlib.sha256()
-    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py"]):   # the code that shapes pixels and sound
+    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py", ENGINE / "cover.py"]):   # the code that shapes pixels and sound
         h.update(p.name.encode()); h.update(p.read_bytes())
     return h.hexdigest()
 
@@ -75,8 +75,8 @@ def main():
         encode(str(mp4), lambda i: next(it), n, audio=str(out / "mix.wav"))
 
     from PIL import Image
-    ct = float(meta.get("cover_t", FILM.DUR * 0.7))
-    Image.fromarray(FILM.frame(ct)).save(out / f"{fid}_cover.jpg", quality=92)
+    from cover import make_cover                       # the fixed series cover template (grid-safe 3:4 composition)
+    Image.fromarray(make_cover(FILM, meta)).save(out / f"{fid}_cover.jpg", quality=92)
     ts = meta.get("check_times") or [round(FILM.DUR * k / 15, 3) for k in range(16)]
     sheet = Image.new("RGB", (270 * 8, 480 * ((len(ts) + 7) // 8)))
     for k, tt in enumerate(ts):

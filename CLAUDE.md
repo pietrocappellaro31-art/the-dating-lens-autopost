@@ -18,6 +18,20 @@ token, Actions workflows and analytics live here and nowhere else.
   blue, ivory and gold, with Crimson Text typography. Audio is original procedural sound only.
 - A missed slot is better than a weak video.
 
+## Size, type and cover standard (founder, 2026-12-22)
+- Reels are 1080x1920 (9:16), H.264, Rec.709, 30 fps. QC checks this.
+- Text sits only inside the Reels text-safe area: y 280-1240, x 100-980 (`A.TEXT_SAFE`). Centred lines are at most 820 px
+  wide; use `A.fit()` so long lines shrink rather than crowd the margins.
+- Type is calm, never shouting. Use the engine scale `A.TYPE`: lead 56, emphasis 82, CTA 50/66, label 24, and hero 112
+  for one short phrase only. Show at most two sizes at once. No text larger than hero.
+- Covers come from the fixed series template `films/engine/cover.py`, generated automatically by render.py.
+  - The cover is the film's illustration at `meta.cover_t` without its running text (`SHOW_TEXT = False` in film.py).
+  - On top go the label "THE DATING LENS", a thin gold rule, the title (Crimson Text italic, at most 74 px) and an optional
+    `meta.cover_line` (40 px).
+  - Everything important stays in the centre 3:4 band the profile grid shows (y 240-1680), with the title in y 285-1250,
+    so the profile reads as one calm, inviting series.
+  - Pick a `cover_t` where the hero objects are large, centred and well lit. Every film.py must support `SHOW_TEXT`.
+
 ## How it runs (GitHub Actions, $0)
 - `films.yml` renders films whose code changed, puts outputs on the `media` branch (`films/<ID>/`), and queues films whose
   `meta.json` approval matches the rendered code (`films/engine/queue_films.py`).

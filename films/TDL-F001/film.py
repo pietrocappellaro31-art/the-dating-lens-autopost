@@ -684,11 +684,11 @@ def street_world(cv, t, hp, rp):
             cr_ = cube_rest(t); cv.drawCircle(cr_[0] - 40, cr_[1] - 60, 200, skia.Paint(AntiAlias=True, Color=C((0, 0, 0), patch), BlendMode=skia.BlendMode.kDstOut, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 40)))
         cv.restore()
     # the words appear whole: wiped clear in the fog at once, sharpening out of the haze
-    wk = eo((t - T_FOG0) / 0.35); wa = wk
+    wk = eo((t - T_FOG0) / 0.35); wa = wk if SHOW_TEXT else 0.0
     if wa > 0:
         cv.drawCircle(540, 850, 360, skia.Paint(AntiAlias=True, Color=C((30, 8, 12), 0.50 * wa), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 100)))
-        f = skia.Font(A.TF["SemiBoldItalic"], 186)
-        for txt, y in (("No sugar,", 790), ("please.", 965)):
+        f = skia.Font(A.TF["SemiBoldItalic"], A.TYPE["hero"] * 1.12)   # drawn inside the window; on screen ~ hero size
+        for txt, y in (("No sugar,", 812), ("please.", 948)):
             w = f.measureText(txt); bl = lerp(18, 0.01, wk)
             cv.drawString(txt, 540 - w / 2, y + 7, f, skia.Paint(AntiAlias=True, Color=C((24, 6, 8), 0.6 * wa), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 10)))
             cv.drawString(txt, 540 - w / 2, y, f, skia.Paint(AntiAlias=True, Color=C(GOLD_L, 0.5 * wa), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 16)))
@@ -971,6 +971,7 @@ def veil(cv, t, k, warm=False):
     for j in range(10):
         x = rd.uniform(-100, 1180) + 60 * math.sin(t * 1.3 + j); y = rd.uniform(200, 1800) - 160 * t % 0.1; r = rd.uniform(260, 520)
         cv.drawCircle(x, y - 120 * (t % 3), r, skia.Paint(AntiAlias=True, Color=C(col, 0.28 * k), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 120)))
+SHOW_TEXT = True      # the cover renders the illustration without the film's running text
 def frame(t):
     _T[0] = t
     s = A.surface(); cv = s.getCanvas()
@@ -984,14 +985,14 @@ def frame(t):
         present(cv, t, hp, rp, warm=1.0 - 0.3 * ss((t - 5.6) / 2.0), end=ss((t - 5.3) / 1.3), cam=False)
         if t > 5.4: ending(cv, t)
         cv.restore()
-    if t < 2.0:
-        headline(cv, ["She only mentioned it once."], -0.3, t, 300, (82,), ("SemiBold",), (IVORY,), 0, out=1.55)
-        headline(cv, ["He remembered."], 0.9, t, 432, (132,), ("SemiBoldItalic",), (GOLD_L,), 0, out=1.55)
-    if 5.3 < t < 8.45:
-        headline(cv, ["Sometimes being remembered"], 5.38, t, 280, (70,), ("SemiBold",), (IVORY,), 0, out=8.1)
-        headline(cv, ["feels like being loved."], 5.68, t, 400, (120,), ("SemiBoldItalic",), (GOLD_L,), 0, out=8.1)
-    if t > 8.25:
-        headline(cv, ["Send this to someone who", "remembers the little things."], 8.35, t, 290, (82, 96), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 112, stagger=0.15)
+    if SHOW_TEXT and t < 2.0:
+        headline(cv, ["She only mentioned it once."], -0.3, t, 330, (A.TYPE["lead"],), ("SemiBold",), (IVORY,), 0, out=1.55)
+        headline(cv, ["He remembered."], 0.9, t, 430, (A.TYPE["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=1.55)
+    if SHOW_TEXT and 5.3 < t < 8.45:
+        headline(cv, ["Sometimes being remembered"], 5.38, t, 330, (A.TYPE["lead"],), ("SemiBold",), (IVORY,), 0, out=8.1)
+        headline(cv, ["feels like being loved."], 5.68, t, 428, (A.TYPE["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=8.1)
+    if SHOW_TEXT and t > 8.25:
+        headline(cv, ["Send this to someone who", "remembers the little things."], 8.35, t, 330, (A.TYPE["cta_lead"], A.TYPE["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
         a = ss((t - 9.2) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 1760, 26, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 if __name__ == "__main__":
