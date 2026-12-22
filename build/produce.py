@@ -61,6 +61,18 @@ def free_slots(posts, per_day, now):
     return sorted(out)
 
 
+def park(rec, why, log):
+    """Moves a script that fails QC to in_review so it never blocks the queue; Claude's script run rewrites it."""
+    f = approve.SCRIPTS / f"{rec['id']}.json"
+    if not f.exists():
+        return
+    r = json.loads(f.read_text())
+    r["approvalStatus"] = "in_review"
+    r.setdefault("history", []).append({"version": r.get("version", 1), "date": dt.date.today().isoformat(), "note": f"parked by produce: {why[:200]}"})
+    f.write_text(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
+    log(f"parked {rec['id']} as in_review")
+
+
 def render(cid, log):
     r = subprocess.run([sys.executable, str(CLI), "make", cid], cwd=CLI.parent, capture_output=True, text=True)
     log(r.stdout[-3000:] + r.stderr[-3000:])
@@ -186,7 +198,7 @@ def main(argv=None):
     log(f"{len(candidates)} approved scripts waiting")
 
     slots = free_slots(posts, a.per_day, now)
-    made = failures = 0
+    made = failures = qc_fails = 0
     for rec in candidates:
         if made >= need or failures >= 2:          # two failed renders in a row = environment problem; stop
             break
@@ -198,6 +210,12 @@ def main(argv=None):
         rep, why = render(cid, log)
         if not rep:
             log(f"::error::NOT QUEUED {cid}: {why}")
+            if why.startswith("QC"):                   # a script-specific QC failure: park the script, keep going
+                qc_fails += 1
+                park(rec, why, log)
+                if qc_fails >= 4:                      # many QC failures in one run = systemic; stop
+                    failures = 2
+                continue
             failures += 1
             continue
         failures = 0
