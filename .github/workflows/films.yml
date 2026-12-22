@@ -1,0 +1,90 @@
+name: TDL films
+
+# Premium films in the style of The Usual (founder directive 2026-12-22: V20 is the minimum standard).
+# Claude's daily studio session writes films/<ID>/ (film.py, audio.py, meta.json) with the shared engine in films/engine/.
+# This workflow renders every film whose code changed, puts the MP4, cover, a 16-frame review sheet, qc.json and the
+# render log on the `media` branch under films/<ID>/, then queues films whose approval in meta.json matches the
+# rendered code (films/engine/queue.py). Free: public-repo Actions minutes.
+on:
+  push:
+    branches: [main]
+    paths: ["films/**"]
+  schedule:
+    - cron: "37 */6 * * *"     # queue approved films as slots open up
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdl-state
+  cancel-in-progress: false
+
+jobs:
+  films:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q "skia-python==144.1" numpy pillow opencv-python-headless
+
+      - name: Current media branch
+        run: |
+          mkdir -p _media
+          if git fetch -q --depth 1 origin media; then git archive FETCH_HEAD | tar -x -C _media; fi
+
+      - name: Render films whose code changed
+        run: |
+          changed=0
+          for d in films/TDL-F*/; do
+            id=$(basename "$d")
+            want=$(python films/engine/render.py "$d" --sha-only)
+            have=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['src_sha'])" "_media/films/$id/qc.json" 2>/dev/null || echo none)
+            if [ "$want" != "$have" ]; then
+              echo "::group::render $id"
+              mkdir -p "_media/films/$id"
+              if python films/engine/render.py "$d" --out "_media/films/$id" > "_media/films/$id/render.log" 2>&1; then
+                echo "rendered $id (QC pass)"
+              else
+                echo "::warning::$id did not pass (see media branch films/$id/render.log and qc.json)"
+              fi
+              tail -30 "_media/films/$id/render.log"
+              echo "::endgroup::"
+              changed=1
+            fi
+          done
+          echo "changed=$changed" >> "$GITHUB_ENV"
+
+      - name: Publish media branch
+        if: env.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_INDEX_FILE=$RUNNER_TEMP/media.index
+          (cd _media && git --git-dir=../.git --work-tree=. add -A)
+          tree=$(git write-tree)
+          commit=$(git commit-tree "$tree" -m "media films $(date -u +%FT%TZ)")
+          git push -f origin "$commit:refs/heads/media"
+
+      - name: Queue approved films
+        run: |
+          python films/engine/queue.py --media-dir _media
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json build/captions
+          if git diff --cached --quiet; then echo "nothing to queue"; exit 0; fi
+          git commit -q -m "films: queue $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
+
+      - name: Pre-flight (publisher dry run on the queue)
+        run: python publish.py --dryrun
