@@ -1218,6 +1218,162 @@
       "published_id": "18019939808756569",
       "published_at_utc": "2026-12-19T12:02:34+00:00",
       "last_error": null
+    },
+    {
+      "id": "TDL-0041-v1",
+      "type": "reel",
+      "content_id": "TDL-0041",
+      "title": "Great Chat, Awkward Date",
+      "series": "The Dating Case Study",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-22T16:00:00Z",
+      "media": [
+        "media/TDL-0041.mp4"
+      ],
+      "cover": "media/TDL-0041_cover.jpg",
+      "caption_file": "build/captions/TDL-0041.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0041",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0041.mp4": "b3c8d75e9ff2212a877ac4d998887ac62e9ff3b40921f91cbcbab0381cd46729",
+        "media/TDL-0041_cover.jpg": "c579686844b6a05c1e41ab3800f76a9188ae26c60e55f826a210ddca15bc5fea",
+        "caption": "af9c6d13fa9e2617048d3a35beeae5f4dd5b307140ef24ad4a30e292da7382ab"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0042-v1",
+      "type": "reel",
+      "content_id": "TDL-0042",
+      "title": "The Nervous First Date",
+      "series": "The Dating Case Study",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-23T00:00:00Z",
+      "media": [
+        "media/TDL-0042.mp4"
+      ],
+      "cover": "media/TDL-0042_cover.jpg",
+      "caption_file": "build/captions/TDL-0042.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0042",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0042.mp4": "7c5916fc8ba15d94fb6c7b26ba811cef401ceab6abb3ed9d4ab21a4ff6a1f2c9",
+        "media/TDL-0042_cover.jpg": "9c96a637f2c2e352473fdb8dd9c818d75ce6d18fcd768c13ad00230e1e95f3a8",
+        "caption": "721aa9d0b19f5d545c52d793bbdfa2788562c73b4cff2f648ae0cd3a1925bd0f"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0043-v1",
+      "type": "reel",
+      "content_id": "TDL-0043",
+      "title": "When They Cancel Twice",
+      "series": "The Dating Case Study",
+      "palette": "crimson",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-23T16:00:00Z",
+      "media": [
+        "media/TDL-0043.mp4"
+      ],
+      "cover": "media/TDL-0043_cover.jpg",
+      "caption_file": "build/captions/TDL-0043.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0043",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0043.mp4": "dc746b3be396a152ac91c8b2432ad294b828f611ef73169ec0708b5ff39fdc2d",
+        "media/TDL-0043_cover.jpg": "cbc8525a503a7277f24ce2d4b9f72066eb9bd8db6f894754c210cd0bd1ea2a2b",
+        "caption": "49d7147ab19012712f290c10f91e0676a06ad6e99ccaee224b376bded63bdec7"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0044-v1",
+      "type": "reel",
+      "content_id": "TDL-0044",
+      "title": "Reframe, Don't Suppress",
+      "series": "The Self-Awareness Series",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-24T00:00:00Z",
+      "media": [
+        "media/TDL-0044.mp4"
+      ],
+      "cover": "media/TDL-0044_cover.jpg",
+      "caption_file": "build/captions/TDL-0044.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0044",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0044.mp4": "a3f8bd174a360c104aac5b1de8d5dde0b54ebdd3574ca88f8aebfed6f7089987",
+        "media/TDL-0044_cover.jpg": "b21312d662ca0c7c120cf501a0c77028446d401b66dd20b6abafd2d2c6f3d3d4",
+        "caption": "32b30b2325d64e508f42d9d5d21764e52fbebb417ee723f164e8fb07e0efb190"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0045-v1",
+      "type": "reel",
+      "content_id": "TDL-0045",
+      "title": "Be Curious, Not Impressive",
+      "series": "The Self-Awareness Series",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-24T16:00:00Z",
+      "media": [
+        "media/TDL-0045.mp4"
+      ],
+      "cover": "media/TDL-0045_cover.jpg",
+      "caption_file": "build/captions/TDL-0045.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0045",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0045.mp4": "66c1bf767e0839af8f6bbbb9720ac258810211acc26bd998415c71737733a25e",
+        "media/TDL-0045_cover.jpg": "21ca311df493b68d9d124cb19cb9577723f691e8c9be38b65e0a492d6bd1a6f7",
+        "caption": "60d01e3a375e22aa79fc03aefc0a6c57a8ad2b2ab41a4a902d2510e1f2a7b332"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0046-v1",
+      "type": "reel",
+      "content_id": "TDL-0046",
+      "title": "What Rejection Isn't",
+      "series": "The Self-Awareness Series",
+      "palette": "monochrome",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-25T00:00:00Z",
+      "media": [
+        "media/TDL-0046.mp4"
+      ],
+      "cover": "media/TDL-0046_cover.jpg",
+      "caption_file": "build/captions/TDL-0046.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0046",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0046.mp4": "fb783b658993506f2f8dd4db511d7f85b762126f96178ff4e4a64aaa6c8ab605",
+        "media/TDL-0046_cover.jpg": "4e6c7a9e4866d7c95f4e50190b8981caf005817df4d54a073faa85a40dc58001",
+        "caption": "5c08eeb33c152c2faf0ca6c9c1322354fb24f4b9c05f1290ba9c6068c7a02b4b"
+      },
+      "cover_version": 2
     }
   ]
 }
