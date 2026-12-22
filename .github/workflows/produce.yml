@@ -21,6 +21,7 @@ concurrency:
 
 jobs:
   produce:
+    if: ${{ false }}     # retired 2026-12-22 by the founder: the narrated Reel format must not run, even by hand
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:

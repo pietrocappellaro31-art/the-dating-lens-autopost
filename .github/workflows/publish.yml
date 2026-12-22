@@ -82,15 +82,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Start production if the queue is low or covers are outdated
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if python3 build/need_produce.py; then
-            running=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow produce.yml --status in_progress --json databaseId --jq length)
-            queued=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow produce.yml --status queued --json databaseId --jq length)
-            if [ "$running" = "0" ] && [ "$queued" = "0" ]; then gh workflow run produce.yml --repo "$GITHUB_REPOSITORY" --ref main; fi
-          fi
+      # (2026-12-22) The old narrated Reel format is retired: the chain no longer starts produce.yml.
+      # Premium films are rendered and queued by films.yml.
       - name: Dispatch the next chain run
         env:
           GH_TOKEN: ${{ github.token }}
