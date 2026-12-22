@@ -4,7 +4,7 @@ name: TDL films
 # Claude's daily studio session writes films/<ID>/ (film.py, audio.py, meta.json) with the shared engine in films/engine/.
 # This workflow renders every film whose code changed, puts the MP4, cover, a 16-frame review sheet, qc.json and the
 # render log on the `media` branch under films/<ID>/, then queues films whose approval in meta.json matches the
-# rendered code (films/engine/queue.py). Free: public-repo Actions minutes.
+# rendered code (films/engine/queue_films.py). Free: public-repo Actions minutes.
 on:
   push:
     branches: [main]
@@ -77,7 +77,7 @@ jobs:
 
       - name: Queue approved films
         run: |
-          python films/engine/queue.py --media-dir _media
+          python films/engine/queue_films.py --media-dir _media
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add posts.json build/captions
