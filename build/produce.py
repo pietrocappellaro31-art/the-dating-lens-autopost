@@ -70,7 +70,8 @@ def render(cid, log):
     rep = json.loads(qc.read_text())
     narrated = any(c["check"] == "narration present" and c["pass"] for c in rep["checks"])
     if rep["status"] == "FAIL" or not narrated:
-        return None, f"QC {rep['status']}, narration={'yes' if narrated else 'NO'}"
+        bad = "; ".join(f"{c['check']}: {c.get('detail', '')}" for c in rep["checks"] if not c["pass"] and c.get("severity") not in ("review", "ok"))
+        return None, f"QC {rep['status']}, narration={'yes' if narrated else 'NO'} [{bad}]"
     return rep, "ok"
 
 
