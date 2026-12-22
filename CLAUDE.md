@@ -57,3 +57,12 @@ token, Actions workflows and analytics live here and nowhere else.
 - Buy anything, accept terms, create accounts, or publish outside this pipeline.
 - Contact the founder except for things only he can do: expired Meta token, missing permission, a proposed expense, a
   policy or copyright problem, or a failure you could not fix.
+
+## Founder alerts (2026-12-22)
+- When something needs Pietro, email **pietrocappellaro31@gmail.com** from the channel's mailbox (Microsoft 365 connector,
+  thedatinglens@outlook.it, `outlook_send_mail`).
+- Subject: `[TDL] Action needed: <short problem>`. Body: what is wrong, what you already tried, the one exact step he must
+  take (with the link or menu path), and what keeps running meanwhile. Plain, short, no jargon.
+- Send one email per distinct problem. Record it in `ops/alerts.json` (key, date, status) and don't email the same key
+  again until it is resolved or 3 days have passed. Mark it resolved when it clears.
+- Never email routine news, successes or reports. Silence means healthy.
