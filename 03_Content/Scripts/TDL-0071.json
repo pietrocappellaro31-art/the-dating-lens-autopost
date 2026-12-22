@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0071",
+  "version": 1,
+  "title": "Nervous Before a Date? Use It",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 9,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Nerves mean you care. Give them a job.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Nervous before a date? That usually means you care.",
+      "show": "Nervous?|*You care.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Fast heart",
+          "Overthinking",
+          "Rehearsing"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. You don't need to remove nerves. Give them something useful to do.",
+      "show": "Give nerves|*a job.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "FIGHT IT",
+          "USE IT"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Arrive ten minutes early, walk once around the block, and pick two questions you're curious about.",
+      "show": "Early. A walk.|*Two questions.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Arrive early",
+          "Walk the block",
+          "Two questions"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "You can even say it: I'm a little nervous, I was looking forward to this.",
+      "show": "*I was looking forward to this.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm a little nervous. I was looking forward to this."
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Nerves plus curiosity beats fake calm.",
+      "show": "Nerves plus|*curiosity.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Nerves before a date are normal. Arrive early, walk a little, bring two curious questions, and be honest about it.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#confidence",
+    "#datingtipsformen",
+    "#selfimprovement",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D071",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

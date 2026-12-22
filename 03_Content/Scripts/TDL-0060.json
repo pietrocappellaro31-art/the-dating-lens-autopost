@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0060",
+  "version": 1,
+  "title": "Compliment Her Choices, Not Just Her Looks",
+  "series": "The Attraction Principle",
+  "seriesNumber": 9,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "The compliments that land are about choices.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Want your compliment to land? Notice a choice she made.",
+      "show": "Notice a *choice.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Her looks",
+          "Her taste",
+          "Her effort"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Looks are common praise. Choices show you paid attention.",
+      "show": "Choices show|*attention.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "LOOKS",
+          "CHOICES"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: you picked a great place, I'd never have found it.",
+      "show": "*You picked a great place.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "You picked a great place. I'd never have found it."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Keep it brief and mean it. Then move on, don't stack them.",
+      "show": "Brief.|*Meant.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Notice what she chose. That's what she remembers.",
+      "show": "Notice what|*she chose.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Looks get complimented all the time. Notice her taste, humour or effort, keep it short, and mean it.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#compliments",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#attraction",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D060",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

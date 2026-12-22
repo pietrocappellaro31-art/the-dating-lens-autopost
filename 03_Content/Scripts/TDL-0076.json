@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0076",
+  "version": 1,
+  "title": "The Thank-You That Builds Closeness",
+  "series": "The Green Flag Series",
+  "seriesNumber": 8,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Green Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Specific gratitude makes people feel seen.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Thanks is nice. Thanks for noticing I was tired is closeness.",
+      "show": "Thanks is nice.|*Specific is closer.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "THANKS",
+          "SPECIFIC"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Naming exactly what she did shows the effort was noticed.",
+      "show": "Name exactly|*what she did.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What she did",
+          "Why it mattered",
+          "How it felt"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: thank you for booking that place. It made my week easier.",
+      "show": "*It made my week easier.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Thank you for booking dinner. It made my week so much easier."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Say it on ordinary days, not just birthdays.",
+      "show": "On *ordinary* days.",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Notice the effort. Say it out loud.",
+      "show": "Notice it.|*Say it.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Generic thanks gets lost. Specific thanks, on an ordinary day, tells someone their effort was seen.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#relationships",
+    "#gratitude",
+    "#emotionalintelligence",
+    "#datingtipsformen",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Green Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D076",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

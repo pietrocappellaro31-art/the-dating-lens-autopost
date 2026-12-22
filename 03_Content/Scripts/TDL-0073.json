@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0073",
+  "version": 1,
+  "title": "Remembering the Small Things",
+  "series": "The Psychology of Dating",
+  "seriesNumber": 5,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Psychology of Dating",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Small remembered details feel like care.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "She mentioned it once, and you remembered.",
+      "show": "Mentioned once.|*Remembered.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Her coffee order",
+          "Her big day",
+          "Her sister's name"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Remembering small details shows you were listening when it didn't seem to matter.",
+      "show": "Listening when it|*didn't seem to matter.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "BIG GESTURE",
+          "SMALL DETAIL"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "She said her interview is Tuesday. On Tuesday, ask how it went.",
+      "show": "*How did it go?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Today's the interview, right? How did it go?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Write it down if you need to. Caring can use a notebook.",
+      "show": "Caring can use|*a notebook.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Small things remembered feel like being seen.",
+      "show": "Small things,|*feel seen.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Grand gestures fade. Small details remembered, like a Tuesday interview, feel like being seen.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#relationships",
+    "#emotionalintelligence",
+    "#datingtipsformen",
+    "#love",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Psychology of Dating",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D073",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

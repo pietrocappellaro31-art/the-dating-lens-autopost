@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0069",
+  "version": 1,
+  "title": "Stop Apologizing for Liking Her",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 8,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "Interest isn't something to apologise for.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Ever written sorry, I know this is random, before asking her out?",
+      "show": "*Sorry, I know*|*this is random...*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Sorry if this is weird, but maybe we could..."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Apologising for interest tells her you expect a no.",
+      "show": "Apologising says|*you expect a no.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "APOLOGY",
+          "INVITATION"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Drop the disclaimer: I'd like to take you out. Are you free Saturday?",
+      "show": "*I'd like to take you out.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'd like to take you out. Are you free Saturday?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Direct isn't pushy when it's easy to decline.",
+      "show": "Direct, and|*easy to decline.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "State your interest. Don't apologise for it.",
+      "show": "State it.|*Don't apologise.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Interest is not an inconvenience. Ask directly and kindly, and leave her free to answer either way.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#confidence",
+    "#askingherout",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D069",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

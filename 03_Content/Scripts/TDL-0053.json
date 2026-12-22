@@ -1,0 +1,103 @@
+{
+  "id": "TDL-0053",
+  "version": 1,
+  "title": "Is She Interested? Look for Reciprocity",
+  "series": "The Attraction Principle",
+  "seriesNumber": 7,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "Interest shows up as effort coming back.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Wondering if she's interested? Watch what comes back.",
+      "show": "Is she interested?|*Watch what comes back.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. One sign rarely means much. A pattern of effort returned means more.",
+      "show": "One sign: little.|*A pattern:* more.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "ONE SIGN",
+          "PATTERN"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Does she ask questions back, add to plans, start conversations sometimes?",
+      "show": "Questions back?|Adds to plans?|*Starts chats?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Asks questions back",
+          "Adds to plans",
+          "Starts some chats"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If you're doing all the work for weeks, that's information too. Respect it.",
+      "show": "Doing all the work?|*That's information.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Mutual effort is the clearest signal.",
+      "show": "Mutual effort,|*clearest signal.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Don't decode single signals. Look for effort coming back over time, and respect what the pattern tells you.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtipsformen",
+    "#attraction",
+    "#relationships",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D053",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

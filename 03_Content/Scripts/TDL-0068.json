@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0068",
+  "version": 1,
+  "title": "Should You Pay on the First Date?",
+  "series": "The Dating Case Study",
+  "seriesNumber": 8,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Dating Case Study",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "The bill is a chance to be gracious, not to keep score.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "The bill arrives on a first date. What do you do?",
+      "show": "The bill|*arrives.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Offer to pay",
+          "Split it",
+          "Follow her lead"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. There's no single right answer. What matters is being relaxed and gracious about it.",
+      "show": "No single rule.|*Be gracious.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "SCORE",
+          "GRACE"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If you invited, offer: I asked you out, let me get this. If she wants to split, smile and agree.",
+      "show": "*Let me get this.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I asked you out, let me get this one."
+          },
+          {
+            "from": "them",
+            "text": "Let's split it!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Never make the bill a negotiation or a debt.",
+      "show": "Never a *debt.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "none"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Offer warmly. Accept her answer warmly.",
+      "show": "Offer warmly.|*Accept warmly.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "There's no universal rule about the first-date bill. Offer if you invited, respect her preference, and keep it light.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingetiquette",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D068",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

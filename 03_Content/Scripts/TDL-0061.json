@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0061",
+  "version": 1,
+  "title": "Don't Talk About Your Ex on Date One",
+  "series": "The Red Flag Series",
+  "seriesNumber": 5,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Red Flag Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "First dates are about now, not then.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Tempted to talk about your ex on a first date? Wait.",
+      "show": "Your ex?|*Not tonight.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "THEN",
+          "NOW"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Long ex stories make the date about the past, not the person in front of you.",
+      "show": "Make it about|*who's here.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Her",
+          "Tonight",
+          "What's next"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If she asks, keep it short and fair: it didn't work, we wanted different things.",
+      "show": "*Short and fair.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "It didn't work out. We wanted different things."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then turn back to now: what about you, what are you looking for?",
+      "show": "Back to *now.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Short, fair, and back to the present.",
+      "show": "Short. Fair.|*Present.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "On a first date, keep ex talk short and fair, then bring the conversation back to the person in front of you.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingmistakes",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Red Flag Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D061",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

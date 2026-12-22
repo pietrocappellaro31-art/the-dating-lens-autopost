@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0062",
+  "version": 1,
+  "title": "How to End a Great First Date",
+  "series": "The Communication Lab",
+  "seriesNumber": 17,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "End while it's still good.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "First date going really well? End it while it's still good.",
+      "show": "End it while|*it's still good.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Leaving on a high note makes a second date easy to want.",
+      "show": "Leave on|*a high note.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "TOO LONG",
+          "HIGH NOTE"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Say it out loud: I had a great time. I'd like to see you again.",
+      "show": "*I'd like to see you again.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I had a great time tonight. I'd like to see you again."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Watch her answer. Warm and specific means yes. Vague means give it space.",
+      "show": "Warm? *Yes.*|Vague? *Space.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Warm",
+          "Specific",
+          "Vague"
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Say what you felt. Then let her answer.",
+      "show": "Say it.|*Let her answer.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Don't let a great date drag on. Say you had a good time, say you'd like to meet again, and listen to her answer.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#confidence",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D062",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

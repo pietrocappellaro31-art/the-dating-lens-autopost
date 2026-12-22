@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0050",
+  "version": 1,
+  "title": "When to Reply to Her Text",
+  "series": "The Communication Lab",
+  "seriesNumber": 11,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Stop timing your replies.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Stop counting minutes before you reply to her text.",
+      "show": "Stop counting|*the minutes.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Wait 3 hours?",
+          "Wait a day?",
+          "Just reply"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Reply when you can give a real answer, not when a rule says it's allowed.",
+      "show": "Reply when you have|*a real answer.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "TIMING",
+          "CONTENT"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Busy? Send one honest line: busy day, I'll write properly tonight.",
+      "show": "*One honest line*|beats silence.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Busy day! I'll write properly tonight."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then actually write tonight. Doing what you said is what she notices.",
+      "show": "Do what|*you said.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Consistent beats strategic.",
+      "show": "Consistent|*beats strategic.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Reply timing games make you look hard to read, not interesting. Reply when you can say something real, and keep your word.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#textingtips",
+    "#datingadvice",
+    "#datingtipsformen",
+    "#communication",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D050",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

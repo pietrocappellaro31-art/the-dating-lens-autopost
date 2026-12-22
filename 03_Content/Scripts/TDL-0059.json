@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0059",
+  "version": 1,
+  "title": "Confidence Is Calm, Not Loud",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 7,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Confidence isn't volume. It's calm.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Confidence on a date isn't being loud. It's being calm.",
+      "show": "Not loud.|*Calm.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "LOUD",
+          "CALM"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Calm means you don't need every moment to go perfectly.",
+      "show": "You don't need|*perfect.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Slow down",
+          "Pause is fine",
+          "Laugh at mistakes"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Said something awkward? Own it: well, that came out wrong. Then move on.",
+      "show": "*That came out wrong.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Well, that came out wrong. Let me try again."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Silence for a moment? Let it sit. Breathe before you fill it.",
+      "show": "Let silence|*sit.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "none"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Calm is the quiet form of confidence.",
+      "show": "Calm is quiet|*confidence.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Confidence on a date looks like calm: pauses are fine, mistakes are funny, and nothing needs to be perfect.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#confidence",
+    "#datingtipsformen",
+    "#firstdate",
+    "#selfimprovement",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D059",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

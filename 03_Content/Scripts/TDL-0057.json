@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0057",
+  "version": 1,
+  "title": "The Double-Text Question",
+  "series": "The Communication Lab",
+  "seriesNumber": 15,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Is a second text desperate? It depends what it asks.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "She hasn't replied. Is a second text desperate?",
+      "show": "No reply.|*Text again?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Hey, how was your weekend?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. One light follow-up is fine. A string of messages puts pressure on her.",
+      "show": "One follow-up: fine.|*Five:* pressure.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "ONE",
+          "FIVE"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Wait a few days, then send something easy to answer, with no guilt in it.",
+      "show": "*Easy to answer.*|No guilt.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Saw this café and thought of your story. Hope your week's good!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Still nothing? That's your answer. Stop there.",
+      "show": "Still nothing?|*That's the answer.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "One kind follow-up. Then let silence speak.",
+      "show": "One follow-up.|*Then let it speak.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "One easy, guilt-free follow-up is fine. If it gets no reply, that is your answer.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#textingtips",
+    "#datingadvice",
+    "#datingtipsformen",
+    "#communication",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D057",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

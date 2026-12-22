@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0065",
+  "version": 1,
+  "title": "Your Dating Profile's First Line",
+  "series": "The Attraction Principle",
+  "seriesNumber": 10,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Your profile should start a conversation.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Your dating profile says you like travel and food? So does everyone.",
+      "show": "Travel and food?|*So does everyone.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Travel",
+          "Food",
+          "Gym"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Specific details give someone an easy first message.",
+      "show": "Give her an|*easy first message.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "GENERIC",
+          "SPECIFIC"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Instead of loves food, try: still searching for the city's best carbonara.",
+      "show": "*Carbonara hunt: ongoing.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Ok, where's your carbonara ranking so far?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Pick one photo that shows what you actually do on weekends.",
+      "show": "One photo of|*your real weekend.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Be specific enough to start a conversation.",
+      "show": "Specific starts|*conversations.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Generic profiles get generic silence. One specific, honest detail gives someone an easy way to start talking.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#onlinedating",
+    "#datingprofile",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D065",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

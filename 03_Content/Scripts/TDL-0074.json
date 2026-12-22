@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0074",
+  "version": 1,
+  "title": "Say Sorry Without But",
+  "series": "The Communication Lab",
+  "seriesNumber": 22,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "An apology with but isn't finished.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "I'm sorry, but... is not an apology yet.",
+      "show": "*I'm sorry, but...*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm sorry, but you also..."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A real apology names what you did and how it landed, with no but.",
+      "show": "Name it.|*No but.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What I did",
+          "How it landed",
+          "What I'll change"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: I'm sorry I was late and didn't text. That wasn't fair to you.",
+      "show": "*That wasn't fair to you.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm sorry I was late and didn't text. That wasn't fair to you."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then change the thing. The apology is the promise, the change is the proof.",
+      "show": "Apology: promise.|*Change: proof.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Name it, own it, change it.",
+      "show": "Name it. Own it.|*Change it.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "An apology followed by but cancels itself. Name what you did, how it landed, and change it.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#communication",
+    "#relationships",
+    "#emotionalintelligence",
+    "#datingtipsformen",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D074",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

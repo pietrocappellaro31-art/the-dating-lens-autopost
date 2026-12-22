@@ -1,0 +1,104 @@
+{
+  "id": "TDL-0066",
+  "version": 1,
+  "title": "Ask Her Out Without Waiting Forever",
+  "series": "The Attraction Principle",
+  "seriesNumber": 11,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Attraction Principle",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "Waiting for the perfect moment is a way to never ask.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Waiting for the perfect moment to ask her out? It rarely comes.",
+      "show": "The perfect moment|*rarely comes.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "none"
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A good moment is enough: the conversation is warm and you're both enjoying it.",
+      "show": "Good is|*enough.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "PERFECT",
+          "GOOD"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: I'm enjoying this. Want to continue it over dinner on Friday?",
+      "show": "*Continue it over dinner?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I'm enjoying this. Want to continue it over dinner on Friday?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Whatever she says, you'll know more than you did a minute ago.",
+      "show": "Either way,|*you'll know.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Ask in a good moment. Don't wait for a perfect one.",
+      "show": "Ask in a|*good moment.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Waiting for a perfect moment usually means not asking. When the conversation is warm, ask clearly and kindly.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#askingherout",
+    "#confidence",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Attraction Principle",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D066",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

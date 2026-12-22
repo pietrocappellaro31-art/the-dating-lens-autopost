@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0055",
+  "version": 1,
+  "title": "Plan a First Date She'll Say Yes To",
+  "series": "The Communication Lab",
+  "seriesNumber": 14,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Short, public, easy to leave. That's a good first date.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "A good first date is short, public, and easy to leave.",
+      "show": "Short. Public.|*Easy to leave.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Short",
+          "Public",
+          "Easy to leave"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Low stakes make it easier to say yes and easier to relax.",
+      "show": "Low stakes,|*easy yes.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "BIG EVENT",
+          "SMALL PLAN"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Coffee, a walk with a stop, or a drink somewhere quiet enough to talk.",
+      "show": "Coffee. A walk.|*Somewhere quiet.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Coffee",
+          "A walk",
+          "A quiet bar"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Have the place chosen, but ask if it works for her.",
+      "show": "Choose a place,|*ask if it works.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "There's a quiet café near the park. Does that work for you?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Make yes easy. Make talking easy.",
+      "show": "Make yes easy.|*Make talking easy.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "First dates don't need to impress. Short, public and easy to talk in beats dinner and a show.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#dateideas",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D055",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

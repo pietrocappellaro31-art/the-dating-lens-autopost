@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0052",
+  "version": 1,
+  "title": "How to Ask Her Out Over Text",
+  "series": "The Communication Lab",
+  "seriesNumber": 13,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Ask clearly. Vague invites get vague answers.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Asking her out over text? Vague invites get vague answers.",
+      "show": "Vague invites,|*vague answers.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "We should hang out sometime"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A clear invite has three parts: what, when, and an easy way to say no.",
+      "show": "What. When.|*An easy no.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What",
+          "When",
+          "An easy no"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: there's a jazz bar I like. Drinks Thursday at seven? No pressure if the week's full.",
+      "show": "*Drinks Thursday at 7?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "There's a jazz bar I like. Drinks Thursday at 7? No pressure if your week's full."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "A clear yes or no is good news either way. You know where you stand.",
+      "show": "Yes or no,|*you know.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Clear is kind. Clear is confident.",
+      "show": "Clear is kind.|*Clear is confident.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "\"We should hang out sometime\" rarely becomes a date. Name the plan, name the time, and make no an easy answer.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#askingherout",
+    "#datingadvice",
+    "#datingtipsformen",
+    "#confidence",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D052",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

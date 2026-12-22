@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0067",
+  "version": 1,
+  "title": "Listen for the Second Detail",
+  "series": "The Communication Lab",
+  "seriesNumber": 20,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "Great listeners ask about the second detail.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Want to be remembered as a great listener? Ask about the second detail.",
+      "show": "Ask about the|*second detail.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "First detail",
+          "Second detail",
+          "The feeling"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. The first detail is the headline. The second is where the real story lives.",
+      "show": "The headline,|*then the story.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "HEADLINE",
+          "STORY"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "She says she moved cities for work. Ask: what surprised you most about living there?",
+      "show": "*What surprised you most?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "What surprised you most about living there?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then remember it. Bring it up next time.",
+      "show": "Remember it.|*Bring it up next time.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Listening is asking one question deeper.",
+      "show": "One question|*deeper.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Good listening goes one question deeper than the headline, and remembers the answer next time.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#listening",
+    "#conversationtips",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D067",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

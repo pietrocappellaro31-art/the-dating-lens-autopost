@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0075",
+  "version": 1,
+  "title": "Feeling Jealous? Name It, Don't Act It",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 10,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "Jealousy is a feeling, not an instruction.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Feeling jealous? It's a feeling, not an instruction.",
+      "show": "A feeling,|*not an instruction.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "FEEL IT",
+          "ACT ON IT"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Checking her phone or demanding answers damages trust faster than the feeling does.",
+      "show": "Control damages|*trust.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Checking",
+          "Demanding",
+          "Accusing"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Say what's true for you: I felt a bit insecure tonight. Can we talk about it?",
+      "show": "*I felt a bit insecure.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I felt a bit insecure tonight. Can we talk about it?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then listen to her answer without cross-examining it.",
+      "show": "Listen. Don't|*cross-examine.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Share the feeling. Don't police the person.",
+      "show": "Share the feeling.|*Don't police.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Jealousy happens. Name the feeling honestly, ask to talk, and never turn it into control.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#relationships",
+    "#emotionalintelligence",
+    "#datingtipsformen",
+    "#selfawareness",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D075",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

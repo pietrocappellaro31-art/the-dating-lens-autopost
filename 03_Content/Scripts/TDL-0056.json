@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0056",
+  "version": 1,
+  "title": "She Said No. Now What?",
+  "series": "The Self-Awareness Series",
+  "seriesNumber": 6,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Self-Awareness Series",
+  "targetDurationSeconds": 35,
+  "brandPalette": "monochrome",
+  "experimentGroup": "baseline",
+  "hook": "How you take a no says a lot about you.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "She said no. How you respond says a lot about you.",
+      "show": "She said *no.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Thanks, but I'm not interested."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A no is an answer, not an opening offer. Don't argue or ask why.",
+      "show": "An answer,|*not an offer.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "ANSWER",
+          "DEBATE"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Reply once, kindly: thanks for telling me, take care.",
+      "show": "*Thanks for telling me.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Thanks for telling me. Take care!"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then actually let it go. Ten minutes of disappointment is normal.",
+      "show": "Disappointment|*is normal.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "none"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Graceful after a no, confident before the next yes.",
+      "show": "Graceful after a no.",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "A no is complete on its own. Thank her, wish her well, and move on with your dignity intact.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#rejection",
+    "#datingtipsformen",
+    "#selfrespect",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Self-Awareness Series",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D056",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

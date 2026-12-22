@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0077",
+  "version": 1,
+  "title": "Ask What She's Looking For",
+  "series": "The Compatibility Lens",
+  "seriesNumber": 2,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Compatibility Lens",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Ask early, ask kindly, and answer too.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Not sure what she wants from dating? You can ask.",
+      "show": "Not sure?|*You can ask.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Something casual",
+          "Something serious",
+          "Still figuring out"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Asking early saves you both from guessing for months.",
+      "show": "Asking beats|*guessing.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "GUESSING",
+          "ASKING"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: what are you hoping to find on here? I'm looking for something real.",
+      "show": "*What are you hoping to find?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "What are you hoping to find on here? I'm looking for something real."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Share your answer too, and believe hers.",
+      "show": "Share yours.|*Believe hers.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Clarity early is kindness later.",
+      "show": "Clarity early,|*kindness later.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "You don't have to guess what someone wants from dating. Ask kindly, answer honestly, and believe what you hear.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#onlinedating",
+    "#datingtipsformen",
+    "#relationships",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Compatibility Lens",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D077",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

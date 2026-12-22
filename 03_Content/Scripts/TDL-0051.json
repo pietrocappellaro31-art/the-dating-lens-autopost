@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0051",
+  "version": 1,
+  "title": "What to Text After a First Date",
+  "series": "The Communication Lab",
+  "seriesNumber": 12,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "The best text after a first date is specific.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "What should you text after a good first date? Something specific.",
+      "show": "After the date,|be *specific.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Generic thanks",
+          "Something specific",
+          "A next step"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. A generic thanks could be sent to anyone. A specific detail shows you were there.",
+      "show": "Generic could be|*anyone.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "GENERIC",
+          "SPECIFIC"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: I keep thinking about your story about the bakery. I'd like to do this again.",
+      "show": "*A detail*|plus a next step.",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Still laughing about your bakery story. I'd love to do this again."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If she replies warmly, suggest a day. If not, let it rest.",
+      "show": "Warm reply?|*Suggest a day.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Remember a detail. Offer a next step.",
+      "show": "A detail.|*A next step.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "After a good first date, skip the generic thank-you. Mention one real detail, then offer a next step.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#textingtips",
+    "#datingadvice",
+    "#datingtipsformen",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D051",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

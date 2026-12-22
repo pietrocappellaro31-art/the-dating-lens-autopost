@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0058",
+  "version": 1,
+  "title": "Questions That Make Dates Easier",
+  "series": "The Communication Lab",
+  "seriesNumber": 16,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Swap interview questions for story questions.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "First date feeling like an interview? Change the kind of questions.",
+      "show": "Date or|*interview?*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "What do you do?",
+          "Where are you from?",
+          "Any siblings?"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Story questions invite a memory, not a fact.",
+      "show": "Ask for *stories,*|not facts.",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "FACTS",
+          "STORIES"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: what's the best trip you've taken? What made it good?",
+      "show": "*What made it good?*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "What's the best trip you've ever taken?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Then share your own story back. A date is a trade, not a quiz.",
+      "show": "A trade,|*not a quiz.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "two_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Stories create connection. Facts fill silence.",
+      "show": "Stories create|*connection.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Fact questions fill silence. Story questions create connection. Ask about a memory, then share one back.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#firstdate",
+    "#conversationtips",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D058",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

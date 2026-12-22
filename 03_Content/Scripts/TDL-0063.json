@@ -1,0 +1,113 @@
+{
+  "id": "TDL-0063",
+  "version": 1,
+  "title": "Dry Texts Don't Fix Themselves",
+  "series": "The Communication Lab",
+  "seriesNumber": 18,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "emerald",
+  "experimentGroup": "baseline",
+  "hook": "If the chat is dull, change the question.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Your texts going nowhere? Hey, how are you, good, you?",
+      "show": "Hey. Good, you?|*Going nowhere.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Hey, how's your day?"
+          },
+          {
+            "from": "them",
+            "text": "Good, you?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Generic questions get generic answers. Give her something to react to.",
+      "show": "Generic in,|*generic out.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "GENERIC",
+          "SPECIFIC"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: settle this, best pizza topping, and is pineapple a crime?",
+      "show": "*Something to react to.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "Settle a debate: is pineapple on pizza a crime?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Or move it offline: let's argue about it over coffee this week.",
+      "show": "Move it *offline.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Give her something to answer. Then meet.",
+      "show": "Something to answer.|*Then meet.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Dull chats come from dull questions. Ask something playful and specific, then suggest meeting in person.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#textingtips",
+    "#conversationtips",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D063",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

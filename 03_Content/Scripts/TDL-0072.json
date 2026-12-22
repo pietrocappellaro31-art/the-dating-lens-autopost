@@ -1,0 +1,109 @@
+{
+  "id": "TDL-0072",
+  "version": 1,
+  "title": "When She Cancels: How to Respond",
+  "series": "The Dating Case Study",
+  "seriesNumber": 9,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Dating Case Study",
+  "targetDurationSeconds": 35,
+  "brandPalette": "crimson",
+  "experimentGroup": "baseline",
+  "hook": "A cancellation needs a kind answer and a clear next step.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "She cancels your date at the last minute. How do you reply?",
+      "show": "Last-minute|*cancel.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "So sorry, something came up. Can't make tonight."
+          }
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. One cancellation is life. Answer kindly and leave the next step with her.",
+      "show": "One cancel|*is life.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "ONCE",
+          "PATTERN"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "Try: no worries, hope everything's ok. Let me know when works for you.",
+      "show": "*Let me know when works.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "No worries, hope all's ok. Let me know when works for you."
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If she offers a new day, great. If not, don't chase.",
+      "show": "New day? *Great.*|None? *Don't chase.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Kind once. Clear after.",
+      "show": "Kind once.|*Clear after.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "A single cancellation deserves a kind reply. Whether she offers a new day tells you what you need to know.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#datingadvice",
+    "#textingtips",
+    "#datingtipsformen",
+    "#communication",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Dating Case Study",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D072",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

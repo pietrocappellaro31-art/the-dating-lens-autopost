@@ -1,0 +1,108 @@
+{
+  "id": "TDL-0064",
+  "version": 1,
+  "title": "Too Much Texting Before Date One",
+  "series": "The Communication Lab",
+  "seriesNumber": 19,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "blue",
+  "experimentGroup": "baseline",
+  "hook": "Weeks of texting can kill a date before it starts.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Texting for weeks without meeting? That can kill the spark.",
+      "show": "Weeks of texting,|*no date.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Week 1",
+          "Week 2",
+          "Week 3"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Texting builds a picture of someone. Meeting tests whether it's real.",
+      "show": "Texting builds a picture.|*Meeting tests it.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "PICTURE",
+          "PERSON"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "After a few good exchanges, suggest a time.",
+      "show": "A few good chats,|*then a time.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "me",
+            "text": "I like talking to you. Want to grab a coffee Saturday?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If she keeps postponing without a new day, accept that and step back.",
+      "show": "No new day?|*Step back.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Chat to connect. Meet to know.",
+      "show": "Chat to connect.|*Meet to know.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Long text chains build a picture that a real meeting has to live up to. After a few good exchanges, suggest meeting.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#onlinedating",
+    "#textingtips",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D064",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}

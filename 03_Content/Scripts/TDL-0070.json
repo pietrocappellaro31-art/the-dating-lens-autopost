@@ -1,0 +1,112 @@
+{
+  "id": "TDL-0070",
+  "version": 1,
+  "title": "Matching Her Energy, Not Mirroring Her",
+  "series": "The Communication Lab",
+  "seriesNumber": 21,
+  "language": "en",
+  "format": "practical_communication",
+  "pillar": "The Communication Lab",
+  "targetDurationSeconds": 35,
+  "brandPalette": "champagne",
+  "experimentGroup": "baseline",
+  "hook": "Match the effort, not every word.",
+  "beats": [
+    {
+      "role": "hook",
+      "say": "Matching her energy doesn't mean copying her texts.",
+      "show": "Match energy.|*Don't copy.*",
+      "visual": {
+        "type": "circles",
+        "gap": 2.2,
+        "labels": [
+          "COPY",
+          "MATCH"
+        ]
+      }
+    },
+    {
+      "role": "principle",
+      "say": "This is practical guidance, not a study. Match the level of effort. Long thoughtful messages deserve care back. Quick ones can be short.",
+      "show": "Match the|*effort.*",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "Length",
+          "Warmth",
+          "Pace"
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "She sends a long message about her week? Answer the parts that matter, not just haha nice.",
+      "show": "Not just|*haha nice.*",
+      "visual": {
+        "type": "messages",
+        "items": [
+          {
+            "from": "them",
+            "text": "Long week, big presentation, finally done!"
+          },
+          {
+            "from": "me",
+            "text": "You did it! How did the room react?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "application",
+      "say": "If your effort is never matched back, notice that too.",
+      "show": "Never matched?|*Notice it.*",
+      "visual": {
+        "type": "arrows",
+        "mode": "one_way"
+      }
+    },
+    {
+      "role": "takeaway",
+      "say": "Meet her where she is. Then see if she meets you.",
+      "show": "Meet her|*where she is.*",
+      "visual": {
+        "type": "lens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "citation": "Practical guidance (not a research claim). The Dating Lens editorial lens.",
+      "supports": "Practical framing only; no research claim.",
+      "verified": true,
+      "verifiedOn": "2026-12-22"
+    }
+  ],
+  "caption": "Matching energy means matching care and effort, not copying words. And it should flow both ways.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#textingtips",
+    "#communication",
+    "#datingtipsformen",
+    "#datingadvice",
+    "#thedatinglens"
+  ],
+  "cta": "Follow for The Communication Lab",
+  "voiceId": null,
+  "voiceSpeed": null,
+  "approvalStatus": "approved",
+  "scheduledFor": "auto (produce.py assigns the slot)",
+  "ideaId": "IDEA-D070",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "Draft written by Claude (founder directive 2026-12-22: practical dating guidance for men, 80/20)"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
+      "gate": "v1"
+    }
+  ]
+}
