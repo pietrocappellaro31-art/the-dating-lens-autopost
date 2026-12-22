@@ -1405,6 +1405,136 @@
         "caption": "5c08eeb33c152c2faf0ca6c9c1322354fb24f4b9c05f1290ba9c6068c7a02b4b"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-0047-v1",
+      "type": "reel",
+      "content_id": "TDL-0047",
+      "title": "Facts vs the Story",
+      "series": "The Post-Date Reflection",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-25T16:00:00Z",
+      "media": [
+        "media/TDL-0047.mp4"
+      ],
+      "cover": "media/TDL-0047_cover.jpg",
+      "caption_file": "build/captions/TDL-0047.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0047",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0047.mp4": "e4a312e1c9f54227b31ed0c8fbdbd104c8ca5399684a997af7ca0557e101882b",
+        "media/TDL-0047_cover.jpg": "1d7ae0bd61d5006bebbbc1d9fc4b6e0bf58b898c930ec7a6435a6d48afa971b0",
+        "caption": "8285e20028aae80691873cfc9cb0400f0229f2bde589ddc27807964e58e05be6"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0048-v1",
+      "type": "reel",
+      "content_id": "TDL-0048",
+      "title": "What Do I Still Not Know?",
+      "series": "The Post-Date Reflection",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-26T00:00:00Z",
+      "media": [
+        "media/TDL-0048.mp4"
+      ],
+      "cover": "media/TDL-0048_cover.jpg",
+      "caption_file": "build/captions/TDL-0048.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0048",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0048.mp4": "8cdb0f808a773124ff70128008c0246a2b39f85cbb1ea4d32e444aff8ed68fc0",
+        "media/TDL-0048_cover.jpg": "117dcd7a2d6e86574082bdb81b4fe1551af256dc0647c2daab13f4cbcd9f79b2",
+        "caption": "0f79952bdaebcd3e96f4b158b354c3d594069daafad97772008b277edff4c864"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0049-v1",
+      "type": "reel",
+      "content_id": "TDL-0049",
+      "title": "Do I Want a Second Date?",
+      "series": "The Post-Date Reflection",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-26T16:00:00Z",
+      "media": [
+        "media/TDL-0049.mp4"
+      ],
+      "cover": "media/TDL-0049_cover.jpg",
+      "caption_file": "build/captions/TDL-0049.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-09-TDL-0049",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0049.mp4": "a7d213270eab279fc4e126cd1c4358cc6257fb770b3f5299304f5ce7329b4138",
+        "media/TDL-0049_cover.jpg": "76a033b9ae390dce71fed6f950966c17536a5292d7e9ae1aa62875762b0de4d1",
+        "caption": "cdb9b49ef896a0d2ba31cdd0231d767c714212bb60c9ec4ebbf8db3f6b76d014"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0050-v1",
+      "type": "reel",
+      "content_id": "TDL-0050",
+      "title": "When to Reply to Her Text",
+      "series": "The Communication Lab",
+      "palette": "blue",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-27T00:00:00Z",
+      "media": [
+        "media/TDL-0050.mp4"
+      ],
+      "cover": "media/TDL-0050_cover.jpg",
+      "caption_file": "build/captions/TDL-0050.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-22-TDL-0050",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0050.mp4": "9d6ea3993b6f1bd91cb5948387068ec371eb0146a41237c30b1974b60710c6dd",
+        "media/TDL-0050_cover.jpg": "c8403372cc4d24492e0d76d92f14cbe83f97fd423f5a51b93eb39ae025a3d246",
+        "caption": "755b24c76ff5dea1856520511a1066d6e2a15353f2c491e549bf44c8911c1793"
+      },
+      "cover_version": 2
+    },
+    {
+      "id": "TDL-0051-v1",
+      "type": "reel",
+      "content_id": "TDL-0051",
+      "title": "What to Text After a First Date",
+      "series": "The Communication Lab",
+      "palette": "champagne",
+      "experiment": "baseline",
+      "scheduled_utc": "2026-12-27T16:00:00Z",
+      "media": [
+        "media/TDL-0051.mp4"
+      ],
+      "cover": "media/TDL-0051_cover.jpg",
+      "caption_file": "build/captions/TDL-0051.txt",
+      "status": "approved",
+      "approval_id": "claude-gatev1-2026-12-22-TDL-0051",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": 8,
+      "asset_hashes": {
+        "media/TDL-0051.mp4": "883c5b987e5940420f353248b98d60a23e109b31b45fd1d663d86f53a2b050c2",
+        "media/TDL-0051_cover.jpg": "2a9bea93406bf017f08097cb793e875b50abd0b1fcf6571e444fc02dbaa32655",
+        "caption": "42591691f905bcb36a6ff3130fdc4234e9969728258b349b614675a353705528"
+      },
+      "cover_version": 2
     }
   ]
 }
