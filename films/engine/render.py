@@ -1,0 +1,99 @@
+"""Renders one premium film (The Usual engine) and checks it.
+
+    python films/engine/render.py films/TDL-F001 --out _out/TDL-F001
+
+A film folder holds film.py (DUR, frame(t) -> HxWx3 uint8 RGB), audio.py (writes a 48 kHz stereo WAV to $FILM_RAW_WAV)
+and meta.json. Output: <ID>.mp4, <ID>_cover.jpg, <ID>_sheet.jpg (16 frames for review) and qc.json.
+The source hash covers every .py in the film folder and in the engine, so an approval in meta.json is tied to exact code.
+"""
+import argparse, hashlib, json, multiprocessing as mp, os, subprocess, sys
+from pathlib import Path
+
+ENGINE = Path(__file__).resolve().parent
+FILM = None
+
+
+def src_sha(film_dir):
+    h = hashlib.sha256()
+    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py"]):   # the code that shapes pixels and sound
+        h.update(p.name.encode()); h.update(p.read_bytes())
+    return h.hexdigest()
+
+
+def _init(film_dir):
+    global FILM
+    sys.path[:0] = [str(film_dir), str(ENGINE)]
+    import film as F
+    FILM = F
+
+
+def _frame(i):
+    return FILM.frame(i / 30)
+
+
+def probe(mp4):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,r_frame_rate,pix_fmt,sample_rate,channels,color_space",
+                        "-show_entries", "format=duration", "-of", "json", str(mp4)], capture_output=True, text=True, check=True)
+    return json.loads(r.stdout)
+
+
+def loudness(path):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    j = json.loads(r.stderr[r.stderr.rfind("{"):])
+    return float(j["input_i"]), float(j["input_tp"])
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("film_dir"); ap.add_argument("--out"); ap.add_argument("--sha-only", action="store_true"); a = ap.parse_args()
+    film_dir = Path(a.film_dir).resolve()
+    if a.sha_only:
+        print(src_sha(film_dir)); return 0
+    out = Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
+    meta = json.loads((film_dir / "meta.json").read_text()); fid = meta["id"]
+    env = dict(os.environ, FILM_RAW_WAV=str(out / "raw.wav"), PYTHONPATH=os.pathsep.join([str(film_dir), str(ENGINE)]))
+    subprocess.run([sys.executable, "audio.py"], cwd=film_dir, env=env, check=True)
+    # two-pass loudness normalisation: -15 LUFS integrated, true peak headroom so AAC stays under -1 dBTP
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(out / "raw.wav"), "-af", "loudnorm=I=-15:TP=-3:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    j = json.loads(r.stderr[r.stderr.rfind("{"):])
+    f = (f"loudnorm=I=-15:TP=-3:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
+         f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "raw.wav"), "-af", f, "-ar", "48000", str(out / "mix.wav")], check=True)
+
+    _init(film_dir)
+    n = int(round(FILM.DUR * 30)); mp4 = out / f"{fid}.mp4"
+    sys.path.insert(0, str(ENGINE)); from enc import encode
+    with mp.Pool(os.cpu_count() or 2, initializer=_init, initargs=(film_dir,)) as pool:
+        it = pool.imap(_frame, range(n), chunksize=4)
+        encode(str(mp4), lambda i: next(it), n, audio=str(out / "mix.wav"))
+
+    from PIL import Image
+    ct = float(meta.get("cover_t", FILM.DUR * 0.7))
+    Image.fromarray(FILM.frame(ct)).save(out / f"{fid}_cover.jpg", quality=92)
+    ts = meta.get("check_times") or [round(FILM.DUR * k / 15, 3) for k in range(16)]
+    sheet = Image.new("RGB", (270 * 8, 480 * ((len(ts) + 7) // 8)))
+    for k, tt in enumerate(ts):
+        fr = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(min(tt, FILM.DUR - 0.04)), "-i", str(mp4), "-frames:v", "1", "-vf", "scale=270:480",
+                             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+        sheet.paste(Image.frombytes("RGB", (270, 480), fr), ((k % 8) * 270, (k // 8) * 480))
+    sheet.save(out / f"{fid}_sheet.jpg", quality=88)
+
+    pr = probe(mp4); v = next(s for s in pr["streams"] if s["codec_type"] == "video"); au = [s for s in pr["streams"] if s["codec_type"] == "audio"]
+    dur = float(pr["format"]["duration"]); li, tp = loudness(mp4)
+    checks = {
+        "1080x1920": (v["width"], v["height"]) == (1080, 1920), "30 fps": v["r_frame_rate"] == "30/1",
+        "H.264 yuv420p": v["codec_name"] == "h264" and v["pix_fmt"] == "yuv420p", "Rec.709": v.get("color_space") == "bt709",
+        "AAC 48 kHz stereo": bool(au) and au[0]["codec_name"] == "aac" and au[0]["sample_rate"] == "48000" and au[0]["channels"] == 2,
+        "duration 6-60 s": 6 <= dur <= 60, "loudness -16..-14 LUFS": -16.0 <= li <= -14.0, "true peak <= -1 dBTP": tp <= -1.0,
+    }
+    qc = {"id": fid, "src_sha": src_sha(film_dir), "duration": dur, "lufs": li, "true_peak": tp, "checks": checks,
+          "pass": all(checks.values()), "mp4_sha": hashlib.sha256(mp4.read_bytes()).hexdigest(),
+          "cover_sha": hashlib.sha256((out / f"{fid}_cover.jpg").read_bytes()).hexdigest()}
+    (out / "qc.json").write_text(json.dumps(qc, indent=2) + "\n")
+    for p in ("raw.wav", "mix.wav"):
+        (out / p).unlink(missing_ok=True)
+    print(json.dumps(qc, indent=2))
+    return 0 if qc["pass"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
