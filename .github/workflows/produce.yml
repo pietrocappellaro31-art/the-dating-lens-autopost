@@ -2,7 +2,7 @@ name: TDL produce
 
 # Fully automatic daily production (founder delegated script approval to Claude's gate on 2026-12-09):
 #   approve drafts that pass build/approve.py -> Kokoro narration (af_heart @ 1.00) -> render -> QC
-#   -> media to the `media` branch (served by raw.githubusercontent.com) -> queue in posts.json (4/day).
+#   -> media to the `media` branch (served by raw.githubusercontent.com) -> queue in posts.json (2/day, founder directive 2026-12-22).
 # Free: public-repo Actions minutes, Kokoro runs on the runner's CPU.
 on:
   schedule:
@@ -39,7 +39,7 @@ jobs:
 
       - name: Python packages (CPU torch + Kokoro)
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu   # pinned: torch 2.16 removed torch.jit.script, which spaCy curated-transformers (via Kokoro/misaki) needs
           pip install -q -r 05_Video_Engine/Configuration/requirements.txt
 
       - name: Cache Kokoro model + fonts
@@ -90,7 +90,7 @@ jobs:
       - name: Narrate, render, QC, queue
         env:
           PYTHONUNBUFFERED: "1"
-        run: python build/produce.py --media-dir _media --per-day 4 --buffer-days 3 --max-new "${{ inputs.max_new || '12' }}"
+        run: python build/produce.py --media-dir _media --per-day 2 --buffer-days 3 --max-new "${{ inputs.max_new || '12' }}"
 
       - name: Safety scan
         run: python build/verify_public.py
