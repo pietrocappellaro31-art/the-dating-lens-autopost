@@ -48,6 +48,7 @@ def main():
                 row["metrics"][m] = None; row["errors"][m] = err or "no data"
         rows.append(row)
     rows.sort(key=lambda r: r.get("published_at_utc") or "")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"collected_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "source": "Instagram Graph API (read-only insights)", "reels": rows}, indent=2) + "\n")
     ok = sum(1 for r in rows for v in r["metrics"].values() if v is not None)
