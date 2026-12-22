@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-22T13:08:08Z",
+  "collected_at_utc": "2026-12-22T13:10:35Z",
   "source": "Instagram Graph API (read-only insights)",
   "reels": [
     {
@@ -29,6 +29,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-10T03:03:26+0000",
+        "permalink": "https://www.instagram.com/reel/DgwJJ3bTVmJ/"
       }
     },
     {
@@ -58,6 +64,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 5,
+        "comments_count": 0,
+        "timestamp": "2026-12-10T12:02:59+0000",
+        "permalink": "https://www.instagram.com/reel/DgxG4puBXAD/"
       }
     },
     {
@@ -87,6 +99,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-10T16:02:39+0000",
+        "permalink": "https://www.instagram.com/reel/DgxiS-7iO7V/"
       }
     },
     {
@@ -116,6 +134,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-10T22:02:19+0000",
+        "permalink": "https://www.instagram.com/reel/DgyLfhNh7YL/"
       }
     },
     {
@@ -145,6 +169,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-11T02:02:14+0000",
+        "permalink": "https://www.instagram.com/reel/Dgym92mhe_E/"
       }
     },
     {
@@ -174,6 +204,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-11T12:02:18+0000",
+        "permalink": "https://www.instagram.com/reel/Dgzrn2ehOx9/"
       }
     },
     {
@@ -203,6 +239,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-11T16:02:21+0000",
+        "permalink": "https://www.instagram.com/reel/Dg0HGBsh8EV/"
       }
     },
     {
@@ -232,6 +274,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-11T22:02:17+0000",
+        "permalink": "https://www.instagram.com/reel/Dg0wSaio9gA/"
       }
     },
     {
@@ -261,6 +309,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-12T02:02:40+0000",
+        "permalink": "https://www.instagram.com/reel/Dg1LzFAPAlu/"
       }
     },
     {
@@ -290,6 +344,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-12T12:02:18+0000",
+        "permalink": "https://www.instagram.com/reel/Dg2Qa-Sqn_M/"
       }
     },
     {
@@ -319,6 +379,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-12T16:02:18+0000",
+        "permalink": "https://www.instagram.com/reel/Dg2r5EFhsD4/"
       }
     },
     {
@@ -348,6 +414,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 6,
+        "comments_count": 0,
+        "timestamp": "2026-12-12T22:02:19+0000",
+        "permalink": "https://www.instagram.com/reel/Dg3VFabA2_S/"
       }
     },
     {
@@ -377,6 +449,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-13T02:02:49+0000",
+        "permalink": "https://www.instagram.com/reel/Dg3wmmMMrgr/"
       }
     },
     {
@@ -406,6 +484,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 3,
+        "comments_count": 0,
+        "timestamp": "2026-12-13T12:02:19+0000",
+        "permalink": "https://www.instagram.com/reel/Dg41NbYh3FJ/"
       }
     },
     {
@@ -435,6 +519,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-13T16:02:42+0000",
+        "permalink": "https://www.instagram.com/reel/Dg5QsIyixC7/"
       }
     },
     {
@@ -464,6 +554,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 3,
+        "comments_count": 0,
+        "timestamp": "2026-12-13T22:03:52+0000",
+        "permalink": "https://www.instagram.com/reel/Dg56D-ooYTC/"
       }
     },
     {
@@ -493,6 +589,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-14T02:02:20+0000",
+        "permalink": "https://www.instagram.com/reel/Dg6VWDgOvyn/"
       }
     },
     {
@@ -522,6 +624,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-14T12:02:28+0000",
+        "permalink": "https://www.instagram.com/reel/Dg7aBo7zSsM/"
       }
     },
     {
@@ -551,6 +659,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-14T16:02:20+0000",
+        "permalink": "https://www.instagram.com/reel/Dg71eRKOnwU/"
       }
     },
     {
@@ -580,6 +694,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 2,
+        "comments_count": 0,
+        "timestamp": "2026-12-14T22:02:22+0000",
+        "permalink": "https://www.instagram.com/reel/Dg8erWRICl-/"
       }
     },
     {
@@ -609,6 +729,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-15T02:02:27+0000",
+        "permalink": "https://www.instagram.com/reel/Dg86Ig_BrSr/"
       }
     },
     {
@@ -638,6 +764,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 3,
+        "comments_count": 0,
+        "timestamp": "2026-12-15T12:02:26+0000",
+        "permalink": "https://www.instagram.com/reel/Dg9-0NoPD0v/"
       }
     },
     {
@@ -667,6 +799,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-15T16:13:04+0000",
+        "permalink": "https://www.instagram.com/reel/Dg-bf5VR-5v/"
       }
     },
     {
@@ -696,6 +834,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-15T22:02:36+0000",
+        "permalink": "https://www.instagram.com/reel/Dg_DfmKBKgr/"
       }
     },
     {
@@ -725,6 +869,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-16T02:02:28+0000",
+        "permalink": "https://www.instagram.com/reel/Dg_e9ZZtgHP/"
       }
     },
     {
@@ -754,6 +904,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-16T12:02:19+0000",
+        "permalink": "https://www.instagram.com/reel/DhAjnN9syKs/"
       }
     },
     {
@@ -783,6 +939,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-16T16:02:40+0000",
+        "permalink": "https://www.instagram.com/reel/DhA_Gl9tnIO/"
       }
     },
     {
@@ -812,6 +974,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 2,
+        "comments_count": 0,
+        "timestamp": "2026-12-16T22:02:22+0000",
+        "permalink": "https://www.instagram.com/reel/DhBoRVKiHHN/"
       }
     },
     {
@@ -841,6 +1009,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-17T02:02:13+0000",
+        "permalink": "https://www.instagram.com/reel/DhCDvP-tHsI/"
       }
     },
     {
@@ -870,6 +1044,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-17T12:02:18+0000",
+        "permalink": "https://www.instagram.com/reel/DhDIZPxqzjP/"
       }
     },
     {
@@ -899,6 +1079,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-17T16:02:23+0000",
+        "permalink": "https://www.instagram.com/reel/DhDj4AHCVv5/"
       }
     },
     {
@@ -928,6 +1114,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-17T22:02:27+0000",
+        "permalink": "https://www.instagram.com/reel/DhENEryAuIW/"
       }
     },
     {
@@ -957,6 +1149,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-18T02:02:25+0000",
+        "permalink": "https://www.instagram.com/reel/DhEoiG5SbO_/"
       }
     },
     {
@@ -986,6 +1184,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-18T12:02:25+0000",
+        "permalink": "https://www.instagram.com/reel/DhFtMybIy0L/"
       }
     },
     {
@@ -1015,6 +1219,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-18T16:03:05+0000",
+        "permalink": "https://www.instagram.com/reel/DhGIvlaRuFI/"
       }
     },
     {
@@ -1044,6 +1254,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-18T22:02:34+0000",
+        "permalink": "https://www.instagram.com/reel/DhGx291tj_S/"
       }
     },
     {
@@ -1073,6 +1289,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-19T02:03:02+0000",
+        "permalink": "https://www.instagram.com/reel/DhHNZ_oMVdo/"
       }
     },
     {
@@ -1102,6 +1324,12 @@
         "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-19T12:02:19+0000",
+        "permalink": "https://www.instagram.com/reel/DhIR_q2uK5Q/"
       }
     }
   ]
