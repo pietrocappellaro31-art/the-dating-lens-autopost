@@ -107,7 +107,7 @@
   "cta": "Follow for The Communication Lab",
   "voiceId": null,
   "voiceSpeed": null,
-  "approvalStatus": "approved",
+  "approvalStatus": "in_review",
   "scheduledFor": "auto (produce.py assigns the slot)",
   "ideaId": "IDEA-053",
   "history": [
@@ -121,6 +121,11 @@
       "date": "2026-12-09",
       "note": "approved by Claude (script-approval gate v1; approval delegated by founder Pietro Cappellaro on 2026-12-09)",
       "gate": "v1"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "parked by Claude: QC FAIL (safe-zone compliance: 1372 bright px outside safe zone); blocked produce since 2026-12-16. Rewrite visuals (the study tag likely overflows) before re-approving."
     }
   ]
 }
