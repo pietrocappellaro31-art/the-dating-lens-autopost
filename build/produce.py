@@ -30,7 +30,7 @@ POSTS = ROOT / "posts.json"
 CLI = ROOT / "05_Video_Engine" / "Source_Code" / "tdl_cli.py"
 DRAFTS = ROOT / "06_Production" / "Drafts"
 EASTERN = ZoneInfo("America/New_York")
-SLOTS_ET = ["07:00", "11:00", "17:00", "21:00", "09:00", "13:00", "15:00", "19:00", "23:00"]  # first N used for N/day
+SLOTS_ET = ["11:00", "19:00", "07:00", "21:00", "09:00", "13:00", "15:00", "17:00", "23:00"]  # first N used for N/day (2/day since 2026-12-22)
 FINISHED = ("published", "missed", "blocked")
 KEEP_DAYS = 14
 RENDER_VERSION = 8       # v8: hook type hierarchy, zoom-through captions, emphasis pop, roll lists, 3D tilt entrances; v7: motion (living background, kinetic captions, camera push/zoom-through, typing dots, Follow outro); v6: context sound effects (message dings, checks, zips, swells); v5: Pixabay music library matched to series mood; v4: narrator af_heart (founder), on-screen text = spoken words in sync, sound effects; v3: composed music bed (chords, melody, soft drums), clearly audible; v2 added "Follow for more."
