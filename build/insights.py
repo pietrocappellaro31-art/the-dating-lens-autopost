@@ -46,13 +46,21 @@ def main():
                 row["metrics"][m] = data["data"][0].get("total_value", {}).get("value", vals[0].get("value"))
             else:
                 row["metrics"][m] = None; row["errors"][m] = err or "no data"
+        basic, err = graph(mid, fields="like_count,comments_count,timestamp,permalink")   # works without insights permission
+        if basic:
+            row["basic"] = {k: basic.get(k) for k in ("like_count", "comments_count", "timestamp", "permalink")}
+        else:
+            row["errors"]["basic"] = err
         rows.append(row)
     rows.sort(key=lambda r: r.get("published_at_utc") or "")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"collected_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "source": "Instagram Graph API (read-only insights)", "reels": rows}, indent=2) + "\n")
     ok = sum(1 for r in rows for v in r["metrics"].values() if v is not None)
-    print(f"insights: {len(rows)} published Reels, {ok} metric values collected")
+    nb = sum(1 for r in rows if r.get("basic"))
+    print(f"insights: {len(rows)} published Reels, {ok} insight values, {nb} with likes/comments")
+    if rows and ok == 0:
+        print("::warning::no insight metrics: the token likely lacks instagram_manage_insights (founder: add it to the tdl-autopost system user token)")
     return 0
 
 
