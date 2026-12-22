@@ -1,0 +1,29 @@
+{
+  "id": "TDL-F001",
+  "version": 1,
+  "title": "The Usual",
+  "series": "Premium Film",
+  "kind": "emotional_film",
+  "logline": "She only mentioned it once. He remembered: in the memory her saucer has a sugar cube; in the present it doesn't.",
+  "caption": "She only mentioned it once. He remembered.\n\nThe smallest details are often the clearest signs of care: a preference noticed once, kept without being asked.\n\nSend this to someone who remembers the little things.\n\nEducational content, not therapy.",
+  "hashtags": [
+    "#thedatinglens",
+    "#relationships",
+    "#love",
+    "#emotionalintelligence",
+    "#datingadvice"
+  ],
+  "cover_t": 9.6,
+  "status": "approved",
+  "approved_src_sha": "201af34074d692f551102629ea88eab2bebda6fecbbf61c206908f2388ee8613",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "note": "V20 of The Usual, approved by founder Pietro Cappellaro as the permanent quality benchmark (20 review rounds)."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "approved for publication by Claude's film gate: render pixel-identical to the founder-approved V20; src 201af34074d6"
+    }
+  ]
+}
