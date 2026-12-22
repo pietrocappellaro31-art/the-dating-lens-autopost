@@ -5,8 +5,7 @@ name: TDL produce
 #   -> media to the `media` branch (served by raw.githubusercontent.com) -> queue in posts.json (2/day, founder directive 2026-12-22).
 # Free: public-repo Actions minutes, Kokoro runs on the runner's CPU.
 on:
-  schedule:
-    - cron: "17 3,15 * * *"      # twice a day; a no-op when 3 days are already queued
+  # schedule removed 2026-12-22: the old narrated Reel format is retired (founder). Premium films are made by films.yml.
   workflow_dispatch:
     inputs:
       max_new:
