@@ -1,0 +1,41 @@
+name: TDL insights
+
+# Weekly read-only Instagram insights for The Dating Lens's published Reels -> 08_Analytics/insights.json.
+# The daily film studio reads this file to learn what performs. Uses this repo's own IG_ACCESS_TOKEN secret only.
+on:
+  schedule:
+    - cron: "23 6 * * 1"       # Mondays, before the studio's run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdl-state
+  cancel-in-progress: false
+
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      META_API_VERSION: ${{ vars.META_API_VERSION }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect insights
+        run: python build/insights.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 08_Analytics/insights.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "insights $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
