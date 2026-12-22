@@ -32,10 +32,23 @@ token, Actions workflows and analytics live here and nowhere else.
     so the profile reads as one calm, inviting series.
   - Pick a `cover_t` where the hero objects are large, centred and well lit. Every film.py must support `SHOW_TEXT`.
 
+## Caption and hashtag standard (founder, 2026-12-22; enforced by `films/engine/caption.py`, checked before queueing)
+- Instagram allows at most 5 hashtags per Reel, counted across caption and comments, and its search reads caption keywords.
+- meta.json has `hook`, `body`, `cta`, `keywords` and `hashtags`. The disclaimer is added automatically.
+  - `hook`: the first line, at most 125 characters (what shows before "more"). It says what the viewer gets and holds the main
+    search phrase.
+  - `body`: 1-3 short, natural lines using the words people actually search ("texting", "first date", "asking her out").
+  - `cta`: one action only (save, send to someone, or follow).
+  - `keywords`: 2-4 search phrases that must appear in the hook or body.
+  - `hashtags`: 3-5, lower case, at the end only. Use #thedatinglens, the topic tag, 1-2 niche tags and at most one broad tag.
+    Never #fyp, #viral, #reels or #explore.
+- The tone is warm, precise and respectful. No hype, guarantees, manipulation or sexual content. Length is 150-900 characters.
+
 ## How it runs (GitHub Actions, $0)
 - `films.yml` renders films whose code changed, puts outputs on the `media` branch (`films/<ID>/`), and queues films whose
   `meta.json` approval matches the rendered code (`films/engine/queue_films.py`).
-- `publish.yml` publishes due posts. The caps are 2 a day and 14 a week; never raise them.
+- `publish.yml` publishes due posts: 3 a day at 08:00, 12:00 and 19:00 New York time (morning, lunch, evening), capped at
+  3 a day and 21 a week by founder decision of 2026-12-22. Never raise the caps without him.
 - `insights.yml` (Mondays) writes read-only Instagram metrics to `08_Analytics/insights.json`.
 - Before pushing code, run `python -m unittest discover -s tests` and `python build/verify_public.py`.
 

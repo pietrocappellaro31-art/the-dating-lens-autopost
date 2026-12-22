@@ -5,13 +5,12 @@
   "series": "Premium Film",
   "kind": "emotional_film",
   "logline": "She only mentioned it once. He remembered: in the memory her saucer has a sugar cube; in the present it doesn't.",
-  "caption": "She only mentioned it once. He remembered.\n\nThe smallest details are often the clearest signs of care: a preference noticed once, kept without being asked.\n\nSend this to someone who remembers the little things.\n\nEducational content, not therapy.",
   "hashtags": [
     "#thedatinglens",
-    "#relationships",
-    "#love",
+    "#relationshipadvice",
     "#emotionalintelligence",
-    "#datingadvice"
+    "#smallgestures",
+    "#love"
   ],
   "cover_t": 7.4,
   "status": "approved",
@@ -30,5 +29,15 @@
       "note": "typography moved to the engine's type scale (smaller, calmer, inside the Reels text-safe area) and the series cover template added, per founder; already published, kept as the template. src c5aaf51ae34c"
     }
   ],
-  "cover_line": "She only mentioned it once."
+  "cover_line": "She only mentioned it once.",
+  "hook": "She only mentioned it once. He remembered. That is what being listened to looks like.",
+  "body": [
+    "Remembering a small preference is one of the quietest signs of care in a relationship.",
+    "No grand gesture needed, just attention to the little things."
+  ],
+  "cta": "Send this to someone who remembers the little things.",
+  "keywords": [
+    "signs of care",
+    "relationship"
+  ]
 }

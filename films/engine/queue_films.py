@@ -1,4 +1,4 @@
-"""Queues approved premium films into posts.json (2 a day, the same slots as before; never two posts in one slot).
+"""Queues approved premium films into posts.json (3 a day: 08:00, 12:00 and 19:00 New York time; never two posts in one slot).
 
     python films/engine/queue_films.py --media-dir _media
 
@@ -7,6 +7,7 @@ A film is queued only when all of these hold:
   (the approval belongs to the exact code that was rendered and reviewed);
 * qc.json passes every technical check;
 * the MP4 and cover on the media branch hash to what qc.json recorded;
+* the caption passes films/engine/caption.py (hook, keywords, CTA, 3-5 hashtags, disclaimer);
 * the film is not already in posts.json.
 """
 import argparse, datetime as dt, hashlib, json, sys
@@ -14,19 +15,33 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "build"))
-import produce                                      # noqa: E402  (free_slots: same 11:00 / 19:00 ET slots)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from caption import compose, lint                   # noqa: E402
+from zoneinfo import ZoneInfo                       # noqa: E402
 
-PER_DAY = 2
+EASTERN = ZoneInfo("America/New_York")
+SLOTS_ET = ["08:00", "12:00", "19:00"]              # morning, lunch, evening (founder, 2026-12-22)
+PER_DAY = len(SLOTS_ET)
 BUFFER_DAYS = 3
+MIN_LEAD = dt.timedelta(minutes=45)
+
+
+def free_slots(posts, now):
+    taken = {p["scheduled_utc"] for p in posts if p.get("status") not in ("missed", "blocked")}   # retired posts free their slots
+    today = now.astimezone(EASTERN).date(); out = []
+    for d in range(0, 60):
+        day = today + dt.timedelta(days=d)
+        for hhmm in SLOTS_ET:
+            h, m = map(int, hhmm.split(":"))
+            t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=EASTERN).astimezone(dt.timezone.utc)
+            s = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+            if t - now >= MIN_LEAD and s not in taken:
+                out.append(s)
+    return sorted(out)
 
 
 def sha(b):
     return hashlib.sha256(b).hexdigest()
-
-
-def caption_text(meta):
-    tags = " ".join(meta.get("hashtags", []))
-    return (meta["caption"].strip() + ("\n\n" + tags if tags else "")).strip()
 
 
 def main():
@@ -37,7 +52,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     pending = [p for p in posts if p.get("status") == "approved"]
     room = PER_DAY * BUFFER_DAYS - len(pending)
-    slots = produce.free_slots([p for p in posts if p.get("status") not in ("blocked", "missed")], PER_DAY, now)   # retired posts free their slots
+    slots = free_slots(posts, now)
     queued = 0
     for meta_f in sorted((ROOT / "films").glob("TDL-F*/meta.json")):
         meta = json.loads(meta_f.read_text()); fid = meta["id"]
@@ -54,9 +69,12 @@ def main():
         mp4, cover = media / "films" / fid / f"{fid}.mp4", media / "films" / fid / f"{fid}_cover.jpg"
         if sha(mp4.read_bytes()) != qc["mp4_sha"] or sha(cover.read_bytes()) != qc["cover_sha"]:
             print(f"{fid}: media on the branch does not match qc.json; not queued"); continue
+        problems = lint(meta)
+        if problems:
+            print(f"{fid}: caption does not meet the standard, not queued: {problems}"); continue
         if room <= 0 or not slots:
             print(f"{fid}: ready, waiting for a free slot ({len(pending)} queued)"); continue
-        cap = caption_text(meta); cap_rel = f"build/captions/{fid}.txt"
+        cap = compose(meta); cap_rel = f"build/captions/{fid}.txt"
         slot = slots.pop(0)
         post = {"id": f"{fid}-v{meta.get('version', 1)}", "type": "reel", "content_id": fid, "title": meta["title"],
                 "series": meta.get("series"), "palette": None, "experiment": meta.get("kind", "premium_film"),

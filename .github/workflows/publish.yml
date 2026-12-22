@@ -2,7 +2,7 @@ name: TDL publish
 
 # Publishes approved, due Reels from posts.json to @thedatinglens_.
 # Paused unless the repo variable PUBLISH_ENABLED=true (or posts.json "publishing_enabled": true).
-# Slots are Eastern times (07:00, 11:00, 17:00, 21:00 ET; 4 Reels/day).
+# Slots are Eastern times (08:00, 12:00, 19:00 ET; 3 Reels/day: morning, lunch, evening; founder 2026-12-22).
 # Two independent triggers, because GitHub cron can be hours late or silent on new repos:
 #   * cron every 20 minutes
 #   * a self-chaining "chain" run that sleeps until the next slot, publishes, then dispatches the next chain run
