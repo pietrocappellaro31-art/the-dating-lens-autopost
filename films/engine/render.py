@@ -6,7 +6,7 @@ A film folder holds film.py (DUR, frame(t) -> HxWx3 uint8 RGB), audio.py (writes
 and meta.json. Output: <ID>.mp4, <ID>_cover.jpg, <ID>_sheet.jpg (16 frames for review) and qc.json.
 The source hash covers every .py in the film folder and in the engine, so an approval in meta.json is tied to exact code.
 """
-import argparse, hashlib, json, multiprocessing as mp, os, subprocess, sys
+import argparse, hashlib, json, multiprocessing as mp, os, re, subprocess, sys
 from pathlib import Path
 
 ENGINE = Path(__file__).resolve().parent
@@ -37,9 +37,17 @@ def probe(mp4):
     return json.loads(r.stdout)
 
 
+def loudnorm_json(stderr):
+    """the loudnorm summary is the last {...} block that names input_i; ffmpeg may print more lines after it"""
+    blocks = re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", stderr)
+    if not blocks:
+        raise RuntimeError("no loudnorm summary in ffmpeg output:\n" + stderr[-1500:])
+    return json.loads(blocks[-1])
+
+
 def loudness(path):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True)
-    j = json.loads(r.stderr[r.stderr.rfind("{"):])
+    j = loudnorm_json(r.stderr)
     return float(j["input_i"]), float(j["input_tp"])
 
 
@@ -54,7 +62,7 @@ def main():
     subprocess.run([sys.executable, "audio.py"], cwd=film_dir, env=env, check=True)
     # two-pass loudness normalisation: -15 LUFS integrated, true peak headroom so AAC stays under -1 dBTP
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(out / "raw.wav"), "-af", "loudnorm=I=-15:TP=-3:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
-    j = json.loads(r.stderr[r.stderr.rfind("{"):])
+    j = loudnorm_json(r.stderr)
     f = (f"loudnorm=I=-15:TP=-3:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
          f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "raw.wav"), "-af", f, "-ar", "48000", str(out / "mix.wav")], check=True)
@@ -96,4 +104,12 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        rc = main()
+    finally:
+        ap_ = argparse.ArgumentParser(); ap_.add_argument("film_dir"); ap_.add_argument("--out"); ap_.add_argument("--sha-only", action="store_true")
+        o = ap_.parse_args().out
+        for name in ("raw.wav", "mix.wav"):
+            if o:
+                Path(o, name).unlink(missing_ok=True)
+    sys.exit(rc)
