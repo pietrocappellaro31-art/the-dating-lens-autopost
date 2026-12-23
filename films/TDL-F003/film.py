@@ -192,15 +192,15 @@ def frame(t):
     if SHOW_TEXT:
         cv.drawRect(skia.Rect(0, 0, W, 560), skia.Paint(Shader=A.linear((0, 160), (0, 560), [(*BURG_D, 0.0), (*shade(BURG, 0.9), 0.7), (*shade(BURG, 0.95), 0.0)], [0, 0.45, 1])))
         T = A.TYPE
-        if t < 2.2:
-            headline(cv, ["She replies \u201cok\u201d."], -0.3, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=1.9)
-            headline(cv, ["What do you send?"], 0.55, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=1.9)
-        if 2.05 < t < 4.75:
-            headline(cv, ["The worried paragraph"], 2.15, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=4.45)
-            headline(cv, ["reads like pressure."], 2.45, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=4.45)
-        if 4.6 < t < 9.35:
-            headline(cv, ["Answer light."], 4.8, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=9.05)
-            headline(cv, ["Give her something fun to answer."], 6.0, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=9.05)
+        if t < 2.85:
+            headline(cv, ["She replies \u201cok\u201d."], -0.3, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=2.5)
+            headline(cv, ["What do you send?"], 1.5, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=2.5)
+        if 2.6 < t < 5.0:
+            headline(cv, ["The worried paragraph"], 2.66, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=4.75)
+            headline(cv, ["reads like pressure."], 3.5, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=4.45)
+        if 4.9 < t < 9.35:
+            headline(cv, ["Answer light."], 5.0, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=9.05)
+            headline(cv, ["Give her something fun to answer."], 6.4, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=9.05)
         if 9.2 < t < 12.1:
             headline(cv, ["Short and playful"], 9.35, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=11.75)
             headline(cv, ["beats long and worried."], 9.9, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=11.75)

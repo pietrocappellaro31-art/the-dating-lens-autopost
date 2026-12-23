@@ -24,7 +24,7 @@
     "#flirting",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-23",
@@ -33,9 +33,13 @@
     {
       "date": "2026-12-23",
       "note": "voiceover (af_heart) and cover v2 added per founder; re-review pending"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "re-approved by film gate with voiceover (af_heart; GitHub render: every line on cue, voice ends 13.8 s of 14.6) and cover v2; on-screen text re-timed to the voice. src 156ad84bbbf4"
     }
   ],
-  "approved_src_sha": "08d3fbbe6fc4014a1580f2acb12929c86eec0f7fb20396afd13f6c9727b8caea",
+  "approved_src_sha": "156ad84bbbf45b23102cc4ae20396f84ddc12fceaa3ed6b6d110e5c20e0a7143",
   "cover_focus": [
     540,
     1000,
