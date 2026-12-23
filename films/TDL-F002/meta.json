@@ -1,0 +1,36 @@
+{
+  "id": "TDL-F002",
+  "version": 1,
+  "title": "The Invitation",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "\"We should hang out sometime\" lets a whole week slip by. A card that names a day and a place makes it easy to say yes, and the calendar answers.",
+  "cover_t": 7.2,
+  "cover_line": "Name the day. Name the place.",
+  "hook": "How to ask her out without the vague \"we should hang out sometime\": make it easy to say yes.",
+  "body": [
+    "Name a day, a time and a simple plan, and leave her an easy way out.",
+    "A clear invitation feels confident and kind, and it is easier to answer than a maybe."
+  ],
+  "cta": "Save this for your next invitation.",
+  "keywords": [
+    "ask her out",
+    "invitation",
+    "confident"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#askingherout",
+    "#datingtips",
+    "#firstdate",
+    "#dating"
+  ],
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "note": "approved by Claude's film gate: V20 world and engine, type scale and text-safe area respected, QC pass (-14.9 LUFS, TP -3.0), cover and caption lint checked. src a56c31d82629"
+    }
+  ],
+  "approved_src_sha": "a56c31d82629c43aab4ef1d6cf3e6605bf248abc0330fd5411f524ce9e2a5625"
+}
