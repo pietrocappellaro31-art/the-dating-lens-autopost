@@ -1,0 +1,45 @@
+# The Dating Lens: laws of attraction (topic bank)
+
+Founder direction, 2026-12-23: seduction and attraction for adult men. What to reply to her message, what to say,
+how to make her fall for you. Each film = one law, shown through objects (phones and message bubbles, notes, cards,
+calendars, cups, keys, a bench, a doorway), with a weak version and a strong version.
+
+## Used
+| # | Film | Law | Published |
+|---|------|-----|-----------|
+| 1 | TDL-F002 The Invitation | Name the day, name the place (vague "sometime" kills momentum) | 2026-12-24 00:00 UTC |
+
+## Bank (pick, then move to Used)
+Texting and replies
+- She sends a one-word reply: don't chase with a paragraph; answer light and give her something fun to answer.
+- Reply to the feeling, not the facts ("ugh, Monday" -> playful empathy beats a schedule report).
+- Match her length and energy; the longer texter is not the more attractive one.
+- Turn a good chat into a plan within a few days; texting is the bridge, not the date.
+- Callback humour: bring back a detail she said earlier. It shows you listen.
+- Don't interview her: statements and playful assumptions beat question after question.
+- Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
+- She went quiet: one light message, then live your life. No double, triple texts.
+- Answer "what are you looking for?" honestly and calmly.
+- Your first message on a dating app: specific to her profile, not "hey".
+
+What to say, in person
+- Open with an observation about the moment, not a line.
+- Compliment choices (her style, her taste, her laugh), not just looks.
+- Say what you want: "I'd like to see you again" beats hinting.
+- Leave on a high: end the date while it's still great.
+- Lead the plan: suggest the next place instead of "I don't mind, you choose".
+- Slow down your words: calm voice, pauses, eye contact read as confidence.
+- Talk about what excites you; passion is attractive, a CV is not.
+
+Building attraction ("how to make her fall for you")
+- Make her feel understood: listen for the second answer, ask the follow-up.
+- Playfulness creates tension; seriousness all the time kills it.
+- Have a life she wants to join: your plans don't revolve around her reply.
+- Small consistent gestures beat one grand one (The Usual).
+- Be someone who keeps his word: say a time, be there on time.
+- Light physical intent shown respectfully, and always with her clear yes.
+- Vulnerability at the right moment: one honest story beats a perfect image.
+- Handle a no gracefully: it is the most attractive thing a rejected man can do.
+
+Never (CLAUDE.md "Content focus"): negging, jealousy games, making her anxious or insecure on purpose, lying, guilt,
+love-bombing, pressure, ignoring a no.

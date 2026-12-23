@@ -18,6 +18,19 @@ token, Actions workflows and analytics live here and nowhere else.
   blue, ivory and gold, with Crimson Text typography. Audio is original procedural sound only.
 - A missed slot is better than a weak video.
 
+## Content focus (founder, 2026-12-23)
+- The channel is about **seduction and attraction for adult men**: the laws of attraction, what to reply to her message, what
+  to say, how to ask her out, how to flirt, how to build attraction, and how to make her fall for you. Almost every film is
+  on these topics. An emotional film like The Usual is occasional and still about attraction (at most 1 in 10).
+- Titles can follow the series form "Law N: <short law>", e.g. "Law 4: Never answer a question with a paragraph".
+  Number the laws in order of publication (see `ops/topics.md`).
+- Every law is practical and specific: show the weak message or line, then the stronger one, and why it works.
+- Attraction, not manipulation. The laws build real attraction: confidence, playfulness, intent, a full life, good
+  listening, clear plans, leading, tension through humour and honesty. Never teach deception, negging, jealousy games,
+  deliberately making her anxious or insecure, guilt, love-bombing, ignoring a no, or pressure. These hurt the women on the
+  other end, and Instagram removes or limits content that pushes them. `caption.py` blocks the obvious ones.
+- Topic bank and the log of laws already used: `ops/topics.md`. Don't repeat a topic within 14 days.
+
 ## Size, type and cover standard (founder, 2026-12-22)
 - Reels are 1080x1920 (9:16), H.264, Rec.709, 30 fps. QC checks this.
 - Text sits only inside the Reels text-safe area: y 280-1240, x 100-980 (`A.TEXT_SAFE`). Centred lines are at most 820 px
