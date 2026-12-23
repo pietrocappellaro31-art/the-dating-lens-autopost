@@ -1390,31 +1390,6 @@
       "cover_version": 2
     },
     {
-      "id": "TDL-F003-v1",
-      "type": "reel",
-      "content_id": "TDL-F003",
-      "title": "Law 2: The one-word reply",
-      "series": "Premium Film",
-      "palette": null,
-      "experiment": "practical_guidance",
-      "scheduled_utc": "2026-12-24T00:00:00Z",
-      "media": [
-        "films/TDL-F003/TDL-F003.mp4"
-      ],
-      "cover": "films/TDL-F003/TDL-F003_cover.jpg",
-      "caption_file": "build/captions/TDL-F003.txt",
-      "status": "approved",
-      "approval_id": "claude-film-gate-2026-12-23-TDL-F003",
-      "ai_generated": true,
-      "audio_kind": "original_music",
-      "render_version": "film-engine-1",
-      "asset_hashes": {
-        "films/TDL-F003/TDL-F003.mp4": "4a6afc3a0ca1590248ae44167c47e7ebf2f6e1a12a78faadd7ee86a0dee3e6bd",
-        "films/TDL-F003/TDL-F003_cover.jpg": "687cb33541ccff312b22e2a9f40305bdad6f82391f5db5f3d0ba8757b3b84291",
-        "caption": "5f5f3e8aba9a5b298137845216635cd6c5f7eb43fb090cd4ecb3025a793743ae"
-      }
-    },
-    {
       "id": "TDL-0045-v1",
       "type": "reel",
       "content_id": "TDL-0045",
