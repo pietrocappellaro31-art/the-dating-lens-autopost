@@ -44,10 +44,41 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
+def refresh_queued(posts, media):
+    """A queued film that was re-rendered (new engine, cover or voice) either carries its fresh, re-approved media into
+    its queue entry, or leaves the queue until it is approved again. Publishing never sees stale hashes."""
+    changed = 0
+    for p in list(posts):
+        if p.get("status") != "approved" or not str(p.get("content_id", "")).startswith("TDL-F"):
+            continue
+        fid = p["content_id"]; meta_f = ROOT / "films" / fid / "meta.json"; qc_f = media / "films" / fid / "qc.json"
+        if not meta_f.exists() or not qc_f.exists():
+            continue
+        meta = json.loads(meta_f.read_text()); qc = json.loads(qc_f.read_text())
+        want = {f"films/{fid}/{fid}.mp4": qc["mp4_sha"], f"films/{fid}/{fid}_cover.jpg": qc["cover_sha"]}
+        if all(p["asset_hashes"].get(k) == v for k, v in want.items()):
+            continue
+        mp4, cover = media / "films" / fid / f"{fid}.mp4", media / "films" / fid / f"{fid}_cover.jpg"
+        ok = (meta.get("status") == "approved" and meta.get("approved_src_sha") == qc["src_sha"] and qc.get("pass")
+              and sha(mp4.read_bytes()) == qc["mp4_sha"] and sha(cover.read_bytes()) == qc["cover_sha"] and not lint(meta))
+        if ok:
+            cap = compose(meta); cap_rel = f"build/captions/{fid}.txt"
+            (ROOT / cap_rel).write_text(cap + "\n", encoding="utf-8")
+            p.update(title=meta["title"], caption_file=cap_rel, asset_hashes={**want, "caption": sha(cap.encode())},
+                     audio_kind="synthetic_narration" if meta.get("voiceover") else "original_music")
+            print(f"REFRESHED {fid}: queued entry now carries the re-approved render")
+        else:
+            posts.remove(p)
+            print(f"UNQUEUED {fid}: re-rendered media is not approved yet; it will queue again once approved")
+        changed += 1
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--media-dir", required=True); ap.add_argument("--dry", action="store_true"); a = ap.parse_args()
     media = Path(a.media_dir)
     data = json.loads((ROOT / "posts.json").read_text()); posts = data["posts"]
+    changed = refresh_queued(posts, media)
     have = {p["content_id"] for p in posts}
     now = dt.datetime.now(dt.timezone.utc)
     pending = [p for p in posts if p.get("status") == "approved"]
@@ -80,7 +111,7 @@ def main():
                 "series": meta.get("series"), "palette": None, "experiment": meta.get("kind", "premium_film"),
                 "scheduled_utc": slot, "media": [f"films/{fid}/{fid}.mp4"], "cover": f"films/{fid}/{fid}_cover.jpg",
                 "caption_file": cap_rel, "status": "approved", "approval_id": f"claude-film-gate-{now.date().isoformat()}-{fid}",
-                "ai_generated": True, "audio_kind": "original_music", "render_version": "film-engine-1",
+                "ai_generated": True, "audio_kind": "synthetic_narration" if meta.get("voiceover") else "original_music", "render_version": "film-engine-1",
                 "asset_hashes": {f"films/{fid}/{fid}.mp4": qc["mp4_sha"], f"films/{fid}/{fid}_cover.jpg": qc["cover_sha"], "caption": sha(cap.encode())}}
         print(f"QUEUED {fid} '{meta['title']}' at {slot}")
         if not a.dry:
@@ -88,7 +119,7 @@ def main():
             posts.append(post)
         room -= 1; queued += 1
     posts.sort(key=lambda p: p["scheduled_utc"])
-    if not a.dry and queued:
+    if not a.dry and (queued or changed):
         (ROOT / "posts.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     ready = [m for m in (ROOT / "films").glob("TDL-F*/meta.json") if json.loads(m.read_text()).get("status") == "approved"
              and json.loads(m.read_text())["id"] not in have]

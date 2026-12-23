@@ -37,13 +37,22 @@ token, Actions workflows and analytics live here and nowhere else.
   wide; use `A.fit()` so long lines shrink rather than crowd the margins.
 - Type is calm, never shouting. Use the engine scale `A.TYPE`: lead 56, emphasis 82, CTA 50/66, label 24, and hero 112
   for one short phrase only. Show at most two sizes at once. No text larger than hero.
-- Covers come from the fixed series template `films/engine/cover.py`, generated automatically by render.py.
-  - The cover is the film's illustration at `meta.cover_t` without its running text (`SHOW_TEXT = False` in film.py).
-  - On top go the label "THE DATING LENS", a thin gold rule, the title (Crimson Text italic, at most 74 px) and an optional
-    `meta.cover_line` (40 px).
-  - Everything important stays in the centre 3:4 band the profile grid shows (y 240-1680), with the title in y 285-1250,
-    so the profile reads as one calm, inviting series.
-  - Pick a `cover_t` where the hero objects are large, centred and well lit. Every film.py must support `SHOW_TEXT`.
+- Covers (v2, founder 2026-12-23) come from `films/engine/cover.py`, generated automatically by render.py. Minimal and
+  easy on the eye, made to invite a follow:
+  - the colour field rotates ivory -> burgundy -> midnight with the film number, so the grid forms a gentle pattern;
+  - "THE DATING LENS", "LAW" and the law's number (from a "Law N: ..." title, or `meta.law`), the film's illustration
+    inside the brand arch (`meta.cover_t` without running text, cropped around `meta.cover_focus` = [cx, cy, width]),
+    the law's title in Crimson Text italic, and "FOLLOW FOR THE NEXT LAW";
+  - everything inside the centre 3:4 band the profile grid shows (y 240-1680). Check the cover before approving.
+  - Every film.py must support `SHOW_TEXT`.
+
+## Voiceover (founder, 2026-12-23)
+- Every new film has narration: `meta.voice` ("af_heart", the founder's narrator, speed 1.0) and `meta.voiceover`, a list of
+  `{"t": seconds, "text": "..."}` lines that say the on-screen words, each starting when its text appears.
+- `films/engine/voice.py` (Kokoro on GitHub Actions) places the lines, ducks the music under the voice and mixes; QC fails if a
+  line starts more than 0.6 s after its cue or the voice runs past the end. Read `voice.json` on the media branch and keep
+  the on-screen text in step with it; lengthen DUR if the words need it. The text and voice are part of the approved hash.
+- Kokoro isn't installed in Claude's sessions, so voiced films are reviewed from the GitHub render (media branch), then approved.
 
 ## Caption and hashtag standard (founder, 2026-12-22; enforced by `films/engine/caption.py`, checked before queueing)
 - Instagram allows at most 5 hashtags per Reel, counted across caption and comments, and its search reads caption keywords.

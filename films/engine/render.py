@@ -15,8 +15,11 @@ FILM = None
 
 def src_sha(film_dir):
     h = hashlib.sha256()
-    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py", ENGINE / "cover.py"]):   # the code that shapes pixels and sound
+    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py", ENGINE / "cover.py", ENGINE / "voice.py"]):   # the code that shapes pixels and sound
         h.update(p.name.encode()); h.update(p.read_bytes())
+    meta = json.loads((Path(film_dir) / "meta.json").read_text())        # what is spoken, and what the cover shows, is approved too
+    for k in ("voice", "voice_speed", "voiceover", "cover_t", "cover_focus", "cover_title", "title", "law"):
+        if k in meta: h.update(k.encode()); h.update(json.dumps(meta[k], sort_keys=True).encode())
     return h.hexdigest()
 
 
@@ -60,6 +63,15 @@ def main():
     meta = json.loads((film_dir / "meta.json").read_text()); fid = meta["id"]
     env = dict(os.environ, FILM_RAW_WAV=str(out / "raw.wav"), PYTHONPATH=os.pathsep.join([str(film_dir), str(ENGINE)]))
     subprocess.run([sys.executable, "audio.py"], cwd=film_dir, env=env, check=True)
+    voice_lines = None
+    if meta.get("voiceover"):                          # narration over the film's own music (Kokoro, founder 2026-12-23)
+        sys.path.insert(0, str(ENGINE)); import voice as V
+
+        dur_ = float(re.search(r"^DUR\s*=\s*([0-9.]+)", (film_dir / "film.py").read_text(), re.M).group(1))
+        (out / "raw.wav").rename(out / "music.wav")
+        voice_lines = V.mix(out / "music.wav", meta, dur_, out / "raw.wav")
+        (out / "music.wav").unlink(missing_ok=True)
+        (out / "voice.json").write_text(json.dumps(voice_lines, indent=2) + "\n")
     # two-pass loudness normalisation: -15 LUFS integrated, true peak headroom so AAC stays under -1 dBTP
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(out / "raw.wav"), "-af", "loudnorm=I=-15:TP=-3:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
     j = loudnorm_json(r.stderr)
@@ -93,11 +105,13 @@ def main():
         "AAC 48 kHz stereo": bool(au) and au[0]["codec_name"] == "aac" and au[0]["sample_rate"] == "48000" and au[0]["channels"] == 2,
         "duration 6-60 s": 6 <= dur <= 60, "loudness -16..-14 LUFS": -16.0 <= li <= -14.0, "true peak <= -1 dBTP": tp <= -1.0,
     }
+    if voice_lines is not None:
+        import voice as V; checks.update(V.check(voice_lines, meta, dur))
     qc = {"id": fid, "src_sha": src_sha(film_dir), "duration": dur, "lufs": li, "true_peak": tp, "checks": checks,
-          "pass": all(checks.values()), "mp4_sha": hashlib.sha256(mp4.read_bytes()).hexdigest(),
+          "pass": all(checks.values()), "voice": voice_lines, "mp4_sha": hashlib.sha256(mp4.read_bytes()).hexdigest(),
           "cover_sha": hashlib.sha256((out / f"{fid}_cover.jpg").read_bytes()).hexdigest()}
     (out / "qc.json").write_text(json.dumps(qc, indent=2) + "\n")
-    for p in ("raw.wav", "mix.wav"):
+    for p in ("raw.wav", "mix.wav", "music.wav"):
         (out / p).unlink(missing_ok=True)
     print(json.dumps(qc, indent=2))
     return 0 if qc["pass"] else 1
@@ -109,7 +123,7 @@ if __name__ == "__main__":
     finally:
         ap_ = argparse.ArgumentParser(); ap_.add_argument("film_dir"); ap_.add_argument("--out"); ap_.add_argument("--sha-only", action="store_true")
         o = ap_.parse_args().out
-        for name in ("raw.wav", "mix.wav"):
+        for name in ("raw.wav", "mix.wav", "music.wav"):
             if o:
                 Path(o, name).unlink(missing_ok=True)
     sys.exit(rc)

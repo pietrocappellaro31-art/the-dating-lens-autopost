@@ -24,12 +24,52 @@
     "#flirting",
     "#datingadvice"
   ],
-  "status": "approved",
+  "status": "draft",
   "history": [
     {
       "date": "2026-12-23",
       "note": "approved by Claude's film gate: Law 2, phone-and-bubbles film in the V20 room; type scale and text-safe area respected; QC pass (-15.0 LUFS, TP -3.0); cover and caption lint checked. src 08d3fbbe6fc4"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "voiceover (af_heart) and cover v2 added per founder; re-review pending"
     }
   ],
-  "approved_src_sha": "08d3fbbe6fc4014a1580f2acb12929c86eec0f7fb20396afd13f6c9727b8caea"
+  "approved_src_sha": "08d3fbbe6fc4014a1580f2acb12929c86eec0f7fb20396afd13f6c9727b8caea",
+  "cover_focus": [
+    540,
+    1000,
+    880
+  ],
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "She replies: ok."
+    },
+    {
+      "t": 1.25,
+      "text": "What do you send?"
+    },
+    {
+      "t": 2.25,
+      "text": "The worried paragraph reads like pressure."
+    },
+    {
+      "t": 4.85,
+      "text": "Instead, answer light."
+    },
+    {
+      "t": 6.25,
+      "text": "Give her something fun to answer."
+    },
+    {
+      "t": 9.4,
+      "text": "Short and playful beats long and worried."
+    },
+    {
+      "t": 12.1,
+      "text": "Follow for more laws of attraction."
+    }
+  ]
 }

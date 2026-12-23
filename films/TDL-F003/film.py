@@ -14,7 +14,7 @@ from art import W, H, C, cl, ss, eo, eio, lerp
 
 BURG = (104, 26, 38); BURG_D = (50, 12, 20); IVORY = (243, 235, 221); GOLD = (214, 172, 108); GOLD_L = (246, 214, 150)
 NAVY = (30, 44, 82); NAVY_D = (16, 24, 48); NIGHT = (14, 20, 40); INK = (40, 46, 74)
-DUR = 13.0
+DUR = 14.6
 GROUND = 1440.0
 ARCH = dict(x0=90.0, x1=990.0, top=GROUND + 34 - 280.0 * 900.0 / 270.0, bot=GROUND + 34)
 SHOW_TEXT = True
@@ -201,12 +201,12 @@ def frame(t):
         if 4.6 < t < 9.35:
             headline(cv, ["Answer light."], 4.8, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=9.05)
             headline(cv, ["Give her something fun to answer."], 6.0, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=9.05)
-        if 9.2 < t < 11.2:
-            headline(cv, ["Short and playful"], 9.35, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=10.9)
-            headline(cv, ["beats long and worried."], 9.65, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=10.9)
-        if t > 11.05:
-            headline(cv, ["Follow for more", "laws of attraction."], 11.15, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
-            a = ss((t - 11.85) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
+        if 9.2 < t < 12.1:
+            headline(cv, ["Short and playful"], 9.35, t, 330, (T["lead"],), ("SemiBold",), (IVORY,), 0, out=11.75)
+            headline(cv, ["beats long and worried."], 9.9, t, 430, (T["emphasis"],), ("SemiBoldItalic",), (GOLD_L,), 0, out=11.75)
+        if t > 11.95:
+            headline(cv, ["Follow for more", "laws of attraction."], 12.05, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
+            a = ss((t - 12.75) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 
 

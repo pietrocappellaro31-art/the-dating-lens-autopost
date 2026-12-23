@@ -32,5 +32,11 @@
       "note": "approved by Claude's film gate: V20 world and engine, type scale and text-safe area respected, QC pass (-14.9 LUFS, TP -3.0), cover and caption lint checked. src a56c31d82629"
     }
   ],
-  "approved_src_sha": "a56c31d82629c43aab4ef1d6cf3e6605bf248abc0330fd5411f524ce9e2a5625"
+  "approved_src_sha": "a56c31d82629c43aab4ef1d6cf3e6605bf248abc0330fd5411f524ce9e2a5625",
+  "cover_focus": [
+    560,
+    1180,
+    1060
+  ],
+  "law": 1
 }

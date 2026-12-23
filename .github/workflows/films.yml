@@ -34,8 +34,17 @@ jobs:
 
       - name: Tools
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libfontconfig1 >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libfontconfig1 espeak-ng >/dev/null
           pip install -q "skia-python==144.1" numpy pillow opencv-python-headless
+          # voiceover (founder 2026-12-23): Kokoro-82M on CPU torch; torch pinned (2.16 removed torch.jit.script, needed via misaki/spaCy)
+          pip install -q "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" soundfile
+
+      - name: Cache Kokoro model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: tdl-kokoro-v1
 
       - name: Current media branch
         run: |
