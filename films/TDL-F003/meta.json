@@ -1,0 +1,35 @@
+{
+  "id": "TDL-F003",
+  "version": 1,
+  "title": "Law 2: The one-word reply",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "She replies \"ok\". The worried paragraph grows until it pushes her off the screen and gets left on read; it deletes itself, a short playful line goes out, and she answers warmly.",
+  "cover_t": 9.0,
+  "cover_line": "Answer light. Give her something fun to answer.",
+  "hook": "What to reply when she texts \"ok\": skip the worried paragraph and answer light and playful.",
+  "body": [
+    "A long anxious text after a one-word reply reads like pressure.",
+    "A short, playful line gives her something fun to answer, and keeps the texting easy."
+  ],
+  "cta": "Follow for more laws of attraction.",
+  "keywords": [
+    "what to reply",
+    "texting",
+    "playful"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#textingtips",
+    "#flirting",
+    "#datingadvice"
+  ],
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "note": "approved by Claude's film gate: Law 2, phone-and-bubbles film in the V20 room; type scale and text-safe area respected; QC pass (-15.0 LUFS, TP -3.0); cover and caption lint checked. src 08d3fbbe6fc4"
+    }
+  ],
+  "approved_src_sha": "08d3fbbe6fc4014a1580f2acb12929c86eec0f7fb20396afd13f6c9727b8caea"
+}

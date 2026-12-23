@@ -7,11 +7,11 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 ## Used
 | # | Film | Law | Published |
 |---|------|-----|-----------|
-| 1 | TDL-F002 The Invitation | Name the day, name the place (vague "sometime" kills momentum) | 2026-12-24 00:00 UTC |
+| 1 | TDL-F002 The Invitation | Name the day, name the place (vague "sometime" kills momentum) | 2026-12-23 18:3x UTC |
+| 2 | TDL-F003 Law 2: The one-word reply | She texts "ok": answer light and playful, not with a worried paragraph | 2026-12-24 00:00 UTC (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- She sends a one-word reply: don't chase with a paragraph; answer light and give her something fun to answer.
 - Reply to the feeling, not the facts ("ugh, Monday" -> playful empathy beats a schedule report).
 - Match her length and energy; the longer texter is not the more attractive one.
 - Turn a good chat into a plan within a few days; texting is the bridge, not the date.
