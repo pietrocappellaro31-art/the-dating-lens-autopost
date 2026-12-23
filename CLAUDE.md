@@ -9,7 +9,7 @@ token, Actions workflows and analytics live here and nowhere else.
   `italian-before-italy-autopost`, `two-tomorrows-*`, `nomadique` and others), even though the same GitHub account can reach them.
 - Never copy secrets, tokens, posts, captions, films or settings between channels.
 - Each channel has its own repo, its own `IG_ACCESS_TOKEN` secret and its own scheduled task. The Dating Lens's task is
-  "TDL daily film studio".
+  "TDL film studio" (the older "TDL daily film studio" was turned off on 2026-12-23).
 
 ## Standard
 - Every video must match **The Usual V20** (`films/TDL-F001/`), the premium animated film approved by the founder.
