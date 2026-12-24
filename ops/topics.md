@@ -11,6 +11,7 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 2 | TDL-F003 Law 2: The one-word reply | She texts "ok": answer light and playful, not with a worried paragraph | 2026-12-24 00:00 UTC |
 | 3 | TDL-F004 Law 3: Leave while it's still great | End the date at the high point and ask for the next one | approved 2026-12-24 (queued) |
 | 4 | TDL-F005 Law 4: Lead the plan | Suggest a specific place instead of "I don't mind, you choose" | approved 2026-12-24 (queued) |
+| 5 | TDL-F006 Law 5: One message, then live your life | She went quiet: one light message, no double texting, then get on with your week | approved 2026-12-24 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -20,7 +21,6 @@ Texting and replies
 - Callback humour: bring back a detail she said earlier. It shows you listen.
 - Don't interview her: statements and playful assumptions beat question after question.
 - Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
-- She went quiet: one light message, then live your life. No double, triple texts.
 - Answer "what are you looking for?" honestly and calmly.
 - Your first message on a dating app: specific to her profile, not "hey".
 

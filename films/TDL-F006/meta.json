@@ -6,7 +6,11 @@
   "kind": "practical_guidance",
   "logline": "Her last text was Tuesday. \"hey?\", \"hello?\", \"did I do something?\" pile up on three days and the screen dims. They pop back out; one light message goes out, the phone lies face down, and his life fills the table: books, two tickets, a steaming coffee. The face-down phone glows quietly; he is in no hurry.",
   "cover_t": 10.0,
-  "cover_focus": [560, 1160, 900],
+  "cover_focus": [
+    560,
+    1160,
+    900
+  ],
   "cover_line": "Her reply can wait. Your life won't.",
   "hook": "What to do when she stops texting back: send one light message, then live your life. No double texting.",
   "body": [
@@ -14,22 +18,62 @@
     "One warm, easy text (\"Hope your week's been good! Tell me about the trip.\") leaves the door open. Then put the phone down and get on with your week."
   ],
   "cta": "Follow for the next law of attraction.",
-  "keywords": ["stops texting back", "double texting", "texting"],
-  "hashtags": ["#thedatinglens", "#doubletexting", "#textingadvice", "#selfrespect"],
-  "status": "draft",
-  "approved_src_sha": null,
+  "keywords": [
+    "stops texting back",
+    "double texting",
+    "texting"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#doubletexting",
+    "#textingadvice",
+    "#selfrespect"
+  ],
+  "status": "approved",
+  "approved_src_sha": "9eff40a3ad8a6bf4dd3e792a47e35a5c8254bb92d1671035a15185e80ff4e035",
   "voice": "af_heart",
   "voiceover": [
-    {"t": 0.1, "text": "She went quiet."},
-    {"t": 1.1, "text": "So you send three more."},
-    {"t": 3.35, "text": "Double texting feels like a chase."},
-    {"t": 5.5, "text": "Send one light message."},
-    {"t": 7.0, "text": "Then live your life."},
-    {"t": 9.3, "text": "Her reply can wait."},
-    {"t": 10.5, "text": "Your life won't."},
-    {"t": 11.9, "text": "Follow for more laws of attraction."}
+    {
+      "t": 0.1,
+      "text": "She went quiet."
+    },
+    {
+      "t": 1.1,
+      "text": "So you send three more."
+    },
+    {
+      "t": 3.35,
+      "text": "Double texting feels like a chase."
+    },
+    {
+      "t": 5.5,
+      "text": "Send one light message."
+    },
+    {
+      "t": 7.0,
+      "text": "Then live your life."
+    },
+    {
+      "t": 9.3,
+      "text": "Her reply can wait."
+    },
+    {
+      "t": 10.5,
+      "text": "Your life won't."
+    },
+    {
+      "t": 11.9,
+      "text": "Follow for more laws of attraction."
+    }
   ],
   "history": [
-    {"date": "2026-12-24", "note": "draft by Claude's film studio: Law 5, chasing texts deleted, one light message, phone face down while books, tickets and a steaming coffee fill the table (camera push-in); stills and cover checked locally; voiced render pending on GitHub"}
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 5, chasing texts deleted, one light message, phone face down while books, tickets and a steaming coffee fill the table (camera push-in); stills and cover checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 5, chasing texts deleted, one light message, phone laid face down on its stand while books, tickets and a steaming coffee fill the table (camera push-in); round 2 kept the stand with the phone and closed an empty beat; GitHub voiced render: every line on cue (<=0.11 s), voice ends 13.62 s of 14.3; QC pass (-15.2 LUFS, TP -3.0); cover (ivory) checked in grid and feed crops; caption lint clean. src 9eff40a3ad8a"
+    }
   ]
 }
