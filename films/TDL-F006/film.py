@@ -36,10 +36,10 @@ CHASE = [("Wed 9:14 pm", "hey?", 1.6), ("Thu 8:02 pm", "hello?", 2.2), ("Fri 10:
 LIGHT = "Hope your week's been good! Tell me about the trip."
 T_DEL0, T_DEL1 = 4.9, 5.4
 T_S0, T_S1 = 5.6, 6.35
-T_LIE0, T_LIE1 = 7.0, 7.5
-T_SLIDE0, T_SLIDE1 = 7.5, 8.05
-T_BOOKS, T_CUP, T_TICK = 7.85, 8.1, 8.4
-T_ZOOM0, T_ZOOM1 = 7.35, 8.7
+T_LIE0, T_LIE1 = 6.85, 7.45
+T_SLIDE0, T_SLIDE1 = 7.4, 7.95
+T_BOOKS, T_CUP, T_TICK = 7.55, 7.75, 8.05
+T_ZOOM0, T_ZOOM1 = 7.2, 8.5
 T_GLOW = 9.1
 
 
@@ -170,8 +170,8 @@ def glow_k(t):
     return 0.55 * math.exp(-((u - 0.25) / 0.2) ** 2) + 0.55 * math.exp(-((u - 0.85) / 0.2) ** 2) + 0.45 * ss((u - 1.0) / 0.6)
 
 
-def stand(cv):
-    A.fill(cv, A.rrect(PX0 + 40, GROUND - 26, PW - 80, 26, 8), (0, 0, 0), shader=A.linear((0, GROUND - 26), (0, GROUND), [(*GOLD_L, 1), (*GOLD, 1), (120, 84, 40, 1)]))
+def stand(cv, dx=0.0):
+    A.fill(cv, A.rrect(PX0 + 40 + dx, GROUND - 26, PW - 80, 26, 8), (0, 0, 0), shader=A.linear((0, GROUND - 26), (0, GROUND), [(*GOLD_L, 1), (*GOLD, 1), (120, 84, 40, 1)]))
 
 
 def phone(cv, t, reflect=False):
@@ -186,20 +186,22 @@ def phone(cv, t, reflect=False):
         screen(cv, t)
         cv.restore()
         stand(cv); return
-    # lying face down: a thin navy slab with a gold edge, its back's camera ring just visible
+    # lying face down on its brass stand: a thin navy slab with a gold edge; the two slide aside together
     x = slab_x(t); u = (k - 0.5) / 0.5; th = lerp(60.0, SLAB, eo(u))
     jit = 2.0 * math.sin(t * 90) * (glow_k(t) > 0.2 and t < T_GLOW + 1.1)
     x0 = x - PW / 2 + jit
     g = glow_k(t)
+    stand(cv, x - 540.0)
+    GR = GROUND - 26.0
     if g > 0 and not reflect:
-        A.fill(cv, A.ellipse(x + jit, GROUND - 6, PW * 0.6, 46), (255, 236, 214), 0.42 * g, 26)
-        A.fill(cv, A.ellipse(x + jit + PW * 0.42, GROUND - 4, 60, 20), (255, 244, 230), 0.5 * g, 12)
-        A.fill(cv, A.ellipse(x + jit, GROUND + 2, PW * 0.52, 8), (255, 248, 236), 0.6 * g, 4)
-    if not reflect: A.fill(cv, A.rrect(x0 + 4, GROUND - th - 2, PW, th, 10), (14, 4, 8), 0.0)
-    A.fill(cv, A.rrect(x0, GROUND - th, PW, th, min(th / 2, 10)), (0, 0, 0), shader=A.linear((0, GROUND - th), (0, GROUND), [(*shade(NAVY, 1.3), 1), (*NAVY_D, 1)]))
-    A.stroke(cv, A.rrect(x0, GROUND - th, PW, th, min(th / 2, 10)), GOLD, 2.0, 0.85)
-    A.stroke(cv, A.path([(x0 + 18, GROUND - th + 3), (x0 + PW - 18, GROUND - th + 3)], False, False), GOLD_L, 1.0, 0.5)
-    if g > 0: A.stroke(cv, A.path([(x0 + 14, GROUND - 1), (x0 + PW - 14, GROUND - 1)], False, False), (255, 246, 232), 2.5, 0.9 * g)
+        A.fill(cv, A.ellipse(x + jit, GR - 6, PW * 0.6, 46), (255, 236, 214), 0.42 * g, 26)
+        A.fill(cv, A.ellipse(x + jit + PW * 0.42, GR - 4, 60, 20), (255, 244, 230), 0.5 * g, 12)
+        A.fill(cv, A.ellipse(x + jit, GROUND - 2, PW * 0.52, 8), (255, 248, 236), 0.6 * g, 4)
+    if not reflect: A.fill(cv, A.rrect(x0 + 4, GR - th - 2, PW, th, 10), (14, 4, 8), 0.0)
+    A.fill(cv, A.rrect(x0, GR - th, PW, th, min(th / 2, 10)), (0, 0, 0), shader=A.linear((0, GR - th), (0, GROUND), [(*shade(NAVY, 1.3), 1), (*NAVY_D, 1)]))
+    A.stroke(cv, A.rrect(x0, GR - th, PW, th, min(th / 2, 10)), GOLD, 2.0, 0.85)
+    A.stroke(cv, A.path([(x0 + 18, GR - th + 3), (x0 + PW - 18, GR - th + 3)], False, False), GOLD_L, 1.0, 0.5)
+    if g > 0: A.stroke(cv, A.path([(x0 + 14, GR - 1), (x0 + PW - 14, GR - 1)], False, False), (255, 246, 232), 2.5, 0.9 * g)
 
 
 # ------------------------------------------------------------------ his life
@@ -278,7 +280,7 @@ def scene(cv, t):
     cv.drawRect(skia.Rect(0, GROUND, W, H), skia.Paint(Shader=A.linear((0, GROUND), (0, GROUND + 380), [(*shade(BURG, 0.62), 0.0), (*BURG_D, 0.85)])))
     cv.restore()
     if lie_k(t) <= 0: A.fill(cv, A.ellipse(540, GROUND + 4, 250, 16), (16, 4, 8), 0.55, 10)
-    else: A.fill(cv, A.ellipse(slab_x(t), GROUND + 3, PW * 0.52, 10), (16, 4, 8), 0.5, 8)
+    else: A.fill(cv, A.ellipse(slab_x(t), GROUND + 3, PW * 0.45, 10), (16, 4, 8), 0.5, 8)
     if t > T_BOOKS: A.fill(cv, A.ellipse(480, GROUND + 3, 120, 10), (16, 4, 8), 0.45, 8)
     if t > T_CUP: A.fill(cv, A.ellipse(lerp(1150.0, 725.0, eo((t - T_CUP) / 0.45)), GROUND + 3, 96, 10), (16, 4, 8), 0.45, 8)
     phone(cv, t)
