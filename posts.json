@@ -1421,6 +1421,31 @@
       "last_error": null
     },
     {
+      "id": "TDL-F004-v1",
+      "type": "reel",
+      "content_id": "TDL-F004",
+      "title": "Law 3: Leave while it’s still great",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-24T13:00:00Z",
+      "media": [
+        "films/TDL-F004/TDL-F004.mp4"
+      ],
+      "cover": "films/TDL-F004/TDL-F004_cover.jpg",
+      "caption_file": "build/captions/TDL-F004.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-24-TDL-F004",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F004/TDL-F004.mp4": "d24d3398fd8d5df8982db7e1c25351a16c0813a2375269ce0a20b987a31384f1",
+        "films/TDL-F004/TDL-F004_cover.jpg": "65335618e792a57e03c253777d38673a5147ecff1856fcc8086e40d3a738a003",
+        "caption": "2b4e8bbadc8de12eb1c103bcd95595107e17cc2903a96b3ffa1be3067b7b0927"
+      }
+    },
+    {
       "id": "TDL-0045-v1",
       "type": "reel",
       "content_id": "TDL-0045",
@@ -1446,6 +1471,31 @@
         "caption": "60d01e3a375e22aa79fc03aefc0a6c57a8ad2b2ab41a4a902d2510e1f2a7b332"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-F005-v1",
+      "type": "reel",
+      "content_id": "TDL-F005",
+      "title": "Law 4: Lead the plan",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-24T17:00:00Z",
+      "media": [
+        "films/TDL-F005/TDL-F005.mp4"
+      ],
+      "cover": "films/TDL-F005/TDL-F005_cover.jpg",
+      "caption_file": "build/captions/TDL-F005.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-24-TDL-F005",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F005/TDL-F005.mp4": "54ef6624c6138ae7e95956d045c6aae2e3d3790d043e9d9aa231815200553fa6",
+        "films/TDL-F005/TDL-F005_cover.jpg": "ea9a63238807d9106e4eb0ec8a04ca7442f033cbc4ad7a97982da74a6263d849",
+        "caption": "f80c4aca882e104d24c723edf6e1d3a76cf6e0277c212a0c9133059be666e8a0"
+      }
     },
     {
       "id": "TDL-0046-v1",
