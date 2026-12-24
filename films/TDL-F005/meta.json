@@ -6,7 +6,11 @@
   "kind": "practical_guidance",
   "logline": "She asks where to go. \"I don't mind, you choose\": a dashed route wanders the map in loops and greys out. It pulls back into the pin; one gold route runs straight to a small wine bar, whose window lights and awning unrolls.",
   "cover_t": 9.0,
-  "cover_focus": [540, 990, 740],
+  "cover_focus": [
+    540,
+    990,
+    740
+  ],
   "cover_line": "Suggest the place. Let her say yes.",
   "hook": "How to plan a date when she says \"I don't mind, you choose\": suggest one specific place and let her say yes.",
   "body": [
@@ -14,22 +18,62 @@
     "Leading the plan is attractive: \"I know a little wine bar, ten minutes away. Shall we?\" She can still say no, but now there is something easy to say yes to."
   ],
   "cta": "Send this to a friend who always says \"I don't mind\".",
-  "keywords": ["plan a date", "suggest", "leading"],
-  "hashtags": ["#thedatinglens", "#dateideas", "#datingtipsformen", "#confidence"],
+  "keywords": [
+    "plan a date",
+    "suggest",
+    "leading"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#dateideas",
+    "#datingtipsformen",
+    "#confidence"
+  ],
   "status": "draft",
   "approved_src_sha": null,
   "voice": "af_heart",
   "voiceover": [
-    {"t": 0.1, "text": "She asks where to go."},
-    {"t": 1.4, "text": "I don't mind. You choose."},
-    {"t": 3.65, "text": "And the evening goes nowhere."},
-    {"t": 5.4, "text": "Lead the plan instead."},
-    {"t": 6.75, "text": "I know a little wine bar, ten minutes away. Shall we?"},
-    {"t": 9.6, "text": "Suggest the place."},
-    {"t": 10.65, "text": "Let her say yes."},
-    {"t": 11.8, "text": "Follow for more laws of attraction."}
+    {
+      "t": 0.1,
+      "text": "She asks where to go."
+    },
+    {
+      "t": 1.4,
+      "text": "I don't mind. You choose."
+    },
+    {
+      "t": 3.65,
+      "text": "And the evening goes nowhere."
+    },
+    {
+      "t": 5.4,
+      "text": "Lead the plan instead."
+    },
+    {
+      "t": 6.75,
+      "text": "I know a little wine bar, ten minutes away. Shall we?"
+    },
+    {
+      "t": 9.8,
+      "text": "Suggest the place."
+    },
+    {
+      "t": 10.95,
+      "text": "Let her say yes."
+    },
+    {
+      "t": 12.05,
+      "text": "Follow for more laws of attraction."
+    }
   ],
   "history": [
-    {"date": "2026-12-24", "note": "draft by Claude's film studio: Law 4, framed city map (wandering dashed route vs one gold route to a wine bar that lights up) in the V20 room; stills and cover checked locally; voiced render pending on GitHub"}
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 4, framed city map (wandering dashed route vs one gold route to a wine bar that lights up) in the V20 room; stills and cover checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "round 2: on-screen text re-timed to the GitHub voice render (quote held until the voice ends; last three cues follow the voice)"
+    }
   ]
 }

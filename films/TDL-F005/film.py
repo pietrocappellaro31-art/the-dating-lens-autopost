@@ -217,15 +217,15 @@ def frame(t):
         if 3.55 < t < 5.4:
             headline(cv, ["And the evening"], 3.65, t, 330, (T["lead"],), L, (IVORY,), 0, out=5.1)
             headline(cv, ["goes nowhere."], 4.15, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=5.1)
-        if 5.3 < t < 9.6:
-            headline(cv, ["Lead the plan instead."], 5.4, t, 330, (T["lead"],), L, (IVORY,), 0, out=9.3)
-            headline(cv, ["\u201cI know a little wine bar,", "ten minutes away. Shall we?\u201d"], 6.75, t, 430, (T["emphasis"], T["emphasis"]), E * 2, (GOLD_L, GOLD_L), 92, out=9.3, stagger=1.1)
-        if 9.5 < t < 11.75:
-            headline(cv, ["Suggest the place."], 9.6, t, 330, (T["lead"],), L, (IVORY,), 0, out=11.45)
-            headline(cv, ["Let her say yes."], 10.65, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=11.45)
-        if t > 11.65:
-            headline(cv, ["Follow for more", "laws of attraction."], 11.8, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
-            a = ss((t - 12.5) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
+        if 5.3 < t < 9.95:
+            headline(cv, ["Lead the plan instead."], 5.4, t, 330, (T["lead"],), L, (IVORY,), 0, out=9.6)
+            headline(cv, ["\u201cI know a little wine bar,", "ten minutes away. Shall we?\u201d"], 6.75, t, 430, (T["emphasis"], T["emphasis"]), E * 2, (GOLD_L, GOLD_L), 92, out=9.6, stagger=1.1)
+        if 9.7 < t < 12.05:
+            headline(cv, ["Suggest the place."], 9.8, t, 330, (T["lead"],), L, (IVORY,), 0, out=11.75)
+            headline(cv, ["Let her say yes."], 10.95, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=11.75)
+        if t > 11.95:
+            headline(cv, ["Follow for more", "laws of attraction."], 12.05, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
+            a = ss((t - 12.75) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 
 
