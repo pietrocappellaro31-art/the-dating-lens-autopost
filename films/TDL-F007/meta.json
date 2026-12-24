@@ -54,15 +54,15 @@
       "text": "You look like you'd be ruthless at board games."
     },
     {
-      "t": 9.45,
+      "t": 9.25,
       "text": "Questions ask for facts."
     },
     {
-      "t": 10.65,
+      "t": 10.8,
       "text": "A guess invites a story."
     },
     {
-      "t": 11.95,
+      "t": 12.35,
       "text": "Follow for more laws of attraction."
     }
   ],
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-24",
       "note": "draft by Claude's film studio: Law 6, question cards shrink a candle flame until it gutters; they topple like dominoes; one playful guess makes the flame bloom and the glasses drift closer; stills checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "round 2: GitHub voiced render had the CTA ending 0.3 s past the end; close retimed (9.25 / 10.8 / 12.35) and DUR 14.2 -> 14.6"
     }
   ]
 }

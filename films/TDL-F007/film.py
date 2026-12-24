@@ -15,7 +15,7 @@ from art import W, H, C, cl, ss, eo, eio, lerp
 
 BURG = (104, 26, 38); BURG_D = (50, 12, 20); IVORY = (243, 235, 221); GOLD = (214, 172, 108); GOLD_L = (246, 214, 150)
 NAVY = (30, 44, 82); NAVY_D = (16, 24, 48); INK = (40, 46, 74); CARD = (240, 232, 216)
-DUR = 14.2
+DUR = 14.6
 GROUND = 1440.0
 ARCH = dict(x0=90.0, x1=990.0, top=GROUND + 34 - 280.0 * 900.0 / 270.0, bot=GROUND + 34)
 SHOW_TEXT = True
@@ -228,14 +228,14 @@ def frame(t):
         if 2.85 < t < 5.15:
             headline(cv, ["It starts to feel"], 2.95, t, 330, (T["lead"],), L, (IVORY,), 0, out=4.9)
             headline(cv, ["like an interview."], 3.7, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=4.9)
-        if 5.1 < t < 9.45:
-            headline(cv, ["Make a playful guess instead."], 5.25, t, 330, (T["lead"],), L, (IVORY,), 0, out=9.15)
-        if 9.3 < t < 11.95:
-            headline(cv, ["Questions ask for facts."], 9.45, t, 330, (T["lead"],), L, (IVORY,), 0, out=11.65)
-            headline(cv, ["A guess invites a story."], 10.65, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=11.65)
-        if t > 11.85:
-            headline(cv, ["Follow for more", "laws of attraction."], 11.95, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
-            a = ss((t - 12.65) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
+        if 5.1 < t < 9.3:
+            headline(cv, ["Make a playful guess instead."], 5.25, t, 330, (T["lead"],), L, (IVORY,), 0, out=8.95)
+        if 9.1 < t < 12.35:
+            headline(cv, ["Questions ask for facts."], 9.2, t, 330, (T["lead"],), L, (IVORY,), 0, out=12.0)
+            headline(cv, ["A guess invites a story."], 10.75, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=12.0)
+        if t > 12.2:
+            headline(cv, ["Follow for more", "laws of attraction."], 12.3, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
+            a = ss((t - 13.0) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 
 
