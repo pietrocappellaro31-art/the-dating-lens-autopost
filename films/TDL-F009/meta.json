@@ -54,15 +54,15 @@
       "text": "You picked the best song in this whole bar."
     },
     {
-      "t": 9.55,
+      "t": 9.2,
       "text": "Anyone can notice her looks."
     },
     {
-      "t": 11.1,
+      "t": 10.85,
       "text": "Her taste is all hers."
     },
     {
-      "t": 12.4,
+      "t": 12.3,
       "text": "Follow for more laws of attraction."
     }
   ],
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-24",
       "note": "draft by Claude's film studio: Law 8, a jukebox returns the coin of a generic compliment; a compliment on her song choice is accepted, the record plays and light climbs the arches; stills checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "round 2: GitHub voiced render had the CTA ending 0.26 s too late; close retimed (9.2 / 10.85 / 12.3)"
     }
   ]
 }

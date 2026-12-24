@@ -232,15 +232,15 @@ def frame(t):
         if 2.9 < t < 5.0:
             headline(cv, ["She\u2019s heard it"], 3.0, t, 330, (T["lead"],), L, (IVORY,), 0, out=4.75)
             headline(cv, ["a hundred times."], 3.55, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=4.75)
-        if 4.95 < t < 9.6:
-            headline(cv, ["Compliment her choices instead."], 5.1, t, 330, (T["lead"],), L, (IVORY,), 0, out=9.3)
-            headline(cv, ["\u201cYou picked the best song", "in this whole bar.\u201d"], 6.95, t, 430, (T["emphasis"], T["emphasis"]), E * 2, (GOLD_L, GOLD_L), 92, out=9.3, stagger=0.9)
-        if 9.45 < t < 12.4:
-            headline(cv, ["Anyone can notice her looks."], 9.55, t, 330, (T["lead"],), L, (IVORY,), 0, out=12.05)
-            headline(cv, ["Her taste is all hers."], 11.1, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=12.05)
-        if t > 12.25:
-            headline(cv, ["Follow for more", "laws of attraction."], 12.35, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
-            a = ss((t - 13.05) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
+        if 4.95 < t < 9.3:
+            headline(cv, ["Compliment her choices instead."], 5.1, t, 330, (T["lead"],), L, (IVORY,), 0, out=9.0)
+            headline(cv, ["\u201cYou picked the best song", "in this whole bar.\u201d"], 6.95, t, 430, (T["emphasis"], T["emphasis"]), E * 2, (GOLD_L, GOLD_L), 92, out=9.0, stagger=0.9)
+        if 9.1 < t < 12.25:
+            headline(cv, ["Anyone can notice her looks."], 9.2, t, 330, (T["lead"],), L, (IVORY,), 0, out=11.95)
+            headline(cv, ["Her taste is all hers."], 10.85, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=11.95)
+        if t > 12.1:
+            headline(cv, ["Follow for more", "laws of attraction."], 12.2, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
+            a = ss((t - 12.9) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 
 

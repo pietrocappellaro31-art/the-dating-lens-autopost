@@ -29,8 +29,8 @@
     "#conversationtips",
     "#flirting"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "3688b85a40a93acca51198df679438101241e87c6a7d935d88220f242fa41a65",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -78,6 +78,10 @@
     {
       "date": "2026-12-24",
       "note": "round 3: cover framing widened (880 px) so both glasses sit inside the arch"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 6, question cards shrink a candle flame until it gutters and smokes; they topple like dominoes; one playful guess makes the flame bloom and the glasses drift closer. Round 1 enlarged the scene and card type, faded fallen cards; round 2 retimed the close (DUR 14.6); round 3 widened the cover. GitHub voiced render: every line on cue (<=0.11 s), voice ends 14.07 s of 14.6; QC pass (-15.3 LUFS); cover (burgundy) checked in grid and feed crops; caption lint clean. src 3688b85a40a9"
     }
   ]
 }

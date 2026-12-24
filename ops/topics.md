@@ -12,14 +12,14 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 3 | TDL-F004 Law 3: Leave while it's still great | End the date at the high point and ask for the next one | approved 2026-12-24 (queued) |
 | 4 | TDL-F005 Law 4: Lead the plan | Suggest a specific place instead of "I don't mind, you choose" | approved 2026-12-24 (queued) |
 | 5 | TDL-F006 Law 5: One message, then live your life | She went quiet: one light message, no double texting, then get on with your week | approved 2026-12-24 (queued) |
+| 6 | TDL-F007 Law 6: Don't interview her | First date: one playful guess beats question after question | approved 2026-12-24 (queued) |
+| 7 | TDL-F008 Law 7: Answer the feeling, not the facts | She texts "ugh, Monday": reply to how she feels, not with your schedule | approved 2026-12-24 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- Reply to the feeling, not the facts ("ugh, Monday" -> playful empathy beats a schedule report).
 - Match her length and energy; the longer texter is not the more attractive one.
 - Turn a good chat into a plan within a few days; texting is the bridge, not the date.
 - Callback humour: bring back a detail she said earlier. It shows you listen.
-- Don't interview her: statements and playful assumptions beat question after question.
 - Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
 - Answer "what are you looking for?" honestly and calmly.
 - Your first message on a dating app: specific to her profile, not "hey".

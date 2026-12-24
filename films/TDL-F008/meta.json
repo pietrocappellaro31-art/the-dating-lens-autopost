@@ -30,8 +30,8 @@
     "#whattotext",
     "#emotionalintelligence"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "6ecf4c8f380ac6676fbebca96ae7efead0ea75347a114686924c81391c2b3084",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-24",
       "note": "draft by Claude's film studio: Law 7, the chat written in a rain-fogged window; his schedule fogs over in heavier rain; one warm reply clears the weather, the drops turn gold and she writes back; stills checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 7, chat written in a rain-fogged window; his schedule fogs over in heavier rain; one warm reply clears the weather, drops turn gold, she writes back. Round 1 fixed text legibility on the bright sky (wet-glass re-ink), enlarged the window, lowered the roofs under her reply, removed drips and drops crossing the letters. GitHub voiced render: every line on cue (<=0.21 s), voice ends 13.67 s of 14.2; QC pass (-15.1 LUFS); cover (midnight) checked in grid and feed crops; caption lint clean. src 6ecf4c8f380a"
     }
   ]
 }
