@@ -1,0 +1,75 @@
+{
+  "id": "TDL-F007",
+  "version": 1,
+  "title": "Law 6: Don't interview her",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "First date, a candle between two glasses. Question cards pop up one after another (\"So, what do you do?\", \"Where are you from?\", \"Any siblings?\", \"Hobbies?\") and the flame shrinks with each until it gutters and smokes. The cards topple backwards like dominoes; one gold card, \"You look like you'd be ruthless at board games\", and the flame blooms tall while the two glasses drift closer.",
+  "cover_t": 9.0,
+  "cover_focus": [
+    540,
+    975,
+    760
+  ],
+  "cover_line": "A guess invites a story.",
+  "hook": "First date conversation tip: don't interview her. Swap question after question for one playful guess.",
+  "body": [
+    "Rapid-fire questions (\"what do you do\", \"where are you from\") make a first date feel like a job interview.",
+    "A playful guess like \"You look like you'd be ruthless at board games\" gives her something fun to answer, and she tells you a story instead of a fact."
+  ],
+  "cta": "Save this for your next first date.",
+  "keywords": [
+    "first date",
+    "conversation",
+    "playful"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdate",
+    "#conversationtips",
+    "#flirting"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "First date."
+    },
+    {
+      "t": 0.95,
+      "text": "You ask question after question."
+    },
+    {
+      "t": 2.95,
+      "text": "It starts to feel like an interview."
+    },
+    {
+      "t": 5.25,
+      "text": "Make a playful guess instead."
+    },
+    {
+      "t": 6.85,
+      "text": "You look like you'd be ruthless at board games."
+    },
+    {
+      "t": 9.45,
+      "text": "Questions ask for facts."
+    },
+    {
+      "t": 10.65,
+      "text": "A guess invites a story."
+    },
+    {
+      "t": 11.95,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 6, question cards shrink a candle flame until it gutters; they topple like dominoes; one playful guess makes the flame bloom and the glasses drift closer; stills checked locally; voiced render pending on GitHub"
+    }
+  ]
+}
