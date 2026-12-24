@@ -29,8 +29,8 @@
     "#datingtipsformen",
     "#confidence"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "975db3d5fc86c5d2937ab5b7f3fef2ab568a444127329ca52e70768ccfbf6779",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-24",
       "note": "round 2: on-screen text re-timed to the GitHub voice render (quote held until the voice ends; last three cues follow the voice)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 4, framed city map (wandering route vs one gold route to a lit wine bar) in the V20 room; GitHub voiced render: every line on cue (<=0.06 s), voice ends 13.83 s of 14.2; QC pass (-15.2 LUFS, TP -2.9); round 2 re-timed text to the voice; cover (midnight) checked in grid and feed crops; caption lint clean. src 975db3d5fc86"
     }
   ]
 }

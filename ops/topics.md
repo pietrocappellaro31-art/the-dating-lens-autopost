@@ -8,7 +8,9 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | # | Film | Law | Published |
 |---|------|-----|-----------|
 | 1 | TDL-F002 The Invitation | Name the day, name the place (vague "sometime" kills momentum) | 2026-12-23 18:3x UTC |
-| 2 | TDL-F003 Law 2: The one-word reply | She texts "ok": answer light and playful, not with a worried paragraph | 2026-12-24 00:00 UTC (queued) |
+| 2 | TDL-F003 Law 2: The one-word reply | She texts "ok": answer light and playful, not with a worried paragraph | 2026-12-24 00:00 UTC |
+| 3 | TDL-F004 Law 3: Leave while it's still great | End the date at the high point and ask for the next one | approved 2026-12-24 (queued) |
+| 4 | TDL-F005 Law 4: Lead the plan | Suggest a specific place instead of "I don't mind, you choose" | approved 2026-12-24 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -26,8 +28,6 @@ What to say, in person
 - Open with an observation about the moment, not a line.
 - Compliment choices (her style, her taste, her laugh), not just looks.
 - Say what you want: "I'd like to see you again" beats hinting.
-- Leave on a high: end the date while it's still great.
-- Lead the plan: suggest the next place instead of "I don't mind, you choose".
 - Slow down your words: calm voice, pauses, eye contact read as confidence.
 - Talk about what excites you; passion is attractive, a CV is not.
 

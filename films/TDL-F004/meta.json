@@ -1,12 +1,16 @@
 {
   "id": "TDL-F004",
   "version": 1,
-  "title": "Law 3: Leave while it\u2019s still great",
+  "title": "Law 3: Leave while it’s still great",
   "series": "Premium Film",
   "kind": "practical_guidance",
   "logline": "A warm table at 10 pm. One more drink, and another: the clock runs to 1 am, the wine drains, the candle burns to a stub. Time runs back to the high point; the glasses touch, the clock stops at 10 and the candle stays tall.",
   "cover_t": 8.0,
-  "cover_focus": [575, 1090, 820],
+  "cover_focus": [
+    575,
+    1090,
+    820
+  ],
   "cover_line": "End it while it's great. She'll want the next one.",
   "hook": "First date tip: end the date while it's still great, and ask for the next one before you leave.",
   "body": [
@@ -14,22 +18,62 @@
     "Leaving at the high point with a clear plan (\"I've loved tonight. Again on Thursday?\") keeps the spark for the second date."
   ],
   "cta": "Save this for your next first date.",
-  "keywords": ["first date", "second date", "end the date"],
-  "hashtags": ["#thedatinglens", "#firstdate", "#firstdatetips", "#dating"],
-  "status": "draft",
-  "approved_src_sha": null,
+  "keywords": [
+    "first date",
+    "second date",
+    "end the date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdate",
+    "#firstdatetips",
+    "#dating"
+  ],
+  "status": "approved",
+  "approved_src_sha": "3dd37fbf8bd036028a962cf6dd085803eeea8c7ec1b2528f7f4b48484fb0108a",
   "voice": "af_heart",
   "voiceover": [
-    {"t": 0.1, "text": "The date is going great."},
-    {"t": 1.5, "text": "One more drink. And another."},
-    {"t": 3.3, "text": "Until the spark burns out."},
-    {"t": 5.0, "text": "Leave at the high point."},
-    {"t": 6.5, "text": "I've loved tonight. Again on Thursday?"},
-    {"t": 9.0, "text": "End it while it's great."},
-    {"t": 10.5, "text": "She'll want the next one."},
-    {"t": 12.0, "text": "Follow for more laws of attraction."}
+    {
+      "t": 0.1,
+      "text": "The date is going great."
+    },
+    {
+      "t": 1.5,
+      "text": "One more drink. And another."
+    },
+    {
+      "t": 3.3,
+      "text": "Until the spark burns out."
+    },
+    {
+      "t": 5.0,
+      "text": "Leave at the high point."
+    },
+    {
+      "t": 6.5,
+      "text": "I've loved tonight. Again on Thursday?"
+    },
+    {
+      "t": 9.0,
+      "text": "End it while it's great."
+    },
+    {
+      "t": 10.5,
+      "text": "She'll want the next one."
+    },
+    {
+      "t": 12.0,
+      "text": "Follow for more laws of attraction."
+    }
   ],
   "history": [
-    {"date": "2026-12-24", "note": "draft by Claude's film studio: Law 3, candle/glasses/clock time-lapse and rewind in the V20 room; stills and cover checked locally; voiced render pending on GitHub"}
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 3, candle/glasses/clock time-lapse and rewind in the V20 room; stills and cover checked locally; voiced render pending on GitHub"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 3, candle/glasses/clock time-lapse and rewind in the V20 room; GitHub voiced render (af_heart): every line on cue (<=0.02 s), voice ends 13.72 s of 14.4; QC pass (-15.1 LUFS, TP -3.0); round 2 added wine slosh, warmer close and toast glint; cover (burgundy) checked in grid and feed crops; caption lint clean. src 3dd37fbf8bd0"
+    }
   ]
 }
