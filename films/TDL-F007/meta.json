@@ -8,8 +8,8 @@
   "cover_t": 9.0,
   "cover_focus": [
     540,
-    975,
-    760
+    985,
+    880
   ],
   "cover_line": "A guess invites a story.",
   "hook": "First date conversation tip: don't interview her. Swap question after question for one playful guess.",
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-24",
       "note": "round 2: GitHub voiced render had the CTA ending 0.3 s past the end; close retimed (9.25 / 10.8 / 12.35) and DUR 14.2 -> 14.6"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "round 3: cover framing widened (880 px) so both glasses sit inside the arch"
     }
   ]
 }
