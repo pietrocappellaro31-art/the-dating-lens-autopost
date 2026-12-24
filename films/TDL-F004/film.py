@@ -114,8 +114,9 @@ def candle(cv, t):
     life = 1.0 - 0.75 * ss((n - 0.55) / 0.45)                 # the flame gutters at the end of the night
     fl = 0.5 * math.sin(2 * math.pi * 1.7 * t) + 0.3 * math.sin(2 * math.pi * 3.9 * t + 1.1) + 0.2 * math.sin(2 * math.pi * 6.3 * t)
     sway = 4.0 * fl * (1 + 1.5 * n); fh = (62 + 6 * fl) * life; fw = 15 * (0.7 + 0.3 * life)
+    after = ss((t - T_CLINK) / 2.0); fh *= 1 + 0.12 * after
     fy = top - 16
-    A.fill(cv, A.circle(x, fy - fh * 0.45, 150 * life + 30), (255, 190, 120), 0.10 + 0.12 * life, 60)
+    A.fill(cv, A.circle(x, fy - fh * 0.45, (150 + 60 * after) * life + 30), (255, 190, 120), 0.10 + 0.12 * life + 0.06 * after * (0.7 + 0.3 * math.sin(2 * math.pi * 0.35 * t)), 60)
     fp = skia.Path(); fp.moveTo(x - fw, fy - fh * 0.25)
     fp.cubicTo(x - fw, fy + 6, x + fw, fy + 6, x + fw, fy - fh * 0.25)
     fp.cubicTo(x + fw * 0.8, fy - fh * 0.62, x + sway + 2, fy - fh * 0.85, x + sway, fy - fh)
@@ -135,7 +136,14 @@ def glass_pos(t):
     return lerp(GL_X, 655.0, k) - settle, lerp(GR_X, 805.0, k) + settle, k
 
 
-def glass(cv, cx, t, tilt=0.0):
+def slosh(t):
+    """the wine's surface angle: it leans as the glass slides, then rocks and settles after the rims touch."""
+    a = 0.10 * math.sin(math.pi * cl((t - T_CLINK0) / (T_CLINK - T_CLINK0)))
+    if t > T_CLINK: a += 0.12 * math.exp(-(t - T_CLINK) * 2.2) * math.sin((t - T_CLINK) * 2 * math.pi * 1.6)
+    return a
+
+
+def glass(cv, cx, t, tilt=0.0, side=1):
     rim = GROUND - 330.0; bb = GROUND - 170.0; hw = 66.0
     cv.save(); cv.translate(cx, GROUND); cv.rotate(tilt); cv.translate(-cx, -GROUND)
     ys = np.linspace(0, 1, 24)
@@ -147,11 +155,12 @@ def glass(cv, cx, t, tilt=0.0):
     if lv > 0.01:
         wy = lerp(bb, rim, lv)
         cv.save(); cv.clipPath(bowl, doAntiAlias=True)
-        A.fill(cv, A.rrect(cx - 120, wy, 240, bb - wy + 30, 0), (0, 0, 0), shader=A.linear((cx - hw, 0), (cx + hw, 0), [(*shade(WINE, 0.7), 1), (*shade(WINE, 1.5), 1), (*shade(WINE, 0.8), 1)], [0, 0.35, 1]))
+        sa = math.degrees(slosh(t)) * side; cv.save(); cv.translate(cx, wy); cv.rotate(sa); cv.translate(-cx, -wy)
+        A.fill(cv, A.rrect(cx - 120, wy, 240, bb - wy + 80, 0), (0, 0, 0), shader=A.linear((cx - hw, 0), (cx + hw, 0), [(*shade(WINE, 0.7), 1), (*shade(WINE, 1.5), 1), (*shade(WINE, 0.8), 1)], [0, 0.35, 1]))
         whw = hw * (0.86 + 0.32 * math.sin(math.pi * (0.25 + 0.75 * (1 - lv)))) * (1 - (1 - lv) ** 3 * 0.75)
         A.fill(cv, A.ellipse(cx, wy, whw, 7), shade(WINE, 1.8), 0.9)
         A.stroke(cv, A.ellipse(cx, wy, whw - 2, 6), (255, 190, 170), 1.0, 0.3)
-        cv.restore()
+        cv.restore(); cv.restore()
     A.fill(cv, bowl, (255, 250, 240), 0.06)
     A.stroke(cv, bowl, (255, 244, 226), 2.0, 0.55)
     A.fill(cv, A.ellipse(cx, rim, hw * 0.86 + 1, 9), (255, 255, 255), 0.0)
@@ -171,11 +180,11 @@ def objects(cv, t):
     candle(cv, t)
     xl, xr, k = glass_pos(t)
     tilt = math.radians(2.0) * math.sin(math.pi * k)
-    glass(cv, xl, t, tilt); glass(cv, xr, t, -tilt)
+    glass(cv, xl, t, tilt, -1); glass(cv, xr, t, -tilt, 1)
     if t > T_CLINK - 0.02:                                     # where the rims meet: a small glint
-        g = math.exp(-(t - T_CLINK) * 3.0)
-        A.fill(cv, A.circle(730, GROUND - 278, 30), (255, 236, 190), 0.4 * g, 14)
-        A.fill(cv, A.circle(730, GROUND - 278, 4), (255, 250, 236), 0.8 * g)
+        g = math.exp(-(t - T_CLINK) * 2.2)
+        A.fill(cv, A.circle(730, GROUND - 278, 44), (255, 236, 190), 0.6 * g, 18)
+        A.fill(cv, A.circle(730, GROUND - 278, 6), (255, 250, 236), 0.95 * g)
 
 
 def shadows(cv, t):
