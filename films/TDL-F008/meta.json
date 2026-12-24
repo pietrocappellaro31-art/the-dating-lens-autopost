@@ -1,0 +1,72 @@
+{
+  "id": "TDL-F008",
+  "version": 1,
+  "title": "Law 7: Answer the feeling, not the facts",
+  "cover_title": "Law 7: Answer the feeling",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "A rain-fogged arched window; the chat is written in the condensation. She writes \"ugh, Monday.\" He answers with his schedule; the rain thickens and the fog creeps back over his words. Then: \"Sounds like Monday owes you a dessert.\" The rain eases, the clouds part, warm evening light comes through, the drops turn gold and she writes back \"ha, it really does.\"",
+  "cover_t": 10.6,
+  "cover_focus": [
+    540,
+    905,
+    760
+  ],
+  "cover_line": "Answer the feeling, not the facts.",
+  "hook": "What to reply when she texts \"ugh, Monday\": answer the feeling, not the facts. Skip the schedule report.",
+  "body": [
+    "Listing your own day answers the facts and leaves her feeling unheard.",
+    "A warm, playful reply like \"Sounds like Monday owes you a dessert\" shows you got how she feels, and keeps the texting easy and fun."
+  ],
+  "cta": "Send this to a friend who texts like a calendar.",
+  "keywords": [
+    "what to reply",
+    "texting",
+    "playful"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#textingadvice",
+    "#whattotext",
+    "#emotionalintelligence"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "She texts: ugh, Monday."
+    },
+    {
+      "t": 1.6,
+      "text": "You send your schedule."
+    },
+    {
+      "t": 3.5,
+      "text": "That answers the facts, not the feeling."
+    },
+    {
+      "t": 6.0,
+      "text": "Reply to how she feels."
+    },
+    {
+      "t": 7.3,
+      "text": "Sounds like Monday owes you a dessert."
+    },
+    {
+      "t": 9.75,
+      "text": "Answer the feeling, not the facts."
+    },
+    {
+      "t": 11.95,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 7, the chat written in a rain-fogged window; his schedule fogs over in heavier rain; one warm reply clears the weather, the drops turn gold and she writes back; stills checked locally; voiced render pending on GitHub"
+    }
+  ]
+}
