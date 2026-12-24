@@ -1,0 +1,75 @@
+{
+  "id": "TDL-F009",
+  "version": 1,
+  "title": "Law 8: Compliment her choices",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "An arched jukebox in a dim bar. \"You're really hot\": a gold coin drops in, rattles through and comes back out of the return cup while the light tubes flicker down. The coin hops back up. \"You picked the best song in this whole bar\": the coin goes in and stays, a button lights, the tone arm swings onto the record, it spins and light climbs both arches to meet at the top.",
+  "cover_t": 10.5,
+  "cover_focus": [
+    540,
+    1010,
+    900
+  ],
+  "cover_line": "Her taste is all hers.",
+  "hook": "How to compliment a woman so it lands: praise her choices, like her taste in music, not just her looks.",
+  "body": [
+    "\"You're really hot\" is a compliment she has heard a hundred times.",
+    "Compliment something she chose: her song, her book, her style. \"You picked the best song in this whole bar\" is personal, playful and easy to answer."
+  ],
+  "cta": "Save this for the next time you want to compliment her.",
+  "keywords": [
+    "compliment a woman",
+    "compliment",
+    "taste in music"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#compliments",
+    "#flirtingtips",
+    "#datingtipsformen"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "You want to compliment her."
+    },
+    {
+      "t": 1.45,
+      "text": "You're really hot."
+    },
+    {
+      "t": 3.0,
+      "text": "She's heard it a hundred times."
+    },
+    {
+      "t": 5.1,
+      "text": "Compliment her choices instead."
+    },
+    {
+      "t": 6.95,
+      "text": "You picked the best song in this whole bar."
+    },
+    {
+      "t": 9.55,
+      "text": "Anyone can notice her looks."
+    },
+    {
+      "t": 11.1,
+      "text": "Her taste is all hers."
+    },
+    {
+      "t": 12.4,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "note": "draft by Claude's film studio: Law 8, a jukebox returns the coin of a generic compliment; a compliment on her song choice is accepted, the record plays and light climbs the arches; stills checked locally; voiced render pending on GitHub"
+    }
+  ]
+}
