@@ -1556,6 +1556,31 @@
       }
     },
     {
+      "id": "TDL-F007-v1",
+      "type": "reel",
+      "content_id": "TDL-F007",
+      "title": "Law 6: Don't interview her",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-25T13:00:00Z",
+      "media": [
+        "films/TDL-F007/TDL-F007.mp4"
+      ],
+      "cover": "films/TDL-F007/TDL-F007_cover.jpg",
+      "caption_file": "build/captions/TDL-F007.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-24-TDL-F007",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F007/TDL-F007.mp4": "01614b34f1a8fde530121c772278405653b4f49a8da55797c2676328f15564e0",
+        "films/TDL-F007/TDL-F007_cover.jpg": "5b80cbbeaeed37f448f07891c99f705e7c517a6ca4e3307397da2b071188e05a",
+        "caption": "2755f09e8e6328f2a3e61edf6a45443a2d2d0090c7dd14b9fc78bdb583e08a3f"
+      }
+    },
+    {
       "id": "TDL-0047-v1",
       "type": "reel",
       "content_id": "TDL-0047",
@@ -1581,6 +1606,31 @@
         "caption": "8285e20028aae80691873cfc9cb0400f0229f2bde589ddc27807964e58e05be6"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-F008-v1",
+      "type": "reel",
+      "content_id": "TDL-F008",
+      "title": "Law 7: Answer the feeling, not the facts",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-25T17:00:00Z",
+      "media": [
+        "films/TDL-F008/TDL-F008.mp4"
+      ],
+      "cover": "films/TDL-F008/TDL-F008_cover.jpg",
+      "caption_file": "build/captions/TDL-F008.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-24-TDL-F008",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F008/TDL-F008.mp4": "cd78b98ee8b5aa3902aac4bab884501e498fda352fa669a43e7f9fb1ac3ae298",
+        "films/TDL-F008/TDL-F008_cover.jpg": "cf7beaba867c8916e955f4e7afb0a5755592f854a4f51b8ce290d0e299166349",
+        "caption": "4779356710fd63db4548d56bc56b8cc09cfee1cb7de315e9b89805e67166db18"
+      }
     },
     {
       "id": "TDL-0048-v1",
