@@ -29,8 +29,8 @@
     "#flirtingtips",
     "#datingtipsformen"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "63bc7315f733798fd609745a96d7261828f53881df18386ef7f13e499f98b15c",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-24",
       "note": "round 2: GitHub voiced render had the CTA ending 0.26 s too late; close retimed (9.2 / 10.85 / 12.3)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "approved by Claude's film gate: Law 8, a jukebox returns the coin of a generic compliment; a compliment on her song choice is accepted, the tone arm drops, the record spins and light climbs both arches. Round 1 enlarged the jukebox and made the idle tubes readable so their flicker-down shows; cover widened so the whole jukebox sits inside the arch; round 2 retimed the close. GitHub voiced render: every line on cue (<=0.08 s), voice ends 14.02 s of 14.6; QC pass; cover (ivory) checked in grid and feed crops; caption lint clean. src 63bc7315f733"
     }
   ]
 }

@@ -14,6 +14,7 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 5 | TDL-F006 Law 5: One message, then live your life | She went quiet: one light message, no double texting, then get on with your week | approved 2026-12-24 (queued) |
 | 6 | TDL-F007 Law 6: Don't interview her | First date: one playful guess beats question after question | approved 2026-12-24 (queued) |
 | 7 | TDL-F008 Law 7: Answer the feeling, not the facts | She texts "ugh, Monday": reply to how she feels, not with your schedule | approved 2026-12-24 (queued) |
+| 8 | TDL-F009 Law 8: Compliment her choices | Praise what she chose (her song, her taste), not only her looks | approved 2026-12-24 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -26,7 +27,6 @@ Texting and replies
 
 What to say, in person
 - Open with an observation about the moment, not a line.
-- Compliment choices (her style, her taste, her laugh), not just looks.
 - Say what you want: "I'd like to see you again" beats hinting.
 - Slow down your words: calm voice, pauses, eye contact read as confidence.
 - Talk about what excites you; passion is attractive, a CV is not.
