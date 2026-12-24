@@ -1660,6 +1660,31 @@
       "cover_version": 2
     },
     {
+      "id": "TDL-F009-v1",
+      "type": "reel",
+      "content_id": "TDL-F009",
+      "title": "Law 8: Compliment her choices",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-26T00:00:00Z",
+      "media": [
+        "films/TDL-F009/TDL-F009.mp4"
+      ],
+      "cover": "films/TDL-F009/TDL-F009_cover.jpg",
+      "caption_file": "build/captions/TDL-F009.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-24-TDL-F009",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F009/TDL-F009.mp4": "3e6cb8da20e0c84a8c5f01d0d45db66fe668e7f7e9739e42f9f09fc86396239f",
+        "films/TDL-F009/TDL-F009_cover.jpg": "b7cc1f211cf91ef51256bcfe984be52c5dec74af1b0555ca12ec56303630f540",
+        "caption": "4cff2b988acb8012df5448c0acb687f186531b02877f97aedfe417a50e10d539"
+      }
+    },
+    {
       "id": "TDL-0049-v1",
       "type": "reel",
       "content_id": "TDL-0049",
