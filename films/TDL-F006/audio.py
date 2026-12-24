@@ -27,7 +27,7 @@ def tap(at, g, pan):                   # a soft glass key tap
 def pop(at, g, pan, f=1320):           # a message landing: a soft glass blip
     put(tone(f, 0.5, 0.12, 0.003) + 0.4 * tone(f * 1.5, 0.5, 0.08, 0.003), at, g, pan)
 def thud(at, g, f=110):                # something soft set down on the wooden table
-    put(tone(f, 0.4, 0.07, 0.002) + 0.5 * noise(0.08, 80, 900) * env(int(0.08 * SR), 0.001, 0.02), at, g)
+    put(tone(f, 0.4, 0.07, 0.002), at, g); put(noise(0.08, 80, 900) * env(int(0.08 * SR), 0.001, 0.02), at, 0.5 * g)
 def buzz(at, d, g):                    # a phone vibrating face down on wood
     n = int(d * SR); x = np.sign(np.sin(2 * np.pi * 150 * np.arange(n) / SR)) * np.sin(np.linspace(0, np.pi, n))
     put(bp(x, 80, 700), at, g, -0.4)
