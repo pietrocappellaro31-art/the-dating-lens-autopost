@@ -1,0 +1,353 @@
+{
+ "duration": 20.42345833333333,
+ "beats": [
+  {
+   "text": "Sometimes, look, a bird, means: connect with me.",
+   "start": 0.1,
+   "end": 2.777,
+   "words": [
+    {
+     "word": "Sometimes,",
+     "start": 0.14,
+     "end": 0.615
+    },
+    {
+     "word": "look,",
+     "start": 0.665,
+     "end": 0.84
+    },
+    {
+     "word": "a",
+     "start": 0.878,
+     "end": 0.94
+    },
+    {
+     "word": "bird,",
+     "start": 0.94,
+     "end": 1.19
+    },
+    {
+     "word": "means:",
+     "start": 1.227,
+     "end": 1.765
+    },
+    {
+     "word": "connect",
+     "start": 1.902,
+     "end": 2.278
+    },
+    {
+     "word": "with",
+     "start": 2.278,
+     "end": 2.44
+    },
+    {
+     "word": "me.",
+     "start": 2.44,
+     "end": 2.915
+    }
+   ]
+  },
+  {
+   "text": "He doesn't look up.",
+   "start": 3.127,
+   "end": 4.226,
+   "words": [
+    {
+     "word": "He",
+     "start": 3.153,
+     "end": 3.328
+    },
+    {
+     "word": "doesn't",
+     "start": 3.328,
+     "end": 3.628
+    },
+    {
+     "word": "look",
+     "start": 3.628,
+     "end": 3.828
+    },
+    {
+     "word": "up.",
+     "start": 3.828,
+     "end": 4.278
+    }
+   ]
+  },
+  {
+   "text": "Psychologists call it a bid.",
+   "start": 4.526,
+   "end": 6.087,
+   "words": [
+    {
+     "word": "Psychologists",
+     "start": 4.566,
+     "end": 5.266
+    },
+    {
+     "word": "call",
+     "start": 5.266,
+     "end": 5.478
+    },
+    {
+     "word": "it",
+     "start": 5.478,
+     "end": 5.554
+    },
+    {
+     "word": "a",
+     "start": 5.554,
+     "end": 5.616
+    },
+    {
+     "word": "bid.",
+     "start": 5.616,
+     "end": 6.191
+    }
+   ]
+  },
+  {
+   "text": "Gottman's lab watched newlyweds make them all day.",
+   "start": 6.337,
+   "end": 8.551,
+   "words": [
+    {
+     "word": "Gottman's",
+     "start": 6.353,
+     "end": 6.44
+    },
+    {
+     "word": "lab",
+     "start": 6.44,
+     "end": 6.753
+    },
+    {
+     "word": "watched",
+     "start": 6.753,
+     "end": 7.128
+    },
+    {
+     "word": "newlyweds",
+     "start": 7.128,
+     "end": 7.678
+    },
+    {
+     "word": "make",
+     "start": 7.678,
+     "end": 7.866
+    },
+    {
+     "word": "them",
+     "start": 7.866,
+     "end": 7.991
+    },
+    {
+     "word": "all",
+     "start": 7.991,
+     "end": 8.153
+    },
+    {
+     "word": "day.",
+     "start": 8.153,
+     "end": 8.703
+    }
+   ]
+  },
+  {
+   "text": "On average, couples still married six years later had turned toward eighty-six in a hundred.",
+   "start": 8.801,
+   "end": 13.71,
+   "words": [
+    {
+     "word": "On",
+     "start": 8.776,
+     "end": 8.939
+    },
+    {
+     "word": "average,",
+     "start": 8.939,
+     "end": 9.626
+    },
+    {
+     "word": "couples",
+     "start": 9.751,
+     "end": 10.126
+    },
+    {
+     "word": "still",
+     "start": 10.126,
+     "end": 10.401
+    },
+    {
+     "word": "married",
+     "start": 10.401,
+     "end": 10.789
+    },
+    {
+     "word": "six",
+     "start": 10.789,
+     "end": 11.014
+    },
+    {
+     "word": "years",
+     "start": 11.014,
+     "end": 11.251
+    },
+    {
+     "word": "later",
+     "start": 11.251,
+     "end": 11.601
+    },
+    {
+     "word": "had",
+     "start": 11.601,
+     "end": 11.726
+    },
+    {
+     "word": "turned",
+     "start": 11.726,
+     "end": 12.039
+    },
+    {
+     "word": "toward",
+     "start": 12.039,
+     "end": 12.351
+    },
+    {
+     "word": "eighty-six",
+     "start": 12.351,
+     "end": 13.001
+    },
+    {
+     "word": "in",
+     "start": 13.001,
+     "end": 13.089
+    },
+    {
+     "word": "a",
+     "start": 13.089,
+     "end": 13.151
+    },
+    {
+     "word": "hundred.",
+     "start": 13.151,
+     "end": 13.876
+    }
+   ]
+  },
+  {
+   "text": "Couples who divorced: thirty-three.",
+   "start": 13.91,
+   "end": 15.938,
+   "words": [
+    {
+     "word": "Couples",
+     "start": 13.908,
+     "end": 14.246
+    },
+    {
+     "word": "who",
+     "start": 14.246,
+     "end": 14.358
+    },
+    {
+     "word": "divorced:",
+     "start": 14.358,
+     "end": 15.033
+    },
+    {
+     "word": "thirty-three.",
+     "start": 15.171,
+     "end": 16.058
+    }
+   ]
+  },
+  {
+   "text": "So when someone says, look...",
+   "start": 16.338,
+   "end": 17.73,
+   "words": [
+    {
+     "word": "So",
+     "start": 16.362,
+     "end": 16.475
+    },
+    {
+     "word": "when",
+     "start": 16.475,
+     "end": 16.637
+    },
+    {
+     "word": "someone",
+     "start": 16.637,
+     "end": 16.937
+    },
+    {
+     "word": "says,",
+     "start": 16.937,
+     "end": 17.237
+    },
+    {
+     "word": "look...",
+     "start": 17.287,
+     "end": 17.812
+    }
+   ]
+  },
+  {
+   "text": "look up.",
+   "start": 17.88,
+   "end": 18.545,
+   "words": [
+    {
+     "word": "look",
+     "start": 17.933,
+     "end": 18.133
+    },
+    {
+     "word": "up.",
+     "start": 18.133,
+     "end": 18.633
+    }
+   ]
+  },
+  {
+   "text": "It was never about the bird.",
+   "start": 18.945,
+   "end": 20.423,
+   "words": [
+    {
+     "word": "It",
+     "start": 18.918,
+     "end": 19.03
+    },
+    {
+     "word": "was",
+     "start": 19.03,
+     "end": 19.205
+    },
+    {
+     "word": "never",
+     "start": 19.205,
+     "end": 19.568
+    },
+    {
+     "word": "about",
+     "start": 19.568,
+     "end": 19.831
+    },
+    {
+     "word": "the",
+     "start": 19.831,
+     "end": 19.918
+    },
+    {
+     "word": "bird.",
+     "start": 19.918,
+     "end": 20.518
+    }
+   ]
+  }
+ ]
+}

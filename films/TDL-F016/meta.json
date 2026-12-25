@@ -1,0 +1,75 @@
+{
+  "id": "TDL-F016",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 15: Ask the follow-up",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 15,
+  "logline": "Rooftop at golden hour. She tells him she just got back from Lisbon; he answers \"nice\" from his phone and the moment dies. Then he puts the phone away and asks the second question, and she turns to him and starts telling the story.",
+  "cover_line": "Her first answer is the door.",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "warm-636136",
+  "voiceover": [
+    {
+      "text": "I just got back from Lisbon.",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men answer: nice.",
+      "pause": 0.3
+    },
+    {
+      "text": "And the moment dies.",
+      "pause": 0.45
+    },
+    {
+      "text": "Ask the second question.",
+      "pause": 0.25
+    },
+    {
+      "text": "What made you go?",
+      "pause": 0.45
+    },
+    {
+      "text": "Now she's telling you a story, not a fact.",
+      "pause": 0.35
+    },
+    {
+      "text": "In a Harvard speed-dating study, people who asked more follow-up questions got more second dates.",
+      "pause": 0.45
+    },
+    {
+      "text": "Her first answer is the door.",
+      "pause": 0.2
+    },
+    {
+      "text": "The follow-up walks through it.",
+      "pause": 0.0
+    }
+  ],
+  "research": {
+    "claim": "Speed daters who asked more follow-up questions were more likely to get second dates.",
+    "source": "Huang, Yeomans, Brooks, Minson & Gino (2017), It doesn't hurt to ask: Question-asking increases liking, Journal of Personality and Social Psychology 113(3), 430-452. A 2019 reanalysis disputed the speed-dating result; the authors' 2019 reply defends it, so the film states it as a link, not a guarantee."
+  },
+  "hook": "What to say on a first date when she tells you something: skip \"nice\" and ask the follow-up question.",
+  "body": [
+    "\"Nice\" ends the topic. \"What made you go?\" turns a fact into a story, and shows you were listening.",
+    "In a Harvard speed-dating study, people who asked more follow-up questions got more second dates."
+  ],
+  "cta": "Follow for the next law of attraction.",
+  "keywords": [
+    "what to say on a first date",
+    "follow-up question",
+    "second date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#conversationskills",
+    "#datingadvice"
+  ],
+  "status": "draft",
+  "history": []
+}

@@ -46,6 +46,20 @@ jobs:
           path: ~/.cache/huggingface
           key: tdl-kokoro-v1
 
+      - name: Music library (licensed Pixabay tracks, decrypted for the render only; never published as files)
+        env:
+          MUSIC_KEY: ${{ secrets.MUSIC_KEY }}
+        run: |
+          mkdir -p 04_Audio/Music_Library/prepared
+          if [ -n "$MUSIC_KEY" ]; then
+            for f in 04_Audio/encrypted/*.enc; do
+              openssl enc -d -aes-256-cbc -pbkdf2 -iter 100000 -pass env:MUSIC_KEY -in "$f" -out "04_Audio/Music_Library/prepared/$(basename "$f" .enc)"
+            done
+            echo "music library: $(ls 04_Audio/Music_Library/prepared | wc -l) tracks"
+          else
+            echo "::warning::MUSIC_KEY secret not set; films use their composed music"
+          fi
+
       - name: Current media branch
         run: |
           mkdir -p _media

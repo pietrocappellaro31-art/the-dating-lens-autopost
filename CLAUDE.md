@@ -11,11 +11,26 @@ token, Actions workflows and analytics live here and nowhere else.
 - Each channel has its own repo, its own `IG_ACCESS_TOKEN` secret and its own scheduled task. The Dating Lens's task is
   "TDL film studio" (the older "TDL daily film studio" was turned off on 2026-12-23).
 
-## Standard
-- Every video must match **The Usual V20** (`films/TDL-F001/`), the premium animated film approved by the founder.
-  The old narrated Reel format (`build/produce.py`, `produce.yml`) is retired. Never schedule it again or unblock its posts.
-- No hands, people, faces, photos or realistic anatomy. No hearts or forced symbols. The palette is burgundy, midnight
-  blue, ivory and gold, with Crimson Text typography. Audio is original procedural sound only.
+## Standard (founder, 2026-12-25): "Look, a bird." v7
+- Every new Reel is made to the standard of **"Look, a bird." v7** (`films/reference/look-a-bird-v7/`: the reference video,
+  its frames and source). Build films with the DUSK engine `films/engine/dusk.py` (the v7 code as a library) and
+  `"style": "dusk"` in meta.json. `films/TDL-F016/` (Law 15) is the first law in this standard: start from it.
+- The look: 2D editorial silhouettes at golden hour. A man and a woman as dark silhouettes seen from behind (allowed by
+  the founder since 2026-12-25): no faces, no detailed hands, nothing realistic. Warm sky, atmospheric layers, a thin
+  rim of sunlight on the figures, film grain, a gliding camera with a few deliberate shots (medium, close over the
+  shoulder, wide, a crane up into the sky for the "why", back down for the close).
+- Same style, varied scenes: pick the setting that fits each law (v7's lakeside bench, a rooftop over the city, a street
+  at dusk, a café terrace...). Use `dusk.preset_for(id)` for the sky (golden -> rose -> dusk) so the grid alternates.
+- Voice first: the narration (af_heart) is synthesised before the picture and every word's time drives the typography,
+  captions, cuts and gestures (`dusk.timing()`; see "Voiceover" below). About 18-25 seconds.
+- Type as in v7: the key line as a Crimson Text italic quote in the sky, words arriving as they are spoken; Inter
+  captions for the rest in the lower third (`dusk.captions`); a closing line spoken word by word; one CTA; "THE DATING
+  LENS" small at the end.
+- Research only when a real, verified study fits the law: cite it on screen (author, year) with a plain caveat, and record
+  the source in `meta.research`. Never invent a number or a study; otherwise the law stands as practical advice.
+- Sound as in v7: a licensed Pixabay track from the encrypted library (`meta.music`, decrypted on GitHub with the
+  `MUSIC_KEY` secret; never publish the files) under original foley on the word timings, music ducked under the voice.
+- The films already queued in the older object style (Laws 7-14, TDL-F008..F015) post as planned (founder, 2026-12-25).
 - A missed slot is better than a weak video.
 
 ## Content focus (founder, 2026-12-23)
@@ -23,7 +38,8 @@ token, Actions workflows and analytics live here and nowhere else.
   to say, how to ask her out, how to flirt, how to build attraction, and how to make her fall for you. Almost every film is
   on these topics. An emotional film like The Usual is occasional and still about attraction (at most 1 in 10).
 - Titles can follow the series form "Law N: <short law>", e.g. "Law 4: Never answer a question with a paragraph".
-  Number the laws in order of publication (see `ops/topics.md`).
+  Number the laws in order of publication (see `ops/topics.md`). Each law is a short scene between the two silhouettes:
+  the weak version, then the strong one, and why it works.
 - Every law is practical and specific: show the weak message or line, then the stronger one, and why it works.
 - Attraction, not manipulation. The laws build real attraction: confidence, playfulness, intent, a full life, good
   listening, clear plans, leading, tension through humour and honesty. Never teach deception, negging, jealousy games,
@@ -37,22 +53,22 @@ token, Actions workflows and analytics live here and nowhere else.
   wide; use `A.fit()` so long lines shrink rather than crowd the margins.
 - Type is calm, never shouting. Use the engine scale `A.TYPE`: lead 56, emphasis 82, CTA 50/66, label 24, and hero 112
   for one short phrase only. Show at most two sizes at once. No text larger than hero.
-- Covers (v2, founder 2026-12-23) come from `films/engine/cover.py`, generated automatically by render.py. Minimal and
-  easy on the eye, made to invite a follow:
-  - the colour field rotates ivory -> burgundy -> midnight with the film number, so the grid forms a gentle pattern;
-  - "THE DATING LENS", "LAW" and the law's number (from a "Law N: ..." title, or `meta.law`), the film's illustration
-    inside the brand arch (`meta.cover_t` without running text, cropped around `meta.cover_focus` = [cx, cy, width]),
-    the law's title in Crimson Text italic, and "FOLLOW FOR THE NEXT LAW";
-  - everything inside the centre 3:4 band the profile grid shows (y 240-1680). Check the cover before approving.
-  - Every film.py must support `SHOW_TEXT`.
+- Covers for DUSK films (founder, 2026-12-25) come from `films/engine/cover_dusk.py`, generated by render.py: the film's
+  own golden-hour frame, full bleed (the film's `COVER_T`, a close shot where the couple is large and well lit), with
+  "THE DATING LENS · LAW N", the law as a Crimson Text italic quote, `meta.cover_line`, and "FOLLOW FOR THE NEXT LAW" on
+  the dark ground. Everything inside the centre 3:4 band the profile grid shows (y 240-1680). Check it before approving.
+  Older films keep their v2 covers (`films/engine/cover.py`).
+- Every film.py must support `SHOW_TEXT` (False = no typography, no captions).
 
-## Voiceover (founder, 2026-12-23)
-- Every new film has narration: `meta.voice` ("af_heart", the founder's narrator, speed 1.0) and `meta.voiceover`, a list of
-  `{"t": seconds, "text": "..."}` lines that say the on-screen words, each starting when its text appears.
-- `films/engine/voice.py` (Kokoro on GitHub Actions) places the lines, ducks the music under the voice and mixes; QC fails if a
-  line starts more than 0.6 s after its cue or the voice runs past the end. Read `voice.json` on the media branch and keep
-  the on-screen text in step with it; lengthen DUR if the words need it. The text and voice are part of the approved hash.
-- Kokoro isn't installed in Claude's sessions, so voiced films are reviewed from the GitHub render (media branch), then approved.
+## Voiceover (founder, 2026-12-23; voice-first since 2026-12-25)
+- DUSK films: `meta.voiceover` is a list of `{"text": "...", "pause": 0.3}` lines spoken one after another (an optional
+  `"t"` holds a line until that second). `films/engine/voice_timed.py` synthesises them with Kokoro (af_heart, speed 1.0)
+  before any frame, writes `timing.json` (every word's start and end) and mixes the voice over the music with ducking.
+  film.py reads the timings with `dusk.timing()` and derives DUR, cuts and text from them. QC fails if the voice runs
+  past the end. `timing.json` is on the media branch with the render.
+- Kokoro isn't installed in Claude's sessions: `dusk.timing()` estimates timings from the text for local stills (about
+  3 words a second), close enough to compose; the final review is always of the GitHub render (media branch).
+- The text and voice are part of the approved hash. Older films use `films/engine/voice.py` unchanged.
 
 ## Caption and hashtag standard (founder, 2026-12-22; enforced by `films/engine/caption.py`, checked before queueing)
 - Instagram allows at most 5 hashtags per Reel, counted across caption and comments, and its search reads caption keywords.

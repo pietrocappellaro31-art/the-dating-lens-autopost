@@ -13,12 +13,22 @@ ENGINE = Path(__file__).resolve().parent
 FILM = None
 
 
+DUSK_FILES = ["dusk.py", "voice_timed.py", "cover_dusk.py"]          # the "Look, a bird." v7 standard (founder 2026-12-25)
+
+
+def is_dusk(meta): return meta.get("style") == "dusk"
+
+
 def src_sha(film_dir):
     h = hashlib.sha256()
-    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py", ENGINE / "cover.py", ENGINE / "voice.py"]):   # the code that shapes pixels and sound
+    meta0 = json.loads((Path(film_dir) / "meta.json").read_text())
+    extra = [ENGINE / f for f in DUSK_FILES] if is_dusk(meta0) else []   # older films keep their hashes (and approvals)
+    for p in sorted(list(Path(film_dir).glob("*.py")) + [ENGINE / "art.py", ENGINE / "enc.py", ENGINE / "cover.py", ENGINE / "voice.py"] + extra):   # the code that shapes pixels and sound
         h.update(p.name.encode()); h.update(p.read_bytes())
     meta = json.loads((Path(film_dir) / "meta.json").read_text())        # what is spoken, and what the cover shows, is approved too
-    for k in ("voice", "voice_speed", "voiceover", "cover_t", "cover_focus", "cover_title", "title", "law"):
+    keys = ["voice", "voice_speed", "voiceover", "cover_t", "cover_focus", "cover_title", "title", "law"]
+    if is_dusk(meta0): keys += ["style", "cover_line", "cover_tone"]
+    for k in keys:
         if k in meta: h.update(k.encode()); h.update(json.dumps(meta[k], sort_keys=True).encode())
     return h.hexdigest()
 
@@ -62,9 +72,17 @@ def main():
     out = Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
     meta = json.loads((film_dir / "meta.json").read_text()); fid = meta["id"]
     env = dict(os.environ, FILM_RAW_WAV=str(out / "raw.wav"), PYTHONPATH=os.pathsep.join([str(film_dir), str(ENGINE)]))
+    voice_lines = None; timing = None
+    if is_dusk(meta):                                  # voice first: its word timings drive the picture and the sound
+        sys.path.insert(0, str(ENGINE)); import voice_timed as VT
+        timing = VT.synth(meta, out)
+        os.environ["FILM_TIMING"] = env["FILM_TIMING"] = str(out / "timing.json")
     subprocess.run([sys.executable, "audio.py"], cwd=film_dir, env=env, check=True)
-    voice_lines = None
-    if meta.get("voiceover"):                          # narration over the film's own music (Kokoro, founder 2026-12-23)
+    if timing is not None:
+        (out / "raw.wav").rename(out / "music.wav")
+        VT.mix(out / "music.wav", out / "voice.wav", timing, out / "raw.wav")
+        (out / "music.wav").unlink(missing_ok=True); (out / "voice.wav").unlink(missing_ok=True)
+    elif meta.get("voiceover"):                          # narration over the film's own music (Kokoro, founder 2026-12-23)
         sys.path.insert(0, str(ENGINE)); import voice as V
 
         dur_ = float(re.search(r"^DUR\s*=\s*([0-9.]+)", (film_dir / "film.py").read_text(), re.M).group(1))
@@ -87,7 +105,8 @@ def main():
         encode(str(mp4), lambda i: next(it), n, audio=str(out / "mix.wav"))
 
     from PIL import Image
-    from cover import make_cover                       # the fixed series cover template (grid-safe 3:4 composition)
+    if is_dusk(meta): from cover_dusk import make_cover    # v7-look series cover
+    else: from cover import make_cover                 # the fixed series cover template (grid-safe 3:4 composition)
     Image.fromarray(make_cover(FILM, meta)).save(out / f"{fid}_cover.jpg", quality=92)
     ts = meta.get("check_times") or [round(FILM.DUR * k / 15, 3) for k in range(16)]
     sheet = Image.new("RGB", (270 * 8, 480 * ((len(ts) + 7) // 8)))
@@ -107,11 +126,13 @@ def main():
     }
     if voice_lines is not None:
         import voice as V; checks.update(V.check(voice_lines, meta, dur))
+    if timing is not None:
+        checks.update(VT.check(timing, dur)); voice_lines = timing["lines"]
     qc = {"id": fid, "src_sha": src_sha(film_dir), "duration": dur, "lufs": li, "true_peak": tp, "checks": checks,
           "pass": all(checks.values()), "voice": voice_lines, "mp4_sha": hashlib.sha256(mp4.read_bytes()).hexdigest(),
           "cover_sha": hashlib.sha256((out / f"{fid}_cover.jpg").read_bytes()).hexdigest()}
     (out / "qc.json").write_text(json.dumps(qc, indent=2) + "\n")
-    for p in ("raw.wav", "mix.wav", "music.wav"):
+    for p in ("raw.wav", "mix.wav", "music.wav", "voice.wav"):
         (out / p).unlink(missing_ok=True)
     print(json.dumps(qc, indent=2))
     return 0 if qc["pass"] else 1
@@ -123,7 +144,7 @@ if __name__ == "__main__":
     finally:
         ap_ = argparse.ArgumentParser(); ap_.add_argument("film_dir"); ap_.add_argument("--out"); ap_.add_argument("--sha-only", action="store_true")
         o = ap_.parse_args().out
-        for name in ("raw.wav", "mix.wav", "music.wav"):
+        for name in ("raw.wav", "mix.wav", "music.wav", "voice.wav"):
             if o:
                 Path(o, name).unlink(missing_ok=True)
     sys.exit(rc)

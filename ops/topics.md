@@ -1,8 +1,8 @@
 # The Dating Lens: laws of attraction (topic bank)
 
 Founder direction, 2026-12-23: seduction and attraction for adult men. What to reply to her message, what to say,
-how to make her fall for you. Each film = one law, shown through objects (phones and message bubbles, notes, cards,
-calendars, cups, keys, a bench, a doorway), with a weak version and a strong version.
+how to make her fall for you. Since 2026-12-25 each film is one law told in the "Look, a bird." v7 standard: a short
+scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the weak version, then the strong one.
 
 ## Used
 | # | Film | Law | Published |
@@ -21,6 +21,7 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 12 | TDL-F013 Law 12: Match her energy | She sends one line: match her length and tone, not a paragraph | approved 2026-12-25 (queued) |
 | 13 | TDL-F014 Law 13: Open with the moment | Skip the pickup line; open with a playful observation about what you both see | approved 2026-12-25 (queued) |
 | 14 | TDL-F015 Law 14: Say a time, then keep it | Not "around eight-ish": name a time and be there on time | approved 2026-12-25 (queued) |
+| 15 | TDL-F016 Law 15: Ask the follow-up | She tells you something: skip "nice", ask the second question (Huang et al., 2017). First v7-standard film | draft 2026-12-25 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -33,7 +34,6 @@ What to say, in person
 - Talk about what excites you; passion is attractive, a CV is not.
 
 Building attraction ("how to make her fall for you")
-- Make her feel understood: listen for the second answer, ask the follow-up.
 - Playfulness creates tension; seriousness all the time kills it.
 - Have a life she wants to join: your plans don't revolve around her reply.
 - Small consistent gestures beat one grand one (The Usual).
