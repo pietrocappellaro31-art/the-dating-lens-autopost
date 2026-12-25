@@ -1,0 +1,75 @@
+{
+  "id": "TDL-F012",
+  "version": 1,
+  "title": "Law 11: Say what you want",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "A front doorstep at night at the end of a date: a midnight-blue door, an ivory surround, a fanlight, a wall lantern. A hint, \"So... this was fun, I guess.\": fog rolls in, the lantern dims and the door goes grey. \"I had a great time. I'd like to see you again.\": the fog parts from the middle, the lantern burns clear and the fanlight lights pane by pane.",
+  "cover_t": 10.8,
+  "cover_focus": [
+    605,
+    1045,
+    840
+  ],
+  "cover_line": "Clarity is attractive.",
+  "hook": "What to say at the end of a first date: skip the hints and tell her you'd like to see her again.",
+  "body": [
+    "\"So... this was fun, I guess\" leaves her guessing what you mean.",
+    "Say it plainly and warmly: \"I had a great time. I'd like to see you again.\" Being clear about what you want is confident, and it makes the next date easy to say yes to."
+  ],
+  "cta": "Follow for the next law of attraction.",
+  "keywords": [
+    "what to say",
+    "first date",
+    "see her again"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#datingconfidence",
+    "#datingadviceformen"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "End of the date, you hint:"
+    },
+    {
+      "t": 1.6,
+      "text": "So, this was fun, I guess."
+    },
+    {
+      "t": 3.6,
+      "text": "She's left guessing."
+    },
+    {
+      "t": 5.0,
+      "text": "Say it plainly:"
+    },
+    {
+      "t": 6.0,
+      "text": "I had a great time. I'd like to see you again."
+    },
+    {
+      "t": 9.2,
+      "text": "Hinting feels safe."
+    },
+    {
+      "t": 10.4,
+      "text": "Clarity is attractive."
+    },
+    {
+      "t": 12.3,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "note": "draft by Claude's film studio: Law 11, a hint fogs over a doorstep and dims its lantern; plain words part the fog and light the fanlight pane by pane. Round 1 (local stills): removed the fog wash's hard top edge (now a soft vertical gradient) and strengthened the wisps, replaced the flat street with wet flagstones that catch the light, enlarged the scene."
+    }
+  ]
+}
