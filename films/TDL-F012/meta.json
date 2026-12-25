@@ -29,8 +29,8 @@
     "#datingconfidence",
     "#datingadviceformen"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "44ecfbe23ce8d6936f3ae23a6072091be17239f51a84b1f439bd2931eef0df44",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 11, a hint fogs over a doorstep and dims its lantern; plain words part the fog and light the fanlight pane by pane. Round 1 (local stills): removed the fog wash's hard top edge (now a soft vertical gradient) and strengthened the wisps, replaced the flat street with wet flagstones that catch the light, enlarged the scene."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 11, a hint fogs over the doorstep and dims the lantern; plain words part the fog, the lantern burns clear and the fanlight lights pane by pane. Round 1 removed the fog's hard top edge, strengthened the wisps, gave the street wet flagstones that catch the light and enlarged the scene; cover widened so the steps and lantern sit inside the arch. GitHub voiced render: every line on cue (<=0.1 s), voice ends 14.02 s of 14.6; QC pass; cover (ivory) checked in grid and feed crops; caption lint clean. src 44ecfbe23ce8"
     }
   ]
 }

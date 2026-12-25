@@ -17,6 +17,7 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 8 | TDL-F009 Law 8: Compliment her choices | Praise what she chose (her song, her taste), not only her looks | approved 2026-12-24 (queued) |
 | 9 | TDL-F010 Law 9: Turn the chat into a plan | Invite her somewhere specific while the chat is flowing; texting is the bridge, not the date | approved 2026-12-25 (queued) |
 | 10 | TDL-F011 Law 10: Bring back what she told you | Callback: bring back a small detail she mentioned ("is the plant still alive?"); it shows you listened | approved 2026-12-25 (queued) |
+| 11 | TDL-F012 Law 11: Say what you want | End of the date: "I'd like to see you again" beats hinting | approved 2026-12-25 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -27,7 +28,6 @@ Texting and replies
 
 What to say, in person
 - Open with an observation about the moment, not a line.
-- Say what you want: "I'd like to see you again" beats hinting.
 - Slow down your words: calm voice, pauses, eye contact read as confidence.
 - Talk about what excites you; passion is attractive, a CV is not.
 
