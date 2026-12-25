@@ -236,20 +236,20 @@ def frame(t):
     if SHOW_TEXT:
         cv.drawRect(skia.Rect(0, 0, W, 620), skia.Paint(Shader=A.linear((0, 160), (0, 620), [(*BURG_D, 0.0), (*shade(BURG, 0.8), 0.6), (*shade(BURG, 0.9), 0.0)], [0, 0.45, 1])))
         T = A.TYPE; L_, E = ("SemiBold",), ("SemiBoldItalic",)
-        if t < 3.05:
-            headline(cv, ["She sends one line:"], 0.1, t, 330, (T["lead"],), L_, (IVORY,), 0, out=2.8)
-            headline(cv, ["\u201cSaw a dog in a tiny raincoat.\u201d"], 1.3, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=2.8)
-        if 2.95 < t < 6.05:
-            headline(cv, ["You send a paragraph."], 3.1, t, 330, (T["lead"],), L_, (IVORY,), 0, out=5.8)
+        if t < 3.4:
+            headline(cv, ["She sends one line:"], 0.1, t, 330, (T["lead"],), L_, (IVORY,), 0, out=3.1)
+            headline(cv, ["\u201cSaw a dog in a tiny raincoat.\u201d"], 1.3, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=3.1)
+        if 3.3 < t < 6.05:
+            headline(cv, ["You send a paragraph."], 3.3, t, 330, (T["lead"],), L_, (IVORY,), 0, out=5.8)
             headline(cv, ["Now she owes you an essay."], 4.5, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=5.8)
         if 5.95 < t < 9.05:
             headline(cv, ["Match her energy:"], 6.1, t, 330, (T["lead"],), L_, (IVORY,), 0, out=8.8)
             headline(cv, ["\u201cTell me he had boots too.\u201d"], 7.2, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=8.8)
-        if 9.0 < t < 12.25:
-            headline(cv, ["Equal effort feels light."], 9.2, t, 330, (T["lead"],), L_, (IVORY,), 0, out=11.95)
-            headline(cv, ["Balance is attractive."], 10.6, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=11.95)
-        if t > 12.1:
-            headline(cv, ["Follow for more", "laws of attraction."], 12.2, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
+        if 9.0 < t < 12.3:
+            headline(cv, ["Equal effort feels light."], 9.2, t, 330, (T["lead"],), L_, (IVORY,), 0, out=12.0)
+            headline(cv, ["Balance is attractive."], 10.6, t, 430, (T["emphasis"],), E, (GOLD_L,), 0, out=12.0)
+        if t > 12.25:
+            headline(cv, ["Follow for more", "laws of attraction."], 12.3, t, 330, (T["cta_lead"], T["cta"]), ("SemiBold", "SemiBoldItalic"), (IVORY, GOLD_L), 84, stagger=0.15)
             a = ss((t - 12.9) / 0.5); A.text_line(cv, "THE DATING LENS", 540, 506, 24, GOLD, 0.85 * a, face="Inter", track=6)
     return A.finish(A.to_rgb(s), 1.0, 0.22)
 

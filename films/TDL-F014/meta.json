@@ -1,0 +1,75 @@
+{
+  "id": "TDL-F014",
+  "version": 1,
+  "title": "Law 13: Open with the moment",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "A cafe table at night: a candle, a tall coffee crowned with a brave tower of cream, a rubber stamp. The stamp thumps \"Are you a magician?\" onto card after card and the pile fans out into identical copies. \"Notice the moment\": the copies slide away, a fountain pen writes in gold ink \"That's a brave amount of cream.\", and the scene answers: the cream tower gives a little bow, steam rises and the candle burns warm.",
+  "cover_t": 10.6,
+  "cover_focus": [
+    555,
+    1000,
+    1020
+  ],
+  "cover_line": "A moment is about you both.",
+  "hook": "What to say when you meet her: skip the pickup line and open with something you both notice right now.",
+  "body": [
+    "A rehearsed line like \"Are you a magician?\" is one she has heard before, and it's all about you.",
+    "A light, playful observation about the moment (\"That's a brave amount of cream.\") is a conversation starter you share, and it's easy to answer."
+  ],
+  "cta": "Follow for the next law of attraction.",
+  "keywords": [
+    "what to say",
+    "pickup line",
+    "conversation starter"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#conversationstarters",
+    "#howtoflirt",
+    "#socialconfidence"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "Don't open with a line:"
+    },
+    {
+      "t": 1.3,
+      "text": "Are you a magician?"
+    },
+    {
+      "t": 3.45,
+      "text": "She's heard it before."
+    },
+    {
+      "t": 5.0,
+      "text": "Notice the moment:"
+    },
+    {
+      "t": 6.1,
+      "text": "That's a brave amount of cream."
+    },
+    {
+      "t": 9.2,
+      "text": "A line is about you."
+    },
+    {
+      "t": 10.5,
+      "text": "A moment is about you both."
+    },
+    {
+      "t": 12.3,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "note": "draft by Claude's film studio: Law 13, a rubber stamp repeats a pickup line onto identical cards; a fountain pen writes a live observation about the cream tower on the table, and the scene answers (the cream bows, steam rises, the candle warms). Rounds 1-2 (local stills): first card present from frame 0 (stamp no longer floats), 1.33x push-in so the objects fill the frame, stamp narrowed and the cup moved so they no longer crowd, the pen now enters from the lower right instead of across the cup, and the fanned copies stay inside the frame."
+    }
+  ]
+}

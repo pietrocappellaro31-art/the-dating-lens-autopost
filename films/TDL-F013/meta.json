@@ -42,7 +42,7 @@
       "text": "Saw a dog in a tiny raincoat."
     },
     {
-      "t": 3.1,
+      "t": 3.3,
       "text": "You send a paragraph."
     },
     {
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 12, her one-line card vs his paragraph on a brass letter scale; the paragraph blows away, a matching card lands and the scale settles level. Round 1 (local stills): replaced a hanging two-pan balance (read as the scales-of-justice symbol) with a letter scale, enlarged the scene and cards, added a dim table reflection, shortened platform travel so the heavy side no longer sinks into the lid."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Round 2 (GitHub voiced render): every line on cue (<=0.15 s), voice ends 14.02 s; held \"Saw a dog in a tiny raincoat\" on screen until its voice ends (3.1 s) and moved the paragraph block and its cue to 3.3 s; closing text holds to 12.0 s and the CTA starts with its voice at 12.3 s."
     }
   ]
 }
