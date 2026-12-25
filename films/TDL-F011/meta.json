@@ -29,8 +29,8 @@
     "#flirtingadvice",
     "#goodconversation"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "a63548080a22edc45d517be5d35d0d4cf0616a907d56c2bf60889fd1c91cf859",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 10, a callback revives a neglected plant: the generic reply makes it sag and drop a leaf; the callback question waters it, the stems spring up, a leaf unfurls and a bud opens at dawn. Round 1 (local stills): scene enlarged and lowered to fill the frame, deeper droop in the weak beat, can tilts less so a visible stream of water falls, the fallen leaf lands clear of the books."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 10, a generic reply makes a neglected plant sag and drop a leaf; the callback question waters it, the stems spring up, a leaf unfurls and a bud opens at dawn. Round 1 enlarged and lowered the scene, deepened the weak-beat droop, reduced the can's tilt so a visible stream falls, and moved the fallen leaf clear of the books; cover recentred so the can sits inside the arch. GitHub voiced render: every line on cue (<=0.26 s), voice ends 14.02 s of 14.6; QC pass; cover (midnight) checked in grid and feed crops; caption lint clean. src a63548080a22"
     }
   ]
 }
