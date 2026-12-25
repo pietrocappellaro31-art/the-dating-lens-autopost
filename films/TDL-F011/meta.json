@@ -1,0 +1,79 @@
+{
+  "id": "TDL-F011",
+  "version": 1,
+  "title": "Law 10: Bring back what she told you",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "A windowsill at night: a drooping plant in an ivory pot, a brass watering can on two books. Earlier she said \"I kill every plant I own.\" \"Haha. Anyway...\": the plant sags and a leaf flutters down. \"So... is the plant still alive?\": the can tips, water falls into the pot, the stems spring up, a new leaf unfurls and a bud opens into a flower as the window turns to dawn.",
+  "cover_t": 10.6,
+  "cover_focus": [
+    615,
+    1110,
+    760
+  ],
+  "cover_line": "A callback shows you were listening.",
+  "hook": "What to text her next: bring back a detail she told you earlier. A callback shows you were listening.",
+  "body": [
+    "She mentions something small, like killing every plant she owns. A generic reply lets it disappear.",
+    "Bring it back later with a light, playful question: \"So... is the plant still alive?\" It is personal, it makes her smile, and it is easy to answer. Good listening is attractive."
+  ],
+  "cta": "Save this for your next conversation with her.",
+  "keywords": [
+    "what to text her",
+    "callback",
+    "listening"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#whattotext",
+    "#flirtingadvice",
+    "#goodconversation"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "Earlier, she said:"
+    },
+    {
+      "t": 1.25,
+      "text": "I kill every plant I own."
+    },
+    {
+      "t": 3.0,
+      "text": "Don't reply:"
+    },
+    {
+      "t": 3.85,
+      "text": "Haha. Anyway."
+    },
+    {
+      "t": 5.4,
+      "text": "Bring it back:"
+    },
+    {
+      "t": 6.3,
+      "text": "So, is the plant still alive?"
+    },
+    {
+      "t": 9.8,
+      "text": "A callback shows"
+    },
+    {
+      "t": 10.75,
+      "text": "you were listening."
+    },
+    {
+      "t": 12.3,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "note": "draft by Claude's film studio: Law 10, a callback revives a neglected plant: the generic reply makes it sag and drop a leaf; the callback question waters it, the stems spring up, a leaf unfurls and a bud opens at dawn. Round 1 (local stills): scene enlarged and lowered to fill the frame, deeper droop in the weak beat, can tilts less so a visible stream of water falls, the fallen leaf lands clear of the books."
+    }
+  ]
+}
