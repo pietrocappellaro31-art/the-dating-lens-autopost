@@ -1801,6 +1801,31 @@
       "cover_version": 2
     },
     {
+      "id": "TDL-F012-v1",
+      "type": "reel",
+      "content_id": "TDL-F012",
+      "title": "Law 11: Say what you want",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-27T00:00:00Z",
+      "media": [
+        "films/TDL-F012/TDL-F012.mp4"
+      ],
+      "cover": "films/TDL-F012/TDL-F012_cover.jpg",
+      "caption_file": "build/captions/TDL-F012.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-25-TDL-F012",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F012/TDL-F012.mp4": "f6517cd9677b63e42050c1daf4f82bda0a89d348bfb36be62311da89c5d11553",
+        "films/TDL-F012/TDL-F012_cover.jpg": "c0bed73f7b944d98eb963a92b94dc382ccaef4af226bf348554dca2e22eb64b3",
+        "caption": "c1dd7b1325a25d0fc8576166df1a8acc20ef873c5b29ba6ddc460b29ef79ad1e"
+      }
+    },
+    {
       "id": "TDL-0051-v1",
       "type": "reel",
       "content_id": "TDL-0051",
