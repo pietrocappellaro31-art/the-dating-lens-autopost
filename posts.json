@@ -1581,7 +1581,7 @@
       ],
       "cover": "films/TDL-F007/TDL-F007_cover.jpg",
       "caption_file": "build/captions/TDL-F007.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-24-TDL-F007",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -1590,7 +1590,10 @@
         "films/TDL-F007/TDL-F007.mp4": "01614b34f1a8fde530121c772278405653b4f49a8da55797c2676328f15564e0",
         "films/TDL-F007/TDL-F007_cover.jpg": "5b80cbbeaeed37f448f07891c99f705e7c517a6ca4e3307397da2b071188e05a",
         "caption": "2755f09e8e6328f2a3e61edf6a45443a2d2d0090c7dd14b9fc78bdb583e08a3f"
-      }
+      },
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-25T13:01:45+00:00",
+      "container_id": "18129109720755953"
     },
     {
       "id": "TDL-0047-v1",
