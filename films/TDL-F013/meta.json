@@ -29,8 +29,8 @@
     "#flirtingtips",
     "#datingadviceformen"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "287e100ddf91ef55fce2a1014a43468830ee3f0ee95cf57fd19cb0d1bea7e240",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -78,6 +78,10 @@
     {
       "date": "2026-12-25",
       "note": "Round 2 (GitHub voiced render): every line on cue (<=0.15 s), voice ends 14.02 s; held \"Saw a dog in a tiny raincoat\" on screen until its voice ends (3.1 s) and moved the paragraph block and its cue to 3.3 s; closing text holds to 12.0 s and the CTA starts with its voice at 12.3 s."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 12, her one-line card vs his paragraph on a brass letter scale; the paragraph blows away, a matched card lands and the scale settles level with a glint. Round 1 replaced a two-pan balance (scales-of-justice read) with a letter scale, enlarged the scene, added a table reflection, kept the heavy platform clear of the lid; round 2 held each line on screen until its voice ends. GitHub voiced render: every line on cue (<=0.13 s), voice ends 14.02 s of 14.6; QC pass; cover (burgundy) checked in grid and feed crops; caption lint clean. src 287e100ddf91"
     }
   ]
 }

@@ -18,16 +18,17 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 9 | TDL-F010 Law 9: Turn the chat into a plan | Invite her somewhere specific while the chat is flowing; texting is the bridge, not the date | approved 2026-12-25 (queued) |
 | 10 | TDL-F011 Law 10: Bring back what she told you | Callback: bring back a small detail she mentioned ("is the plant still alive?"); it shows you listened | approved 2026-12-25 (queued) |
 | 11 | TDL-F012 Law 11: Say what you want | End of the date: "I'd like to see you again" beats hinting | approved 2026-12-25 (queued) |
+| 12 | TDL-F013 Law 12: Match her energy | She sends one line: match her length and tone, not a paragraph | approved 2026-12-25 (queued) |
+| 13 | TDL-F014 Law 13: Open with the moment | Skip the pickup line; open with a playful observation about what you both see | approved 2026-12-25 (queued) |
+| 14 | TDL-F015 Law 14: Say a time, then keep it | Not "around eight-ish": name a time and be there on time | approved 2026-12-25 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- Match her length and energy; the longer texter is not the more attractive one.
 - Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
 - Answer "what are you looking for?" honestly and calmly.
 - Your first message on a dating app: specific to her profile, not "hey".
 
 What to say, in person
-- Open with an observation about the moment, not a line.
 - Slow down your words: calm voice, pauses, eye contact read as confidence.
 - Talk about what excites you; passion is attractive, a CV is not.
 
@@ -36,7 +37,6 @@ Building attraction ("how to make her fall for you")
 - Playfulness creates tension; seriousness all the time kills it.
 - Have a life she wants to join: your plans don't revolve around her reply.
 - Small consistent gestures beat one grand one (The Usual).
-- Be someone who keeps his word: say a time, be there on time.
 - Light physical intent shown respectfully, and always with her clear yes.
 - Vulnerability at the right moment: one honest story beats a perfect image.
 - Handle a no gracefully: it is the most attractive thing a rejected man can do.

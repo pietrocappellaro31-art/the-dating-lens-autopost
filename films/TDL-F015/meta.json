@@ -29,8 +29,8 @@
     "#datingtipsformen",
     "#selfimprovementformen"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "d5a8f0f97121b62440228a23f1841d8dc056a47e45b29f902dbe97d10462d0ac",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 14, a wall clock races past 'eight-ish' while her umbrella drips alone; 'Eight o'clock' and the minute hand clicks onto twelve as his umbrella swings onto the hook beside hers. Rounds 1-2 (local stills): umbrellas enlarged and the scene pushed in 1.2x, his umbrella now arcs in from off frame instead of popping in, its swing reversed and damped so it no longer crosses hers, drips timed from a cumulative rate, text held for the expected voice length."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 14, the clock races past 'eight-ish' while her umbrella drips alone and the room cools; 'Eight o'clock', the minute hand clicks onto twelve, the clock chimes and his umbrella swings onto the hook beside hers. Rounds 1-2 enlarged the umbrellas, pushed in 1.2x, made his umbrella arc in from off frame and damped its swing so it never crosses hers, timed drips from a cumulative rate, held text for its voice; cover refit so clock and umbrellas are whole. GitHub voiced render: every line on cue (<=0.17 s), voice ends 14.12 s; QC pass; cover (ivory) checked; caption lint clean. src d5a8f0f97121"
     }
   ]
 }

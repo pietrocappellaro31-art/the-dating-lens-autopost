@@ -29,8 +29,8 @@
     "#howtoflirt",
     "#socialconfidence"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "e5e89ee75edd430ad302d21de6806c77b812178e0039e3e8955540ddb4285b6b",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 13, a rubber stamp repeats a pickup line onto identical cards; a fountain pen writes a live observation about the cream tower on the table, and the scene answers (the cream bows, steam rises, the candle warms). Rounds 1-2 (local stills): first card present from frame 0 (stamp no longer floats), 1.33x push-in so the objects fill the frame, stamp narrowed and the cup moved so they no longer crowd, the pen now enters from the lower right instead of across the cup, and the fanned copies stay inside the frame."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 13, a rubber stamp repeats a pickup line onto identical cards that fan out; a fountain pen writes a live observation about the cream tower and the scene answers (cream bows, steam, candle warms). Rounds 1-2 fixed the floating stamp at the hook, pushed in 1.33x, de-crowded stamp and cup, brought the pen in from the lower right and kept the fan inside the frame; cover widened so the cup is whole. GitHub voiced render: every line on cue (<=0.17 s), voice ends 14.02 s; QC pass; cover (midnight) checked; caption lint clean. src e5e89ee75edd"
     }
   ]
 }
