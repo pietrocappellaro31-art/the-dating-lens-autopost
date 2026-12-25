@@ -29,8 +29,8 @@
     "#textingtips",
     "#firstdate"
   ],
-  "status": "draft",
-  "approved_src_sha": null,
+  "status": "approved",
+  "approved_src_sha": "d339dc6d1070f1e4f29b091e66844d9c5f4f309e132eb28dd9205793b604d2e4",
   "voice": "af_heart",
   "voiceover": [
     {
@@ -66,6 +66,10 @@
     {
       "date": "2026-12-25",
       "note": "draft by Claude's film studio: Law 9, a tower of message bubbles never crosses the river and topples in; one specific invitation stretches across as a bridge and the cafe lights up. Round 1 (local stills): zoomed the scene in, narrowed the cafe so nothing is cropped, banks now end at the waterline, river reflections added, sunk bubbles fade faster."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: Law 9, a tower of message bubbles tips into the river; one specific invitation stretches across as a gold bridge, lanterns light and the cafe glows. Round 1 enlarged the scene, ended the banks at the waterline, added river reflections and loosened the tumble into the water; cover refocused on bridge and cafe. GitHub voiced render: every line on cue (<=0.02 s), voice ends 14.02 s of 14.6; QC pass; cover (burgundy) checked in grid and feed crops; caption lint clean. src d339dc6d1070"
     }
   ]
 }

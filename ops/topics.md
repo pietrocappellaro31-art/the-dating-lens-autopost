@@ -15,11 +15,11 @@ calendars, cups, keys, a bench, a doorway), with a weak version and a strong ver
 | 6 | TDL-F007 Law 6: Don't interview her | First date: one playful guess beats question after question | approved 2026-12-24 (queued) |
 | 7 | TDL-F008 Law 7: Answer the feeling, not the facts | She texts "ugh, Monday": reply to how she feels, not with your schedule | approved 2026-12-24 (queued) |
 | 8 | TDL-F009 Law 8: Compliment her choices | Praise what she chose (her song, her taste), not only her looks | approved 2026-12-24 (queued) |
+| 9 | TDL-F010 Law 9: Turn the chat into a plan | Invite her somewhere specific while the chat is flowing; texting is the bridge, not the date | approved 2026-12-25 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
 - Match her length and energy; the longer texter is not the more attractive one.
-- Turn a good chat into a plan within a few days; texting is the bridge, not the date.
 - Callback humour: bring back a detail she said earlier. It shows you listen.
 - Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
 - Answer "what are you looking for?" honestly and calmly.
