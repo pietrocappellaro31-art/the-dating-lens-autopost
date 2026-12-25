@@ -1697,6 +1697,31 @@
       }
     },
     {
+      "id": "TDL-F010-v1",
+      "type": "reel",
+      "content_id": "TDL-F010",
+      "title": "Law 9: Turn the chat into a plan",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-26T13:00:00Z",
+      "media": [
+        "films/TDL-F010/TDL-F010.mp4"
+      ],
+      "cover": "films/TDL-F010/TDL-F010_cover.jpg",
+      "caption_file": "build/captions/TDL-F010.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-25-TDL-F010",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F010/TDL-F010.mp4": "ef00e8278e5caa53a51321a01a5c622d4828073c0b7d59edfe8cf8e6c8fce2b3",
+        "films/TDL-F010/TDL-F010_cover.jpg": "fb28e96c29df03d3b47183b216b7f406a8b849110284b782b6f721af136fb875",
+        "caption": "04997f2bc14a02821ab2d1b3ac047e1fed7a2dcfab6636488efb98371216306b"
+      }
+    },
+    {
       "id": "TDL-0049-v1",
       "type": "reel",
       "content_id": "TDL-0049",
