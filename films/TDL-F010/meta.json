@@ -1,0 +1,71 @@
+{
+  "id": "TDL-F010",
+  "version": 1,
+  "title": "Law 9: Turn the chat into a plan",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "logline": "A river at night between a stone pier and a little cafe. Days of texting: ivory message bubbles stack into a tall tower on the pier that never reaches the other side; it sways, tips and drops into the river. \"Let's continue this over a drink. Thursday?\": one gold bubble rises and stretches across the water into a bridge; lanterns light along it and the cafe's window glows.",
+  "cover_t": 10.5,
+  "cover_focus": [
+    650,
+    1000,
+    820
+  ],
+  "cover_line": "Texting is the bridge, not the date.",
+  "hook": "How to ask her out over text: turn a good chat into a plan before the texting goes stale.",
+  "body": [
+    "Days of great texting can still lead nowhere. Messages pile up, and the conversation that felt so good slowly fades.",
+    "When the chat is flowing, invite her somewhere specific: \"Let's continue this over a drink. Thursday?\" Texting is the bridge to the first date, not the date."
+  ],
+  "cta": "Send this to a friend who has been texting her for weeks.",
+  "keywords": [
+    "ask her out",
+    "texting",
+    "first date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#askingherout",
+    "#textingtips",
+    "#firstdate"
+  ],
+  "status": "draft",
+  "approved_src_sha": null,
+  "voice": "af_heart",
+  "voiceover": [
+    {
+      "t": 0.1,
+      "text": "You've been texting for days."
+    },
+    {
+      "t": 2.0,
+      "text": "Still no date."
+    },
+    {
+      "t": 4.6,
+      "text": "Turn the chat into a plan."
+    },
+    {
+      "t": 6.3,
+      "text": "Let's continue this over a drink. Thursday?"
+    },
+    {
+      "t": 9.6,
+      "text": "Texting is the bridge,"
+    },
+    {
+      "t": 10.95,
+      "text": "not the date."
+    },
+    {
+      "t": 12.3,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "note": "draft by Claude's film studio: Law 9, a tower of message bubbles never crosses the river and topples in; one specific invitation stretches across as a bridge and the cafe lights up. Round 1 (local stills): zoomed the scene in, narrowed the cafe so nothing is cropped, banks now end at the waterline, river reflections added, sunk bubbles fade faster."
+    }
+  ]
+}
