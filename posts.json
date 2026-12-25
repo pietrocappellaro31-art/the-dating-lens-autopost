@@ -1832,6 +1832,31 @@
       }
     },
     {
+      "id": "TDL-F013-v1",
+      "type": "reel",
+      "content_id": "TDL-F013",
+      "title": "Law 12: Match her energy",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-27T13:00:00Z",
+      "media": [
+        "films/TDL-F013/TDL-F013.mp4"
+      ],
+      "cover": "films/TDL-F013/TDL-F013_cover.jpg",
+      "caption_file": "build/captions/TDL-F013.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-25-TDL-F013",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F013/TDL-F013.mp4": "18d707f58df9c32f2e856a6398749718ce412949687f2aaab846acdee4ffd689",
+        "films/TDL-F013/TDL-F013_cover.jpg": "1bb20f4dac702f860cf8355dbd2d413294adde049795bd4e7057ab6ef6032a7a",
+        "caption": "f00d3a640d443823453441eb6e9dbba8b55274ed3a24f95105d34bd6fd77fd55"
+      }
+    },
+    {
       "id": "TDL-0051-v1",
       "type": "reel",
       "content_id": "TDL-0051",
@@ -1857,6 +1882,56 @@
         "caption": "42591691f905bcb36a6ff3130fdc4234e9969728258b349b614675a353705528"
       },
       "cover_version": 2
+    },
+    {
+      "id": "TDL-F014-v1",
+      "type": "reel",
+      "content_id": "TDL-F014",
+      "title": "Law 13: Open with the moment",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-27T17:00:00Z",
+      "media": [
+        "films/TDL-F014/TDL-F014.mp4"
+      ],
+      "cover": "films/TDL-F014/TDL-F014_cover.jpg",
+      "caption_file": "build/captions/TDL-F014.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-25-TDL-F014",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F014/TDL-F014.mp4": "8081f16973b98be896c969e53711fa9171b929575ef5fcb672eaa25722a7f30e",
+        "films/TDL-F014/TDL-F014_cover.jpg": "08a824c10f345f18844c330e59b47cfbe1a1121eb253329526fc3c74f986e7a2",
+        "caption": "99503e51a6caf080dc007f58f583accb65674a03a46d5360b1efa9bb290bf57a"
+      }
+    },
+    {
+      "id": "TDL-F015-v1",
+      "type": "reel",
+      "content_id": "TDL-F015",
+      "title": "Law 14: Say a time, then keep it",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-28T00:00:00Z",
+      "media": [
+        "films/TDL-F015/TDL-F015.mp4"
+      ],
+      "cover": "films/TDL-F015/TDL-F015_cover.jpg",
+      "caption_file": "build/captions/TDL-F015.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-25-TDL-F015",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F015/TDL-F015.mp4": "b33cadc4672eaf5096430e54e35b535f08e2862e6f9227c6587941752afdc4fc",
+        "films/TDL-F015/TDL-F015_cover.jpg": "6ddfe1f786c8a012d08e9433ae5513c3b6abb9703bf7e676781df57f009698ba",
+        "caption": "2d94faa4e783c4bd17b273fef7db26d09be25ea3aa89649050ce59f590c3dee1"
+      }
     }
   ]
 }
