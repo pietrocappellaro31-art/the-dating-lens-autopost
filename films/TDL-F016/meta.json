@@ -70,6 +70,12 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "draft",
-  "history": []
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-25",
+      "note": "approved by Claude's film gate: first law in the 'Look, a bird.' v7 standard (founder 2026-12-25). Reviewed the GitHub render (real voice: 9 lines, 20.2 s of 22.3; quotes arrive with their words; licensed music warm-636136); question marks enlarged after review. Research: Huang et al. 2017 JPSP, stated as a link, not a guarantee. src 9b936e008cb7"
+    }
+  ],
+  "approved_src_sha": "9b936e008cb75dfcce4aefff8723cc611a5332353881728ebca745c7954c09a6"
 }

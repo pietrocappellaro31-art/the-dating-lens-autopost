@@ -93,8 +93,8 @@ def hair_lag(t):
 QS = []
 _r = np.random.default_rng(16)
 for i, w in enumerate(LN[6]["words"]):
-    if w["start"] < T_FOLLOW: continue
-    QS.append(dict(t0=w["start"], x=545 + _r.uniform(-260, 260), y=_r.uniform(430, 920), sz=_r.uniform(70, 110), ph=_r.uniform(0, 6)))
+    if w["start"] < T_HARV: continue
+    QS.append(dict(t0=w["start"], x=545 + _r.uniform(-300, 300), y=_r.uniform(560, 1000), sz=_r.uniform(96, 150), ph=_r.uniform(0, 6)))
 
 
 def qmarks(layer, v, t):

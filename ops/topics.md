@@ -21,7 +21,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 12 | TDL-F013 Law 12: Match her energy | She sends one line: match her length and tone, not a paragraph | approved 2026-12-25 (queued) |
 | 13 | TDL-F014 Law 13: Open with the moment | Skip the pickup line; open with a playful observation about what you both see | approved 2026-12-25 (queued) |
 | 14 | TDL-F015 Law 14: Say a time, then keep it | Not "around eight-ish": name a time and be there on time | approved 2026-12-25 (queued) |
-| 15 | TDL-F016 Law 15: Ask the follow-up | She tells you something: skip "nice", ask the second question (Huang et al., 2017). First v7-standard film | draft 2026-12-25 |
+| 15 | TDL-F016 Law 15: Ask the follow-up | She tells you something: skip "nice", ask the second question (Huang et al., 2017). First v7-standard film | approved 2026-12-25 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies

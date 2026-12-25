@@ -111,7 +111,7 @@ def main():
     ts = meta.get("check_times") or [round(FILM.DUR * k / 15, 3) for k in range(16)]
     sheet = Image.new("RGB", (270 * 8, 480 * ((len(ts) + 7) // 8)))
     for k, tt in enumerate(ts):
-        fr = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(min(tt, FILM.DUR - 0.04)), "-i", str(mp4), "-frames:v", "1", "-vf", "scale=270:480",
+        fr = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(min(tt, (n - 3) / 30)), "-i", str(mp4), "-frames:v", "1", "-vf", "scale=270:480",
                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
         sheet.paste(Image.frombytes("RGB", (270, 480), fr), ((k % 8) * 270, (k // 8) * 480))
     sheet.save(out / f"{fid}_sheet.jpg", quality=88)
