@@ -1,0 +1,35 @@
+{
+  "id": "TDL-F017",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 16: Tell her what you love",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 16,
+  "logline": "A lakeside bench at dusk. She asks what he does; he recites his job title and her eyes drift to the lake. Then he tells her what he loves, a little sailboat crosses the sun's path, and she turns back to him full of questions.",
+  "cover_line": "What you love is who you are.",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "warm-632912",
+  "voiceover": [
+    {"text": "So, what do you do?", "pause": 0.4},
+    {"text": "Most men answer with their CV: analyst, logistics, nine to six.", "pause": 0.3},
+    {"text": "Her eyes drift to the lake.", "pause": 0.45},
+    {"text": "Tell her what you love instead.", "pause": 0.25},
+    {"text": "I'm learning to sail.", "pause": 0.45},
+    {"text": "Now she's the one asking questions.", "pause": 0.35},
+    {"text": "Excitement is contagious: when you light up, she feels it too.", "pause": 0.45},
+    {"text": "Your job is what you do.", "pause": 0.2},
+    {"text": "What you love is who you are.", "pause": 0.0}
+  ],
+  "hook": "What to say on a first date when she asks \"what do you do?\": skip the CV and tell her what you love.",
+  "body": [
+    "A job title is a fact she has heard a hundred times. Something you are excited about is a conversation she wants to join.",
+    "Give the title in a few words, then talk about the thing that lights you up. Conversation starters do not get better than that."
+  ],
+  "cta": "Follow for the next law of attraction.",
+  "keywords": ["what to say on a first date", "conversation starters", "first date"],
+  "hashtags": ["#thedatinglens", "#firstdatetips", "#conversationskills", "#datingadvice"],
+  "status": "draft",
+  "history": []
+}

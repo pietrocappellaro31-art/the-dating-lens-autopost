@@ -1,0 +1,39 @@
+{
+  "id": "TDL-F018",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 17: Show one honest flaw",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 17,
+  "logline": "A bench above the city at golden hour, a street lamp beside it. She asks what he is terrible at; he says \"nothing, really\" and she turns back to the view. Then he admits he failed his driving test twice, she laughs and leans in, and the street lamp comes on.",
+  "cover_line": "Perfect keeps her at a distance.",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "jazz-566129",
+  "voiceover": [
+    {"text": "What are you terrible at?", "pause": 0.4},
+    {"text": "Most men say: nothing, really.", "pause": 0.3},
+    {"text": "It sounds perfect, and it keeps her out.", "pause": 0.45},
+    {"text": "Tell her one small, true thing.", "pause": 0.25},
+    {"text": "I failed my driving test. Twice.", "pause": 0.45},
+    {"text": "Now she's laughing, and leaning in.", "pause": 0.35},
+    {"text": "In a classic study, a highly capable person who spilled his coffee was liked more, not less.", "pause": 0.45},
+    {"text": "Perfect keeps her at a distance.", "pause": 0.2},
+    {"text": "Honest lets her in.", "pause": 0.0}
+  ],
+  "research": {
+    "claim": "A highly competent person who commits a small blunder (spilling coffee) was rated more attractive than the same person without the blunder; a mediocre person who blundered was rated less attractive (the pratfall effect).",
+    "source": "Aronson, Willerman & Floyd (1966), The effect of a pratfall on increasing interpersonal attractiveness, Psychonomic Science 4(6), 227-228, doi:10.3758/BF03342263. One lab study (students rating a taped quiz contestant); later studies found the effect depends on the person already seeming competent, so the film says 'highly capable' and shows 'one lab study, not a rule'."
+  },
+  "hook": "What to say on a first date when she asks what you're bad at: skip \"nothing, really\" and share one small, honest flaw.",
+  "body": [
+    "Perfect is hard to get close to. A small true story, like failing your driving test twice, makes her laugh and lets her in.",
+    "A little vulnerability is confidence: you are comfortable enough to not be flawless."
+  ],
+  "cta": "Send this to a friend who always plays it cool.",
+  "keywords": ["what to say on a first date", "vulnerability", "confidence"],
+  "hashtags": ["#thedatinglens", "#firstdatetips", "#datingadvice", "#confidence"],
+  "status": "draft",
+  "history": []
+}
