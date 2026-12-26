@@ -74,7 +74,7 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-25",
@@ -83,7 +83,11 @@
     {
       "date": "2026-12-26",
       "note": "follow conversion (founder): series tag at the open, spoken follow line and end card with the next law; re-review pending"
+    },
+    {
+      "date": "2026-12-26",
+      "note": "re-approved with the follow conversion: GitHub render 23.8 s, follow line spoken 20.5-22.2 s with end card, series tag at the open; QC pass. src bebcde7a56ab"
     }
   ],
-  "approved_src_sha": "9b936e008cb75dfcce4aefff8723cc611a5332353881728ebca745c7954c09a6"
+  "approved_src_sha": "bebcde7a56ab0f665e94ab3a54f6e637e5c05513d78df13f72dd02a449d8b7b2"
 }
