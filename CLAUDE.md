@@ -33,6 +33,15 @@ token, Actions workflows and analytics live here and nowhere else.
 - The films already queued in the older object style (Laws 7-14, TDL-F008..F015) post as planned (founder, 2026-12-25).
 - A missed slot is better than a weak video.
 
+## Follow conversion (founder, 2026-12-26: "good views but nobody follows")
+Every law must give the viewer a reason to follow, not only to watch:
+- Open: `dusk.series_tag(layer, t, law)` for the first 3 s ("LAW 15 · ONE LAW A DAY"): this is a series.
+- Close: the last voiceover line is always `dusk.FOLLOW_LINE` ("Follow for a new law every day."), shown with
+  `dusk.end_card(layer, t, start_of_that_line, law)` (the line, "Law N+1 is next.", the handle). Keep ~1.5 s after it.
+- Caption `cta`: "Follow @thedatinglens_ for a new law of attraction every day." (or a close variant); never save/send.
+- The hook must promise a specific, useful thing a man wants (what to text, what to say); the law must pay it off.
+- Never claim a time we can't keep ("tomorrow") and never fake urgency.
+
 ## Content focus (founder, 2026-12-23)
 - The channel is about **seduction and attraction for adult men**: the laws of attraction, what to reply to her message, what
   to say, how to ask her out, how to flirt, how to build attraction, and how to make her fall for you. Almost every film is

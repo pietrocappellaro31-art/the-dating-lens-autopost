@@ -9,7 +9,7 @@ A rooftop terrace above the city at golden hour; the couple seen from behind, tw
   WHY     The camera cranes up into the sky: a stream of small question marks rises from the two of them while the study
           is spoken (Huang et al., 2017), with its caveat on screen.
   CLOSE   Back down to the couple leaning in; the city's windows light up. "Her first answer is the door. The follow-up
-          walks through it." Follow for the next law.
+          walks through it." Follow for a new law every day (spoken), Law 16 is next.
 Every time comes from the narration's word timings (dusk.timing()).
 """
 import json, math, os
@@ -27,8 +27,8 @@ S = [l["start"] for l in LN]; E = [l["end"] for l in LN]
 T_LIS = D.wt(TM, 0, "lisbon"); T_NICE = D.wt(TM, 1, "nice"); T_DIES = D.wt(TM, 2, "dies")
 T_SEC = D.wt(TM, 3, "second"); T_WHAT = S[4]; T_STORY = D.wt(TM, 5, "story")
 T_HARV = D.wt(TM, 6, "harvard"); T_FOLLOW = D.wt(TM, 6, "follow"); T_SECOND = D.wt(TM, 6, "second")
-T_DOOR = S[7]; T_WALK = S[8]; T_END = E[8]
-DUR = round(T_END + 2.1, 2)
+T_DOOR = S[7]; T_WALK = S[8]; T_END = E[8]; T_FOL = S[9]
+DUR = round(E[9] + 1.6, 2)
 COVER_T = round(S[8] + 0.6, 2)                      # the cover: the closing shot, leaning in, the city lights coming on
 A_HIP, B_HIP = (430, 1412), (652, 1412)
 
@@ -109,7 +109,7 @@ def qmarks(layer, v, t):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 4, 7, 8))
+PHR = D.phrases(TM, skip=(0, 4, 7, 8, 9))
 
 
 def frame(t):
@@ -141,6 +141,7 @@ def frame(t):
 
 def typography(layer, t, v):
     col = INK
+    D.series_tag(layer, t, META.get("law"))
     # her line, in the sky above her, arriving with the voice
     if t < S[1] + 0.1:
         a = 1 - cl((t - (S[1] - 0.15)) / 0.25)
@@ -172,10 +173,7 @@ def typography(layer, t, v):
     if t >= T_DOOR - 0.05:
         D.words_line(layer, "Her first answer is the door.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, col, t=t)
         D.words_line(layer, "The follow-up walks through it.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, col, t=t)
-        ca = ease_out((t - (T_END + 0.3)) / 0.5)
-        D.line(layer, "Follow for the next law.", 520 + 12 * (1 - ca), 60, (52, 36, 26), ca)
-        sa = ease_out((t - (T_END + 0.8)) / 0.5)
-        D.line(layer, "THE DATING LENS", 620, 24, (70, 52, 40), 0.85 * sa, face=D.F_ISB, track=8)
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"))
 
 
 if __name__ == "__main__":

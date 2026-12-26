@@ -658,3 +658,23 @@ def preset_for(fid):
     import re as _re
     m = _re.search(r"(\d+)$", fid); n = int(m.group(1)) if m else 0
     return ("golden", "rose", "dusk")[n % 3]
+
+
+# ================================================================ the follow (founder, 2026-12-26: "good views but nobody follows")
+FOLLOW_LINE = "Follow for a new law every day."      # the spoken last line of every law, and its end card
+
+def series_tag(layer, t, law, until=3.2, y=206, col=(96, 66, 44)):
+    """the first seconds say this is a series worth following: 'LAW 15  ·  ONE LAW A DAY'."""
+    if law is None or t > until + 0.4: return
+    a = ease_out((t - 0.05) / 0.35) * (1 - cl((t - until) / 0.4))
+    line(layer, f"LAW {int(law)}  \u00b7  ONE LAW A DAY", y, 26, col, 0.9 * a, face=F_ISB, track=6)
+
+def end_card(layer, t, t0, law, ink=INK, soft=(70, 52, 40), y=520):
+    """the close: the follow line as it is spoken, the next law's promise, the handle."""
+    a = ease_out((t - t0) / 0.45)
+    if a <= 0: return
+    line(layer, FOLLOW_LINE, y + 12 * (1 - a), 60, ink, a)
+    b = ease_out((t - (t0 + 0.9)) / 0.45)
+    if law is not None: line(layer, f"Law {int(law) + 1} is next.", y + 92 + 10 * (1 - b), 46, soft, b)
+    c = ease_out((t - (t0 + 1.3)) / 0.45)
+    line(layer, "@THEDATINGLENS_", y + 176, 26, soft, 0.9 * c, face=F_ISB, track=8)

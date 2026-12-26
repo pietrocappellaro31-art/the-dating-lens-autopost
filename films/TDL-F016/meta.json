@@ -46,6 +46,10 @@
     },
     {
       "text": "The follow-up walks through it.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
       "pause": 0.0
     }
   ],
@@ -58,7 +62,7 @@
     "\"Nice\" ends the topic. \"What made you go?\" turns a fact into a story, and shows you were listening.",
     "In a Harvard speed-dating study, people who asked more follow-up questions got more second dates."
   ],
-  "cta": "Follow for the next law of attraction.",
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
   "keywords": [
     "what to say on a first date",
     "follow-up question",
@@ -70,11 +74,15 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "approved",
+  "status": "draft",
   "history": [
     {
       "date": "2026-12-25",
       "note": "approved by Claude's film gate: first law in the 'Look, a bird.' v7 standard (founder 2026-12-25). Reviewed the GitHub render (real voice: 9 lines, 20.2 s of 22.3; quotes arrive with their words; licensed music warm-636136); question marks enlarged after review. Research: Huang et al. 2017 JPSP, stated as a link, not a guarantee. src 9b936e008cb7"
+    },
+    {
+      "date": "2026-12-26",
+      "note": "follow conversion (founder): series tag at the open, spoken follow line and end card with the next law; re-review pending"
     }
   ],
   "approved_src_sha": "9b936e008cb75dfcce4aefff8723cc611a5332353881728ebca745c7954c09a6"
