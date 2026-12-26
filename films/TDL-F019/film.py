@@ -120,8 +120,8 @@ SW_D = 0.3                                                                 # dep
 def swallow(cx, cy, head, flap, s):
     """a swallow seen from below: slim body, swept wings that beat, a forked tail. Local x is the heading."""
     f = 0.45 + 0.55 * abs(math.sin(flap))
-    pts = [(14, 0), (8, -3), (2, -4), (-6, -36 * f), (-12, -34 * f), (-6, -4), (-12, -3), (-28, -9), (-18, 0),
-           (-28, 9), (-12, 3), (-6, 4), (-12, 34 * f), (-6, 36 * f), (2, 4), (8, 3)]
+    pts = [(16, 0), (9, -3), (6, -6), (-2, -18 * f), (-16, -40 * f), (-9, -24 * f), (-5, -5), (-12, -3), (-30, -10),
+           (-17, 0), (-30, 10), (-12, 3), (-5, 5), (-9, 24 * f), (-16, 40 * f), (-2, 18 * f), (6, 6), (9, 3)]   # scythe wings swept back
     return [(cx + s * x2, cy + s * y2) for x2, y2 in (rot(p, head) for p in pts)]
 
 
@@ -139,12 +139,14 @@ def swallows(t):
         w = 3.1; a = (t - T_SW) * w + ph; r = 26 + 26 * u
         x = cx + r * math.cos(a); y = cy + 0.6 * r * math.sin(a)
         vx = -r * w * math.sin(a) - 120 * (1 - u); vy = 0.6 * r * w * math.cos(a) - 200 * (1 - u)
-        out.append(swallow(x, y, math.atan2(vy, vx), (t - T_SW) * 14 + ph, 1.15 + 0.15 * u))
+        out.append(swallow(x, y, math.atan2(vy, vx), (t - T_SW) * 14 + ph, 1.45 + 0.15 * u))
     return out
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8))
+PHR = D.phrases(TM, skip=(0, 1, 2, 4, 6, 7, 8))
+T_AND = D.wt(TM, 2, "and")
+PHR += [(S[2] - 0.06, T_AND - 0.08, "Kind. Safe."), (T_AND - 0.06, E[2] + 0.5, "And the spark goes flat.")]
 _w6 = LN[6]["words"]; _g = [(0, 3), (3, 6), (6, 8), (8, 12), (12, len(_w6))]
 PHR6 = [(_w6[a]["start"] - 0.06, (_w6[b]["start"] - 0.08) if b < len(_w6) else _w6[-1]["end"] + 0.5, " ".join(w["word"] for w in _w6[a:b])) for a, b in _g]
 PHR = sorted(PHR + PHR6 + [(S[1] - 0.06, T_IMS - 0.08, "Most men reassure her:")])
