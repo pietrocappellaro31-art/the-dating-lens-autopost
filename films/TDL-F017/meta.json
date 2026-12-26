@@ -66,6 +66,12 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "draft",
-  "history": []
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "note": "approved by Claude's film gate (v7 standard). Reviewed 2 GitHub renders (real voice: 9 lines, 20.2 s of 22.3; quotes arrive with their words; licensed music warm-632912). Round 2 fixed: cover title wrapping (now 'Lead with passion'), sailboat kept clear of him, brighter label on the dusk sky. No study cited: practical advice. src 6bb38c522563"
+    }
+  ],
+  "approved_src_sha": "6bb38c52256370a9a43566974450a1437b9370f8c43836d3f4d35feae4192eca"
 }

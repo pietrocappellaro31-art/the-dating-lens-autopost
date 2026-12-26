@@ -22,6 +22,8 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 13 | TDL-F014 Law 13: Open with the moment | Skip the pickup line; open with a playful observation about what you both see | approved 2026-12-25 (queued) |
 | 14 | TDL-F015 Law 14: Say a time, then keep it | Not "around eight-ish": name a time and be there on time | approved 2026-12-25 (queued) |
 | 15 | TDL-F016 Law 15: Ask the follow-up | She tells you something: skip "nice", ask the second question (Huang et al., 2017). First v7-standard film | approved 2026-12-25 (queued) |
+| 16 | TDL-F017 Law 16: Lead with passion | She asks "what do you do?": skip the CV, tell her what you love ("I'm learning to sail") | approved 2026-12-26 (queued) |
+| 17 | TDL-F018 Law 17: Show one honest flaw | "What are you terrible at?": one small true story beats "nothing, really" (Aronson et al., 1966) | approved 2026-12-26 (queued) |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -31,14 +33,12 @@ Texting and replies
 
 What to say, in person
 - Slow down your words: calm voice, pauses, eye contact read as confidence.
-- Talk about what excites you; passion is attractive, a CV is not.
 
 Building attraction ("how to make her fall for you")
 - Playfulness creates tension; seriousness all the time kills it.
 - Have a life she wants to join: your plans don't revolve around her reply.
 - Small consistent gestures beat one grand one (The Usual).
 - Light physical intent shown respectfully, and always with her clear yes.
-- Vulnerability at the right moment: one honest story beats a perfect image.
 - Handle a no gracefully: it is the most attractive thing a rejected man can do.
 
 Never (CLAUDE.md "Content focus"): negging, jealousy games, making her anxious or insecure on purpose, lying, guilt,

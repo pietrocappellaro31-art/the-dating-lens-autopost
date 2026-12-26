@@ -70,6 +70,12 @@
     "#datingadvice",
     "#confidence"
   ],
-  "status": "draft",
-  "history": []
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "note": "approved by Claude's film gate (v7 standard). Reviewed 2 GitHub renders (real voice: 9 lines, 22.0 s of 24.1; licensed music jazz-566129). Round 2 fixed: caption split ('one small true thing'), study captions in natural phrases, citation moved into the sky, lamp head off the close-up edge. Research: Aronson, Willerman & Floyd 1966 (Psychonomic Science 4(6)), verified; shown as 'one lab study, not a rule'. src ec0236b5400b"
+    }
+  ],
+  "approved_src_sha": "ec0236b5400bb642522ba63cfebcfb407536c8c18cdba27c21d4dccc2991358d"
 }
