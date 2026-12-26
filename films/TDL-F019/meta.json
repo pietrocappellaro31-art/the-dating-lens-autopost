@@ -1,0 +1,39 @@
+{
+  "id": "TDL-F019",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 18: Play with what she says",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 18,
+  "logline": "The lakeside bench in rose light. She says she's a terrible cook; he earnestly reassures her and the spark goes flat. Then he plays with it instead (\"Then I'm bringing snacks. Just in case.\"), she laughs and nudges his shoulder, and two swallows chase each other up across the sun.",
+  "cover_line": "Don't fix what she says.",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "lofi-585360",
+  "voiceover": [
+    {"text": "I'm a terrible cook.", "pause": 0.4},
+    {"text": "Most men reassure her: I'm sure you're not.", "pause": 0.3},
+    {"text": "Kind. Safe. And the spark goes flat.", "pause": 0.45},
+    {"text": "Play with it instead.", "pause": 0.25},
+    {"text": "Then I'm bringing snacks. Just in case.", "pause": 0.45},
+    {"text": "She laughs, and plays right back.", "pause": 0.35},
+    {"text": "In one survey, women ranked playful and fun-loving among the top traits they want in a man.", "pause": 0.45},
+    {"text": "Don't fix what she says.", "pause": 0.2},
+    {"text": "Play with it.", "pause": 0.0}
+  ],
+  "research": {
+    "claim": "In a survey of 253 undergraduates (164 men, 89 women) rating 16 traits in a partner, women ranked 'sense of humor', 'fun loving' and 'playful' second, third and fourth for a male partner.",
+    "source": "Chick, Yarnal & Purrington (2012), Play and mate preference: Testing the signal theory of adult playfulness, American Journal of Play (2012). Penn State release 2012-08-03 (psu.edu/news/research/story/playfulness-may-help-adults-attract-mates-study-finds). Caveats from the authors: stated preferences, not actual choices; mostly western college students. Shown on screen as 'one student survey, not a rule'."
+  },
+  "hook": "What to say when she jokes about herself (\"I'm a terrible cook\"): skip the reassurance and play with it.",
+  "body": [
+    "Flirting is play. \"I'm sure you're not\" is kind, but it ends the moment. \"Then I'm bringing snacks, just in case\" makes her laugh and play back.",
+    "A playful reply shows you're relaxed, and that time with you is fun."
+  ],
+  "cta": "Save this for your next date.",
+  "keywords": ["what to say", "flirting", "playful"],
+  "hashtags": ["#thedatinglens", "#flirting", "#flirtingtips", "#datingadvice"],
+  "status": "draft",
+  "history": []
+}
