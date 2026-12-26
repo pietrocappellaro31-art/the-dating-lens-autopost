@@ -33,7 +33,7 @@ T_PERF2 = S[7]; T_HON = S[8]; T_END = E[8]
 DUR = round(T_END + 2.1, 2)
 COVER_T = round(S[8] + 0.6, 2)                      # the cover: leaning in under the lit lamp
 A_HIP, B_HIP = (430, 1412), (652, 1412)
-LAMP = dict(x=880, top=930, ground=1520)
+LAMP = dict(x=900, top=930, ground=1520)
 LAMP_HEAD = (LAMP["x"] - 46, LAMP["top"] + 24)
 YY, XX = np.mgrid[0:H, 0:W]
 TXT = INK; SOFT = (92, 76, 66); LABEL = (96, 66, 44)
@@ -114,8 +114,10 @@ def lamp_on(t):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 4, 7, 8))
-PHR = sorted(PHR + [(S[1] - 0.06, T_NOTH - 0.08, "Most men say:")])
+PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8))
+_w6 = LN[6]["words"]; _g = [(0, 4), (4, 8), (8, 12), (12, len(_w6))]           # the study, in natural phrases
+PHR6 = [(_w6[a]["start"] - 0.06, (_w6[b]["start"] - 0.08) if b < len(_w6) else _w6[-1]["end"] + 0.5, " ".join(w["word"] for w in _w6[a:b])) for a, b in _g]
+PHR = sorted(PHR + PHR6 + [(S[1] - 0.06, T_NOTH - 0.08, "Most men say:")])
 
 
 def frame(t):
@@ -179,7 +181,7 @@ def typography(layer, t, v):
         D.line(layer, "Capable, then spilled coffee:", 436, 74, TXT, k1)
         D.line(layer, "liked more, not less.", 520, 74, TXT, k2)
         fa = la * ease_out((t - (T_LIKED + 0.5)) / 0.5)
-        D.line(layer, "Aronson et al., 1966 \u00b7 one lab study, not a rule", 1128, 30, (70, 52, 40), fa, face=D.F_IM)
+        D.line(layer, "Aronson et al., 1966 \u00b7 one lab study, not a rule", 604, 30, (70, 52, 40), fa, face=D.F_IM)
     if t >= T_PERF2 - 0.05:                                                # the close
         D.words_line(layer, "Perfect keeps her at a distance.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "Honest lets her in.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)

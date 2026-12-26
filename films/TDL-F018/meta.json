@@ -12,15 +12,42 @@
   "voice_speed": 1.0,
   "music": "jazz-566129",
   "voiceover": [
-    {"text": "What are you terrible at?", "pause": 0.4},
-    {"text": "Most men say: nothing, really.", "pause": 0.3},
-    {"text": "It sounds perfect, and it keeps her out.", "pause": 0.45},
-    {"text": "Tell her one small, true thing.", "pause": 0.25},
-    {"text": "I failed my driving test. Twice.", "pause": 0.45},
-    {"text": "Now she's laughing, and leaning in.", "pause": 0.35},
-    {"text": "In a classic study, a highly capable person who spilled his coffee was liked more, not less.", "pause": 0.45},
-    {"text": "Perfect keeps her at a distance.", "pause": 0.2},
-    {"text": "Honest lets her in.", "pause": 0.0}
+    {
+      "text": "What are you terrible at?",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men say: nothing, really.",
+      "pause": 0.3
+    },
+    {
+      "text": "It sounds perfect, and it keeps her out.",
+      "pause": 0.45
+    },
+    {
+      "text": "Tell her one small true thing.",
+      "pause": 0.25
+    },
+    {
+      "text": "I failed my driving test. Twice.",
+      "pause": 0.45
+    },
+    {
+      "text": "Now she's laughing, and leaning in.",
+      "pause": 0.35
+    },
+    {
+      "text": "In a classic study, a highly capable person who spilled his coffee was liked more, not less.",
+      "pause": 0.45
+    },
+    {
+      "text": "Perfect keeps her at a distance.",
+      "pause": 0.2
+    },
+    {
+      "text": "Honest lets her in.",
+      "pause": 0.0
+    }
   ],
   "research": {
     "claim": "A highly competent person who commits a small blunder (spilling coffee) was rated more attractive than the same person without the blunder; a mediocre person who blundered was rated less attractive (the pratfall effect).",
@@ -32,8 +59,17 @@
     "A little vulnerability is confidence: you are comfortable enough to not be flawless."
   ],
   "cta": "Send this to a friend who always plays it cool.",
-  "keywords": ["what to say on a first date", "vulnerability", "confidence"],
-  "hashtags": ["#thedatinglens", "#firstdatetips", "#datingadvice", "#confidence"],
+  "keywords": [
+    "what to say on a first date",
+    "vulnerability",
+    "confidence"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#datingadvice",
+    "#confidence"
+  ],
   "status": "draft",
   "history": []
 }

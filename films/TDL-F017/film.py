@@ -35,7 +35,7 @@ COVER_T = round(S[8] + 0.6, 2)                      # the cover: leaning in, the
 A_HIP, B_HIP = (430, 1412), (652, 1412)
 TXT = CREAM if PRESET == "dusk" else INK             # type in the sky: cream on the dusk sky, ink on the warm ones
 SOFT = (226, 206, 188) if PRESET == "dusk" else (92, 76, 66)
-LABEL = (238, 214, 170) if PRESET == "dusk" else (96, 66, 44)
+LABEL = (250, 230, 196) if PRESET == "dusk" else (96, 66, 44)
 
 CAM = Cam([
     (0.00, 556, 1170, 1.48), (S[1] - 0.01, 572, 1172, 1.64),              # 1 medium: she asks
@@ -100,7 +100,7 @@ def hair_lag(t):
 
 # ---------------------------------------------------------------- the sailboat: the signature moment
 def boat_x(t):
-    return lerp(1010, 800, io((t - (T_SAIL - 0.4)) / 3.6)) - 5 * max(0.0, t - (T_SAIL + 2.6))
+    return lerp(1040, 880, io((t - (T_SAIL - 0.4)) / 3.6))                  # glides in and stays clear of him
 
 
 def sailboat(base, v, t, col):
