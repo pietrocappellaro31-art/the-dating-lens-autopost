@@ -71,6 +71,12 @@
     "#flirtingtips",
     "#datingadvice"
   ],
-  "status": "draft",
-  "history": []
+  "status": "approved",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "note": "approved by Claude's film gate (v7 standard). Reviewed 2 GitHub renders (real voice: 9 lines, 21.0 s of 23.1; licensed music lofi-585360). Round 2 fixed: swallow wings swept back and larger (read as birds, not planes), whole caption 'Kind. Safe.', cover law on one line (cover_title 'Play with it'). Research: Chick, Yarnal & Purrington 2012 (American Journal of Play), verified via Penn State release; shown as 'one student survey, not a rule'. src 7f2db2e4d920"
+    }
+  ],
+  "approved_src_sha": "7f2db2e4d9207ceee74c80961256f4b211f10fa964eb568f9347b9787eb8c120"
 }
