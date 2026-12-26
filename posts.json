@@ -1956,6 +1956,31 @@
         "films/TDL-F015/TDL-F015_cover.jpg": "6ddfe1f786c8a012d08e9433ae5513c3b6abb9703bf7e676781df57f009698ba",
         "caption": "2d94faa4e783c4bd17b273fef7db26d09be25ea3aa89649050ce59f590c3dee1"
       }
+    },
+    {
+      "id": "TDL-F016-v1",
+      "type": "reel",
+      "content_id": "TDL-F016",
+      "title": "Law 15: Ask the follow-up",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-28T13:00:00Z",
+      "media": [
+        "films/TDL-F016/TDL-F016.mp4"
+      ],
+      "cover": "films/TDL-F016/TDL-F016_cover.jpg",
+      "caption_file": "build/captions/TDL-F016.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-26-TDL-F016",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F016/TDL-F016.mp4": "d4a236a01f27275c413679ccd0e46e8aac50311d442598e657473e416084c960",
+        "films/TDL-F016/TDL-F016_cover.jpg": "874ad3c43f0a755cbe5665c2682da450131e6f8fd2bcdd2394949ab819afa641",
+        "caption": "c97f5f3d9d18cac161ae9ceaa5f246ee0ef779cbe92140299df28e0feb3078d0"
+      }
     }
   ]
 }
