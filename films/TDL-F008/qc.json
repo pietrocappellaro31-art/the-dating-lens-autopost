@@ -1,0 +1,66 @@
+{
+  "id": "TDL-F008",
+  "src_sha": "6ecf4c8f380ac6676fbebca96ae7efead0ea75347a114686924c81391c2b3084",
+  "duration": 14.2,
+  "lufs": -15.14,
+  "true_peak": -2.91,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.629,
+      "text": "She texts: ugh, Monday."
+    },
+    {
+      "t": 1.6,
+      "start": 1.749,
+      "end": 2.851,
+      "text": "You send your schedule."
+    },
+    {
+      "t": 3.5,
+      "start": 3.5,
+      "end": 5.429,
+      "text": "That answers the facts, not the feeling."
+    },
+    {
+      "t": 6.0,
+      "start": 6.0,
+      "end": 7.39,
+      "text": "Reply to how she feels."
+    },
+    {
+      "t": 7.3,
+      "start": 7.51,
+      "end": 9.406,
+      "text": "Sounds like Monday owes you a dessert."
+    },
+    {
+      "t": 9.75,
+      "start": 9.75,
+      "end": 11.395,
+      "text": "Answer the feeling, not the facts."
+    },
+    {
+      "t": 11.95,
+      "start": 11.95,
+      "end": 13.67,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "cd78b98ee8b5aa3902aac4bab884501e498fda352fa669a43e7f9fb1ac3ae298",
+  "cover_sha": "cf7beaba867c8916e955f4e7afb0a5755592f854a4f51b8ce290d0e299166349"
+}

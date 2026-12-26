@@ -1,0 +1,72 @@
+{
+  "id": "TDL-F007",
+  "src_sha": "3688b85a40a93acca51198df679438101241e87c6a7d935d88220f242fa41a65",
+  "duration": 14.6,
+  "lufs": -15.28,
+  "true_peak": -2.96,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 0.938,
+      "text": "First date."
+    },
+    {
+      "t": 0.95,
+      "start": 1.058,
+      "end": 2.766,
+      "text": "You ask question after question."
+    },
+    {
+      "t": 2.95,
+      "start": 2.95,
+      "end": 4.685,
+      "text": "It starts to feel like an interview."
+    },
+    {
+      "t": 5.25,
+      "start": 5.25,
+      "end": 6.738,
+      "text": "Make a playful guess instead."
+    },
+    {
+      "t": 6.85,
+      "start": 6.858,
+      "end": 9.048,
+      "text": "You look like you'd be ruthless at board games."
+    },
+    {
+      "t": 9.25,
+      "start": 9.25,
+      "end": 10.675,
+      "text": "Questions ask for facts."
+    },
+    {
+      "t": 10.8,
+      "start": 10.8,
+      "end": 12.2,
+      "text": "A guess invites a story."
+    },
+    {
+      "t": 12.35,
+      "start": 12.35,
+      "end": 14.07,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "01614b34f1a8fde530121c772278405653b4f49a8da55797c2676328f15564e0",
+  "cover_sha": "5b80cbbeaeed37f448f07891c99f705e7c517a6ca4e3307397da2b071188e05a"
+}

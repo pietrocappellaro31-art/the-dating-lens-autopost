@@ -1,0 +1,439 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 86.5 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+music: library warm-636136
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F016",
+  "src_sha": "bebcde7a56ab0f665e94ab3a54f6e637e5c05513d78df13f72dd02a449d8b7b2",
+  "duration": 23.8,
+  "lufs": -15.06,
+  "true_peak": -2.75,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "I just got back from Lisbon.",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.607,
+      "words": [
+        {
+          "word": "I",
+          "start": 0.091,
+          "end": 0.241
+        },
+        {
+          "word": "just",
+          "start": 0.241,
+          "end": 0.416
+        },
+        {
+          "word": "got",
+          "start": 0.416,
+          "end": 0.616
+        },
+        {
+          "word": "back",
+          "start": 0.616,
+          "end": 0.891
+        },
+        {
+          "word": "from",
+          "start": 0.891,
+          "end": 1.041
+        },
+        {
+          "word": "Lisbon.",
+          "start": 1.041,
+          "end": 1.716
+        }
+      ]
+    },
+    {
+      "text": "Most men answer: nice.",
+      "cue": null,
+      "start": 2.007,
+      "end": 3.662,
+      "words": [
+        {
+          "word": "Most",
+          "start": 2.025,
+          "end": 2.287
+        },
+        {
+          "word": "men",
+          "start": 2.287,
+          "end": 2.5
+        },
+        {
+          "word": "answer:",
+          "start": 2.5,
+          "end": 3.0
+        },
+        {
+          "word": "nice.",
+          "start": 3.125,
+          "end": 3.725
+        }
+      ]
+    },
+    {
+      "text": "And the moment dies.",
+      "cue": null,
+      "start": 3.962,
+      "end": 5.086,
+      "words": [
+        {
+          "word": "And",
+          "start": 3.931,
+          "end": 4.069
+        },
+        {
+          "word": "the",
+          "start": 4.069,
+          "end": 4.156
+        },
+        {
+          "word": "moment",
+          "start": 4.156,
+          "end": 4.506
+        },
+        {
+          "word": "dies.",
+          "start": 4.506,
+          "end": 5.156
+        }
+      ]
+    },
+    {
+      "text": "Ask the second question.",
+      "cue": null,
+      "start": 5.536,
+      "end": 6.851,
+      "words": [
+        {
+          "word": "Ask",
+          "start": 5.559,
+          "end": 5.797
+        },
+        {
+          "word": "the",
+          "start": 5.797,
+          "end": 5.884
+        },
+        {
+          "word": "second",
+          "start": 5.884,
+          "end": 6.209
+        },
+        {
+          "word": "question.",
+          "start": 6.209,
+          "end": 6.959
+        }
+      ]
+    },
+    {
+      "text": "What made you go?",
+      "cue": null,
+      "start": 7.101,
+      "end": 7.964,
+      "words": [
+        {
+          "word": "What",
+          "start": 7.109,
+          "end": 7.221
+        },
+        {
+          "word": "made",
+          "start": 7.221,
+          "end": 7.409
+        },
+        {
+          "word": "you",
+          "start": 7.409,
+          "end": 7.509
+        },
+        {
+          "word": "go?",
+          "start": 7.509,
+          "end": 8.034
+        }
+      ]
+    },
+    {
+      "text": "Now she's telling you a story, not a fact.",
+      "cue": null,
+      "start": 8.414,
+      "end": 10.553,
+      "words": [
+        {
+          "word": "Now",
+          "start": 8.427,
+          "end": 8.627
+        },
+        {
+          "word": "she's",
+          "start": 8.627,
+          "end": 8.827
+        },
+        {
+          "word": "telling",
+          "start": 8.827,
+          "end": 9.139
+        },
+        {
+          "word": "you",
+          "start": 9.139,
+          "end": 9.214
+        },
+        {
+          "word": "a",
+          "start": 9.214,
+          "end": 9.277
+        },
+        {
+          "word": "story,",
+          "start": 9.277,
+          "end": 9.727
+        },
+        {
+          "word": "not",
+          "start": 9.802,
+          "end": 9.964
+        },
+        {
+          "word": "a",
+          "start": 9.964,
+          "end": 10.027
+        },
+        {
+          "word": "fact.",
+          "start": 10.027,
+          "end": 10.677
+        }
+      ]
+    },
+    {
+      "text": "In a Harvard speed-dating study, people who asked more follow-up questions got more second dates.",
+      "cue": null,
+      "start": 10.903,
+      "end": 16.503,
+      "words": [
+        {
+          "word": "In",
+          "start": 10.899,
+          "end": 10.987
+        },
+        {
+          "word": "a",
+          "start": 10.987,
+          "end": 11.087
+        },
+        {
+          "word": "Harvard",
+          "start": 11.087,
+          "end": 11.549
+        },
+        {
+          "word": "speed-dating",
+          "start": 11.549,
+          "end": 12.149
+        },
+        {
+          "word": "study,",
+          "start": 12.149,
+          "end": 12.724
+        },
+        {
+          "word": "people",
+          "start": 12.849,
+          "end": 13.162
+        },
+        {
+          "word": "who",
+          "start": 13.162,
+          "end": 13.312
+        },
+        {
+          "word": "asked",
+          "start": 13.312,
+          "end": 13.674
+        },
+        {
+          "word": "more",
+          "start": 13.674,
+          "end": 13.912
+        },
+        {
+          "word": "follow-up",
+          "start": 13.912,
+          "end": 14.374
+        },
+        {
+          "word": "questions",
+          "start": 14.374,
+          "end": 15.174
+        },
+        {
+          "word": "got",
+          "start": 15.174,
+          "end": 15.424
+        },
+        {
+          "word": "more",
+          "start": 15.424,
+          "end": 15.662
+        },
+        {
+          "word": "second",
+          "start": 15.662,
+          "end": 15.999
+        },
+        {
+          "word": "dates.",
+          "start": 15.999,
+          "end": 16.624
+        }
+      ]
+    },
+    {
+      "text": "Her first answer is the door.",
+      "cue": null,
+      "start": 16.953,
+      "end": 18.516,
+      "words": [
+        {
+          "word": "Her",
+          "start": 16.943,
+          "end": 17.106
+        },
+        {
+          "word": "first",
+          "start": 17.106,
+          "end": 17.418
+        },
+        {
+          "word": "answer",
+          "start": 17.418,
+          "end": 17.818
+        },
+        {
+          "word": "is",
+          "start": 17.818,
+          "end": 17.956
+        },
+        {
+          "word": "the",
+          "start": 17.956,
+          "end": 18.043
+        },
+        {
+          "word": "door.",
+          "start": 18.043,
+          "end": 18.643
+        }
+      ]
+    },
+    {
+      "text": "The follow-up walks through it.",
+      "cue": null,
+      "start": 18.716,
+      "end": 20.148,
+      "words": [
+        {
+          "word": "The",
+          "start": 18.7,
+          "end": 18.8
+        },
+        {
+          "word": "follow-up",
+          "start": 18.8,
+          "end": 19.275
+        },
+        {
+          "word": "walks",
+          "start": 19.275,
+          "end": 19.6
+        },
+        {
+          "word": "through",
+          "start": 19.6,
+          "end": 19.85
+        },
+        {
+          "word": "it.",
+          "start": 19.85,
+          "end": 20.25
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 20.498,
+      "end": 22.213,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 20.53,
+          "end": 20.83
+        },
+        {
+          "word": "for",
+          "start": 20.83,
+          "end": 20.942
+        },
+        {
+          "word": "a",
+          "start": 20.942,
+          "end": 21.005
+        },
+        {
+          "word": "new",
+          "start": 21.005,
+          "end": 21.205
+        },
+        {
+          "word": "law",
+          "start": 21.205,
+          "end": 21.492
+        },
+        {
+          "word": "every",
+          "start": 21.492,
+          "end": 21.805
+        },
+        {
+          "word": "day.",
+          "start": 21.805,
+          "end": 22.33
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "d4a236a01f27275c413679ccd0e46e8aac50311d442598e657473e416084c960",
+  "cover_sha": "874ad3c43f0a755cbe5665c2682da450131e6f8fd2bcdd2394949ab819afa641"
+}

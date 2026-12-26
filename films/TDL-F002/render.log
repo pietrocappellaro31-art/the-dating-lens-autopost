@@ -1,0 +1,23 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+{
+  "id": "TDL-F002",
+  "src_sha": "68fa95aa34766348876f144be009fd0b1b531cade506457ccd1d16f3e5d1844c",
+  "duration": 12.0,
+  "lufs": -14.92,
+  "true_peak": -2.95,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true
+  },
+  "pass": true,
+  "voice": null,
+  "mp4_sha": "3953bec9f18dd637fd1fa334bd796967e31769f5b09bd7df266afac9f0fe3734",
+  "cover_sha": "70c1d9527ef1c044e62a285d8689a308267074405043574190b9b51cee55ca99"
+}

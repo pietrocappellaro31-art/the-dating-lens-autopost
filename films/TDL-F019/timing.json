@@ -1,0 +1,384 @@
+{
+ "duration": 20.969,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "text": "I'm a terrible cook.",
+   "cue": null,
+   "start": 0.1,
+   "end": 1.284,
+   "words": [
+    {
+     "word": "I'm",
+     "start": 0.089,
+     "end": 0.252
+    },
+    {
+     "word": "a",
+     "start": 0.252,
+     "end": 0.314
+    },
+    {
+     "word": "terrible",
+     "start": 0.314,
+     "end": 0.789
+    },
+    {
+     "word": "cook.",
+     "start": 0.789,
+     "end": 1.364
+    }
+   ]
+  },
+  {
+   "text": "Most men reassure her: I'm sure you're not.",
+   "cue": null,
+   "start": 1.684,
+   "end": 3.998,
+   "words": [
+    {
+     "word": "Most",
+     "start": 1.7,
+     "end": 2.0
+    },
+    {
+     "word": "men",
+     "start": 2.0,
+     "end": 2.225
+    },
+    {
+     "word": "reassure",
+     "start": 2.225,
+     "end": 2.663
+    },
+    {
+     "word": "her:",
+     "start": 2.663,
+     "end": 2.95
+    },
+    {
+     "word": "I'm",
+     "start": 3.075,
+     "end": 3.275
+    },
+    {
+     "word": "sure",
+     "start": 3.275,
+     "end": 3.413
+    },
+    {
+     "word": "you're",
+     "start": 3.413,
+     "end": 3.513
+    },
+    {
+     "word": "not.",
+     "start": 3.513,
+     "end": 4.1
+    }
+   ]
+  },
+  {
+   "text": "Kind. Safe. And the spark goes flat.",
+   "cue": null,
+   "start": 4.298,
+   "end": 6.589,
+   "words": [
+    {
+     "word": "Kind.",
+     "start": 4.303,
+     "end": 4.603
+    },
+    {
+     "word": "Safe.",
+     "start": 4.666,
+     "end": 5.178
+    },
+    {
+     "word": "And",
+     "start": 5.241,
+     "end": 5.366
+    },
+    {
+     "word": "the",
+     "start": 5.366,
+     "end": 5.453
+    },
+    {
+     "word": "spark",
+     "start": 5.453,
+     "end": 5.803
+    },
+    {
+     "word": "goes",
+     "start": 5.803,
+     "end": 6.078
+    },
+    {
+     "word": "flat.",
+     "start": 6.078,
+     "end": 6.703
+    }
+   ]
+  },
+  {
+   "text": "Play with it instead.",
+   "cue": null,
+   "start": 7.039,
+   "end": 8.127,
+   "words": [
+    {
+     "word": "Play",
+     "start": 7.036,
+     "end": 7.248
+    },
+    {
+     "word": "with",
+     "start": 7.248,
+     "end": 7.373
+    },
+    {
+     "word": "it",
+     "start": 7.373,
+     "end": 7.461
+    },
+    {
+     "word": "instead.",
+     "start": 7.461,
+     "end": 8.21
+    }
+   ]
+  },
+  {
+   "text": "Then I'm bringing snacks. Just in case.",
+   "cue": null,
+   "start": 8.377,
+   "end": 10.502,
+   "words": [
+    {
+     "word": "Then",
+     "start": 8.354,
+     "end": 8.466
+    },
+    {
+     "word": "I'm",
+     "start": 8.466,
+     "end": 8.566
+    },
+    {
+     "word": "bringing",
+     "start": 8.566,
+     "end": 8.866
+    },
+    {
+     "word": "snacks.",
+     "start": 8.866,
+     "end": 9.454
+    },
+    {
+     "word": "Just",
+     "start": 9.566,
+     "end": 9.841
+    },
+    {
+     "word": "in",
+     "start": 9.841,
+     "end": 9.978
+    },
+    {
+     "word": "case.",
+     "start": 9.978,
+     "end": 10.578
+    }
+   ]
+  },
+  {
+   "text": "She laughs, and plays right back.",
+   "cue": null,
+   "start": 10.952,
+   "end": 12.713,
+   "words": [
+    {
+     "word": "She",
+     "start": 10.991,
+     "end": 11.116
+    },
+    {
+     "word": "laughs,",
+     "start": 11.116,
+     "end": 11.541
+    },
+    {
+     "word": "and",
+     "start": 11.579,
+     "end": 11.691
+    },
+    {
+     "word": "plays",
+     "start": 11.691,
+     "end": 12.016
+    },
+    {
+     "word": "right",
+     "start": 12.016,
+     "end": 12.241
+    },
+    {
+     "word": "back.",
+     "start": 12.241,
+     "end": 12.791
+    }
+   ]
+  },
+  {
+   "text": "In one survey, women ranked playful and fun-loving among the top traits they want in a man.",
+   "cue": null,
+   "start": 13.063,
+   "end": 18.219,
+   "words": [
+    {
+     "word": "In",
+     "start": 13.063,
+     "end": 13.188
+    },
+    {
+     "word": "one",
+     "start": 13.188,
+     "end": 13.425
+    },
+    {
+     "word": "survey,",
+     "start": 13.425,
+     "end": 14.063
+    },
+    {
+     "word": "women",
+     "start": 14.225,
+     "end": 14.538
+    },
+    {
+     "word": "ranked",
+     "start": 14.538,
+     "end": 14.85
+    },
+    {
+     "word": "playful",
+     "start": 14.85,
+     "end": 15.475
+    },
+    {
+     "word": "and",
+     "start": 15.475,
+     "end": 15.638
+    },
+    {
+     "word": "fun-loving",
+     "start": 15.638,
+     "end": 16.238
+    },
+    {
+     "word": "among",
+     "start": 16.238,
+     "end": 16.475
+    },
+    {
+     "word": "the",
+     "start": 16.475,
+     "end": 16.563
+    },
+    {
+     "word": "top",
+     "start": 16.563,
+     "end": 16.838
+    },
+    {
+     "word": "traits",
+     "start": 16.838,
+     "end": 17.188
+    },
+    {
+     "word": "they",
+     "start": 17.188,
+     "end": 17.338
+    },
+    {
+     "word": "want",
+     "start": 17.338,
+     "end": 17.6
+    },
+    {
+     "word": "in",
+     "start": 17.6,
+     "end": 17.675
+    },
+    {
+     "word": "a",
+     "start": 17.675,
+     "end": 17.738
+    },
+    {
+     "word": "man.",
+     "start": 17.738,
+     "end": 18.388
+    }
+   ]
+  },
+  {
+   "text": "Don't fix what she says.",
+   "cue": null,
+   "start": 18.669,
+   "end": 19.984,
+   "words": [
+    {
+     "word": "Don't",
+     "start": 18.65,
+     "end": 18.925
+    },
+    {
+     "word": "fix",
+     "start": 18.925,
+     "end": 19.188
+    },
+    {
+     "word": "what",
+     "start": 19.188,
+     "end": 19.325
+    },
+    {
+     "word": "she",
+     "start": 19.325,
+     "end": 19.475
+    },
+    {
+     "word": "says.",
+     "start": 19.475,
+     "end": 20.05
+    }
+   ]
+  },
+  {
+   "text": "Play with it.",
+   "cue": null,
+   "start": 20.184,
+   "end": 20.969,
+   "words": [
+    {
+     "word": "Play",
+     "start": 20.184,
+     "end": 20.434
+    },
+    {
+     "word": "with",
+     "start": 20.434,
+     "end": 20.622
+    },
+    {
+     "word": "it.",
+     "start": 20.622,
+     "end": 21.084
+    }
+   ]
+  }
+ ]
+}

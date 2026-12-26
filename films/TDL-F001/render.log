@@ -1,0 +1,29 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+{
+  "id": "TDL-F001",
+  "src_sha": "1ce6bbcdee7be0780e478ce0346787bff78bd27db3123191f876aed7b375e0d2",
+  "duration": 10.8,
+  "lufs": -15.76,
+  "true_peak": -1.06,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true
+  },
+  "pass": true,
+  "voice": null,
+  "mp4_sha": "ce5b75b27f2380965525b48d40d6357cc6ccafdd717fc1ac58d1d3eaf114293f",
+  "cover_sha": "961bdc3fbe55982b035f0b68be02ff89c44c117c5c35ec376f7f5960466caff6"
+}

@@ -1,0 +1,94 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 201.5 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F006",
+  "src_sha": "9eff40a3ad8a6bf4dd3e792a47e35a5c8254bb92d1671035a15185e80ff4e035",
+  "duration": 14.3,
+  "lufs": -15.17,
+  "true_peak": -2.97,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.054,
+      "text": "She went quiet."
+    },
+    {
+      "t": 1.1,
+      "start": 1.174,
+      "end": 2.435,
+      "text": "So you send three more."
+    },
+    {
+      "t": 3.35,
+      "start": 3.35,
+      "end": 5.34,
+      "text": "Double texting feels like a chase."
+    },
+    {
+      "t": 5.5,
+      "start": 5.5,
+      "end": 6.818,
+      "text": "Send one light message."
+    },
+    {
+      "t": 7.0,
+      "start": 7.0,
+      "end": 8.059,
+      "text": "Then live your life."
+    },
+    {
+      "t": 9.3,
+      "start": 9.3,
+      "end": 10.486,
+      "text": "Her reply can wait."
+    },
+    {
+      "t": 10.5,
+      "start": 10.606,
+      "end": 11.498,
+      "text": "Your life won't."
+    },
+    {
+      "t": 11.9,
+      "start": 11.9,
+      "end": 13.62,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "e2ab6a95cd808fc095c8e9eb93c4c09a80ca432efd4f70045045fed184d30a30",
+  "cover_sha": "271a7148e24bcdda64b2124af39979f4476ecd3d5cb4219a247a94327b9b3552"
+}

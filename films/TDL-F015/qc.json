@@ -1,0 +1,72 @@
+{
+  "id": "TDL-F015",
+  "src_sha": "d5a8f0f97121b62440228a23f1841d8dc056a47e45b29f902dbe97d10462d0ac",
+  "duration": 14.6,
+  "lufs": -15.18,
+  "true_peak": -2.89,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 0.75,
+      "text": "You say:"
+    },
+    {
+      "t": 0.8,
+      "start": 0.87,
+      "end": 2.375,
+      "text": "I'll be there around eight-ish."
+    },
+    {
+      "t": 3.4,
+      "start": 3.4,
+      "end": 5.002,
+      "text": "Eight-ish becomes twenty to nine."
+    },
+    {
+      "t": 5.5,
+      "start": 5.5,
+      "end": 6.8,
+      "text": "Say a time, and keep it:"
+    },
+    {
+      "t": 6.8,
+      "start": 6.92,
+      "end": 8.333,
+      "text": "Eight o'clock. See you there."
+    },
+    {
+      "t": 9.2,
+      "start": 9.2,
+      "end": 10.45,
+      "text": "Vague feels casual."
+    },
+    {
+      "t": 10.4,
+      "start": 10.57,
+      "end": 12.197,
+      "text": "Keeping your word is attractive."
+    },
+    {
+      "t": 12.4,
+      "start": 12.4,
+      "end": 14.12,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "b33cadc4672eaf5096430e54e35b535f08e2862e6f9227c6587941752afdc4fc",
+  "cover_sha": "6ddfe1f786c8a012d08e9433ae5513c3b6abb9703bf7e676781df57f009698ba"
+}

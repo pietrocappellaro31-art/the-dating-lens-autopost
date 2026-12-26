@@ -1,0 +1,406 @@
+{
+  "id": "TDL-F017",
+  "src_sha": "91db08f6ac3ddc8533294342585605af08a27648f36f7d0bff8c1b357c4f5994",
+  "duration": 22.333008,
+  "lufs": -15.38,
+  "true_peak": -2.95,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "So, what do you do?",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.105,
+      "words": [
+        {
+          "word": "So,",
+          "start": 0.155,
+          "end": 0.305
+        },
+        {
+          "word": "what",
+          "start": 0.343,
+          "end": 0.468
+        },
+        {
+          "word": "do",
+          "start": 0.468,
+          "end": 0.568
+        },
+        {
+          "word": "you",
+          "start": 0.568,
+          "end": 0.655
+        },
+        {
+          "word": "do?",
+          "start": 0.655,
+          "end": 1.155
+        }
+      ]
+    },
+    {
+      "text": "Most men answer with their CV: analyst, logistics, nine to six.",
+      "cue": null,
+      "start": 1.505,
+      "end": 5.706,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.533,
+          "end": 1.833
+        },
+        {
+          "word": "men",
+          "start": 1.833,
+          "end": 2.058
+        },
+        {
+          "word": "answer",
+          "start": 2.058,
+          "end": 2.345
+        },
+        {
+          "word": "with",
+          "start": 2.345,
+          "end": 2.445
+        },
+        {
+          "word": "their",
+          "start": 2.445,
+          "end": 2.62
+        },
+        {
+          "word": "CV:",
+          "start": 2.62,
+          "end": 3.333
+        },
+        {
+          "word": "analyst,",
+          "start": 3.52,
+          "end": 4.108
+        },
+        {
+          "word": "logistics,",
+          "start": 4.158,
+          "end": 4.758
+        },
+        {
+          "word": "nine",
+          "start": 4.808,
+          "end": 5.058
+        },
+        {
+          "word": "to",
+          "start": 5.058,
+          "end": 5.183
+        },
+        {
+          "word": "six.",
+          "start": 5.183,
+          "end": 5.808
+        }
+      ]
+    },
+    {
+      "text": "Her eyes drift to the lake.",
+      "cue": null,
+      "start": 6.006,
+      "end": 7.477,
+      "words": [
+        {
+          "word": "Her",
+          "start": 6.007,
+          "end": 6.17
+        },
+        {
+          "word": "eyes",
+          "start": 6.17,
+          "end": 6.507
+        },
+        {
+          "word": "drift",
+          "start": 6.507,
+          "end": 6.807
+        },
+        {
+          "word": "to",
+          "start": 6.807,
+          "end": 6.895
+        },
+        {
+          "word": "the",
+          "start": 6.895,
+          "end": 6.982
+        },
+        {
+          "word": "lake.",
+          "start": 6.982,
+          "end": 7.557
+        }
+      ]
+    },
+    {
+      "text": "Tell her what you love instead.",
+      "cue": null,
+      "start": 7.927,
+      "end": 9.373,
+      "words": [
+        {
+          "word": "Tell",
+          "start": 7.927,
+          "end": 8.114
+        },
+        {
+          "word": "her",
+          "start": 8.114,
+          "end": 8.214
+        },
+        {
+          "word": "what",
+          "start": 8.214,
+          "end": 8.352
+        },
+        {
+          "word": "you",
+          "start": 8.352,
+          "end": 8.514
+        },
+        {
+          "word": "love",
+          "start": 8.514,
+          "end": 8.764
+        },
+        {
+          "word": "instead.",
+          "start": 8.764,
+          "end": 9.477
+        }
+      ]
+    },
+    {
+      "text": "I'm learning to sail.",
+      "cue": null,
+      "start": 9.623,
+      "end": 10.773,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 9.6,
+          "end": 9.775
+        },
+        {
+          "word": "learning",
+          "start": 9.775,
+          "end": 10.125
+        },
+        {
+          "word": "to",
+          "start": 10.125,
+          "end": 10.262
+        },
+        {
+          "word": "sail.",
+          "start": 10.262,
+          "end": 10.9
+        }
+      ]
+    },
+    {
+      "text": "Now she's the one asking questions.",
+      "cue": null,
+      "start": 11.223,
+      "end": 13.148,
+      "words": [
+        {
+          "word": "Now",
+          "start": 11.25,
+          "end": 11.537
+        },
+        {
+          "word": "she's",
+          "start": 11.537,
+          "end": 11.762
+        },
+        {
+          "word": "the",
+          "start": 11.762,
+          "end": 11.85
+        },
+        {
+          "word": "one",
+          "start": 11.85,
+          "end": 12.05
+        },
+        {
+          "word": "asking",
+          "start": 12.05,
+          "end": 12.425
+        },
+        {
+          "word": "questions.",
+          "start": 12.425,
+          "end": 13.275
+        }
+      ]
+    },
+    {
+      "text": "Excitement is contagious: when you light up, she feels it too.",
+      "cue": null,
+      "start": 13.498,
+      "end": 16.987,
+      "words": [
+        {
+          "word": "Excitement",
+          "start": 13.507,
+          "end": 14.082
+        },
+        {
+          "word": "is",
+          "start": 14.082,
+          "end": 14.232
+        },
+        {
+          "word": "contagious:",
+          "start": 14.232,
+          "end": 15.107
+        },
+        {
+          "word": "when",
+          "start": 15.207,
+          "end": 15.344
+        },
+        {
+          "word": "you",
+          "start": 15.344,
+          "end": 15.432
+        },
+        {
+          "word": "light",
+          "start": 15.432,
+          "end": 15.644
+        },
+        {
+          "word": "up,",
+          "start": 15.644,
+          "end": 15.882
+        },
+        {
+          "word": "she",
+          "start": 15.957,
+          "end": 16.119
+        },
+        {
+          "word": "feels",
+          "start": 16.119,
+          "end": 16.407
+        },
+        {
+          "word": "it",
+          "start": 16.407,
+          "end": 16.544
+        },
+        {
+          "word": "too.",
+          "start": 16.544,
+          "end": 17.107
+        }
+      ]
+    },
+    {
+      "text": "Your job is what you do.",
+      "cue": null,
+      "start": 17.437,
+      "end": 18.779,
+      "words": [
+        {
+          "word": "Your",
+          "start": 17.43,
+          "end": 17.593
+        },
+        {
+          "word": "job",
+          "start": 17.593,
+          "end": 17.955
+        },
+        {
+          "word": "is",
+          "start": 17.955,
+          "end": 18.093
+        },
+        {
+          "word": "what",
+          "start": 18.093,
+          "end": 18.23
+        },
+        {
+          "word": "you",
+          "start": 18.23,
+          "end": 18.38
+        },
+        {
+          "word": "do.",
+          "start": 18.38,
+          "end": 18.88
+        }
+      ]
+    },
+    {
+      "text": "What you love is who you are.",
+      "cue": null,
+      "start": 18.979,
+      "end": 20.243,
+      "words": [
+        {
+          "word": "What",
+          "start": 18.969,
+          "end": 19.094
+        },
+        {
+          "word": "you",
+          "start": 19.094,
+          "end": 19.244
+        },
+        {
+          "word": "love",
+          "start": 19.244,
+          "end": 19.482
+        },
+        {
+          "word": "is",
+          "start": 19.482,
+          "end": 19.594
+        },
+        {
+          "word": "who",
+          "start": 19.594,
+          "end": 19.744
+        },
+        {
+          "word": "you",
+          "start": 19.744,
+          "end": 19.907
+        },
+        {
+          "word": "are.",
+          "start": 19.907,
+          "end": 20.344
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "13eaeaa07d68c386e8ab132cbfea86bc4fde5065e6615e568b420c598d7ccfd0",
+  "cover_sha": "cfd9d5ac14879e33488e92d5eadee206dadff546ab5e8060ba281d0942b93dda"
+}
