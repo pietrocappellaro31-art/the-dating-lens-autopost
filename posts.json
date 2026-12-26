@@ -2025,6 +2025,31 @@
         "films/TDL-F018/TDL-F018_cover.jpg": "d7dd563d44690cdeec083baa36ff3a3887f0822789cbf3d2ac2b6fd453df1609",
         "caption": "c6b85afb2335e7cff85f28400c5e9e300b2bfd5b6a7a6fb24d1a21d4f8275c32"
       }
+    },
+    {
+      "id": "TDL-F019-v1",
+      "type": "reel",
+      "content_id": "TDL-F019",
+      "title": "Law 18: Play with what she says",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-29T13:00:00Z",
+      "media": [
+        "films/TDL-F019/TDL-F019.mp4"
+      ],
+      "cover": "films/TDL-F019/TDL-F019_cover.jpg",
+      "caption_file": "build/captions/TDL-F019.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-26-TDL-F019",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F019/TDL-F019.mp4": "1f476e988017657ae6135995febf9ab0e6e048309ccc1f231376d054aa0a25e3",
+        "films/TDL-F019/TDL-F019_cover.jpg": "b9eb4e176a0b110ff32e23b5a6adeff0400a694d504f28f8103df1beec3f67f7",
+        "caption": "0287afa160e00c08c7694b6f508452a0553b0ee7cf1d23138c74278a955d9dd0"
+      }
     }
   ]
 }
