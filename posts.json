@@ -1728,7 +1728,7 @@
       ],
       "cover": "films/TDL-F010/TDL-F010_cover.jpg",
       "caption_file": "build/captions/TDL-F010.txt",
-      "status": "container_created",
+      "status": "publish_pending",
       "approval_id": "claude-film-gate-2026-12-25-TDL-F010",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
