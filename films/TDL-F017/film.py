@@ -154,7 +154,7 @@ def frame(t):
 
 
 def typography(layer, t, v):
-    D.series_tag(layer, t, META.get("law"))
+    D.series_tag(layer, t, META.get("law"), col=LABEL)
     # her question, in the sky, arriving with the voice
     if t < S[1] + 0.1:
         w0 = LN[0]["words"]
@@ -181,7 +181,7 @@ def typography(layer, t, v):
     if t >= T_JOB - 0.05:
         D.words_line(layer, "Your job is what you do.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "What you love is who you are.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)
-        D.end_card(layer, t, T_FOL - 0.05, META.get("law"))
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"), ink=TXT, soft=SOFT)
 
 
 if __name__ == "__main__":

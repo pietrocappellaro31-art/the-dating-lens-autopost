@@ -1,0 +1,81 @@
+{
+  "id": "TDL-F020",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 19: Answer it calmly",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 19,
+  "logline": "A cafe terrace above the city at dusk. She asks what he's looking for; he shrugs it off (\"just seeing where it goes\") and she turns back to the city. Then he answers calmly (\"Something real. No rush to get there.\"), she turns to him and smiles, and the string of lights above the terrace comes on, bulb by bulb, from her to him.",
+  "cover_line": "Vague keeps her guessing.",
+  "cover_title": "Law 19: Answer it calmly",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "warm-632900",
+  "voiceover": [
+    {
+      "text": "So, what are you looking for?",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men dodge it: just seeing where it goes.",
+      "pause": 0.3
+    },
+    {
+      "text": "It sounds safe. It says nothing.",
+      "pause": 0.45
+    },
+    {
+      "text": "Answer it calmly instead.",
+      "pause": 0.25
+    },
+    {
+      "text": "Something real. No rush to get there.",
+      "pause": 0.45
+    },
+    {
+      "text": "She smiles. Now she knows where she stands.",
+      "pause": 0.35
+    },
+    {
+      "text": "It reads as confident: you know what you want, and you don't need it tonight.",
+      "pause": 0.45
+    },
+    {
+      "text": "Vague keeps her guessing.",
+      "pause": 0.2
+    },
+    {
+      "text": "Clear lets her choose you.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
+  ],
+  "hook": "What to say on a date when she asks \"what are you looking for?\": skip the dodge and answer it calmly.",
+  "body": [
+    "\"Just seeing where it goes\" sounds safe, but it tells her nothing. \"Something real. No rush to get there\" is honest, calm and easy to hear.",
+    "On a first date, a clear answer with no pressure shows you know what you want, and leaves her free to choose."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to say on a date",
+    "first date",
+    "what are you looking for"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdate",
+    "#datingtips",
+    "#datingadvice"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    }
+  ]
+}
