@@ -39,6 +39,13 @@ jobs:
           # voiceover (founder 2026-12-23): Kokoro-82M on CPU torch; torch pinned (2.16 removed torch.jit.script, needed via misaki/spaCy)
           pip install -q "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9.4" soundfile
+          # misaki fetches spaCy's English model at first use; a 503 there silently killed a render (2026-12-27).
+          # Install it up front from the release wheel, with retries.
+          for i in 1 2 3 4; do
+            python -c "import en_core_web_sm" 2>/dev/null && break
+            pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break
+            sleep 20
+          done
 
       - name: Cache Kokoro model
         uses: actions/cache@v4
