@@ -46,12 +46,13 @@ SOFT = (226, 206, 188) if PRESET == "dusk" else (92, 76, 66)
 LABEL = (250, 230, 196) if PRESET == "dusk" else (96, 66, 44)
 
 CAM = Cam([
-    (0.00, 552, 1040, 1.08), (S[1] - 0.01, 556, 1044, 1.15),             # 1 wide: two strangers, two tables
+    (0.00, 554, 1060, 1.22), (S[1] - 0.01, 556, 1064, 1.28),             # 1 wide: two strangers, two tables
     (S[1], 790, 1186, 2.45), (S[2] - 0.01, 796, 1190, 2.56),              # 2 close over his shoulder: "hey"
     (S[2], 300, 1186, 2.45), (S[3] - 0.01, 296, 1190, 2.55),              # 3 close on her: she scrolls on
-    (S[3], 560, 1050, 1.18), (S[4] + 0.6, 556, 1044, 1.10), (S[6] - 0.1, 552, 1040, 1.14),   # 4 medium-wide: the lights
-    (S[6] + 1.4, 545, 700, 0.62), (S[7] - 0.25, 545, 690, 0.60),          # 5 crane up into the sky
-    (S[7] + 0.85, 548, 1150, 1.5), (DUR, 548, 1146, 1.58),                # 6 down to the couple, together
+    (S[3], 560, 1064, 1.28), (S[4] + 0.6, 556, 1060, 1.22), (S[5] - 0.01, 554, 1058, 1.24),   # 4 medium-wide: the lights
+    (S[5], 330, 1104, 1.95), (S[6] - 0.1, 344, 1100, 2.05),                 # 5 medium on her: she has something to answer
+    (S[6] + 1.4, 545, 700, 0.62), (S[7] - 0.25, 545, 690, 0.60),          # 6 crane up into the sky
+    (S[7] + 0.85, 548, 1150, 1.5), (DUR, 548, 1146, 1.58),                # 7 down to the couple, together
 ])
 
 
@@ -126,7 +127,7 @@ def terrace_at(mask, v, hips, cups, top=1394):
         fill(mask, v.pts(tube([(hx - 64, 1322), (hx, 1310), (hx + 64, 1322)], [6, 6, 6])))
 
 
-WX0, WX1, WY, SAG = -260, 1340, 1000, 86
+WX0, WX1, WY, SAG = -260, 1340, 968, 42
 NBULB = 15
 BULBS = [(lerp(WX0, WX1, (i + 0.5) / NBULB), 0.0) for i in range(NBULB)]
 BULBS = [(x, WY + SAG * (1 - ((x - (WX0 + WX1) / 2) / ((WX1 - WX0) / 2)) ** 2)) for x, _ in BULBS]
