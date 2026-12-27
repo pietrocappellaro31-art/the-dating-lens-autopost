@@ -71,11 +71,16 @@
     "#flirtingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-27",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 22.1 s of 23.7; licensed music warm-646688). Round 2 fixed: captions one at a time (no overlap at 'owns it'), starlings fully leave before the close. Signature: a murmuration swirls up over the city as she laughs. Teaching is explicitly anti-negging (tease what you like, never what she's unsure of). No study cited: practical advice. src 3467025df6b2"
     }
-  ]
+  ],
+  "approved_src_sha": "3467025df6b2ec35c9688d0e54a897fd7f2d8351617ae97f3315027e7a0f8c8b"
 }

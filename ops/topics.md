@@ -25,11 +25,11 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 16 | TDL-F017 Law 16: Lead with passion | She asks "what do you do?": skip the CV, tell her what you love ("I'm learning to sail") | approved 2026-12-26 (queued) |
 | 17 | TDL-F018 Law 17: Show one honest flaw | "What are you terrible at?": one small true story beats "nothing, really" (Aronson et al., 1966) | approved 2026-12-26 (queued) |
 | 18 | TDL-F019 Law 18: Play with what she says | She says "I'm a terrible cook": skip the reassurance, play with it ("Then I'm bringing snacks") (Chick et al., 2012) | approved 2026-12-26 (queued) |
+| 19 | TDL-F020 Law 19: Answer it calmly | She asks "what are you looking for?": skip the dodge, answer calmly ("Something real. No rush to get there.") | approved 2026-12-27 |
+| 20 | TDL-F021 Law 20: Tease up, never down | Tease what you like about her ("So you're the trouble here. Noted."), never what she's unsure of | approved 2026-12-27 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- Teasing that flatters ("you seem like trouble") vs teasing that stings: only the first.
-- Answer "what are you looking for?" honestly and calmly.
 - Your first message on a dating app: specific to her profile, not "hey".
 
 What to say, in person

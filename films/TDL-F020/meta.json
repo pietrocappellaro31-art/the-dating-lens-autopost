@@ -71,11 +71,16 @@
     "#datingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-27",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 23.2 s of 24.9; quotes arrive with their words; licensed music warm-632900). Round 2 fixed: captions one at a time (no overlap at 'where she stands'), brighter 'Law 20 is next' on the dusk sky. Signature: the terrace lights come on bulb by bulb from her to him. No study cited: practical advice. src 6eba82c32fb2"
     }
-  ]
+  ],
+  "approved_src_sha": "6eba82c32fb2997060497b5b9990293814dcfd2f09f867be4fbba7b38be2af35"
 }
