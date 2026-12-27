@@ -2118,6 +2118,31 @@
         "films/TDL-F021/TDL-F021_cover.jpg": "1851bb88328e66206205cb7ee81d3c5e6180e3f2dd952528d4b454a14dcb795a",
         "caption": "86afff65fbf775ab88c043b9573c381b69581069e4e035120617d85826cfc09a"
       }
+    },
+    {
+      "id": "TDL-F022-v1",
+      "type": "reel",
+      "content_id": "TDL-F022",
+      "title": "Law 21: Open with her, not hey",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-30T13:00:00Z",
+      "media": [
+        "films/TDL-F022/TDL-F022.mp4"
+      ],
+      "cover": "films/TDL-F022/TDL-F022_cover.jpg",
+      "caption_file": "build/captions/TDL-F022.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-27-TDL-F022",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F022/TDL-F022.mp4": "84580ce49106aa5cb6056c910cc4d69ba3874e6c0bd135da0a9da9deb31e032c",
+        "films/TDL-F022/TDL-F022_cover.jpg": "ddc86b4e0b189c38aa67c4a23c8546610654ebc7a1dc810e96c189ac5d352139",
+        "caption": "af4c2e51a9baaa944d1674988c4fc986aabc29d081963e7cea7ae755493dad90"
+      }
     }
   ]
 }
