@@ -144,6 +144,7 @@ _w6 = LN[6]["words"]
 PHR += [(S[1] - 0.06, T_JUST - 0.08, "Most men dodge it:"),
         (S[6] - 0.06, T_YOU1 - 0.08, "It reads as confident:")]
 PHR = sorted(PHR)
+PHR = [(s0, min(e, PHR[i + 1][0] - 0.08) if i + 1 < len(PHR) else e, x) for i, (s0, e, x) in enumerate(PHR)]   # one caption at a time
 
 
 def frame(t):
@@ -199,7 +200,7 @@ def typography(layer, t, v):
     if t >= T_VAG - 0.05:                                                  # the close
         D.words_line(layer, "Vague keeps her guessing.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "Clear lets her choose you.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)
-        D.end_card(layer, t, T_FOL - 0.05, META.get("law"), ink=TXT, soft=SOFT)
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"), ink=TXT, soft=LABEL)
 
 
 if __name__ == "__main__":

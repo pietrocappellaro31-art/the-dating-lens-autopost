@@ -130,7 +130,7 @@ def murmuration(t):
     cx = lerp(1040, 560, io(u)) + 40 * math.sin((t - T_MU) * 0.7)
     cy = lerp(1230, 860, ease_out(u)) - 30 * math.sin((t - T_MU) * 0.5)
     gone = io((t - (T_TW - 0.4)) / 3.0)
-    cx -= 900 * gone; cy -= 260 * gone
+    cx -= 1500 * gone; cy -= 420 * gone
     gather = ease_out(cl((t - T_MU) / 1.4))
     rot = (t - T_MU) * 0.9
     wx, wy = 400 + 90 * math.sin((t - T_MU) * 1.1), 165 + 50 * math.sin((t - T_MU) * 0.8 + 1)
@@ -151,6 +151,7 @@ PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8, 9))
 PHR += [(S[1] - 0.06, T_BOSSY - 0.08, "Most men tease down:"),
         (S[6] - 0.06, T_I1 - 0.08, "A tease that flatters says:")]
 PHR = sorted(PHR)
+PHR = [(s0, min(e, PHR[i + 1][0] - 0.08) if i + 1 < len(PHR) else e, x) for i, (s0, e, x) in enumerate(PHR)]   # one caption at a time
 
 
 def frame(t):

@@ -70,7 +70,7 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-26",
@@ -79,7 +79,11 @@
     {
       "date": "2026-12-27",
       "note": "follow conversion (founder 2026-12-26): series tag at the open, spoken follow line and end card with the next law, follow CTA; re-review pending"
+    },
+    {
+      "date": "2026-12-27",
+      "note": "re-approved after follow conversion: reviewed the GitHub render (series tag and end card in light ink on the dusk sky, follow line spoken, 'Law 17 is next', 1.6 s tail; QC pass). Rest unchanged from the 2026-12-26 approval. src a46f0c8ca109"
     }
   ],
-  "approved_src_sha": "6bb38c52256370a9a43566974450a1437b9370f8c43836d3f4d35feae4192eca"
+  "approved_src_sha": "a46f0c8ca1094ec266b976bba1e9a9d4902ba4d9b861edcadd4b798ab12392ec"
 }
