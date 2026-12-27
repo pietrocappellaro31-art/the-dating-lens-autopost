@@ -2062,6 +2062,56 @@
         "films/TDL-F019/TDL-F019_cover.jpg": "eca058f69f641b576c49fb064d3fea8aa616cffaad9507503dc56da527207726",
         "caption": "0946e2bf6098f72da9127ee9e1efdd171ec38a0e35a86e398738d5b84666bb14"
       }
+    },
+    {
+      "id": "TDL-F020-v1",
+      "type": "reel",
+      "content_id": "TDL-F020",
+      "title": "Law 19: Answer it calmly",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-29T17:00:00Z",
+      "media": [
+        "films/TDL-F020/TDL-F020.mp4"
+      ],
+      "cover": "films/TDL-F020/TDL-F020_cover.jpg",
+      "caption_file": "build/captions/TDL-F020.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-27-TDL-F020",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F020/TDL-F020.mp4": "5998e2a8d01dacec5a29074fe6f757c1196b547ae1b76f1277dbbad983204aa2",
+        "films/TDL-F020/TDL-F020_cover.jpg": "fddddb0ad8ef5110a5d5a80f26ff094ba605262535b1c5f12e32d6e5af2bdb5b",
+        "caption": "f42bd5110efd2c3f0af154fc855de2d87098441858ad9f9022b0186f3e4c67f2"
+      }
+    },
+    {
+      "id": "TDL-F021-v1",
+      "type": "reel",
+      "content_id": "TDL-F021",
+      "title": "Law 20: Tease up, never down",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-30T00:00:00Z",
+      "media": [
+        "films/TDL-F021/TDL-F021.mp4"
+      ],
+      "cover": "films/TDL-F021/TDL-F021_cover.jpg",
+      "caption_file": "build/captions/TDL-F021.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-27-TDL-F021",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F021/TDL-F021.mp4": "0f0e574fcf1cf2dceb45ef0de27e725d8d3fe8568f7bfac2d5f40f0b1c620b6b",
+        "films/TDL-F021/TDL-F021_cover.jpg": "1851bb88328e66206205cb7ee81d3c5e6180e3f2dd952528d4b454a14dcb795a",
+        "caption": "86afff65fbf775ab88c043b9573c381b69581069e4e035120617d85826cfc09a"
+      }
     }
   ]
 }
