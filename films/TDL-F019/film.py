@@ -9,7 +9,7 @@
           up across the sun (the signature moment).
   WHY     The camera cranes up into the sky with the swallows while the survey is spoken (Chick et al., 2012), caveat on screen.
   CLOSE   Back down to the couple leaning in, the glitter on the lake. "Don't fix what she says. Play with it."
-          Follow for the next law.
+          Follow for a new law every day (spoken), Law 19 is next.
 Every time comes from the narration's word timings (dusk.timing()).
 """
 import json, math, os
@@ -30,8 +30,8 @@ T_KIND = S[2]; T_FLAT = D.wt(TM, 2, "flat"); T_SPARK = D.wt(TM, 2, "spark")
 T_PLAY = S[3]; T_THEN = S[4]; T_SNACK = D.wt(TM, 4, "snacks"); T_CASE = D.wt(TM, 4, "case")
 T_LAUGH = S[5]; T_BACK = D.wt(TM, 5, "plays")
 T_PLAYF = D.wt(TM, 6, "playful"); T_TOP = D.wt(TM, 6, "top")
-T_FIX = S[7]; T_PW = S[8]; T_END = E[8]
-DUR = round(T_END + 2.1, 2)
+T_FIX = S[7]; T_PW = S[8]; T_END = E[8]; T_FOL = S[9]
+DUR = round(E[9] + 1.6, 2)
 COVER_T = round(S[8] + 0.5, 2)                      # the cover: leaning in after the laugh, the swallows high in the sky
 A_HIP, B_HIP = (430, 1412), (652, 1412)
 TXT = CREAM if PRESET == "dusk" else INK
@@ -144,7 +144,7 @@ def swallows(t):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 2, 4, 6, 7, 8))
+PHR = D.phrases(TM, skip=(0, 1, 2, 4, 6, 7, 8, 9))
 T_AND = D.wt(TM, 2, "and")
 PHR += [(S[2] - 0.06, T_AND - 0.08, "Kind. Safe."), (T_AND - 0.06, E[2] + 0.5, "And the spark goes flat.")]
 _w6 = LN[6]["words"]; _g = [(0, 3), (3, 6), (6, 8), (8, 12), (12, len(_w6))]
@@ -181,6 +181,7 @@ def frame(t):
 
 
 def typography(layer, t, v):
+    D.series_tag(layer, t, META.get("law"))
     if t < S[1] + 0.1:                                                     # what she says, in the sky, with the voice
         ws = [w["start"] for w in LN[0]["words"]]
         D.words_line(layer, ["\u201cI'm", "a"], ws[:2], 340, 104, TXT, t=t, out=S[1] - 0.2)
@@ -206,10 +207,7 @@ def typography(layer, t, v):
     if t >= T_FIX - 0.05:                                                  # the close
         D.words_line(layer, "Don't fix what she says.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "Play with it.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)
-        ca = ease_out((t - (T_END + 0.3)) / 0.5)
-        D.line(layer, "Follow for the next law.", 520 + 12 * (1 - ca), 60, (52, 36, 26), ca)
-        sa = ease_out((t - (T_END + 0.8)) / 0.5)
-        D.line(layer, "THE DATING LENS", 620, 24, (70, 52, 40), 0.85 * sa, face=D.F_ISB, track=8)
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"))
 
 
 if __name__ == "__main__":

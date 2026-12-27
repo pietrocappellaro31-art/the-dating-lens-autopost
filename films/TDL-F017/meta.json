@@ -46,6 +46,10 @@
     },
     {
       "text": "What you love is who you are.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
       "pause": 0.0
     }
   ],
@@ -54,7 +58,7 @@
     "A job title is a fact she has heard a hundred times. Something you are excited about is a conversation she wants to join.",
     "Give the title in a few words, then talk about the thing that lights you up. Conversation starters do not get better than that."
   ],
-  "cta": "Follow for the next law of attraction.",
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
   "keywords": [
     "what to say on a first date",
     "conversation starters",
@@ -66,11 +70,15 @@
     "#conversationskills",
     "#datingadvice"
   ],
-  "status": "approved",
+  "status": "draft",
   "history": [
     {
       "date": "2026-12-26",
       "note": "approved by Claude's film gate (v7 standard). Reviewed 2 GitHub renders (real voice: 9 lines, 20.2 s of 22.3; quotes arrive with their words; licensed music warm-632912). Round 2 fixed: cover title wrapping (now 'Lead with passion'), sailboat kept clear of him, brighter label on the dusk sky. No study cited: practical advice. src 6bb38c522563"
+    },
+    {
+      "date": "2026-12-27",
+      "note": "follow conversion (founder 2026-12-26): series tag at the open, spoken follow line and end card with the next law, follow CTA; re-review pending"
     }
   ],
   "approved_src_sha": "6bb38c52256370a9a43566974450a1437b9370f8c43836d3f4d35feae4192eca"

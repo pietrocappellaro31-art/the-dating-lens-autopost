@@ -47,6 +47,10 @@
     },
     {
       "text": "Play with it.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
       "pause": 0.0
     }
   ],
@@ -59,7 +63,7 @@
     "Flirting is play. \"I'm sure you're not\" is kind, but it ends the moment. \"Then I'm bringing snacks, just in case\" makes her laugh and play back.",
     "A playful reply shows you're relaxed, and that time with you is fun."
   ],
-  "cta": "Save this for your next date.",
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
   "keywords": [
     "what to say",
     "flirting",
@@ -71,11 +75,15 @@
     "#flirtingtips",
     "#datingadvice"
   ],
-  "status": "approved",
+  "status": "draft",
   "history": [
     {
       "date": "2026-12-26",
       "note": "approved by Claude's film gate (v7 standard). Reviewed 2 GitHub renders (real voice: 9 lines, 21.0 s of 23.1; licensed music lofi-585360). Round 2 fixed: swallow wings swept back and larger (read as birds, not planes), whole caption 'Kind. Safe.', cover law on one line (cover_title 'Play with it'). Research: Chick, Yarnal & Purrington 2012 (American Journal of Play), verified via Penn State release; shown as 'one student survey, not a rule'. src 7f2db2e4d920"
+    },
+    {
+      "date": "2026-12-27",
+      "note": "follow conversion (founder 2026-12-26): series tag at the open, spoken follow line and end card with the next law, follow CTA; re-review pending"
     }
   ],
   "approved_src_sha": "7f2db2e4d9207ceee74c80961256f4b211f10fa964eb568f9347b9787eb8c120"

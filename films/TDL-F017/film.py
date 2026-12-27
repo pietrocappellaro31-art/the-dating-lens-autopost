@@ -9,7 +9,7 @@
   WHY     The camera cranes up into the dusk sky while "excitement is contagious" is spoken; at "light up" the sun flares
           and the whole sky warms.
   CLOSE   Back down to the couple leaning in, the boat still crossing the glitter. "Your job is what you do. What you love
-          is who you are." Follow for the next law.
+          is who you are." Follow for a new law every day (spoken), Law 17 is next.
 Every time comes from the narration's word timings (dusk.timing()).
 """
 import json, math, os
@@ -29,8 +29,8 @@ W1 = LN[1]["words"]
 T_CV = D.wt(TM, 1, "cv"); T_AN = D.wt(TM, 1, "analyst"); T_NINE = D.wt(TM, 1, "nine")
 T_DRIFT = D.wt(TM, 2, "drift"); T_LOVE = D.wt(TM, 3, "love"); T_SAIL = D.wt(TM, 4, "sail"); T_IM = S[4]
 T_ASK = D.wt(TM, 5, "asking"); T_EXC = S[6]; T_LIGHT = D.wt(TM, 6, "light"); T_FEEL = D.wt(TM, 6, "feels")
-T_JOB = S[7]; T_WHO = S[8]; T_END = E[8]
-DUR = round(T_END + 2.1, 2)
+T_JOB = S[7]; T_WHO = S[8]; T_END = E[8]; T_FOL = S[9]
+DUR = round(E[9] + 1.6, 2)
 COVER_T = round(S[8] + 0.6, 2)                      # the cover: leaning in, the boat on the glitter
 A_HIP, B_HIP = (430, 1412), (652, 1412)
 TXT = CREAM if PRESET == "dusk" else INK             # type in the sky: cream on the dusk sky, ink on the warm ones
@@ -123,7 +123,7 @@ def sailboat(base, v, t, col):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8))
+PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8, 9))
 PHR = sorted(PHR + [(S[1] - 0.06, T_AN - 0.08, "Most men answer with their CV:")])
 
 
@@ -154,6 +154,7 @@ def frame(t):
 
 
 def typography(layer, t, v):
+    D.series_tag(layer, t, META.get("law"))
     # her question, in the sky, arriving with the voice
     if t < S[1] + 0.1:
         w0 = LN[0]["words"]
@@ -180,10 +181,7 @@ def typography(layer, t, v):
     if t >= T_JOB - 0.05:
         D.words_line(layer, "Your job is what you do.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "What you love is who you are.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)
-        ca = ease_out((t - (T_END + 0.3)) / 0.5)
-        D.line(layer, "Follow for the next law.", 520 + 12 * (1 - ca), 60, SOFT, ca)
-        sa = ease_out((t - (T_END + 0.8)) / 0.5)
-        D.line(layer, "THE DATING LENS", 620, 24, LABEL, 0.85 * sa, face=D.F_ISB, track=8)
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"))
 
 
 if __name__ == "__main__":

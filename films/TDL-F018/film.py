@@ -9,7 +9,7 @@ an unlit street lamp beside it.
           bounce), turns to him and leans in, and the street lamp flickers on above them (the signature moment).
   WHY     The camera cranes up into the sky while the pratfall study is spoken (Aronson et al., 1966), caveat on screen.
   CLOSE   Back down to the couple leaning in under the lamp, the city's windows lighting up. "Perfect keeps her at a
-          distance. Honest lets her in." Follow for the next law.
+          distance. Honest lets her in." Follow for a new law every day (spoken), Law 18 is next.
 Every time comes from the narration's word timings (dusk.timing()).
 """
 import json, math, os
@@ -29,8 +29,8 @@ T_NOTH = D.wt(TM, 1, "nothing"); T_PERF = D.wt(TM, 2, "perfect"); T_OUT = D.wt(T
 T_TRUE = D.wt(TM, 3, "true"); T_FAIL = S[4]; T_TWICE = D.wt(TM, 4, "twice")
 T_LAUGH = D.wt(TM, 5, "laughing"); T_LEAN = D.wt(TM, 5, "leaning")
 T_HIGH = D.wt(TM, 6, "highly"); T_SPILL = D.wt(TM, 6, "spilled"); T_LIKED = D.wt(TM, 6, "liked")
-T_PERF2 = S[7]; T_HON = S[8]; T_END = E[8]
-DUR = round(T_END + 2.1, 2)
+T_PERF2 = S[7]; T_HON = S[8]; T_END = E[8]; T_FOL = S[9]
+DUR = round(E[9] + 1.6, 2)
 COVER_T = round(S[8] + 0.6, 2)                      # the cover: leaning in under the lit lamp
 A_HIP, B_HIP = (430, 1412), (652, 1412)
 LAMP = dict(x=900, top=930, ground=1520)
@@ -114,7 +114,7 @@ def lamp_on(t):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8))
+PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8, 9))
 _w6 = LN[6]["words"]; _g = [(0, 4), (4, 8), (8, 12), (12, len(_w6))]           # the study, in natural phrases
 PHR6 = [(_w6[a]["start"] - 0.06, (_w6[b]["start"] - 0.08) if b < len(_w6) else _w6[-1]["end"] + 0.5, " ".join(w["word"] for w in _w6[a:b])) for a, b in _g]
 PHR = sorted(PHR + PHR6 + [(S[1] - 0.06, T_NOTH - 0.08, "Most men say:")])
@@ -160,6 +160,7 @@ def frame(t):
 
 
 def typography(layer, t, v):
+    D.series_tag(layer, t, META.get("law"))
     if t < S[1] + 0.1:                                                     # her question, in the sky, with the voice
         ws = [w["start"] for w in LN[0]["words"]]
         D.words_line(layer, ["\u201cWhat", "are", "you"], ws[:3], 330, 104, TXT, t=t, out=S[1] - 0.2)
@@ -185,10 +186,7 @@ def typography(layer, t, v):
     if t >= T_PERF2 - 0.05:                                                # the close
         D.words_line(layer, "Perfect keeps her at a distance.".split(), [w["start"] for w in LN[7]["words"]], 300, 74, TXT, t=t)
         D.words_line(layer, "Honest lets her in.".split(), [w["start"] for w in LN[8]["words"]], 390, 74, TXT, t=t)
-        ca = ease_out((t - (T_END + 0.3)) / 0.5)
-        D.line(layer, "Follow for the next law.", 520 + 12 * (1 - ca), 60, (52, 36, 26), ca)
-        sa = ease_out((t - (T_END + 0.8)) / 0.5)
-        D.line(layer, "THE DATING LENS", 620, 24, (70, 52, 40), 0.85 * sa, face=D.F_ISB, track=8)
+        D.end_card(layer, t, T_FOL - 0.05, META.get("law"))
 
 
 if __name__ == "__main__":
