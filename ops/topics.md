@@ -27,10 +27,13 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 18 | TDL-F019 Law 18: Play with what she says | She says "I'm a terrible cook": skip the reassurance, play with it ("Then I'm bringing snacks") (Chick et al., 2012) | approved 2026-12-26 (queued) |
 | 19 | TDL-F020 Law 19: Answer it calmly | She asks "what are you looking for?": skip the dodge, answer calmly ("Something real. No rush to get there.") | approved 2026-12-27 |
 | 20 | TDL-F021 Law 20: Tease up, never down | Tease what you like about her ("So you're the trouble here. Noted."), never what she's unsure of | approved 2026-12-27 |
+| 21 | TDL-F022 Law 21: Open with her, not hey | First message on a dating app: one playful line from her profile ("Bold claim. Which place is worth the fight?"), not "hey" | approved 2026-12-27 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- Your first message on a dating app: specific to her profile, not "hey".
+- She sends a photo of where she is: reply to one detail in it, not "nice pic".
+- She asks "how was your day?": tell one small vivid moment, not "good, you?".
+- Moving from the app to a date: suggest one specific plan within a few days of good chat, and make it easy to say no.
 
 What to say, in person
 - Slow down your words: calm voice, pauses, eye contact read as confidence.

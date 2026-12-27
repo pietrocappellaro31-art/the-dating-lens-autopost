@@ -72,11 +72,16 @@
     "#textingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-27",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 21.2 s of 22.8; licensed music piano-603947; first render lost to a spaCy model 503, fixed in films.yml). Round 2 fixed: tighter wide shots, a push-in on her reaction, string lights clear of heads and type, cover quote without an orphan. Signature: the terrace string lights come on bulb by bulb from his table to hers as the message travels; a dissolve at the top of the crane finds them on the date. No study cited: practical advice. src e8f49e48823f"
     }
-  ]
+  ],
+  "approved_src_sha": "e8f49e48823f5b9876e88db4fc4191203002692d965d292a477781adeb1a079a"
 }
