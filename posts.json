@@ -1875,7 +1875,7 @@
       ],
       "cover": "films/TDL-F013/TDL-F013_cover.jpg",
       "caption_file": "build/captions/TDL-F013.txt",
-      "status": "publish_pending",
+      "status": "published",
       "approval_id": "claude-film-gate-2026-12-25-TDL-F013",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -1887,7 +1887,10 @@
       },
       "attempts": 1,
       "last_attempt_utc": "2026-12-27T13:01:44+00:00",
-      "container_id": "18129665800755953"
+      "container_id": "18129665800755953",
+      "published_id": "17980902240175434",
+      "published_at_utc": "2026-12-27T13:02:31+00:00",
+      "last_error": null
     },
     {
       "id": "TDL-0051-v1",
