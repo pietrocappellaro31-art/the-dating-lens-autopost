@@ -74,7 +74,7 @@
     "#datingadvice",
     "#confidence"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-26",
@@ -83,7 +83,11 @@
     {
       "date": "2026-12-27",
       "note": "follow conversion (founder 2026-12-26): series tag at the open, spoken follow line and end card with the next law, follow CTA; re-review pending"
+    },
+    {
+      "date": "2026-12-27",
+      "note": "re-approved after follow conversion: reviewed the GitHub render (series tag in the first 3 s, follow line spoken 22.3-24.0 s, end card with 'Law 18 is next' and the handle, 1.6 s tail; QC pass). Rest unchanged from the 2026-12-26 approval. src b1afefb5829b"
     }
   ],
-  "approved_src_sha": "ec0236b5400bb642522ba63cfebcfb407536c8c18cdba27c21d4dccc2991358d"
+  "approved_src_sha": "b1afefb5829b86b77f567c04256115b49ba6720a8ac190ec2f44381a10c09319"
 }

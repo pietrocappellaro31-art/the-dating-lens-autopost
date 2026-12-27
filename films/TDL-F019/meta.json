@@ -75,7 +75,7 @@
     "#flirtingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-26",
@@ -84,7 +84,11 @@
     {
       "date": "2026-12-27",
       "note": "follow conversion (founder 2026-12-26): series tag at the open, spoken follow line and end card with the next law, follow CTA; re-review pending"
+    },
+    {
+      "date": "2026-12-27",
+      "note": "re-approved after follow conversion: reviewed the GitHub render (series tag in the first 3 s, follow line spoken 21.3-23.0 s, end card with 'Law 19 is next' and the handle, 1.6 s tail; QC pass). Rest unchanged from the 2026-12-26 approval. src 3a63e828454d"
     }
   ],
-  "approved_src_sha": "7f2db2e4d9207ceee74c80961256f4b211f10fa964eb568f9347b9787eb8c120"
+  "approved_src_sha": "3a63e828454de59ec30487f66e446d4834b003cab6f35c7c784895cabf840ea0"
 }
