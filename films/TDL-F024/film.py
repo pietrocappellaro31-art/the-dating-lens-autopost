@@ -81,8 +81,8 @@ def poses(t):
         A.lean = 2 + 6 * io((t - (T_LEANS - 0.15)) / 0.8) + 2 * io((t - S[7]) / 1.0)
     # ---- him: still at first; the filler is fidgety, quick turns and nods; then he stops and settles
     fid = io((t - (T_PANIC - 0.1)) / 0.3) * (1 - io((t - (T_LET - 0.1)) / 0.4))
-    B.yaw = (0.35 * math.sin(t * 7.3) * (0.6 + 0.4 * math.sin(t * 2.9)) - 0.15) * fid
-    B.pitch = (0.16 * math.sin(t * 11.0) + 0.1) * fid
+    B.yaw = (0.48 * math.sin(t * 7.3) * (0.6 + 0.4 * math.sin(t * 2.9)) - 0.15) * fid
+    B.pitch = (0.22 * math.sin(t * 11.0) + 0.1) * fid
     B.shrug = (0.4 * pulse(t, T_SO, 0.35) + 0.35 * pulse(t, W1[8]["start"], 0.35) + 0.4 * pulse(t, T_BUSY, 0.4)) * fid
     B.roll = 5 * math.sin(t * 5.1) * fid
     B.slump = 0.2 * io((t - T_FEELS) / 0.6) * (1 - io((t - T_LET) / 0.5))
@@ -119,7 +119,7 @@ def city_lights(base, v, t):
         (x0, y0), (x1, y1) = v.p(wx, wy, d), v.p(wx + 9, wy + 13, d)
         cv2.rectangle(m, (int(x0), int(y0)), (int(x1), int(y1)), a, -1)
     if m.max() <= 0: return base
-    g = cv2.GaussianBlur(m, (0, 0), 9) * 0.9
+    g = cv2.GaussianBlur(m, (0, 0), 12) * 1.3
     base = base + np.array([120, 80, 30], np.float32) * g[..., None]
     return base * (1 - m[..., None]) + np.array([255, 214, 150], np.float32) * m[..., None]
 
@@ -131,7 +131,8 @@ PHR = sorted(PHR + [(S[1] - 0.06, T_SO - 0.08, "Most men panic and fill it:"), (
 
 def frame(t):
     cx, cy, z = CAM.at(t); v = View(cx, cy, z)
-    base = D.sky(PRESET)
+    glow = smooth((t - (T_SIT_END + 0.2)) / 1.8)                           # the silence: the evening deepens and warms
+    base = D.mix_sky(PRESET, "sunset", 0.4 * glow)
     base = D.clouds(base, v, t)
     warm = smooth((t - (T_SIT_END + 0.2)) / 1.6)
     cool = smooth((t - (T_NERV - 0.1)) / 0.6) * (1 - smooth((t - (T_LET + 0.2)) / 0.8))
