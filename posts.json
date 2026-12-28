@@ -2180,6 +2180,31 @@
         "films/TDL-F023/TDL-F023_cover.jpg": "3dd2f168a2ea2231268ceba25c5d048dc3cd4a4a7dbd717311d09282000e1c03",
         "caption": "642a352dcc5daccf8007d36da3e4485b4cc3df670f2e1829aea945abf9791215"
       }
+    },
+    {
+      "id": "TDL-F024-v1",
+      "type": "reel",
+      "content_id": "TDL-F024",
+      "title": "Law 23: Let the silence sit",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-31T00:00:00Z",
+      "media": [
+        "films/TDL-F024/TDL-F024.mp4"
+      ],
+      "cover": "films/TDL-F024/TDL-F024_cover.jpg",
+      "caption_file": "build/captions/TDL-F024.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-28-TDL-F024",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F024/TDL-F024.mp4": "ab98cb77754576a53a512efb22cb02b77eb6c69a72bc4155cebc710b3d689277",
+        "films/TDL-F024/TDL-F024_cover.jpg": "971d820d129ab062ef99700e6627c8db102a8fbf4310bf85fbd7befee88aaaa8",
+        "caption": "fe68fdbce31ae8fbced01b4640b2649ff17eba623a4de8fce0582b9865e8d3d7"
+      }
     }
   ]
 }
