@@ -2211,6 +2211,31 @@
         "films/TDL-F024/TDL-F024_cover.jpg": "971d820d129ab062ef99700e6627c8db102a8fbf4310bf85fbd7befee88aaaa8",
         "caption": "fe68fdbce31ae8fbced01b4640b2649ff17eba623a4de8fce0582b9865e8d3d7"
       }
+    },
+    {
+      "id": "TDL-F025-v1",
+      "type": "reel",
+      "content_id": "TDL-F025",
+      "title": "Law 24: Take the no lightly",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-31T13:00:00Z",
+      "media": [
+        "films/TDL-F025/TDL-F025.mp4"
+      ],
+      "cover": "films/TDL-F025/TDL-F025_cover.jpg",
+      "caption_file": "build/captions/TDL-F025.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-28-TDL-F025",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F025/TDL-F025.mp4": "d4fcfcd2eca0b4560c707c162defb4d550fb0caa216f6df8bf262ce7327dfa86",
+        "films/TDL-F025/TDL-F025_cover.jpg": "dd47c86676c8ae7f7e3dd312f15de857eb7dad4bee8f6e8759002b4e0af920b0",
+        "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8"
+      }
     }
   ]
 }
