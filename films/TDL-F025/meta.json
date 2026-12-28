@@ -1,0 +1,38 @@
+{
+  "id": "TDL-F025",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 24: Take the no lightly",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 24,
+  "logline": "A bench on a promenade above the city in rose light. He asks her out; she says \"I can't Saturday.\" He pushes (\"Sunday? Monday? Tuesday?\"), leaning closer with every day, and she leans away. Then he takes the no lightly: the three pushed days lift out of the sky and fly off over the city as three birds, he sits back and says \"No worries. If another night works, tell me.\" She turns back to him and smiles.",
+  "cover_line": "Hear the no. Leave the door open.",
+  "cover_title": "Law 24: Take the no lightly",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "warm-632912",
+  "voiceover": [
+    {"text": "She says: I can't Saturday.", "pause": 0.35},
+    {"text": "Most men push: Sunday? Monday? Tuesday?", "pause": 0.3},
+    {"text": "It feels like pressure.", "pause": 0.45},
+    {"text": "Take the no lightly.", "pause": 1.0},
+    {"text": "No worries. If another night works, tell me.", "pause": 0.4},
+    {"text": "Now the choice is hers, and it's easy.", "pause": 0.4},
+    {"text": "Pushing makes her defend her no. Ease lets her choose.", "pause": 0.45},
+    {"text": "Hear the no. Leave the door open.", "pause": 0.35},
+    {"text": "Follow for a new law every day.", "pause": 0.0}
+  ],
+  "hook": "What to reply when she says \"I can't Saturday\": don't push for another day. Take the no lightly and leave the door open.",
+  "body": [
+    "\"Sunday? Monday? Tuesday?\" turns asking her out into pressure, and she has to defend her no.",
+    "Try: \"No worries. If another night works, tell me.\" Then get on with your week. If she doesn't come back to it, that is an answer too, and you take it gracefully."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": ["asking her out", "what to reply", "another day"],
+  "hashtags": ["#thedatinglens", "#askingherout", "#datingtips", "#confidence", "#datingadvice"],
+  "status": "draft",
+  "history": [
+    {"date": "2026-12-28", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
+  ]
+}
