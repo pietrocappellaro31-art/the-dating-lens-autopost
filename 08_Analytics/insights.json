@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-28T06:30:51Z",
+  "collected_at_utc": "2026-12-28T16:58:47Z",
   "source": "Instagram Graph API (read-only insights)",
   "reels": [
     {
@@ -1591,7 +1591,7 @@
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
       },
       "basic": {
-        "like_count": 3,
+        "like_count": 7,
         "comments_count": 0,
         "timestamp": "2026-12-27T13:02:22+0000",
         "permalink": "https://www.instagram.com/reel/Dhc_NkxOu_N/"
@@ -1665,6 +1665,41 @@
         "comments_count": 0,
         "timestamp": "2026-12-28T00:02:41+0000",
         "permalink": "https://www.instagram.com/reel/DheKyEEvsus/"
+      }
+    },
+    {
+      "content_id": "TDL-F016",
+      "title": "Law 15: Ask the follow-up",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-28T13:02:51+00:00",
+      "media_id": "18615989581071110",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-28T13:02:41+0000",
+        "permalink": "https://www.instagram.com/reel/DhfkDFig-eJ/"
       }
     }
   ]
