@@ -30,6 +30,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 21 | TDL-F022 Law 21: Open with her, not hey | First message on a dating app: one playful line from her profile ("Bold claim. Which place is worth the fight?"), not "hey" | approved 2026-12-27 |
 | 22 | TDL-F023 Law 22: Give her one moment | She asks "how was your day?": skip "good, you?", give one small vivid moment ("A pigeon stole my croissant. It was a fair fight.") | approved 2026-12-28 |
 | 23 | TDL-F024 Law 23: Let the silence sit | The date goes quiet: don't fill it with nervous chatter; let it sit, then share the moment ("This is a good spot.") | approved 2026-12-28 |
+| 24 | TDL-F025 Law 24: Take the no lightly | She says "I can't Saturday": don't push for another day; reply light and leave it with her ("No worries. If another night works, tell me.") | approved 2026-12-28 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -43,7 +44,7 @@ Building attraction ("how to make her fall for you")
 - Have a life she wants to join: your plans don't revolve around her reply.
 - Small consistent gestures beat one grand one (The Usual).
 - Light physical intent shown respectfully, and always with her clear yes.
-- Handle a no gracefully: it is the most attractive thing a rejected man can do.
+- Handle a full no gracefully (not just a rain check): it is the most attractive thing a rejected man can do (partly used by Law 24).
 
 Never (CLAUDE.md "Content focus"): negging, jealousy games, making her anxious or insecure on purpose, lying, guilt,
 love-bombing, pressure, ignoring a no.

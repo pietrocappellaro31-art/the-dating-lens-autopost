@@ -13,15 +13,42 @@
   "voice_speed": 1.0,
   "music": "warm-632912",
   "voiceover": [
-    {"text": "She says: I can't Saturday.", "pause": 0.35},
-    {"text": "Most men push: Sunday? Monday? Tuesday?", "pause": 0.3},
-    {"text": "It feels like pressure.", "pause": 0.45},
-    {"text": "Take the no lightly.", "pause": 1.0},
-    {"text": "No worries. If another night works, tell me.", "pause": 0.4},
-    {"text": "Now the choice is hers, and it's easy.", "pause": 0.4},
-    {"text": "Pushing makes her defend her no. Ease lets her choose.", "pause": 0.45},
-    {"text": "Hear the no. Leave the door open.", "pause": 0.35},
-    {"text": "Follow for a new law every day.", "pause": 0.0}
+    {
+      "text": "She says: I can't Saturday.",
+      "pause": 0.35
+    },
+    {
+      "text": "Most men push: Sunday? Monday? Tuesday?",
+      "pause": 0.3
+    },
+    {
+      "text": "It feels like pressure.",
+      "pause": 0.45
+    },
+    {
+      "text": "Take the no lightly.",
+      "pause": 1.0
+    },
+    {
+      "text": "No worries. If another night works, tell me.",
+      "pause": 0.4
+    },
+    {
+      "text": "Now the choice is hers, and it's easy.",
+      "pause": 0.4
+    },
+    {
+      "text": "Pushing makes her defend her no. Ease lets her choose.",
+      "pause": 0.45
+    },
+    {
+      "text": "Hear the no. Leave the door open.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
   ],
   "hook": "What to reply when she says \"I can't Saturday\": don't push for another day. Take the no lightly and leave the door open.",
   "body": [
@@ -29,10 +56,28 @@
     "Try: \"No worries. If another night works, tell me.\" Then get on with your week. If she doesn't come back to it, that is an answer too, and you take it gracefully."
   ],
   "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
-  "keywords": ["asking her out", "what to reply", "another day"],
-  "hashtags": ["#thedatinglens", "#askingherout", "#datingtips", "#confidence", "#datingadvice"],
-  "status": "draft",
+  "keywords": [
+    "asking her out",
+    "what to reply",
+    "another day"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#askingherout",
+    "#datingtips",
+    "#confidence",
+    "#datingadvice"
+  ],
+  "status": "approved",
   "history": [
-    {"date": "2026-12-28", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
-  ]
+    {
+      "date": "2026-12-28",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-28",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 9 lines, 21.4 s of 23.0; licensed music warm-632912; QC pass). Round 1 fixed in preview: push shot reframed so both figures read, the days clear before 'Take' lands. Round 2 fixed: her turn back to him on 'hers' is fuller and both lean in. Signature: the three pushed days lift out of the sky and fly off over the city as three birds. Cover inside grid and feed crops. No study cited: practical advice. src 80b3a79c8f40"
+    }
+  ],
+  "approved_src_sha": "80b3a79c8f40132ed85c275706c3e9c26232df9c9d373f6dd850169635e56181"
 }
