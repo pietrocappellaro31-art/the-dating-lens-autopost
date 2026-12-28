@@ -72,11 +72,16 @@
     "#confidence",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-28",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-28",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 23.2 s of 24.8; licensed music piano-590996; QC pass). Round 2 fixed: the silence now visibly warms the sky as the city lights up, brighter window glow, a livelier nervous fidget in the weak version, pause trimmed to keep under 25 s. Signature: in the held silence the whole city lights up window by window, far towers first. No study cited: practical advice. src 118aa540eaeb"
     }
-  ]
+  ],
+  "approved_src_sha": "118aa540eaebe5cc512d678e9f100121421be93c192d7686dd4e9d71e1f72c61"
 }

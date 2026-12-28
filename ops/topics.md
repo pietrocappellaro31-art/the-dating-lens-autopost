@@ -29,6 +29,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 20 | TDL-F021 Law 20: Tease up, never down | Tease what you like about her ("So you're the trouble here. Noted."), never what she's unsure of | approved 2026-12-27 |
 | 21 | TDL-F022 Law 21: Open with her, not hey | First message on a dating app: one playful line from her profile ("Bold claim. Which place is worth the fight?"), not "hey" | approved 2026-12-27 |
 | 22 | TDL-F023 Law 22: Give her one moment | She asks "how was your day?": skip "good, you?", give one small vivid moment ("A pigeon stole my croissant. It was a fair fight.") | approved 2026-12-28 |
+| 23 | TDL-F024 Law 23: Let the silence sit | The date goes quiet: don't fill it with nervous chatter; let it sit, then share the moment ("This is a good spot.") | approved 2026-12-28 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -36,7 +37,7 @@ Texting and replies
 - Moving from the app to a date: suggest one specific plan within a few days of good chat, and make it easy to say no.
 
 What to say, in person
-- Slow down your words: calm voice, pauses, eye contact read as confidence.
+- Slow down your words: calm voice, pauses, eye contact read as confidence (partly used by Law 23, silence).
 
 Building attraction ("how to make her fall for you")
 - Have a life she wants to join: your plans don't revolve around her reply.
