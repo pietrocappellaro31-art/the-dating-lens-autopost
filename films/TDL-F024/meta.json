@@ -1,0 +1,39 @@
+{
+  "id": "TDL-F024",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 23: Let the silence sit",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 23,
+  "logline": "A rooftop terrace over the city at golden hour. The conversation goes quiet; he panics and fills it (\"so, yeah, anyway, busy week\") and she looks down at her cup. Then he lets the silence sit: in the pause the whole city lights up, window by window, from the far towers to the rooftops near them, and he turns to her: \"This is a good spot.\" She smiles and leans in.",
+  "cover_line": "Don't fill the silence. Share it.",
+  "cover_title": "Law 23: Let the silence sit",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "piano-590996",
+  "voiceover": [
+    {"text": "The conversation goes quiet.", "pause": 0.4},
+    {"text": "Most men panic and fill it: so, yeah, anyway, busy week.", "pause": 0.35},
+    {"text": "It sounds nervous, and she feels it.", "pause": 0.45},
+    {"text": "Let the silence sit.", "pause": 1.5},
+    {"text": "Then share the moment: this is a good spot.", "pause": 0.45},
+    {"text": "Now she smiles, and leans in.", "pause": 0.35},
+    {"text": "Nerves rush to fill a silence. Ease lets it breathe.", "pause": 0.45},
+    {"text": "Don't fill the silence.", "pause": 0.2},
+    {"text": "Share it.", "pause": 0.35},
+    {"text": "Follow for a new law every day.", "pause": 0.0}
+  ],
+  "hook": "What to do when the conversation goes quiet on a first date: don't fill the silence with nervous chatter. Share it.",
+  "body": [
+    "\"So, yeah, anyway, busy week\" sounds nervous, and she feels it. A calm pause says you are at ease with her.",
+    "Let the silence sit for a breath, then share the moment: \"This is a good spot.\" Good conversation on a date has room in it."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": ["first date", "conversation", "date"],
+  "hashtags": ["#thedatinglens", "#firstdatetips", "#conversationskills", "#confidence", "#datingadvice"],
+  "status": "draft",
+  "history": [
+    {"date": "2026-12-28", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
+  ]
+}
