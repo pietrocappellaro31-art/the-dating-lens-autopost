@@ -43,7 +43,7 @@ LABEL = (250, 230, 196) if PRESET == "dusk" else (96, 66, 44)
 CAM = Cam([
     (0.00, 556, 1170, 1.48), (S[1] - 0.01, 572, 1172, 1.64),              # 1 medium: she asks
     (S[1], 614, 1176, 2.7), (S[3] - 0.05, 622, 1180, 2.82),                # 2 close over her shoulder: "good, you?"
-    (S[3] + 0.8, 610, 1150, 1.4), (S[6] - 0.1, 618, 1142, 1.48),           # 3 medium-wide: the moment, the bird lands
+    (S[3] + 0.8, 640, 1160, 1.62), (S[6] - 0.1, 646, 1154, 1.72),          # 3 medium, toward him: the moment, the bird lands
     (S[6] + 1.3, 560, 700, 0.62), (S[7] - 0.25, 560, 690, 0.60),           # 4 crane up with the bird: why it works
     (S[7] + 0.85, 580, 1150, 1.5), (DUR, 580, 1146, 1.58),                 # 5 down to the couple: resolution
 ])
@@ -120,19 +120,19 @@ def bird_state(t):
     """(x, y, wing or None, world scale); after v7's bird_state."""
     if t < T_IN0: return None
     if t < T_LAND:
-        u = io((t - T_IN0) / (T_LAND - T_IN0)); x, y = arc((1320, 1060), PERCH, u, 90); return x, y, flap(t), 0.58
+        u = io((t - T_IN0) / (T_LAND - T_IN0)); x, y = arc((1320, 1060), PERCH, u, 90); return x, y, flap(t), 0.74
     if t < T_OFF:
         hop = -16 * pulse(t, T_FAIR + 0.1, 0.28) - 10 * pulse(t, T_LAUGH + 0.3, 0.25)
-        return PERCH[0], PERCH[1] + hop, None, 0.58
+        return PERCH[0], PERCH[1] + hop, None, 0.74
     if t < T_BACK:
         u = io((t - T_OFF) / (S[7] - 0.2 - T_OFF)); x, y = arc(PERCH, UP, u, 120)
         if t > S[7] - 0.2:
             w = t - (S[7] - 0.2); x, y = UP[0] + 90 * math.sin(w * 1.6), UP[1] - 40 * math.sin(w * 2.4)
-        return x, y, flap(t, 6), 0.58
+        return x, y, flap(t, 6), 0.74
     w0 = T_BACK - (S[7] - 0.2); p0 = (UP[0] + 90 * math.sin(w0 * 1.6), UP[1] - 40 * math.sin(w0 * 2.4))
     if t < T_BACK + 1.3:
-        u = io((t - T_BACK) / 1.3); x, y = arc(p0, PERCH, u, 60); return x, y, flap(t, 5), 0.58
-    return PERCH[0], PERCH[1] - 6 * pulse(t, T_BACK + 1.9, 0.5), None, 0.58
+        u = io((t - T_BACK) / 1.3); x, y = arc(p0, PERCH, u, 60); return x, y, flap(t, 5), 0.74
+    return PERCH[0], PERCH[1] - 6 * pulse(t, T_BACK + 1.9, 0.5), None, 0.74
 
 
 def draw_bird(layer, v, t):
@@ -148,6 +148,7 @@ def draw_bird(layer, v, t):
 # ---------------------------------------------------------------- frame
 PHR = D.phrases(TM, skip=(0, 1, 4, 6, 7, 8, 9))
 PHR = sorted(PHR + [(S[1] - 0.06, T_GOOD - 0.08, "Most men say:")])
+PHR = [(s0, min(e, T_PIG - 0.4) if s0 < T_PIG else e, x) for s0, e, x in PHR]   # clear before the moment arrives in the sky
 
 
 def frame(t):
