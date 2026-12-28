@@ -2155,6 +2155,31 @@
         "films/TDL-F022/TDL-F022_cover.jpg": "ddc86b4e0b189c38aa67c4a23c8546610654ebc7a1dc810e96c189ac5d352139",
         "caption": "af4c2e51a9baaa944d1674988c4fc986aabc29d081963e7cea7ae755493dad90"
       }
+    },
+    {
+      "id": "TDL-F023-v1",
+      "type": "reel",
+      "content_id": "TDL-F023",
+      "title": "Law 22: Give her one moment",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-30T17:00:00Z",
+      "media": [
+        "films/TDL-F023/TDL-F023.mp4"
+      ],
+      "cover": "films/TDL-F023/TDL-F023_cover.jpg",
+      "caption_file": "build/captions/TDL-F023.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-28-TDL-F023",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F023/TDL-F023.mp4": "34ff901061d798ff8b7496ba00a33b06489b1acd84ed44a49f4a72309f5d644b",
+        "films/TDL-F023/TDL-F023_cover.jpg": "3dd2f168a2ea2231268ceba25c5d048dc3cd4a4a7dbd717311d09282000e1c03",
+        "caption": "642a352dcc5daccf8007d36da3e4485b4cc3df670f2e1829aea945abf9791215"
+      }
     }
   ]
 }
