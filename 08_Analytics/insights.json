@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-22T13:10:35Z",
+  "collected_at_utc": "2026-12-28T06:30:51Z",
   "source": "Instagram Graph API (read-only insights)",
   "reels": [
     {
@@ -20,21 +20,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-10T03:03:26+0000",
-        "permalink": "https://www.instagram.com/reel/DgwJJ3bTVmJ/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18364126372174282' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -55,21 +50,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 5,
-        "comments_count": 0,
-        "timestamp": "2026-12-10T12:02:59+0000",
-        "permalink": "https://www.instagram.com/reel/DgxG4puBXAD/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18102857177430396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -90,21 +80,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-10T16:02:39+0000",
-        "permalink": "https://www.instagram.com/reel/DgxiS-7iO7V/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18098691227702201' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -125,21 +110,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-10T22:02:19+0000",
-        "permalink": "https://www.instagram.com/reel/DgyLfhNh7YL/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17995254027083003' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -160,21 +140,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-11T02:02:14+0000",
-        "permalink": "https://www.instagram.com/reel/Dgym92mhe_E/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18402921313206637' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -195,21 +170,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-11T12:02:18+0000",
-        "permalink": "https://www.instagram.com/reel/Dgzrn2ehOx9/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18092630678280264' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -230,21 +200,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-11T16:02:21+0000",
-        "permalink": "https://www.instagram.com/reel/Dg0HGBsh8EV/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17929862367203538' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -265,21 +230,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-11T22:02:17+0000",
-        "permalink": "https://www.instagram.com/reel/Dg0wSaio9gA/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18132478255886840' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -300,21 +260,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-12T02:02:40+0000",
-        "permalink": "https://www.instagram.com/reel/Dg1LzFAPAlu/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17921381865544096' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -335,21 +290,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-12T12:02:18+0000",
-        "permalink": "https://www.instagram.com/reel/Dg2Qa-Sqn_M/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18155631223552725' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -370,21 +320,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-12T16:02:18+0000",
-        "permalink": "https://www.instagram.com/reel/Dg2r5EFhsD4/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17923854984522489' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -405,21 +350,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 6,
-        "comments_count": 0,
-        "timestamp": "2026-12-12T22:02:19+0000",
-        "permalink": "https://www.instagram.com/reel/Dg3VFabA2_S/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18188823535426136' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -440,21 +380,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-13T02:02:49+0000",
-        "permalink": "https://www.instagram.com/reel/Dg3wmmMMrgr/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18070320977514117' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -475,21 +410,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 3,
-        "comments_count": 0,
-        "timestamp": "2026-12-13T12:02:19+0000",
-        "permalink": "https://www.instagram.com/reel/Dg41NbYh3FJ/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18051806162828533' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -510,21 +440,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-13T16:02:42+0000",
-        "permalink": "https://www.instagram.com/reel/Dg5QsIyixC7/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18365979679220225' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -545,21 +470,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 3,
-        "comments_count": 0,
-        "timestamp": "2026-12-13T22:03:52+0000",
-        "permalink": "https://www.instagram.com/reel/Dg56D-ooYTC/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18128234453290593' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -580,21 +500,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-14T02:02:20+0000",
-        "permalink": "https://www.instagram.com/reel/Dg6VWDgOvyn/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18123846632001259' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -615,21 +530,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-14T12:02:28+0000",
-        "permalink": "https://www.instagram.com/reel/Dg7aBo7zSsM/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18363440035217220' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -650,21 +560,16 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-14T16:02:20+0000",
-        "permalink": "https://www.instagram.com/reel/Dg71eRKOnwU/"
+        "views": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18118825097613891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
       }
     },
     {
@@ -685,6 +590,576 @@
         "ig_reels_video_view_total_time": null
       },
       "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18139066801795324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0021",
+      "title": "The Slow-Burn Attraction",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T02:02:34+00:00",
+      "media_id": "18039754220677589",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18039754220677589' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0022",
+      "title": "The Liking Gap",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T12:02:36+00:00",
+      "media_id": "18152128840562149",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18152128840562149' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0023",
+      "title": "The Second Question",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T16:13:13+00:00",
+      "media_id": "18154849912563494",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18154849912563494' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0024",
+      "title": "Comfort Is Attractive",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-15T22:02:46+00:00",
+      "media_id": "18092879075302921",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18092879075302921' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0025",
+      "title": "Why 'The One' Thinking Backfires",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T02:02:36+00:00",
+      "media_id": "18447831424176790",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18447831424176790' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0026",
+      "title": "Why We Like People Who Like Us",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T12:02:28+00:00",
+      "media_id": "17933790216426835",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17933790216426835' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0027",
+      "title": "Calm During Small Disagreements",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T16:02:49+00:00",
+      "media_id": "18056813681819884",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18056813681819884' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0028",
+      "title": "Consistency Over Intensity",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-16T22:02:31+00:00",
+      "media_id": "18108168965531740",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18108168965531740' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0029",
+      "title": "The Conversation Goes Both Ways",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T02:02:22+00:00",
+      "media_id": "17983590731917951",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17983590731917951' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0030",
+      "title": "Pressure After a No",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T12:02:27+00:00",
+      "media_id": "17967517314270957",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '17967517314270957' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0031",
+      "title": "Jokes That Always Land on You",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T16:02:33+00:00",
+      "media_id": "18109692653632511",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18109692653632511' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0032",
+      "title": "Red Flag or Bad Day?",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-17T22:02:36+00:00",
+      "media_id": "18093075410299554",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18093075410299554' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0033",
+      "title": "Describe, Don't Label",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T02:02:33+00:00",
+      "media_id": "18110461697356965",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18110461697356965' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0034",
+      "title": "How to Say No Kindly",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T12:02:35+00:00",
+      "media_id": "18117829127335707",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18117829127335707' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0036",
+      "title": "Raise a Concern Without a Fight",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T16:03:15+00:00",
+      "media_id": "18140323259504257",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18140323259504257' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0037",
+      "title": "Go Deeper Than Small Talk",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-18T22:02:43+00:00",
+      "media_id": "18113477918250240",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18113477918250240' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0038",
+      "title": "Compliments That Land",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-19T02:03:11+00:00",
+      "media_id": "18135599038916808",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18135599038916808' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-0040",
+      "title": "Two People, Two Timelines",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-19T12:02:34+00:00",
+      "media_id": "18019939808756569",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "reach": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "likes": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "comments": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "shares": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "saved": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "total_interactions": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_avg_watch_time": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "ig_reels_video_view_total_time": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple",
+        "basic": "HTTP 400: Unsupported get request. Object with ID '18019939808756569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+      }
+    },
+    {
+      "content_id": "TDL-F001",
+      "title": "The Usual",
+      "format": "original_music",
+      "published_at_utc": "2026-12-22T16:02:34+00:00",
+      "media_id": "18140440927675106",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
         "views": "HTTP 400: (#10) Application does not have permission for this action",
         "reach": "HTTP 400: (#10) Application does not have permission for this action",
         "likes": "HTTP 400: (#10) Application does not have permission for this action",
@@ -696,18 +1171,53 @@
         "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
       },
       "basic": {
-        "like_count": 2,
+        "like_count": 4,
         "comments_count": 0,
-        "timestamp": "2026-12-14T22:02:22+0000",
-        "permalink": "https://www.instagram.com/reel/Dg8erWRICl-/"
+        "timestamp": "2026-12-22T16:02:25+0000",
+        "permalink": "https://www.instagram.com/reel/DhQb107T3Ad/"
       }
     },
     {
-      "content_id": "TDL-0021",
-      "title": "The Slow-Burn Attraction",
+      "content_id": "TDL-F002",
+      "title": "The Invitation",
+      "format": "original_music",
+      "published_at_utc": "2026-12-23T18:34:41+00:00",
+      "media_id": "18112632617364743",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-23T18:34:30+0000",
+        "permalink": "https://www.instagram.com/reel/DhTSDwOJzzn/"
+      }
+    },
+    {
+      "content_id": "TDL-F003",
+      "title": "Law 2: The one-word reply",
       "format": "synthetic_narration",
-      "published_at_utc": "2026-12-15T02:02:34+00:00",
-      "media_id": "18039754220677589",
+      "published_at_utc": "2026-12-24T00:02:34+00:00",
+      "media_id": "18020693270992651",
       "metrics": {
         "views": null,
         "reach": null,
@@ -733,16 +1243,331 @@
       "basic": {
         "like_count": 0,
         "comments_count": 0,
-        "timestamp": "2026-12-15T02:02:27+0000",
-        "permalink": "https://www.instagram.com/reel/Dg86Ig_BrSr/"
+        "timestamp": "2026-12-24T00:02:25+0000",
+        "permalink": "https://www.instagram.com/reel/DhT3kYzhC5T/"
       }
     },
     {
-      "content_id": "TDL-0022",
-      "title": "The Liking Gap",
+      "content_id": "TDL-F004",
+      "title": "Law 3: Leave while it\u2019s still great",
       "format": "synthetic_narration",
-      "published_at_utc": "2026-12-15T12:02:36+00:00",
-      "media_id": "18152128840562149",
+      "published_at_utc": "2026-12-24T13:03:16+00:00",
+      "media_id": "18092478659651090",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-24T13:03:05+0000",
+        "permalink": "https://www.instagram.com/reel/DhVQ7FsBky5/"
+      }
+    },
+    {
+      "content_id": "TDL-F005",
+      "title": "Law 4: Lead the plan",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-24T17:02:20+00:00",
+      "media_id": "18134818814308442",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-24T17:02:13+0000",
+        "permalink": "https://www.instagram.com/reel/DhVsTAKSdt5/"
+      }
+    },
+    {
+      "content_id": "TDL-F006",
+      "title": "Law 5: One message, then live your life",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-25T00:02:42+00:00",
+      "media_id": "18136209961691139",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 2,
+        "timestamp": "2026-12-25T00:02:32+0000",
+        "permalink": "https://www.instagram.com/reel/DhWcZHXu2tB/"
+      }
+    },
+    {
+      "content_id": "TDL-F007",
+      "title": "Law 6: Don't interview her",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-25T13:02:32+00:00",
+      "media_id": "18144411601734329",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-25T13:02:24+0000",
+        "permalink": "https://www.instagram.com/reel/DhX1oCnh1co/"
+      }
+    },
+    {
+      "content_id": "TDL-F008",
+      "title": "Law 7: Answer the feeling, not the facts",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-25T17:02:36+00:00",
+      "media_id": "17964221361015362",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-25T17:02:26+0000",
+        "permalink": "https://www.instagram.com/reel/DhYRGcDoBG9/"
+      }
+    },
+    {
+      "content_id": "TDL-F009",
+      "title": "Law 8: Compliment her choices",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-26T00:02:23+00:00",
+      "media_id": "17989217099899114",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-26T00:02:16+0000",
+        "permalink": "https://www.instagram.com/reel/DhZBKOtOXtC/"
+      }
+    },
+    {
+      "content_id": "TDL-F010",
+      "title": "Law 9: Turn the chat into a plan",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-26T13:02:29+00:00",
+      "media_id": "18003934160827312",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 0,
+        "comments_count": 0,
+        "timestamp": "2026-12-26T13:02:21+0000",
+        "permalink": "https://www.instagram.com/reel/DhaaapHydwu/"
+      }
+    },
+    {
+      "content_id": "TDL-F011",
+      "title": "Law 10: Bring back what she told you",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-26T17:02:33+00:00",
+      "media_id": "18087968501360037",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-26T17:02:24+0000",
+        "permalink": "https://www.instagram.com/reel/Dha15LnqEfa/"
+      }
+    },
+    {
+      "content_id": "TDL-F012",
+      "title": "Law 11: Say what you want",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-27T00:02:28+00:00",
+      "media_id": "17956533042084104",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "total_interactions": null,
+        "ig_reels_avg_watch_time": null,
+        "ig_reels_video_view_total_time": null
+      },
+      "errors": {
+        "views": "HTTP 400: (#10) Application does not have permission for this action",
+        "reach": "HTTP 400: (#10) Application does not have permission for this action",
+        "likes": "HTTP 400: (#10) Application does not have permission for this action",
+        "comments": "HTTP 400: (#10) Application does not have permission for this action",
+        "shares": "HTTP 400: (#10) Application does not have permission for this action",
+        "saved": "HTTP 400: (#10) Application does not have permission for this action",
+        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
+        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
+      },
+      "basic": {
+        "like_count": 1,
+        "comments_count": 0,
+        "timestamp": "2026-12-27T00:02:20+0000",
+        "permalink": "https://www.instagram.com/reel/Dhbl8maJiDk/"
+      }
+    },
+    {
+      "content_id": "TDL-F013",
+      "title": "Law 12: Match her energy",
+      "format": "synthetic_narration",
+      "published_at_utc": "2026-12-27T13:02:31+00:00",
+      "media_id": "17980902240175434",
       "metrics": {
         "views": null,
         "reach": null,
@@ -768,51 +1593,16 @@
       "basic": {
         "like_count": 3,
         "comments_count": 0,
-        "timestamp": "2026-12-15T12:02:26+0000",
-        "permalink": "https://www.instagram.com/reel/Dg9-0NoPD0v/"
+        "timestamp": "2026-12-27T13:02:22+0000",
+        "permalink": "https://www.instagram.com/reel/Dhc_NkxOu_N/"
       }
     },
     {
-      "content_id": "TDL-0023",
-      "title": "The Second Question",
+      "content_id": "TDL-F014",
+      "title": "Law 13: Open with the moment",
       "format": "synthetic_narration",
-      "published_at_utc": "2026-12-15T16:13:13+00:00",
-      "media_id": "18154849912563494",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-15T16:13:04+0000",
-        "permalink": "https://www.instagram.com/reel/Dg-bf5VR-5v/"
-      }
-    },
-    {
-      "content_id": "TDL-0024",
-      "title": "Comfort Is Attractive",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-15T22:02:46+00:00",
-      "media_id": "18092879075302921",
+      "published_at_utc": "2026-12-27T17:02:32+00:00",
+      "media_id": "17891203956626309",
       "metrics": {
         "views": null,
         "reach": null,
@@ -838,16 +1628,16 @@
       "basic": {
         "like_count": 0,
         "comments_count": 0,
-        "timestamp": "2026-12-15T22:02:36+0000",
-        "permalink": "https://www.instagram.com/reel/Dg_DfmKBKgr/"
+        "timestamp": "2026-12-27T17:02:23+0000",
+        "permalink": "https://www.instagram.com/reel/Dhdarens0yB/"
       }
     },
     {
-      "content_id": "TDL-0025",
-      "title": "Why 'The One' Thinking Backfires",
+      "content_id": "TDL-F015",
+      "title": "Law 14: Say a time, then keep it",
       "format": "synthetic_narration",
-      "published_at_utc": "2026-12-16T02:02:36+00:00",
-      "media_id": "18447831424176790",
+      "published_at_utc": "2026-12-28T00:02:51+00:00",
+      "media_id": "18024181592995025",
       "metrics": {
         "views": null,
         "reach": null,
@@ -873,463 +1663,8 @@
       "basic": {
         "like_count": 0,
         "comments_count": 0,
-        "timestamp": "2026-12-16T02:02:28+0000",
-        "permalink": "https://www.instagram.com/reel/Dg_e9ZZtgHP/"
-      }
-    },
-    {
-      "content_id": "TDL-0026",
-      "title": "Why We Like People Who Like Us",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-16T12:02:28+00:00",
-      "media_id": "17933790216426835",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-16T12:02:19+0000",
-        "permalink": "https://www.instagram.com/reel/DhAjnN9syKs/"
-      }
-    },
-    {
-      "content_id": "TDL-0027",
-      "title": "Calm During Small Disagreements",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-16T16:02:49+00:00",
-      "media_id": "18056813681819884",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-16T16:02:40+0000",
-        "permalink": "https://www.instagram.com/reel/DhA_Gl9tnIO/"
-      }
-    },
-    {
-      "content_id": "TDL-0028",
-      "title": "Consistency Over Intensity",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-16T22:02:31+00:00",
-      "media_id": "18108168965531740",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 2,
-        "comments_count": 0,
-        "timestamp": "2026-12-16T22:02:22+0000",
-        "permalink": "https://www.instagram.com/reel/DhBoRVKiHHN/"
-      }
-    },
-    {
-      "content_id": "TDL-0029",
-      "title": "The Conversation Goes Both Ways",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-17T02:02:22+00:00",
-      "media_id": "17983590731917951",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-17T02:02:13+0000",
-        "permalink": "https://www.instagram.com/reel/DhCDvP-tHsI/"
-      }
-    },
-    {
-      "content_id": "TDL-0030",
-      "title": "Pressure After a No",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-17T12:02:27+00:00",
-      "media_id": "17967517314270957",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-17T12:02:18+0000",
-        "permalink": "https://www.instagram.com/reel/DhDIZPxqzjP/"
-      }
-    },
-    {
-      "content_id": "TDL-0031",
-      "title": "Jokes That Always Land on You",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-17T16:02:33+00:00",
-      "media_id": "18109692653632511",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-17T16:02:23+0000",
-        "permalink": "https://www.instagram.com/reel/DhDj4AHCVv5/"
-      }
-    },
-    {
-      "content_id": "TDL-0032",
-      "title": "Red Flag or Bad Day?",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-17T22:02:36+00:00",
-      "media_id": "18093075410299554",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-17T22:02:27+0000",
-        "permalink": "https://www.instagram.com/reel/DhENEryAuIW/"
-      }
-    },
-    {
-      "content_id": "TDL-0033",
-      "title": "Describe, Don't Label",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-18T02:02:33+00:00",
-      "media_id": "18110461697356965",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 0,
-        "comments_count": 0,
-        "timestamp": "2026-12-18T02:02:25+0000",
-        "permalink": "https://www.instagram.com/reel/DhEoiG5SbO_/"
-      }
-    },
-    {
-      "content_id": "TDL-0034",
-      "title": "How to Say No Kindly",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-18T12:02:35+00:00",
-      "media_id": "18117829127335707",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-18T12:02:25+0000",
-        "permalink": "https://www.instagram.com/reel/DhFtMybIy0L/"
-      }
-    },
-    {
-      "content_id": "TDL-0036",
-      "title": "Raise a Concern Without a Fight",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-18T16:03:15+00:00",
-      "media_id": "18140323259504257",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-18T16:03:05+0000",
-        "permalink": "https://www.instagram.com/reel/DhGIvlaRuFI/"
-      }
-    },
-    {
-      "content_id": "TDL-0037",
-      "title": "Go Deeper Than Small Talk",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-18T22:02:43+00:00",
-      "media_id": "18113477918250240",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-18T22:02:34+0000",
-        "permalink": "https://www.instagram.com/reel/DhGx291tj_S/"
-      }
-    },
-    {
-      "content_id": "TDL-0038",
-      "title": "Compliments That Land",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-19T02:03:11+00:00",
-      "media_id": "18135599038916808",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-19T02:03:02+0000",
-        "permalink": "https://www.instagram.com/reel/DhHNZ_oMVdo/"
-      }
-    },
-    {
-      "content_id": "TDL-0040",
-      "title": "Two People, Two Timelines",
-      "format": "synthetic_narration",
-      "published_at_utc": "2026-12-19T12:02:34+00:00",
-      "media_id": "18019939808756569",
-      "metrics": {
-        "views": null,
-        "reach": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saved": null,
-        "total_interactions": null,
-        "ig_reels_avg_watch_time": null,
-        "ig_reels_video_view_total_time": null
-      },
-      "errors": {
-        "views": "HTTP 400: (#10) Application does not have permission for this action",
-        "reach": "HTTP 400: (#10) Application does not have permission for this action",
-        "likes": "HTTP 400: (#10) Application does not have permission for this action",
-        "comments": "HTTP 400: (#10) Application does not have permission for this action",
-        "shares": "HTTP 400: (#10) Application does not have permission for this action",
-        "saved": "HTTP 400: (#10) Application does not have permission for this action",
-        "total_interactions": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_avg_watch_time": "HTTP 400: (#10) Application does not have permission for this action",
-        "ig_reels_video_view_total_time": "HTTP 400: (#10) Application does not have permission for this action"
-      },
-      "basic": {
-        "like_count": 1,
-        "comments_count": 0,
-        "timestamp": "2026-12-19T12:02:19+0000",
-        "permalink": "https://www.instagram.com/reel/DhIR_q2uK5Q/"
+        "timestamp": "2026-12-28T00:02:41+0000",
+        "permalink": "https://www.instagram.com/reel/DheKyEEvsus/"
       }
     }
   ]
