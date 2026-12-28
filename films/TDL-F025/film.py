@@ -67,9 +67,9 @@ def poses(t):
     A.pitch -= 0.55 * pulse(t, T_TAKE + 0.15, 1.6)
     if t > T_HERS - 0.25:
         back = back_out((t - (T_HERS - 0.25)) / 0.55, 1.15)
-        A.yaw = lerp(A.yaw, 0.95, cl(back)); A.pitch = lerp(A.pitch, 0.0, cl(back))
-        A.pitch -= 0.16 * pulse(t, T_EASY - 0.05, 0.6); A.shrug = 0.45 * pulse(t, T_EASY - 0.05, 0.5)
-        A.lean = lerp(A.lean, 3, cl(back)) + 4 * io((t - (T_EASY + 0.1)) / 0.9) + 2 * io((t - S[7]) / 1.0)
+        A.yaw = lerp(A.yaw, 1.12, cl(back)); A.pitch = lerp(A.pitch, -0.08, cl(back))   # she turns right round to him
+        A.pitch -= 0.2 * pulse(t, T_EASY - 0.05, 0.6); A.shrug = 0.55 * pulse(t, T_EASY - 0.05, 0.5)
+        A.lean = lerp(A.lean, 5, cl(back)) + 5 * io((t - (T_EASY + 0.05)) / 0.8) + 2 * io((t - S[7]) / 1.0)
     # ---- him: he turns to her and leans in a little more with every day, a nod on each
     B.yaw = -0.55
     push = sum(io((t - (d - 0.08)) / 0.3) for d in DAYS) / 3 * (1 - io((t - (T_TAKE - 0.05)) / 0.6))
@@ -88,7 +88,7 @@ def poses(t):
         B.yaw = lerp(0.15, -0.82, cl(turn))
         B.pitch = 0.12 * pulse(t, D.wt(TM, 4, "worr") - 0.02, 0.45)          # one small nod on "worries"
         B.shrug = 0.35 * pulse(t, T_TELL - 0.05, 0.5)                       # an easy open shrug on "tell me"
-        B.lean = 3 - 2 * io((t - (T_EASY + 0.1)) / 0.9) - 2 * io((t - S[7]) / 1.0)
+        B.lean = 3 - 4 * io((t - (T_EASY + 0.1)) / 0.9) - 2 * io((t - S[7]) / 1.0)             # and he meets her, a little
     return A, B
 
 
