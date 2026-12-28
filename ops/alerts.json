@@ -1,1 +1,10 @@
-{"alerts": []}
+{
+  "alerts": [
+    {
+      "key": "insights-permission",
+      "date": "2026-12-28",
+      "status": "open",
+      "note": "insights.yml: every metric returns (#10) Application does not have permission (since 2026-12-22); asked founder to add instagram_manage_insights to the system-user token."
+    }
+  ]
+}
