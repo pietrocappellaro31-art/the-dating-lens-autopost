@@ -1,0 +1,39 @@
+{
+  "id": "TDL-F023",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 22: Give her one moment",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 22,
+  "logline": "The lakeside bench at golden hour. She asks how his day was; he says \"good, you?\" and she turns back to the lake. Then he gives her one small moment instead (\"A pigeon stole my croissant. It was a fair fight.\"): a little bird lands on the end of the bench as he says it, she laughs and turns back to him, and as the camera cranes up the bird flies off into the sky.",
+  "cover_line": "Don't report your day. Give her one moment.",
+  "cover_title": "Law 22: Give her one moment",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "lofi-585360",
+  "voiceover": [
+    {"text": "She asks: how was your day?", "pause": 0.4},
+    {"text": "Most men say: good, you?", "pause": 0.35},
+    {"text": "Polite. And the moment is gone.", "pause": 0.45},
+    {"text": "Give her one small moment instead.", "pause": 0.25},
+    {"text": "A pigeon stole my croissant. It was a fair fight.", "pause": 0.45},
+    {"text": "Now she's laughing, and she wants the story.", "pause": 0.35},
+    {"text": "A report gives her facts. A moment lets her picture your day.", "pause": 0.45},
+    {"text": "Don't report your day.", "pause": 0.2},
+    {"text": "Give her one moment.", "pause": 0.35},
+    {"text": "Follow for a new law every day.", "pause": 0.0}
+  ],
+  "hook": "What to say when she asks \"how was your day?\": skip \"good, you?\" and give her one small, vivid moment instead.",
+  "body": [
+    "\"Good, you?\" is polite, and it ends the conversation. One small moment from your day gives her something to picture and something to ask about.",
+    "\"A pigeon stole my croissant. It was a fair fight.\" Texting or on a first date, a tiny true story beats a report every time."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": ["what to say", "first date", "texting"],
+  "hashtags": ["#thedatinglens", "#conversationskills", "#firstdatetips", "#textingtips", "#datingadvice"],
+  "status": "draft",
+  "history": [
+    {"date": "2026-12-28", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
+  ]
+}
