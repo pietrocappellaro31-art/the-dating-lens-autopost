@@ -13,16 +13,46 @@
   "voice_speed": 1.0,
   "music": "lofi-585360",
   "voiceover": [
-    {"text": "She asks: how was your day?", "pause": 0.4},
-    {"text": "Most men say: good, you?", "pause": 0.35},
-    {"text": "Polite. And the moment is gone.", "pause": 0.45},
-    {"text": "Give her one small moment instead.", "pause": 0.25},
-    {"text": "A pigeon stole my croissant. It was a fair fight.", "pause": 0.45},
-    {"text": "Now she's laughing, and she wants the story.", "pause": 0.35},
-    {"text": "A report gives her facts. A moment lets her picture your day.", "pause": 0.45},
-    {"text": "Don't report your day.", "pause": 0.2},
-    {"text": "Give her one moment.", "pause": 0.35},
-    {"text": "Follow for a new law every day.", "pause": 0.0}
+    {
+      "text": "She asks: how was your day?",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men say: good, you?",
+      "pause": 0.35
+    },
+    {
+      "text": "Polite. And the moment is gone.",
+      "pause": 0.45
+    },
+    {
+      "text": "Give her one small moment instead.",
+      "pause": 0.25
+    },
+    {
+      "text": "A pigeon stole my croissant. It was a fair fight.",
+      "pause": 0.45
+    },
+    {
+      "text": "Now she's laughing, and she wants the story.",
+      "pause": 0.35
+    },
+    {
+      "text": "A report gives her facts. A moment lets her picture your day.",
+      "pause": 0.45
+    },
+    {
+      "text": "Don't report your day.",
+      "pause": 0.2
+    },
+    {
+      "text": "Give her one moment.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
   ],
   "hook": "What to say when she asks \"how was your day?\": skip \"good, you?\" and give her one small, vivid moment instead.",
   "body": [
@@ -30,10 +60,28 @@
     "\"A pigeon stole my croissant. It was a fair fight.\" Texting or on a first date, a tiny true story beats a report every time."
   ],
   "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
-  "keywords": ["what to say", "first date", "texting"],
-  "hashtags": ["#thedatinglens", "#conversationskills", "#firstdatetips", "#textingtips", "#datingadvice"],
-  "status": "draft",
+  "keywords": [
+    "what to say",
+    "first date",
+    "texting"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#conversationskills",
+    "#firstdatetips",
+    "#textingtips",
+    "#datingadvice"
+  ],
+  "status": "approved",
   "history": [
-    {"date": "2026-12-28", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
-  ]
+    {
+      "date": "2026-12-28",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-28",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 22.8 s of 24.4; licensed music lofi-585360; QC pass). Round 2 fixed: the bird (the signature, after v7) larger and readable, a tighter medium on him as he tells the moment, the caption cleared before the sky line arrives. Signature: a little bird lands on the bench as he says \"a pigeon stole my croissant\", takes off with the crane and comes back for the close. No study cited: practical advice. src 0af3a2b902c0"
+    }
+  ],
+  "approved_src_sha": "0af3a2b902c046713352229edf725b3a93ee6b2b4cc11ec50c1497513c5b2f69"
 }

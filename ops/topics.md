@@ -28,11 +28,11 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 19 | TDL-F020 Law 19: Answer it calmly | She asks "what are you looking for?": skip the dodge, answer calmly ("Something real. No rush to get there.") | approved 2026-12-27 |
 | 20 | TDL-F021 Law 20: Tease up, never down | Tease what you like about her ("So you're the trouble here. Noted."), never what she's unsure of | approved 2026-12-27 |
 | 21 | TDL-F022 Law 21: Open with her, not hey | First message on a dating app: one playful line from her profile ("Bold claim. Which place is worth the fight?"), not "hey" | approved 2026-12-27 |
+| 22 | TDL-F023 Law 22: Give her one moment | She asks "how was your day?": skip "good, you?", give one small vivid moment ("A pigeon stole my croissant. It was a fair fight.") | approved 2026-12-28 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
 - She sends a photo of where she is: reply to one detail in it, not "nice pic".
-- She asks "how was your day?": tell one small vivid moment, not "good, you?".
 - Moving from the app to a date: suggest one specific plan within a few days of good chat, and make it easy to say no.
 
 What to say, in person
