@@ -75,8 +75,9 @@ def poses_apart(t):
     A.slump += 0.2 * io((t - T_DIES) / 0.5) * (1 - io((t - (T_ARRIVE - 0.2)) / 0.5))
     # the boat reaches her phone: her head comes up, she laughs, then leans in to type back
     up = io((t - (T_ARRIVE - 0.05)) / 0.35)
-    A.pitch = lerp(A.pitch, 0.22, up) - 0.25 * laugh(t, T_ARRIVE + 0.2)
-    A.shrug += 0.8 * laugh(t, T_ARRIVE + 0.2)
+    A.pitch = lerp(A.pitch, 0.22, up) - 0.32 * laugh(t, T_ARRIVE + 0.2)
+    A.shrug += 1.0 * laugh(t, T_ARRIVE + 0.2)
+    A.yaw += 0.45 * pulse(t, T_ARRIVE + 0.35, 1.3)                       # a glance across the rooftop, toward him
     A.slump = lerp(A.slump, 0.0, up)
     A.lean = 5 * io((t - (T_STORY - 0.1)) / 0.6)
     if t > T_STORY: A.pitch = lerp(A.pitch, 0.6, io((t - T_STORY) / 0.5))   # typing back
@@ -210,8 +211,8 @@ def card_state(t):
         return 540, 470 + drift + rise, 0.95, a, grey, True, 0.0
     a = ease_out((t - (T_REP - 0.1)) / 0.4) * (1 - cl((t - (T_NOW - 0.1)) / 0.35))
     ring = ease_out((t - (T_DET - 0.05)) / 0.3) * (1 - cl((t - T_SENT) / 0.25))
-    sc = lerp(0.74, 0.66, smooth((t - T_OK) / 0.6))
-    return 540, 830, sc, a, 0.0, t < T_SENT, ring
+    sc = lerp(0.84, 0.8, smooth((t - T_OK) / 0.6))
+    return 540, 826, sc, a, 0.0, t < T_SENT, ring
 
 
 def boat_path(t, start, end):
@@ -220,7 +221,7 @@ def boat_path(t, start, end):
     u = smooth((t - T_SENT) / (T_ARRIVE - T_SENT)) * 0.6 + 0.4 * cl((t - T_SENT) / (T_ARRIVE - T_SENT))
     (x0, y0, s0), (x1, y1) = start, end
     x = lerp(x0, x1, u); y = lerp(y0, y1 - 150, u) - 70 * math.sin(math.pi * u) + 10 * math.sin(t * 6) + 150 * io((u - 0.82) / 0.18)
-    s = lerp(0.55 * s0, 1.45, math.sin(math.pi * cl(u * 1.2)) ** 0.5) * (1 - 0.55 * io((u - 0.82) / 0.18))
+    s = lerp(0.55 * s0, 2.0, math.sin(math.pi * cl(u * 1.2)) ** 0.5) * (1 - 0.6 * io((u - 0.82) / 0.18))
     a = 1 - cl((t - T_ARRIVE) / 0.25)
     return x, y, s, a
 
@@ -268,6 +269,11 @@ def frame(t):
     if spot is None: spot = (pcx + 30, pcy - 10, psc)
     bp = boat_path(t, spot, v.p(A0[0] + 10, 1258))
     if bp:
+        wake = []
+        for j in range(1, 10):                                            # a glowing wake behind it
+            q = boat_path(t - 0.045 * j, spot, v.p(A0[0] + 10, 1258))
+            if q: wake.append((q[0] + 10 * q[2], q[1] + 4 * q[2], 0.5 * q[3] * (1 - j / 10)))
+        base = glow_points(base, wake, (255, 226, 168), r=14, a=0.8)
         x, y, s, a = bp; spr = boat_sprite(s, (255, 228, 172))
         D.paste(layer, spr, x - spr.width / 2, y - spr.height / 2, a)
         base = glow_points(base, [(x, y - 12, 0.55 * a)], (255, 228, 170), r=70, a=0.55)
