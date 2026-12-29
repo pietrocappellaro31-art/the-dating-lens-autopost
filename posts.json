@@ -2273,6 +2273,31 @@
         "films/TDL-F026/TDL-F026_cover.jpg": "c0028e58d6c1cb421d8b6c88da802fc3958ad1cf1f19ff87dbcb6552ad2e87c0",
         "caption": "f0a64c9365d13b4debadc516c1cdaf2b448acb0f83989624f5ba957e79bfb070"
       }
+    },
+    {
+      "id": "TDL-F027-v1",
+      "type": "reel",
+      "content_id": "TDL-F027",
+      "title": "Law 26: Pick up the thread",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-01T00:00:00Z",
+      "media": [
+        "films/TDL-F027/TDL-F027.mp4"
+      ],
+      "cover": "films/TDL-F027/TDL-F027_cover.jpg",
+      "caption_file": "build/captions/TDL-F027.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-29-TDL-F027",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F027/TDL-F027.mp4": "44ca99932d99dc6282e0b4b39901874ea1ea908456546f6aa91bb9d55d99508b",
+        "films/TDL-F027/TDL-F027_cover.jpg": "745c1580a7316a99652dad63e7afded2157350586ce79cf314bfb3654153ca85",
+        "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b"
+      }
     }
   ]
 }
