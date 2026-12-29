@@ -2248,6 +2248,31 @@
         "films/TDL-F025/TDL-F025_cover.jpg": "dd47c86676c8ae7f7e3dd312f15de857eb7dad4bee8f6e8759002b4e0af920b0",
         "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8"
       }
+    },
+    {
+      "id": "TDL-F026-v1",
+      "type": "reel",
+      "content_id": "TDL-F026",
+      "title": "Law 25: Ask about the detail",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2026-12-31T17:00:00Z",
+      "media": [
+        "films/TDL-F026/TDL-F026.mp4"
+      ],
+      "cover": "films/TDL-F026/TDL-F026_cover.jpg",
+      "caption_file": "build/captions/TDL-F026.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-29-TDL-F026",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F026/TDL-F026.mp4": "e8a161a9b76ee2f4376dc5d5db5ad8cfc7dea58851ca9da797b49130d77b3bc5",
+        "films/TDL-F026/TDL-F026_cover.jpg": "c0028e58d6c1cb421d8b6c88da802fc3958ad1cf1f19ff87dbcb6552ad2e87c0",
+        "caption": "f0a64c9365d13b4debadc516c1cdaf2b448acb0f83989624f5ba957e79bfb070"
+      }
     }
   ]
 }
