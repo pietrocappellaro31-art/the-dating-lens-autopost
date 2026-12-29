@@ -1,0 +1,78 @@
+{
+  "id": "TDL-F026",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 25: Ask about the detail",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 25,
+  "logline": "A rooftop over the city at dusk, two strangers at two tables, each on a phone. She sends a photo from the harbour; it floats in the sky. He replies \"Nice pic.\" and the photo greys and fades: nothing to answer. Then he looks again and replies to one detail: \"Okay. Whose boat are you stealing?\" On \"boat\" the tiny sailboat sails out of the photo, across the sky, to her phone. She laughs and types back. As the camera rises they are together at one table.",
+  "cover_line": "Skip the compliment. Ask about the detail.",
+  "cover_title": "Law 25: Ask about the detail",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "lofi-585360",
+  "voiceover": [
+    {
+      "text": "She sends a photo: look where I am.",
+      "pause": 0.35
+    },
+    {
+      "text": "Most men reply: nice pic.",
+      "pause": 0.3
+    },
+    {
+      "text": "Nothing to answer. The chat dies.",
+      "pause": 0.45
+    },
+    {
+      "text": "Reply to one detail.",
+      "pause": 1.0
+    },
+    {
+      "text": "Okay. Whose boat are you stealing?",
+      "pause": 0.4
+    },
+    {
+      "text": "Now she has a story to tell you.",
+      "pause": 0.4
+    },
+    {
+      "text": "A detail shows you looked. A question lets her answer.",
+      "pause": 0.45
+    },
+    {
+      "text": "Skip the compliment. Ask about the detail.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
+  ],
+  "hook": "What to reply when she sends a photo: skip \"nice pic\". Ask about one detail in it, and give her a story to tell.",
+  "body": [
+    "\"Nice pic\" is a compliment with nothing to answer, so the texting stops there.",
+    "Look again and pick one detail: \"Okay. Whose boat are you stealing?\" It shows you actually looked, and it hands her an easy, playful reply."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to reply",
+    "texting",
+    "sends a photo"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#textingtips",
+    "#datingtips",
+    "#flirting",
+    "#datingadvice"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    }
+  ]
+}
