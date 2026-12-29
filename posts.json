@@ -2304,6 +2304,31 @@
         "films/TDL-F027/TDL-F027_cover.jpg": "745c1580a7316a99652dad63e7afded2157350586ce79cf314bfb3654153ca85",
         "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b"
       }
+    },
+    {
+      "id": "TDL-F028-v1",
+      "type": "reel",
+      "content_id": "TDL-F028",
+      "title": "Law 27: Take the compliment",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-01T13:00:00Z",
+      "media": [
+        "films/TDL-F028/TDL-F028.mp4"
+      ],
+      "cover": "films/TDL-F028/TDL-F028_cover.jpg",
+      "caption_file": "build/captions/TDL-F028.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-29-TDL-F028",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F028/TDL-F028.mp4": "884dbc0887d67b53c0076d6ffbe29216ec999554d4d6fcf7d367d9316098bb33",
+        "films/TDL-F028/TDL-F028_cover.jpg": "01918cf7e02d17e3da51a18f219e6dd3915daef22086989c112659088acbae33",
+        "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997"
+      }
     }
   ]
 }
