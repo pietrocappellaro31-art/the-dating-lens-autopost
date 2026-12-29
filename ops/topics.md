@@ -33,6 +33,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 24 | TDL-F025 Law 24: Take the no lightly | She says "I can't Saturday": don't push for another day; reply light and leave it with her ("No worries. If another night works, tell me.") | approved 2026-12-28 |
 | 25 | TDL-F026 Law 25: Ask about the detail | She sends a photo: skip "nice pic", ask about one detail in it ("Okay. Whose boat are you stealing?") | approved 2026-12-29 |
 | 26 | TDL-F027 Law 26: Pick up the thread | She replies two days later: skip "so you're alive?", don't mention the wait, pick up the thread ("Hey you. How was the crazy week?") | approved 2026-12-29 |
+| 27 | TDL-F028 Law 27: Take the compliment | She says "you're actually really funny": skip "haha, not really", take it ("Thank you. You make it easy.") | approved 2026-12-29 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
