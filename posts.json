@@ -2057,7 +2057,7 @@
       ],
       "cover": "films/TDL-F018/TDL-F018_cover.jpg",
       "caption_file": "build/captions/TDL-F018.txt",
-      "status": "approved",
+      "status": "retryable_error",
       "approval_id": "claude-film-gate-2026-12-27-TDL-F018",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2066,7 +2066,8 @@
         "films/TDL-F018/TDL-F018.mp4": "bce10e7225e972d85224d38ddaf52d7ad1425e11d9457c6ae76aaf58b3a829cb",
         "films/TDL-F018/TDL-F018_cover.jpg": "f9a4f9ade8843e7f5f732e606347c4acdcffc30f36411e57cfdd14d01ad64e35",
         "caption": "dbf0b2d3be31118b73bb4dbcf2f1a4e490047659526a9e34b3a6d7308ec6451e"
-      }
+      },
+      "last_error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "id": "TDL-F019-v1",
