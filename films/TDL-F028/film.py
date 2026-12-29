@@ -46,7 +46,8 @@ LABEL = (250, 230, 196) if PRESET == "dusk" else (96, 66, 44)
 CAM = Cam([
     (0.00, 556, 1166, 1.46), (S[1] - 0.01, 568, 1170, 1.6),               # 1 medium: she says it
     (S[1], 614, 1176, 2.7), (S[3] - 0.05, 620, 1178, 2.8),                 # 2 close over her shoulder: the shrug, the bulb dies
-    (S[3] + 0.6, 548, 1110, 1.2), (S[5] - 0.1, 550, 1116, 1.28),           # 3 wide: he takes it, the string lights up
+    (S[3] + 0.6, 548, 1110, 1.2), (S[4] - 0.1, 548, 1112, 1.24),           # 3 wide: he takes it
+    (S[5] - 0.1, 552, 1100, 1.42),                                         #   a slow push-in as the string lights up
     (S[5] + 0.4, 580, 1156, 1.58), (S[6] - 0.1, 586, 1160, 1.64),          # 4 medium: she laughs, leans in
     (S[6] + 1.3, 545, 700, 0.62), (S[7] - 0.25, 545, 690, 0.60),           # 5 crane up into the sky: why it works
     (S[7] + 0.85, 556, 1150, 1.5), (DUR, 556, 1146, 1.58),                 # 6 down to the couple: resolution
@@ -181,8 +182,9 @@ def lit(t):
 
 
 # ---------------------------------------------------------------- frame
-PHR = D.phrases(TM, skip=(0, 1, 3, 4, 6, 7, 8))
-PHR = sorted(PHR + [(S[1] - 0.06, T_HAHA - 0.08, "Most men say:")])
+PHR = D.phrases(TM, skip=(0, 1, 3, 4, 5, 6, 7, 8), max_words=8)
+PHR = sorted(PHR + [(S[1] - 0.06, T_HAHA - 0.08, "Most men say:"),
+                    (S[5] - 0.06, min(E[5] + 0.6, S[6] - 0.1), "Confident, warm, and it gives her credit too.")])
 
 
 def frame(t):
