@@ -1,0 +1,38 @@
+{
+  "id": "TDL-F028",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 27: Take the compliment",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 27,
+  "logline": "A café terrace over the city at rose-gold dusk, a string of unlit bulbs hung above the couple. She laughs: \"You're actually really funny.\" One bulb above her glows with the compliment. He shrugs it off, \"Haha, not really,\" and the bulb flickers out; she turns back to the view. Then he takes it: \"Thank you. You make it easy.\" The bulb comes back and the whole string lights up, bulb by bulb, from her to him and across the terrace. She laughs and leans in. As the camera rises the lit string hangs over the city.",
+  "cover_line": "Don't argue with a compliment. Take it.",
+  "cover_title": "Law 27: Take the compliment",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "jazz-566129",
+  "voiceover": [
+    {"text": "She laughs: you're actually really funny.", "pause": 0.35},
+    {"text": "Most men say: haha, not really.", "pause": 0.3},
+    {"text": "Now her compliment has nowhere to land.", "pause": 0.45},
+    {"text": "Take it, and smile.", "pause": 0.9},
+    {"text": "Thank you. You make it easy.", "pause": 0.4},
+    {"text": "Confident, warm, and it gives her credit too.", "pause": 0.4},
+    {"text": "Brushing it off pushes her away. Taking it shows you're at ease.", "pause": 0.45},
+    {"text": "Don't argue with a compliment. Take it.", "pause": 0.35},
+    {"text": "Follow for a new law every day.", "pause": 0.0}
+  ],
+  "hook": "What to say when she says \"you're actually really funny\": skip \"haha, not really\" and take the compliment.",
+  "body": [
+    "Brushing off a compliment on a first date leaves her words with nowhere to land, and she has to argue you into it.",
+    "Try: \"Thank you. You make it easy.\" It shows confidence, it is warm, and it gives her credit too. Same in texting: a simple thank you beats a joke at your own expense."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": ["what to say", "first date", "compliment"],
+  "hashtags": ["#thedatinglens", "#confidence", "#firstdatetips", "#datingtips", "#datingadvice"],
+  "status": "draft",
+  "history": [
+    {"date": "2026-12-29", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
+  ]
+}
