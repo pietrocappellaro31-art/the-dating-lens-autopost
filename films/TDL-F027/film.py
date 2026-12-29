@@ -50,7 +50,7 @@ GOLD = (255, 246, 222)
 
 CAM = Cam([
     (0.00, 554, 1070, 1.2), (S[1] - 0.01, 556, 1074, 1.27),              # 1 wide: the wall, the slack thread
-    (S[1], 810, 1186, 2.35), (S[2] - 0.01, 816, 1190, 2.48),              # 2 close over his shoulder: "alive?"
+    (S[1], 700, 1160, 1.72), (S[2] - 0.01, 704, 1164, 1.84),              # 2 medium over his shoulder: the thread snaps
     (S[2], 276, 1186, 2.35), (S[3] - 0.01, 272, 1190, 2.45),              # 3 close on her: she sinks
     (S[3], 560, 1070, 1.24), (S[5] + 0.14, 554, 1064, 1.2),               # 4 wide: the thread crosses
     (S[5] + 0.15, 310, 1104, 1.95), (S[6] - 0.1, 324, 1100, 2.05),        # 5 medium on her: she laughs, types back
@@ -79,7 +79,8 @@ def poses_apart(t):
     # the thread reaches her phone: her head comes up, she laughs, then leans in to type back
     up = io((t - (T_ARRIVE - 0.05)) / 0.35)
     A.pitch = lerp(A.pitch, 0.22, up) - 0.25 * laugh(t, T_ARRIVE + 0.2)
-    A.shrug += 0.8 * laugh(t, T_ARRIVE + 0.2)
+    A.shrug += 1.0 * laugh(t, T_ARRIVE + 0.2)
+    A.yaw += 0.45 * pulse(t, T_ARRIVE + 0.35, 1.3)                       # a glance along the wall, toward him
     A.slump = lerp(A.slump, 0.0, up)
     A.lean = 5 * io((t - (T_HER - 0.1)) / 0.6)
     if t > T_HER: A.pitch = lerp(A.pitch, 0.6, io((t - T_HER) / 0.5))   # typing back
@@ -157,6 +158,7 @@ def thread_paths(t):
         if 0 < u < 1:
             P = qbez(PA, c, PB, 2, u); spark = (tuple(P[-1]), math.sin(math.pi * u))
     elif t < S[3] + 0.4:                                                  # snapped: the two halves fall and fade
+        if t < T_ALIVE + 0.45: spark = ((mid[0], 1300), 1.4 * (1 - cl((t - T_ALIVE) / 0.45)))   # a flash at the break
         k = ease_out((t - T_ALIVE) / 0.7); a = 0.75 * (1 - cl((t - (T_ALIVE + 0.6)) / 1.6))
         for p0, sd in ((PA, 1), (PB, -1)):
             tip = (mid[0] - sd * (20 + 60 * k), 1300 + 130 * k)
@@ -168,7 +170,7 @@ def thread_paths(t):
         c = (mid[0], lerp(1178, 1150, settle) + 6 * math.sin(t * 2.2))
         P = qbez(PB, c, PA, 60, max(0.02, u))
         fade = 1 - smooth((t - T_DISS0) / (T_DISS1 - T_DISS0))
-        out.append((P, (0.95 + 0.25 * pulse(t, T_ARRIVE, 0.6)) * fade, 4.2))
+        out.append((P, (0.95 + 0.25 * pulse(t, T_ARRIVE, 0.6)) * fade, 5.2))
         if u < 1: spark = (tuple(P[-1]), 1.0)
         elif t < T_ARRIVE + 1.4:                                          # a soft light runs back along it: her answer
             w = cl((t - (T_ARRIVE + 0.4)) / 0.9)
