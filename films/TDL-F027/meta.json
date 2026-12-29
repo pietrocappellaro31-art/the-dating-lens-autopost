@@ -68,11 +68,16 @@
     "#confidence",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-29",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-29",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 9 lines, 21.9 s of 23.5; licensed music warm-646688; QC pass). Preview fixed: the thread raised over the hills, cream with a glow, so it reads on the golden sky. Round 1 fixed: the dig framed medium so the thread visibly snaps, with a flash at the break; thicker thread as it crosses; her glance toward him on arrival. Signature: the golden thread snaps on 'alive?' and draws itself across the lake from his phone to hers on the warm reply. Cover inside grid and feed crops. No study cited: practical advice. src 7cc33d10b945"
     }
-  ]
+  ],
+  "approved_src_sha": "7cc33d10b945f19eb2f8e643a2ce0e3af0aa84313c2b23689a34bdfcfeadde7a"
 }
