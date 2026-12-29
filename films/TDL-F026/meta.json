@@ -68,11 +68,16 @@
     "#flirting",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-29",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-29",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 9 lines, 21.5 s of 23.2; licensed music lofi-585360; QC pass). Round 1 fixed in preview: stray lamp removed, photo present from the first second, the boat a lit shape that lands before the cut. Round 2 fixed: bigger boat with a glowing wake, larger photo when the ring finds the detail, her glance toward him on arrival. Signature: the tiny sailboat sails out of her photo along the skyline to her phone. Cover inside grid and feed crops. No study cited: practical advice. src 14a074c3d841"
     }
-  ]
+  ],
+  "approved_src_sha": "14a074c3d841435b89399ea7525ed990fe34240f98849d05a7bdb991882daf92"
 }

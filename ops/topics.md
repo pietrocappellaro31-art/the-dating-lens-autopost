@@ -31,10 +31,11 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 22 | TDL-F023 Law 22: Give her one moment | She asks "how was your day?": skip "good, you?", give one small vivid moment ("A pigeon stole my croissant. It was a fair fight.") | approved 2026-12-28 |
 | 23 | TDL-F024 Law 23: Let the silence sit | The date goes quiet: don't fill it with nervous chatter; let it sit, then share the moment ("This is a good spot.") | approved 2026-12-28 |
 | 24 | TDL-F025 Law 24: Take the no lightly | She says "I can't Saturday": don't push for another day; reply light and leave it with her ("No worries. If another night works, tell me.") | approved 2026-12-28 |
+| 25 | TDL-F026 Law 25: Ask about the detail | She sends a photo: skip "nice pic", ask about one detail in it ("Okay. Whose boat are you stealing?") | approved 2026-12-29 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
-- She sends a photo of where she is: reply to one detail in it, not "nice pic".
+- She replies days later: don't mention the wait, pick up the thread warmly ("Hey you. How was the crazy week?").
 - Moving from the app to a date: suggest one specific plan within a few days of good chat, and make it easy to say no.
 
 What to say, in person
