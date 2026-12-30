@@ -36,6 +36,9 @@ Reels, and rises to 20% after 30 music Reels. It is a correlation, not proof. In
 - `enabled`: the switch. The repo variable `MUSIC_ENABLED=false` also turns it off, without a commit.
 - `channels`: handle -> profile, plus any setting to override for that channel.
 - `profiles`: dating, AI and technology, psychology, self-improvement, cybersecurity, AI money.
+- `styles`: a sound for one film format, chosen with `"music_style": "dark_slowed"` in the film's meta.json. `wanted` lists
+  songs to use first if Instagram ever offers the licensed track. On 2026-12-30 it offered none of the four: only fan
+  uploads ("original sounds") of them, which we don't use because the uploader doesn't own the song.
 - `volumes`: percent per kind of Reel, held inside `range`. Voiceover 15%, the top of its 8-15% range.
 - `require_ads_eligible`: true limits the channel to songs Meta clears for ads. Trending hits are normally not cleared.
 
