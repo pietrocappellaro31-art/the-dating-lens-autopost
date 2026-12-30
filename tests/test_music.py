@@ -113,6 +113,29 @@ class Selection(Base):
         self.assertGreater(len(self.calls), n)
 
 
+class Style(Base):
+    def plan(self, licensed):
+        fan = {"audio_id": "7", "title": "Metamorphosis (slowed)", "ig_username": "fan_page", "duration_in_ms": 60000, "audio_type": "original_sound"}
+        namesake = song(8, "Metamorphosis", "Brent Bourgeois", ads=None)
+
+        def api(p):
+            q = p.get("search_query") or ""
+            if "INTERWORLD" in q:
+                return {"audio": [fan, namesake] + ([song(9, "METAMORPHOSIS (Slowed)", "INTERWORLD")] if licensed else [])}
+            return {"audio": [song(50, "Drift Skunk", "Company Money", ads=None)] if q == "phonk" else [] if q else TREND}
+        return [c["audio_id"] for c in self.engine(api, T.load_config("thedatinglens_", style="dark_slowed")).plan("178", self.reel)]
+
+    def test_licensed_song_goes_first(self):
+        self.assertEqual(self.plan(True), ["9", "50"])
+
+    def test_never_a_fan_upload_a_namesake_or_a_pop_hit(self):
+        self.assertEqual(self.plan(False), ["50"])
+
+    def test_other_films_keep_the_channel_sound(self):
+        for style in (None, "no-such-style"):
+            self.assertEqual(T.load_config("thedatinglens_", style=style)["genres"], self.config["genres"])
+
+
 class Config(Base):
     def test_switches(self):
         with mock.patch.dict(os.environ, {"MUSIC_ENABLED": "false"}):

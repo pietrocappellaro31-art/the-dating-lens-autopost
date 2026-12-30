@@ -21,16 +21,23 @@ def main(argv):
         print("Instagram music is off for this channel")
         return 0
     engine = T.Engine(publish.call_graph, manifest["expected_handle"], settings, log=print)
+    for style in publish._read_json("ops/music.json", {}).get("styles", {}):
+        styled = T.Engine(publish.call_graph, manifest["expected_handle"], T.load_config(manifest["expected_handle"], style=style), log=print)
+        print(f"style {style}:")
+        for c in styled.plan(uid, {"id": style, "text": "", "moods": {}, "kind": "voiceover", "sponsored": False}):
+            print(f"    {c['score']} {c['title']} / {c['artist']} [{c['tier']}] {c['source']} {c['parts']} id {c['audio_id']}")
     tracks = engine.trending(uid)
     print(f"trending now: {len(tracks)} songs")
     for t in engine._measure(tracks, ({}, 0)):
         print(f"  {t['rank']:2d}. {t['title']} / {t['artist']} | ads {t['is_ads_eligible']} | known {t['known']} | {', '.join(t['genres'][:5])}")
     engine.save_cache()
     queued = [p for p in manifest["posts"] if p["status"] == "approved"]
-    first, history = None, []
+    first = None
+    history = [p["music"] for p in manifest["posts"] if p["status"] == "published" and (p.get("music") or {}).get("attached")]
     for post in queued:
         meta = publish._read_json(f"films/{post['content_id']}/meta.json", {})
         reel = T.describe_reel(post, meta)
+        engine.c = T.load_config(manifest["expected_handle"], style=meta.get("music_style"))
         choices = engine.plan(uid, reel, history)
         print(f"{post['id']} {post['title']} | {reel['kind']} | {', '.join(f'{m} {v:.1f}' for m, v in reel['moods'].items())}")
         for c in choices:

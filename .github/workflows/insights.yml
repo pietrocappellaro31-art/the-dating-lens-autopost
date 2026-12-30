@@ -1,11 +1,18 @@
 name: TDL insights
 
 # Weekly read-only Instagram insights for The Dating Lens's published Reels -> 08_Analytics/insights.json.
+# Every day it also records followers and account views -> 08_Analytics/account_daily.json (the founder's Sunday email).
 # The daily film studio reads this file to learn what performs. Uses this repo's own IG_ACCESS_TOKEN secret only.
 on:
   schedule:
     - cron: "23 6 * * 1"       # Mondays, before the studio's run
+    - cron: "37 9 * * *"       # daily account numbers, hours before the Sunday 8:00 New York email
   workflow_dispatch:
+    inputs:
+      snapshot_only:
+        description: "Only the daily account numbers"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,22 +27,31 @@ jobs:
     timeout-minutes: 20
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
       META_API_VERSION: ${{ vars.META_API_VERSION }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Daily account numbers
+        run: python build/snapshot.py
       - name: Collect insights
+        if: ${{ !cancelled() && github.event.schedule != '37 9 * * *' && !inputs.snapshot_only }}
         run: python build/insights.py
       - name: Commit
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f 08_Analytics/account_daily.json ]; then git add 08_Analytics/account_daily.json; fi
           git add 08_Analytics/insights.json 08_Analytics/music_performance.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -q -m "insights $(date -u +%F)"
-          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          for i in 1 2 3; do git push -q origin "HEAD:$BRANCH" && exit 0; git pull -q --rebase origin "$BRANCH"; done
           exit 1
