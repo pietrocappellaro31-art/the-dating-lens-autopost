@@ -1,0 +1,23 @@
+{
+ "voice": "am_michael", "speed": 0.96,
+ "note": "*word* is the gold key word, | is a caption page break, pause follows the line",
+ "lines": [
+  {"t": "If I wanted | her to *fall* | for me,", "pause": 0.10},
+  {"t": "I wouldn't | *chase* her.", "pause": 0.53},
+  {"t": "Everyone's | *already* | in her inbox.", "pause": 0.43},
+  {"t": "I'd build | a *week* | she'd want | to *join.*", "pause": 0.45},
+  {"t": "*Monday,* | I cook | for friends.", "pause": 0.38},
+  {"t": "*Wednesday,* | I climb.", "pause": 0.28},
+  {"t": "*Badly.*", "pause": 0.62},
+  {"t": "So when | I text her, | I don't ask | what she's *doing.*", "pause": 0.43},
+  {"t": "I send | one *photo,* | and one line.", "pause": 0.38},
+  {"t": "The *wall* won. | Rematch, *Saturday.*", "pause": 0.53},
+  {"t": "Now she's | *curious.*", "pause": 0.62},
+  {"t": "And if | she's *busy?*", "pause": 0.38},
+  {"t": "*No pressure.* | I'm going | *anyway.*", "pause": 0.50},
+  {"t": "But on Saturday, | guess who's | at the *wall?*", "pause": 0.94},
+  {"t": "So don't | make her | your whole *world.*", "pause": 0.44},
+  {"t": "Build one | she wants to | *walk into.*", "pause": 0.69},
+  {"t": "Follow | *The Dating Lens* | for a new law | *every day.*", "pause": 0.00}
+ ]
+}
