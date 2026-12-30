@@ -1,8 +1,8 @@
 # The Dating Lens: laws of attraction (topic bank)
 
 Founder direction, 2026-12-23: seduction and attraction for adult men. What to reply to her message, what to say,
-how to make her fall for you. Since 2026-12-25 each film is one law told in the "Look, a bird." v7 standard: a short
-scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the weak version, then the strong one.
+how to make her fall for you. Since 2026-12-30 each film is one law told in the LENS standard
+(films/TDL-F032): the cartoon narrator, first person, the weak way fails in a funny image, then the strong way step by step.
 
 ## Used
 | # | Film | Law | Published |
@@ -37,6 +37,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 28 | TDL-F029 Law 28: Laugh off the slip | Your joke falls flat: skip "sorry, that was dumb, I'm bad at this", laugh at it ("Okay, that one died. Moment of silence.") | approved 2026-12-30 |
 | 29 | TDL-F030 Law 29: Answer with a wink | She asks "what's your type?": skip "I don't really have one", answer with a wink ("People who laugh at their own jokes. So far, so good.") | approved 2026-12-30 |
 | 30 | TDL-F031 Law 30: Have an opinion | She asks "pineapple on pizza, yes or no?": skip "I don't mind, either is fine", pick a side with a smile ("No. And I will die on this hill.") | approved 2026-12-30 |
+| 31 | TDL-F032 Law 31: Have a life she wants to join | Skip the tower of "hey" and "what are you doing"; build a week she'd want to join, send one photo and one line ("The wall won. Rematch, Saturday."), go anyway if she's busy | first LENS film, 2026-12-30 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -46,7 +47,6 @@ What to say, in person
 - Slow down your words: calm voice, pauses, eye contact read as confidence (partly used by Law 23, silence).
 
 Building attraction ("how to make her fall for you")
-- Have a life she wants to join: your plans don't revolve around her reply.
 - Small consistent gestures beat one grand one (The Usual).
 - Light physical intent shown respectfully, and always with her clear yes.
 - Handle a full no gracefully (not just a rain check): it is the most attractive thing a rejected man can do (partly used by Law 24).

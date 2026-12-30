@@ -1,0 +1,832 @@
+{
+ "voice": "am_michael",
+ "end": 39.333,
+ "lines": [
+  {
+   "text": "If I wanted her to fall for me,",
+   "start": 0.12,
+   "end": 2.015,
+   "words": [
+    {
+     "w": "If",
+     "page": 0,
+     "key": false,
+     "start": 0.169,
+     "end": 0.319
+    },
+    {
+     "w": "I",
+     "page": 0,
+     "key": false,
+     "start": 0.369,
+     "end": 0.519
+    },
+    {
+     "w": "wanted",
+     "page": 0,
+     "key": false,
+     "start": 0.594,
+     "end": 0.894
+    },
+    {
+     "w": "her",
+     "page": 1,
+     "key": false,
+     "start": 0.944,
+     "end": 1.069
+    },
+    {
+     "w": "to",
+     "page": 1,
+     "key": false,
+     "start": 1.119,
+     "end": 1.194
+    },
+    {
+     "w": "fall",
+     "page": 1,
+     "key": true,
+     "start": 1.269,
+     "end": 1.519
+    },
+    {
+     "w": "for",
+     "page": 2,
+     "key": false,
+     "start": 1.594,
+     "end": 1.719
+    },
+    {
+     "w": "me,",
+     "page": 2,
+     "key": false,
+     "start": 1.769,
+     "end": 2.015
+    }
+   ]
+  },
+  {
+   "text": "I wouldn't chase her.",
+   "start": 2.115,
+   "end": 3.314,
+   "words": [
+    {
+     "w": "I",
+     "page": 0,
+     "key": false,
+     "start": 2.183,
+     "end": 2.308
+    },
+    {
+     "w": "wouldn't",
+     "page": 0,
+     "key": false,
+     "start": 2.358,
+     "end": 2.558
+    },
+    {
+     "w": "chase",
+     "page": 1,
+     "key": true,
+     "start": 2.633,
+     "end": 2.983
+    },
+    {
+     "w": "her.",
+     "page": 1,
+     "key": false,
+     "start": 3.033,
+     "end": 3.314
+    }
+   ]
+  },
+  {
+   "text": "Everyone's already in her inbox.",
+   "start": 3.844,
+   "end": 5.9,
+   "words": [
+    {
+     "w": "Everyone's",
+     "page": 0,
+     "key": false,
+     "start": 3.915,
+     "end": 4.39
+    },
+    {
+     "w": "already",
+     "page": 1,
+     "key": true,
+     "start": 4.465,
+     "end": 4.965
+    },
+    {
+     "w": "in",
+     "page": 2,
+     "key": false,
+     "start": 5.015,
+     "end": 5.065
+    },
+    {
+     "w": "her",
+     "page": 2,
+     "key": false,
+     "start": 5.09,
+     "end": 5.19
+    },
+    {
+     "w": "inbox.",
+     "page": 2,
+     "key": false,
+     "start": 5.265,
+     "end": 5.9
+    }
+   ]
+  },
+  {
+   "text": "I'd build a week she'd want to join.",
+   "start": 6.33,
+   "end": 8.242,
+   "words": [
+    {
+     "w": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 6.392,
+     "end": 6.567
+    },
+    {
+     "w": "build",
+     "page": 0,
+     "key": false,
+     "start": 6.642,
+     "end": 6.867
+    },
+    {
+     "w": "a",
+     "page": 1,
+     "key": false,
+     "start": 6.917,
+     "end": 6.967
+    },
+    {
+     "w": "week",
+     "page": 1,
+     "key": true,
+     "start": 7.067,
+     "end": 7.317
+    },
+    {
+     "w": "she'd",
+     "page": 2,
+     "key": false,
+     "start": 7.367,
+     "end": 7.467
+    },
+    {
+     "w": "want",
+     "page": 2,
+     "key": false,
+     "start": 7.517,
+     "end": 7.642
+    },
+    {
+     "w": "to",
+     "page": 3,
+     "key": false,
+     "start": 7.667,
+     "end": 7.742
+    },
+    {
+     "w": "join.",
+     "page": 3,
+     "key": true,
+     "start": 7.817,
+     "end": 8.242
+    }
+   ]
+  },
+  {
+   "text": "Monday, I cook for friends.",
+   "start": 8.692,
+   "end": 10.388,
+   "words": [
+    {
+     "w": "Monday,",
+     "page": 0,
+     "key": true,
+     "start": 8.808,
+     "end": 9.258
+    },
+    {
+     "w": "I",
+     "page": 1,
+     "key": false,
+     "start": 9.308,
+     "end": 9.408
+    },
+    {
+     "w": "cook",
+     "page": 1,
+     "key": false,
+     "start": 9.458,
+     "end": 9.633
+    },
+    {
+     "w": "for",
+     "page": 2,
+     "key": false,
+     "start": 9.683,
+     "end": 9.758
+    },
+    {
+     "w": "friends.",
+     "page": 2,
+     "key": false,
+     "start": 9.833,
+     "end": 10.388
+    }
+   ]
+  },
+  {
+   "text": "Wednesday, I climb.",
+   "start": 10.768,
+   "end": 12.094,
+   "words": [
+    {
+     "w": "Wednesday,",
+     "page": 0,
+     "key": true,
+     "start": 10.883,
+     "end": 11.433
+    },
+    {
+     "w": "I",
+     "page": 1,
+     "key": false,
+     "start": 11.483,
+     "end": 11.583
+    },
+    {
+     "w": "climb.",
+     "page": 1,
+     "key": false,
+     "start": 11.658,
+     "end": 12.094
+    }
+   ]
+  },
+  {
+   "text": "Badly.",
+   "start": 12.374,
+   "end": 13.124,
+   "words": [
+    {
+     "w": "Badly.",
+     "page": 0,
+     "key": true,
+     "start": 12.516,
+     "end": 13.124
+    }
+   ]
+  },
+  {
+   "text": "So when I text her, I don't ask what she's doing.",
+   "start": 13.744,
+   "end": 16.621,
+   "words": [
+    {
+     "w": "So",
+     "page": 0,
+     "key": false,
+     "start": 13.86,
+     "end": 13.96
+    },
+    {
+     "w": "when",
+     "page": 0,
+     "key": false,
+     "start": 13.985,
+     "end": 14.085
+    },
+    {
+     "w": "I",
+     "page": 1,
+     "key": false,
+     "start": 14.11,
+     "end": 14.21
+    },
+    {
+     "w": "text",
+     "page": 1,
+     "key": false,
+     "start": 14.285,
+     "end": 14.585
+    },
+    {
+     "w": "her,",
+     "page": 1,
+     "key": false,
+     "start": 14.61,
+     "end": 15.01
+    },
+    {
+     "w": "I",
+     "page": 2,
+     "key": false,
+     "start": 15.16,
+     "end": 15.235
+    },
+    {
+     "w": "don't",
+     "page": 2,
+     "key": false,
+     "start": 15.26,
+     "end": 15.41
+    },
+    {
+     "w": "ask",
+     "page": 2,
+     "key": false,
+     "start": 15.485,
+     "end": 15.735
+    },
+    {
+     "w": "what",
+     "page": 3,
+     "key": false,
+     "start": 15.76,
+     "end": 15.86
+    },
+    {
+     "w": "she's",
+     "page": 3,
+     "key": false,
+     "start": 15.91,
+     "end": 16.085
+    },
+    {
+     "w": "doing.",
+     "page": 3,
+     "key": true,
+     "start": 16.16,
+     "end": 16.621
+    }
+   ]
+  },
+  {
+   "text": "I send one photo, and one line.",
+   "start": 17.051,
+   "end": 19.144,
+   "words": [
+    {
+     "w": "I",
+     "page": 0,
+     "key": false,
+     "start": 17.1,
+     "end": 17.225
+    },
+    {
+     "w": "send",
+     "page": 0,
+     "key": false,
+     "start": 17.3,
+     "end": 17.525
+    },
+    {
+     "w": "one",
+     "page": 1,
+     "key": false,
+     "start": 17.575,
+     "end": 17.75
+    },
+    {
+     "w": "photo,",
+     "page": 1,
+     "key": true,
+     "start": 17.825,
+     "end": 18.275
+    },
+    {
+     "w": "and",
+     "page": 2,
+     "key": false,
+     "start": 18.4,
+     "end": 18.475
+    },
+    {
+     "w": "one",
+     "page": 2,
+     "key": false,
+     "start": 18.525,
+     "end": 18.725
+    },
+    {
+     "w": "line.",
+     "page": 2,
+     "key": false,
+     "start": 18.775,
+     "end": 19.144
+    }
+   ]
+  },
+  {
+   "text": "The wall won. Rematch, Saturday.",
+   "start": 19.524,
+   "end": 21.798,
+   "words": [
+    {
+     "w": "The",
+     "page": 0,
+     "key": false,
+     "start": 19.593,
+     "end": 19.693
+    },
+    {
+     "w": "wall",
+     "page": 0,
+     "key": true,
+     "start": 19.768,
+     "end": 20.043
+    },
+    {
+     "w": "won.",
+     "page": 0,
+     "key": false,
+     "start": 20.093,
+     "end": 20.493
+    },
+    {
+     "w": "Rematch,",
+     "page": 1,
+     "key": false,
+     "start": 20.668,
+     "end": 21.118
+    },
+    {
+     "w": "Saturday.",
+     "page": 1,
+     "key": true,
+     "start": 21.218,
+     "end": 21.798
+    }
+   ]
+  },
+  {
+   "text": "Now she's curious.",
+   "start": 22.328,
+   "end": 23.528,
+   "words": [
+    {
+     "w": "Now",
+     "page": 0,
+     "key": false,
+     "start": 22.465,
+     "end": 22.64
+    },
+    {
+     "w": "she's",
+     "page": 0,
+     "key": false,
+     "start": 22.69,
+     "end": 22.865
+    },
+    {
+     "w": "curious.",
+     "page": 1,
+     "key": true,
+     "start": 22.94,
+     "end": 23.528
+    }
+   ]
+  },
+  {
+   "text": "And if she's busy?",
+   "start": 24.148,
+   "end": 25.346,
+   "words": [
+    {
+     "w": "And",
+     "page": 0,
+     "key": false,
+     "start": 24.215,
+     "end": 24.34
+    },
+    {
+     "w": "if",
+     "page": 0,
+     "key": false,
+     "start": 24.39,
+     "end": 24.49
+    },
+    {
+     "w": "she's",
+     "page": 1,
+     "key": false,
+     "start": 24.565,
+     "end": 24.79
+    },
+    {
+     "w": "busy?",
+     "page": 1,
+     "key": true,
+     "start": 24.865,
+     "end": 25.346
+    }
+   ]
+  },
+  {
+   "text": "No pressure. I'm going anyway.",
+   "start": 25.726,
+   "end": 27.664,
+   "words": [
+    {
+     "w": "No",
+     "page": 0,
+     "key": true,
+     "start": 25.852,
+     "end": 26.052
+    },
+    {
+     "w": "pressure.",
+     "page": 0,
+     "key": true,
+     "start": 26.127,
+     "end": 26.602
+    },
+    {
+     "w": "I'm",
+     "page": 1,
+     "key": false,
+     "start": 26.702,
+     "end": 26.827
+    },
+    {
+     "w": "going",
+     "page": 1,
+     "key": false,
+     "start": 26.877,
+     "end": 27.152
+    },
+    {
+     "w": "anyway.",
+     "page": 2,
+     "key": true,
+     "start": 27.202,
+     "end": 27.664
+    }
+   ]
+  },
+  {
+   "text": "But on Saturday, guess who's at the wall?",
+   "start": 28.164,
+   "end": 30.467,
+   "words": [
+    {
+     "w": "But",
+     "page": 0,
+     "key": false,
+     "start": 28.201,
+     "end": 28.301
+    },
+    {
+     "w": "on",
+     "page": 0,
+     "key": false,
+     "start": 28.326,
+     "end": 28.476
+    },
+    {
+     "w": "Saturday,",
+     "page": 0,
+     "key": false,
+     "start": 28.576,
+     "end": 29.226
+    },
+    {
+     "w": "guess",
+     "page": 1,
+     "key": false,
+     "start": 29.351,
+     "end": 29.551
+    },
+    {
+     "w": "who's",
+     "page": 1,
+     "key": false,
+     "start": 29.601,
+     "end": 29.801
+    },
+    {
+     "w": "at",
+     "page": 2,
+     "key": false,
+     "start": 29.826,
+     "end": 29.876
+    },
+    {
+     "w": "the",
+     "page": 2,
+     "key": false,
+     "start": 29.926,
+     "end": 30.001
+    },
+    {
+     "w": "wall?",
+     "page": 2,
+     "key": true,
+     "start": 30.076,
+     "end": 30.467
+    }
+   ]
+  },
+  {
+   "text": "So don't make her your whole world.",
+   "start": 31.407,
+   "end": 33.245,
+   "words": [
+    {
+     "w": "So",
+     "page": 0,
+     "key": false,
+     "start": 31.525,
+     "end": 31.625
+    },
+    {
+     "w": "don't",
+     "page": 0,
+     "key": false,
+     "start": 31.65,
+     "end": 31.8
+    },
+    {
+     "w": "make",
+     "page": 1,
+     "key": false,
+     "start": 31.825,
+     "end": 31.975
+    },
+    {
+     "w": "her",
+     "page": 1,
+     "key": false,
+     "start": 32.0,
+     "end": 32.125
+    },
+    {
+     "w": "your",
+     "page": 2,
+     "key": false,
+     "start": 32.175,
+     "end": 32.325
+    },
+    {
+     "w": "whole",
+     "page": 2,
+     "key": false,
+     "start": 32.4,
+     "end": 32.7
+    },
+    {
+     "w": "world.",
+     "page": 2,
+     "key": true,
+     "start": 32.775,
+     "end": 33.245
+    }
+   ]
+  },
+  {
+   "text": "Build one she wants to walk into.",
+   "start": 33.685,
+   "end": 35.745,
+   "words": [
+    {
+     "w": "Build",
+     "page": 0,
+     "key": false,
+     "start": 33.776,
+     "end": 34.026
+    },
+    {
+     "w": "one",
+     "page": 0,
+     "key": false,
+     "start": 34.101,
+     "end": 34.426
+    },
+    {
+     "w": "she",
+     "page": 1,
+     "key": false,
+     "start": 34.501,
+     "end": 34.601
+    },
+    {
+     "w": "wants",
+     "page": 1,
+     "key": false,
+     "start": 34.651,
+     "end": 34.851
+    },
+    {
+     "w": "to",
+     "page": 1,
+     "key": false,
+     "start": 34.901,
+     "end": 34.976
+    },
+    {
+     "w": "walk",
+     "page": 2,
+     "key": true,
+     "start": 35.026,
+     "end": 35.276
+    },
+    {
+     "w": "into.",
+     "page": 2,
+     "key": true,
+     "start": 35.301,
+     "end": 35.745
+    }
+   ]
+  },
+  {
+   "text": "Follow The Dating Lens for a new law every day.",
+   "start": 36.435,
+   "end": 39.333,
+   "words": [
+    {
+     "w": "Follow",
+     "page": 0,
+     "key": false,
+     "start": 36.546,
+     "end": 36.846
+    },
+    {
+     "w": "The",
+     "page": 1,
+     "key": true,
+     "start": 36.896,
+     "end": 36.971
+    },
+    {
+     "w": "Dating",
+     "page": 1,
+     "key": true,
+     "start": 37.046,
+     "end": 37.446
+    },
+    {
+     "w": "Lens",
+     "page": 1,
+     "key": true,
+     "start": 37.521,
+     "end": 37.871
+    },
+    {
+     "w": "for",
+     "page": 2,
+     "key": false,
+     "start": 37.921,
+     "end": 37.996
+    },
+    {
+     "w": "a",
+     "page": 2,
+     "key": false,
+     "start": 38.021,
+     "end": 38.071
+    },
+    {
+     "w": "new",
+     "page": 2,
+     "key": false,
+     "start": 38.121,
+     "end": 38.296
+    },
+    {
+     "w": "law",
+     "page": 2,
+     "key": false,
+     "start": 38.371,
+     "end": 38.646
+    },
+    {
+     "w": "every",
+     "page": 3,
+     "key": true,
+     "start": 38.721,
+     "end": 38.996
+    },
+    {
+     "w": "day.",
+     "page": 3,
+     "key": true,
+     "start": 39.046,
+     "end": 39.333
+    }
+   ]
+  }
+ ]
+}

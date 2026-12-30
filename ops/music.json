@@ -61,6 +61,12 @@
         {"title": "Goth", "artist": "Sidewalks and Skeletons"}
       ],
       "min_score": 0.7,
+      "volumes": {
+        "voiceover": {"music": 39, "video": 100, "range": [20, 45]},
+        "tutorial": {"music": 9, "video": 100, "range": [5, 12]},
+        "text_only": {"music": 45, "video": 100, "range": [30, 60]},
+        "cinematic": {"music": 60, "video": 100, "range": [40, 80]}
+      },
       "genres": {"phonk": 1.0, "horrorcore": 0.8, "dark wave": 0.85, "synthwave": 0.75, "industrial": 0.7, "ambient": 0.7, "techno": 0.6, "electronic": 0.6, "hip hop": 0.6},
       "title_words": ["phonk", "drift", "slowed", "dark", "shadow", "shadows", "midnight", "night", "ghost", "psycho", "metamorphosis", "revenge"],
       "moods": {"dark": 1.0, "tense": 0.9, "confident": 0.6},
