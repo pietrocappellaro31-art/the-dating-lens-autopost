@@ -25,6 +25,7 @@ def main(argv):
     print(f"trending now: {len(tracks)} songs")
     for t in engine._measure(tracks, ({}, 0)):
         print(f"  {t['rank']:2d}. {t['title']} / {t['artist']} | ads {t['is_ads_eligible']} | known {t['known']} | {', '.join(t['genres'][:4])}")
+    engine.save_cache()
     queued = [p for p in manifest["posts"] if p["status"] == "approved"]
     first, history = None, []
     for post in queued:
@@ -51,11 +52,7 @@ def main(argv):
             if code in ("FINISHED", "ERROR", "EXPIRED"):
                 break
             time.sleep(10)
-        for fields in ("status", "copyright_check_status", "status_code,copyright_check_status"):
-            try:
-                print(f"  {fields}: {publish.call_graph(cid, {'fields': fields})}")
-            except Exception as error:
-                print(f"  {fields}: {publish.redact(error)[:200]}")
+        print(f"  copyright match: {publish.copyright_match(cid)}")
         print(f"  on the profile: {publish.find_published(uid, {**post, 'last_attempt_utc': publish.now_iso()})}")
     print("Nothing was published.")
     return 0

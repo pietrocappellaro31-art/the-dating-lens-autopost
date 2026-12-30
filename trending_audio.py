@@ -22,6 +22,7 @@ import re
 import statistics
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -213,8 +214,15 @@ def performance_index(history, insights, minimum):
 # ---------------------------------------------------------------- Wikidata (free, open data)
 def _wikidata(params):
     url = WIKIDATA + "?" + urllib.parse.urlencode({**params, "format": "json", "maxlag": 5})
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=10) as response:
-        data = json.loads(response.read())
+    for wait in (2, 6, None):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=10) as response:
+                data = json.loads(response.read())
+            break
+        except urllib.error.HTTPError as error:
+            if wait is None or error.code not in (429, 503):
+                raise RuntimeError(f"HTTP {error.code}: {error.read()[:160]!r}") from None
+            time.sleep(wait)
     if "error" in data:
         raise RuntimeError(data["error"].get("code"))
     return data
@@ -265,7 +273,7 @@ def lookup_facts(tracks, deadline):
 class Engine:
     def __init__(self, call_graph, handle, config, cache_path=CACHE, facts_fn=lookup_facts, log=print, now=None):
         self.call, self.handle, self.c, self.cache_path = call_graph, handle, config, cache_path
-        self.facts_fn, self.log = facts_fn, log
+        self.facts_fn, self.log, self.facts_down = facts_fn, log, False
         self.now = now or datetime.now(timezone.utc)
         self.cache = self._load_cache()
 
@@ -351,6 +359,8 @@ class Engine:
         genre = next((g for g in t.get("genres") or [] for a in c["avoid_genres"] if a in plain(g)), None)
         if genre:
             return f"avoided genre: {genre}"
+        if t["source"] == "trending" and not t.get("genres") and not has_term(t["title"], c["title_words"]):
+            return "nothing known about how it sounds"       # never a blind pick; the mood searches come next
         if t["audio_id"] in [h.get("audio_id") for h in history[-c["repeat_after_posts"]:]]:
             if (t.get("performance") or 0) < c["repeat_if_performance_at_least"]:
                 return "used recently"
@@ -410,9 +420,11 @@ class Engine:
         missing = [t for t in tracks if t["audio_type"] != "original_sound" and plain(primary_artist(t["artist"])) not in known]
         if missing:
             try:
-                known.update(self.facts_fn(missing, time.monotonic() + ENRICH_SECONDS))
+                if not self.facts_down:
+                    known.update(self.facts_fn(missing, time.monotonic() + ENRICH_SECONDS))
             except Exception as error:
-                self.log(f"  music: artist facts unavailable ({type(error).__name__}); scoring without them")
+                self.facts_down = True                       # one failure is enough: don't ask again in this run
+                self.log(f"  music: artist facts unavailable ({str(error)[:200]}); scoring without them")
         out = []
         for t in tracks:
             fact = known.get(plain(primary_artist(t["artist"]))) if t["audio_type"] != "original_sound" else None

@@ -404,12 +404,16 @@ def account_wide(error):
 
 
 def copyright_match(container_id):
-    """True only when Meta's check reports a match; the check is optional and may be unavailable"""
-    try:
-        check = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
-    except Exception:
-        log("  music: Meta's copyright check gave no answer")
-        return False
+    """True only when Meta's check reports a match. It gets two minutes; no answer is not treated as a match."""
+    check = {}
+    for _ in range(12):
+        try:
+            check = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
+        except Exception:
+            check = {"status": "unavailable"}
+        if check.get("status") not in ("in_progress", "not_started"):
+            break
+        time.sleep(POLL_SECONDS)
     log(f"  music: copyright check {check.get('status')}, match {check.get('matches_found')}")
     return check.get("matches_found") is True
 
