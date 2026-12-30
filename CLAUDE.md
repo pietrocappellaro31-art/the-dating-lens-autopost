@@ -109,7 +109,8 @@ Every law must give the viewer a reason to follow, not only to watch:
 - `publish.yml` publishes due posts: 3 a day at 08:00, 12:00 and 19:00 New York time (morning, lunch, evening), capped at
   3 a day and 21 a week by founder decision of 2026-12-22. Never raise the caps without him.
 - `insights.yml` (Mondays) writes read-only Instagram metrics to `08_Analytics/insights.json`, and per song to
-  `08_Analytics/music_performance.json`.
+  `08_Analytics/music_performance.json`. Every day it also records followers and account views in
+  `08_Analytics/account_daily.json` (`build/snapshot.py`).
 - Before pushing code, run `python -m unittest discover -s tests` and `python build/verify_public.py`.
 
 ## Never
@@ -125,4 +126,5 @@ Every law must give the viewer a reason to follow, not only to watch:
   take (with the link or menu path), and what keeps running meanwhile. Plain, short, no jargon.
 - Send one email per distinct problem. Record it in `ops/alerts.json` (key, date, status) and don't email the same key
   again until it is resolved or 3 days have passed. Mark it resolved when it clears.
-- Never email routine news, successes or reports. Silence means healthy.
+- Never email routine news, successes or reports. Silence means healthy. The one exception, asked for by the founder on
+  2026-12-30, is the Sunday growth email, which has its own scheduled task (`ops/WEEKLY_EMAIL.md`).
