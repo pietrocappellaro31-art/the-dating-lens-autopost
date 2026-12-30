@@ -213,7 +213,7 @@ def performance_index(history, insights, minimum):
 
 # ---------------------------------------------------------------- Wikidata (free, open data)
 def _wikidata(params):
-    url = WIKIDATA + "?" + urllib.parse.urlencode({**params, "format": "json", "maxlag": 5})
+    url = WIKIDATA + "?" + urllib.parse.urlencode({**params, "format": "json"})
     for wait in (2, 6, None):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=10) as response:
@@ -467,7 +467,7 @@ class Engine:
             rows = []
             for q in best[:2]:
                 rows += self._fetch(ig_user_id, "music", query=q)
-            return rows
+            return list({r["audio_id"]: r for r in reversed(rows)}.values())      # two searches can share a track
 
         tier("trending", lambda: self.trending(ig_user_id, "music"), c["min_score"])
         if not voice or c["original_sounds_under_voice"]:     # creators' sounds usually contain talking
