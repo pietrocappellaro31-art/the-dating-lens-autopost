@@ -166,8 +166,8 @@ def draw_lamps_light(base, v, t):
             pts.append((*v.p(x - 46, L_TOP + 30), k))
     if not pts: return base
     s = v.s(1.0)
-    base = halo(base, [(x, y + 40 * s, k) for x, y, k in pts], (255, 196, 128), 220 * s, 0.75)
-    base = halo(base, [(x, y, k) for x, y, k in pts], (255, 214, 150), 80 * s, 0.9)
+    base = halo(base, [(x, y + 40 * s, k) for x, y, k in pts], (255, 196, 128), 240 * s, 0.9)
+    base = halo(base, [(x, y, k) for x, y, k in pts], (255, 216, 156), 120 * s, 1.0)
     gy = v.p(0, 1380)[1]                                   # a warm pool of light on the promenade under each lamp
     base = halo(base, [(x, gy, k) for x, y, k in pts], (214, 150, 96), 170 * s, 0.5)
     return base
