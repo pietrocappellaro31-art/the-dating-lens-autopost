@@ -2,7 +2,7 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2026-12-30T13:01:44+00:00",
+   "fetched_utc": "2026-12-30T17:01:47+00:00",
    "tracks": [
     {
      "audio_id": "370698360073920",
@@ -425,81 +425,81 @@
      "source": "trending"
     },
     {
-     "audio_id": "1111829537166177",
-     "title": "It's Good To Be Home",
-     "artist": "Jonny Houlihan",
+     "audio_id": "28740766638859492",
+     "title": "Gentle Resolve",
+     "artist": "Fellow Travelers",
      "audio_type": "music",
-     "duration": 220.2,
+     "duration": 64.6,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "1012549734039089",
-     "title": "Giving You Everything (Instrumental)",
-     "artist": "Jazmine",
+     "audio_id": "1780146962914232",
+     "title": "Do You Want Me 2 (Instrumental)",
+     "artist": "Global Genius",
      "audio_type": "music",
-     "duration": 157.9,
+     "duration": 257.8,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "4386721744899190",
-     "title": "Bring It",
-     "artist": "Mark Rudin",
+     "audio_id": "5536876156434988",
+     "title": "Running Again",
+     "artist": "Global Genius",
      "audio_type": "music",
-     "duration": 62.6,
+     "duration": 206.7,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "1826109161691075",
-     "title": "Awakening Orbit",
-     "artist": "Fellow Travelers",
+     "audio_id": "1633593611476265",
+     "title": "Slow Burn",
+     "artist": "Luke Lasso",
      "audio_type": "music",
-     "duration": 62.3,
+     "duration": 189.9,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "567822229681461",
-     "title": "Too Much Fun To Quit",
-     "artist": "Global Genius",
+     "audio_id": "1177556876939651",
+     "title": "Down At The Used Car Lot",
+     "artist": "Brent Bourgeois",
      "audio_type": "music",
-     "duration": 179.1,
+     "duration": 123.0,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "819984569319987",
-     "title": "Chaco",
-     "artist": "Gunnar Olsen",
+     "audio_id": "1058308195363402",
+     "title": "Don't Let Me Stop (Reels Sound - Listicle)",
+     "artist": "MDSM",
      "audio_type": "music",
-     "duration": 206.6,
+     "duration": 15.4,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "1179765612975342",
-     "title": "Hiking",
-     "artist": "Sleeping Lion",
+     "audio_id": "816682573666276",
+     "title": "Mhinduro (Please Answer Our Prayers) (feat. Takakunda Mukundu)",
+     "artist": "Afro Sound Machine",
      "audio_type": "music",
-     "duration": 179.4,
+     "duration": 266.9,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "1165760628546111",
-     "title": "Rooftop",
-     "artist": "Chela Rivas",
+     "audio_id": "1130189768264977",
+     "title": "Summer Night Cruising",
+     "artist": "bbox",
      "audio_type": "music",
-     "duration": 169.6,
+     "duration": 200.1,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -796,6 +796,26 @@
    ]
   },
   "chela rivas": {
+   "known": 0,
+   "genres": []
+  },
+  "luke lasso": {
+   "known": 0,
+   "genres": []
+  },
+  "brent bourgeois": {
+   "known": 0,
+   "genres": []
+  },
+  "mdsm": {
+   "known": 0,
+   "genres": []
+  },
+  "afro sound machine": {
+   "known": 0,
+   "genres": []
+  },
+  "bbox": {
    "known": 0,
    "genres": []
   }
