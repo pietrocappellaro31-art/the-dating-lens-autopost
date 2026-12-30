@@ -6,7 +6,7 @@
   "defaults": {
     "weights": {"trend": 0.35, "relevance": 0.30, "emotion": 0.20, "performance": 0.10, "variety": 0.05},
     "volumes": {
-      "voiceover": {"music": 12, "video": 100, "range": [8, 15]},
+      "voiceover": {"music": 15, "video": 100, "range": [8, 15]},
       "tutorial": {"music": 9, "video": 100, "range": [5, 12]},
       "text_only": {"music": 45, "video": 100, "range": [30, 60]},
       "cinematic": {"music": 60, "video": 100, "range": [40, 80]}
@@ -28,7 +28,11 @@
     "languages": ["en"],
     "avoid_genres": ["protest", "propaganda", "anthem", "nueva trova", "nueva canción", "canto nuevo", "children", "gospel", "christian", "worship", "christmas", "comedy", "martial", "march", "drill", "gangsta", "death metal", "black metal", "grindcore"],
     "avoid_words": ["guevara", "comandante", "revolucion", "revolución", "revolution", "anthem", "inno", "hymn", "karaoke", "nursery", "lullaby", "trump", "putin", "palestine", "israel", "ukraine", "jesus", "allah", "fuck", "bitch", "sex", "sexy", "porn", "nigga", "pussy", "cocaine", "murder", "suicide", "kill", "gun", "gangsta", "gangsta's", "toxic", "harry potter"],
-    "seasonal_words": ["christmas", "xmas", "natale", "navidad", "noel", "noël", "santa", "jingle", "snowman", "halloween"]
+    "seasonal": {
+      "12-01..12-25": ["christmas", "xmas", "natale", "navidad", "noel", "noël", "santa", "jingle", "snowman"],
+      "12-28..01-01": ["new year", "new years", "new year's", "auld lang syne"],
+      "10-24..10-31": ["halloween"]
+    }
   },
   "profiles": {
     "dating_attraction": {

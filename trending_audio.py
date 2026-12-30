@@ -68,7 +68,7 @@ WORD_MOODS = {
 }
 BED_MOODS = {"piano": ("calm", "romantic"), "lofi": ("calm", "playful"), "warm": ("romantic", "uplifting"), "jazz": ("romantic", "playful"),
              "ambient": ("dreamy", "calm"), "house": ("energetic", "confident"), "tension": ("tense", "dark")}
-FOREIGN = {"it": "che della degli sono perché questa anno amore il gli una".split(), "es": "que los las una siempre está mi corazón el para".split(),
+FOREIGN = {"it": "che della degli sono perché questa anno amore il gli una non mai come stato fosse".split(), "es": "que los las una siempre está mi corazón el para".split(),
            "fr": "les des une est dans mon ma amour avec je".split(), "de": "der die das und ich nicht mein".split(),
            "pt": "não uma você meu minha com".split()}
 
@@ -155,6 +155,13 @@ def genre_moods(genres):
 def looks_foreign(title, languages):
     tokens = set(words(title))
     return any(lang not in languages and len(tokens & set(vocab)) >= (1 if len(tokens) <= 3 else 2) for lang, vocab in FOREIGN.items())
+
+
+def in_window(window, now):
+    """'12-28..01-01' holds the date, across New Year too"""
+    start, end = window.split("..")
+    today = now.strftime("%m-%d")
+    return start <= today <= end if start <= end else today >= start or today <= end
 
 
 # ---------------------------------------------------------------- the film
@@ -327,9 +334,10 @@ class Engine:
         term = has_term(label, c["avoid_words"])
         if term:
             return f"avoided word: {term}"
-        term = has_term(label, c["seasonal_words"])
-        if term:
-            return f"seasonal: {term}"
+        for window, terms in c["seasonal"].items():
+            term = has_term(label, terms)
+            if term and not in_window(window, self.now):
+                return f"out of season: {term}"
         genre = next((g for g in t.get("genres") or [] for a in c["avoid_genres"] if a in plain(g)), None)
         if genre:
             return f"avoided genre: {genre}"

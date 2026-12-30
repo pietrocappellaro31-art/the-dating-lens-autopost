@@ -1,12 +1,13 @@
 name: TDL music check
-# Checks Instagram's Audio API with this account. Publishes nothing.
+
+# Shows what Instagram offers right now and what would be picked for every queued Reel, and tests one UNPUBLISHED
+# container with a song attached. Publishes nothing. See ops/MUSIC.md.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/project-thread-0mdmww"]
-    paths: ["build/music_probe.py", "trending_audio.py", "films/engine/nobed.py", "ops/music.json"]
+
 permissions:
   contents: read
+
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -16,69 +17,10 @@ jobs:
       IG_USER_ID: ${{ vars.IG_USER_ID }}
       IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
       META_API_VERSION: ${{ vars.META_API_VERSION }}
-    steps:
-      - uses: actions/checkout@v4
-      - run: python3 build/music_probe.py --container
-
-  nobed:
-    if: ${{ false }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+      MUSIC_ENABLED: ${{ vars.MUSIC_ENABLED }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Tools
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libfontconfig1 espeak-ng >/dev/null
-          pip install -q "skia-python==144.1" numpy pillow opencv-python-headless
-          # voiceover (founder 2026-12-23): Kokoro-82M on CPU torch; torch pinned (2.16 removed torch.jit.script, needed via misaki/spaCy)
-          pip install -q "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" soundfile
-          # misaki fetches spaCy's English model at first use; a 503 there silently killed a render (2026-12-27).
-          # Install it up front from the release wheel, with retries.
-          for i in 1 2 3 4; do
-            python -c "import en_core_web_sm" 2>/dev/null && break
-            pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break
-            sleep 20
-          done
-
-      - name: Cache Kokoro model
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: tdl-kokoro-v1
-
-      - name: Music library (licensed Pixabay tracks, decrypted for the render only; never published as files)
-        env:
-          MUSIC_KEY: ${{ secrets.MUSIC_KEY }}
-        run: |
-          mkdir -p 04_Audio/Music_Library/prepared
-          if [ -n "$MUSIC_KEY" ]; then
-            for f in 04_Audio/encrypted/*.enc; do
-              openssl enc -d -aes-256-cbc -pbkdf2 -iter 100000 -pass env:MUSIC_KEY -in "$f" -out "04_Audio/Music_Library/prepared/$(basename "$f" .enc)"
-            done
-            echo "music library: $(ls 04_Audio/Music_Library/prepared | wc -l) tracks"
-          else
-            echo "::warning::MUSIC_KEY secret not set; films use their composed music"
-          fi
-
-      - name: Current media branch
-        run: |
-          mkdir -p _media
-          git fetch -q --depth 1 origin media; git archive FETCH_HEAD films/TDL-F022 films/TDL-F027 | tar -x -C _media
-      - run: |
-          python films/engine/nobed.py --media-dir _media --only TDL-F022,TDL-F027
-          cat _media/films/*/nobed.json
-          python - <<'E'
-          import json, subprocess, numpy as np
-          for i in ("TDL-F022", "TDL-F027"):
-              tm = json.load(open(f"_media/films/{i}/timing.json"))
-              for v in ("", "_nobed"):
-                  raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"_media/films/{i}/{i}{v}.mp4", "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
-                  x = np.frombuffer(raw, np.float32); m = np.zeros(len(x), bool)
-                  for l in tm["lines"]: m[int(l["start"] * 16000):int((l["end"] + .1) * 16000)] = 1
-                  db = lambda a: round(20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9), 1)
-                  print(i, v or "normal", "voice", db(x[m]), "between lines", db(x[~m]))
-          E
+      - run: python build/music_probe.py --container

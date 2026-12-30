@@ -78,6 +78,10 @@ class Selection(Base):
         history = [{"audio_id": "1", "artist": "Coldplay", "genres": ["pop rock"], "published_id": "m"}]
         self.assertNotIn("1", [c["audio_id"] for c in self.engine().plan("178", self.reel, history)])
 
+    def test_seasons(self):
+        for day, ok in (("2026-12-30", True), ("2027-01-01", True), ("2027-01-02", False), ("2026-12-20", False)):
+            self.assertEqual(T.in_window("12-28..01-01", datetime.fromisoformat(day)), ok)
+
     def test_sponsored_needs_ads_clearance(self):
         plan = self.engine().plan("178", {**self.reel, "sponsored": True})
         self.assertEqual([c["audio_id"] for c in plan], ["91"])
@@ -201,7 +205,7 @@ class Publishing(Base):
         self.assertEqual(len(self.published), 1)
         self.assertTrue(self.created[0]["video_url"].endswith(self.NOBED))
         audio = json.loads(self.created[0]["audio_configuration"])
-        self.assertEqual((audio["audio_volume"], audio["video_volume"]), (12, 100))
+        self.assertEqual((audio["audio_volume"], audio["video_volume"]), (15, 100))
         self.assertEqual((self.p["status"], self.p["music"]["attached"], self.p["music"]["audio_id"]), ("published", True, audio["audio_id"]))
 
     def test_no_second_track_without_that_version(self):
