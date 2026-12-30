@@ -1,0 +1,39 @@
+{
+  "collected_at_utc": "2026-12-30T13:09:13Z",
+  "note": "null means Instagram did not report it; differences between songs are correlations, not causes",
+  "reels": [
+    {
+      "account": "thedatinglens_",
+      "media_id": "18106284509430164",
+      "content_id": "TDL-F022",
+      "published_at_utc": "2026-12-30T13:02:53+00:00",
+      "content_category": "practical_guidance",
+      "instagram_music": true,
+      "song": {
+        "title": "What A Wonderful World",
+        "artist": "Louis Armstrong",
+        "audio_id": "504545510323499",
+        "audio_type": "music",
+        "is_ads_eligible": false,
+        "genres": [
+          "jazz"
+        ],
+        "profile": "dating_attraction",
+        "tier": "trending",
+        "source": "trending",
+        "rank": 14,
+        "score": 0.9403,
+        "audio_volume": 15,
+        "video_volume": 100
+      },
+      "views": null,
+      "reach": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "avg_watch_time_ms": null,
+      "total_watch_time_ms": null
+    }
+  ]
+}
