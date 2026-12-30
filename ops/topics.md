@@ -36,6 +36,7 @@ scene between two silhouettes at golden hour (bench, rooftop, street, cafe), the
 | 27 | TDL-F028 Law 27: Take the compliment | She says "you're actually really funny": skip "haha, not really", take it ("Thank you. You make it easy.") | approved 2026-12-29 |
 | 28 | TDL-F029 Law 28: Laugh off the slip | Your joke falls flat: skip "sorry, that was dumb, I'm bad at this", laugh at it ("Okay, that one died. Moment of silence.") | approved 2026-12-30 |
 | 29 | TDL-F030 Law 29: Answer with a wink | She asks "what's your type?": skip "I don't really have one", answer with a wink ("People who laugh at their own jokes. So far, so good.") | approved 2026-12-30 |
+| 30 | TDL-F031 Law 30: Have an opinion | She asks "pineapple on pizza, yes or no?": skip "I don't mind, either is fine", pick a side with a smile ("No. And I will die on this hill.") | approved 2026-12-30 |
 
 ## Bank (pick, then move to Used)
 Texting and replies

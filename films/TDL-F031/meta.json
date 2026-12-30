@@ -71,11 +71,16 @@
     "#firstdatetips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-30",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 3 GitHub renders (real voice: 10 lines, 24.2 s of 25.8; licensed music jazz-566129; QC pass). Round 1: the lamp ripple moved into the crane so it is seen (lamps light down the promenade as the camera rises), soft halos without a hard disc edge, the lamp kept whole in the medium shot, cover line no longer repeats the title. Round 2: brighter lamp glow so the signature reads in wide shots. Signature: their lamp clicks on with 'No.', the one beside her as they laugh, then the promenade lights up below. Cover inside grid and feed crops. No study cited: practical advice. src a9ca7ea086f9"
     }
-  ]
+  ],
+  "approved_src_sha": "a9ca7ea086f91c14ace7264b33a88cbded8e7464e7a049e24d8be96720321684"
 }
