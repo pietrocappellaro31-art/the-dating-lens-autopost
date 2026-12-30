@@ -1,0 +1,81 @@
+{
+  "id": "TDL-F030",
+  "version": 1,
+  "style": "dusk",
+  "title": "Law 29: Answer with a wink",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 29,
+  "logline": "A bench on a promenade over the city at golden hour. She asks, half laughing: \"So, what's your type?\" He shrugs, \"I don't really have one,\" and she turns back to the view. Then he answers with a wink: \"People who laugh at their own jokes. So far, so good.\" On \"so far, so good\" one window across the city catches the sun and winks; she laughs and taps his arm, and a ripple of glints runs across the skyline. As the camera rises the city glitters below.",
+  "cover_line": "Don't dodge the question. Answer with a wink.",
+  "cover_title": "Law 29: Answer with a wink",
+  "voice": "af_heart",
+  "voice_speed": 1.0,
+  "music": "warm-632900",
+  "voiceover": [
+    {
+      "text": "She asks: so, what's your type?",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men say: I don't really have one.",
+      "pause": 0.3
+    },
+    {
+      "text": "Safe, and it gives her nothing to play with.",
+      "pause": 0.45
+    },
+    {
+      "text": "Answer with a wink.",
+      "pause": 0.9
+    },
+    {
+      "text": "People who laugh at their own jokes. So far, so good.",
+      "pause": 0.45
+    },
+    {
+      "text": "Honest, playful, and she hears the compliment.",
+      "pause": 0.4
+    },
+    {
+      "text": "A blank answer ends the topic. A playful one invites her in.",
+      "pause": 0.45
+    },
+    {
+      "text": "Don't dodge the question.",
+      "pause": 0.2
+    },
+    {
+      "text": "Answer with a wink.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
+  ],
+  "hook": "What to say when she asks \"what's your type?\": skip \"I don't really have one\" and answer with a wink.",
+  "body": [
+    "\"I don't really have one\" is safe, and it ends the topic on a first date or in texting. There is nothing for her to play with.",
+    "Try: \"People who laugh at their own jokes. So far, so good.\" It is honest, it is playful flirting, and she hears the compliment without you spelling it out."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to say",
+    "first date",
+    "flirting"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#flirtingtips",
+    "#firstdatetips",
+    "#datingadvice"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    }
+  ]
+}
