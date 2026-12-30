@@ -2240,7 +2240,7 @@
       ],
       "cover": "films/TDL-F023/TDL-F023_cover.jpg",
       "caption_file": "build/captions/TDL-F023.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F023",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2251,7 +2251,43 @@
         "caption": "642a352dcc5daccf8007d36da3e4485b4cc3df670f2e1829aea945abf9791215",
         "films/TDL-F023/TDL-F023_nobed.mp4": "6416b261d3743e8e7de81158bfc5477d91cd0f4775a9b51850e3b7e58f63d801"
       },
-      "nobed": "films/TDL-F023/TDL-F023_nobed.mp4"
+      "nobed": "films/TDL-F023/TDL-F023_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-30T17:01:45+00:00",
+      "container_id": "18130584511755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "3771442676501811",
+        "title": "Training Season (Live from the Royal Albert Hall)",
+        "artist": "Dua Lipa",
+        "audio_type": "music",
+        "duration": 220.9,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 12,
+        "genres": [
+          "dream pop",
+          "funktronica",
+          "house music",
+          "indie pop",
+          "pop music",
+          "post-disco",
+          "synth-pop"
+        ],
+        "known": 116,
+        "tier": "trending",
+        "score": 0.8931,
+        "parts": {
+          "trend": 0.89,
+          "relevance": 0.807,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F024-v1",
