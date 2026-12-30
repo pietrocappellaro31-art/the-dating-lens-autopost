@@ -2181,7 +2181,7 @@
       ],
       "cover": "films/TDL-F022/TDL-F022_cover.jpg",
       "caption_file": "build/captions/TDL-F022.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-27-TDL-F022",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2192,7 +2192,36 @@
         "caption": "af4c2e51a9baaa944d1674988c4fc986aabc29d081963e7cea7ae755493dad90",
         "films/TDL-F022/TDL-F022_nobed.mp4": "68f10b1dadfe32978d45d2cd722c59415c06a5989f2ee213aacd735092895804"
       },
-      "nobed": "films/TDL-F022/TDL-F022_nobed.mp4"
+      "nobed": "films/TDL-F022/TDL-F022_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-30T13:01:43+00:00",
+      "container_id": "18130519069755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "audio_id": "504545510323499",
+        "title": "What A Wonderful World",
+        "artist": "Louis Armstrong",
+        "audio_type": "music",
+        "duration": 137.1,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 14,
+        "genres": [
+          "jazz"
+        ],
+        "known": 182,
+        "tier": "trending",
+        "score": 0.9403,
+        "parts": {
+          "trend": 0.87,
+          "relevance": 0.972,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F023-v1",

@@ -1,0 +1,803 @@
+{
+ "trending": {
+  "music": {
+   "account": "thedatinglens_",
+   "fetched_utc": "2026-12-30T13:01:44+00:00",
+   "tracks": [
+    {
+     "audio_id": "370698360073920",
+     "title": "Viva La Vida",
+     "artist": "Coldplay",
+     "audio_type": "music",
+     "duration": 241.4,
+     "is_ads_eligible": false,
+     "rank": 1,
+     "source": "trending"
+    },
+    {
+     "audio_id": "800344256434955",
+     "title": "Ain't In LA",
+     "artist": "ADÉLA",
+     "audio_type": "music",
+     "duration": 184.9,
+     "is_ads_eligible": false,
+     "rank": 2,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1157578668836108",
+     "title": "Angel Of My Dreams",
+     "artist": "JADE",
+     "audio_type": "music",
+     "duration": 197.6,
+     "is_ads_eligible": false,
+     "rank": 3,
+     "source": "trending"
+    },
+    {
+     "audio_id": "29476896421995291",
+     "title": "Champagne Under Christmas",
+     "artist": "minchae777-2",
+     "audio_type": "music",
+     "duration": 164.1,
+     "is_ads_eligible": false,
+     "rank": 4,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1823943161243641",
+     "title": "L'anno che verrà",
+     "artist": "Lucio Dalla",
+     "audio_type": "music",
+     "duration": 266.2,
+     "is_ads_eligible": false,
+     "rank": 5,
+     "source": "trending"
+    },
+    {
+     "audio_id": "183075332408749",
+     "title": "Hedwig's Theme",
+     "artist": "John Williams",
+     "audio_type": "music",
+     "duration": 311.0,
+     "is_ads_eligible": false,
+     "rank": 6,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1198704012730343",
+     "title": "Black and white",
+     "artist": "Kusmanto Chalay",
+     "audio_type": "music",
+     "duration": 241.0,
+     "is_ads_eligible": false,
+     "rank": 7,
+     "source": "trending"
+    },
+    {
+     "audio_id": "929702656684530",
+     "title": "Free Bird",
+     "artist": "MOONLGHT",
+     "audio_type": "music",
+     "duration": 114.5,
+     "is_ads_eligible": false,
+     "rank": 8,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2261645517401537",
+     "title": "Hasta siempre comandante Che Guevara",
+     "artist": "César et le Groupe Temoignage",
+     "audio_type": "music",
+     "duration": 197.0,
+     "is_ads_eligible": false,
+     "rank": 9,
+     "source": "trending"
+    },
+    {
+     "audio_id": "834026479668975",
+     "title": "Unstoppable",
+     "artist": "Sia",
+     "audio_type": "music",
+     "duration": 217.7,
+     "is_ads_eligible": false,
+     "rank": 10,
+     "source": "trending"
+    },
+    {
+     "audio_id": "177891808681018",
+     "title": "Fin ghadi biya a khouy",
+     "artist": "Ahl El Ghiwane",
+     "audio_type": "music",
+     "duration": 349.4,
+     "is_ads_eligible": false,
+     "rank": 11,
+     "source": "trending"
+    },
+    {
+     "audio_id": "3771442676501811",
+     "title": "Training Season (Live from the Royal Albert Hall)",
+     "artist": "Dua Lipa",
+     "audio_type": "music",
+     "duration": 220.9,
+     "is_ads_eligible": false,
+     "rank": 12,
+     "source": "trending"
+    },
+    {
+     "audio_id": "993022931478167",
+     "title": "Febbre da Cavallo",
+     "artist": "Franco Bixio, Fabio Frizzi, Vince Tempera",
+     "audio_type": "music",
+     "duration": 197.6,
+     "is_ads_eligible": false,
+     "rank": 13,
+     "source": "trending"
+    },
+    {
+     "audio_id": "504545510323499",
+     "title": "What A Wonderful World",
+     "artist": "Louis Armstrong",
+     "audio_type": "music",
+     "duration": 137.1,
+     "is_ads_eligible": false,
+     "rank": 14,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1560255296100542",
+     "title": "LET ME BE",
+     "artist": "The Second Voice",
+     "audio_type": "music",
+     "duration": 189.9,
+     "is_ads_eligible": false,
+     "rank": 15,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1183886391162658",
+     "title": "Geeked",
+     "artist": "West Coast 4 Life",
+     "audio_type": "music",
+     "duration": 194.1,
+     "is_ads_eligible": false,
+     "rank": 16,
+     "source": "trending"
+    },
+    {
+     "audio_id": "858417963764061",
+     "title": "STELLE",
+     "artist": "Geolier",
+     "audio_type": "music",
+     "duration": 206.4,
+     "is_ads_eligible": false,
+     "rank": 17,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2172957566799532",
+     "title": "Extraordinary Moment",
+     "artist": "Chilløut, D'Michel Leb",
+     "audio_type": "music",
+     "duration": 64.2,
+     "is_ads_eligible": false,
+     "rank": 18,
+     "source": "trending"
+    },
+    {
+     "audio_id": "515214156369024",
+     "title": "Cuba No Está Sola (2021 Remastered Version)",
+     "artist": "Carlos Puebla Y Sus Tradicionales",
+     "audio_type": "music",
+     "duration": 161.7,
+     "is_ads_eligible": false,
+     "rank": 19,
+     "source": "trending"
+    },
+    {
+     "audio_id": "221845087261671",
+     "title": "Harry Potter",
+     "artist": "William Jacobs",
+     "audio_type": "music",
+     "duration": 80.3,
+     "is_ads_eligible": false,
+     "rank": 20,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1695983871529223",
+     "title": "Benvenuti al Sud",
+     "artist": "Umberto Scipione",
+     "audio_type": "music",
+     "duration": 260.2,
+     "is_ads_eligible": false,
+     "rank": 21,
+     "source": "trending"
+    },
+    {
+     "audio_id": "569044154048742",
+     "title": "Video Games",
+     "artist": "Lana Del Rey",
+     "audio_type": "music",
+     "duration": 282.4,
+     "is_ads_eligible": false,
+     "rank": 22,
+     "source": "trending"
+    },
+    {
+     "audio_id": "596041699747104",
+     "title": "Gangsta's Paradise",
+     "artist": "Coolio, L.V.",
+     "audio_type": "music",
+     "duration": 242.0,
+     "is_ads_eligible": false,
+     "rank": 23,
+     "source": "trending"
+    },
+    {
+     "audio_id": "452443500573853",
+     "title": "Chan Chan (2021 Remaster)",
+     "artist": "Buena Vista Social Club",
+     "audio_type": "music",
+     "duration": 258.3,
+     "is_ads_eligible": false,
+     "rank": 24,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1463260305912799",
+     "title": "My Life,My Rules",
+     "artist": "Ryan Sterling",
+     "audio_type": "music",
+     "duration": 159.2,
+     "is_ads_eligible": false,
+     "rank": 25,
+     "source": "trending"
+    },
+    {
+     "audio_id": "3066000936878288",
+     "title": "is it new years yet?",
+     "artist": "Sabrina Carpenter",
+     "audio_type": "music",
+     "duration": 158.6,
+     "is_ads_eligible": false,
+     "rank": 26,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1693535467348764",
+     "title": "Scatman's World",
+     "artist": "Scatman John",
+     "audio_type": "music",
+     "duration": 225.1,
+     "is_ads_eligible": false,
+     "rank": 27,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1213759944403168",
+     "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+     "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+     "audio_type": "music",
+     "duration": 296.7,
+     "is_ads_eligible": false,
+     "rank": 28,
+     "source": "trending"
+    },
+    {
+     "audio_id": "922731251234261",
+     "title": "Bitter Sweet Symphony",
+     "artist": "The Verve",
+     "audio_type": "music",
+     "duration": 358.7,
+     "is_ads_eligible": false,
+     "rank": 29,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2185070328934272",
+     "title": "Little Moments",
+     "artist": "Nerin",
+     "audio_type": "music",
+     "duration": 125.1,
+     "is_ads_eligible": false,
+     "rank": 30,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1299070119012046",
+     "title": "the person you are trying to reach is chilling in mountains",
+     "artist": "Ankx",
+     "audio_type": "music",
+     "duration": 100.2,
+     "is_ads_eligible": false,
+     "rank": 31,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2163538184479393",
+     "title": "Solace",
+     "artist": "Txmy",
+     "audio_type": "music",
+     "duration": 140.6,
+     "is_ads_eligible": false,
+     "rank": 32,
+     "source": "trending"
+    },
+    {
+     "audio_id": "408954803191644",
+     "title": "Forever Young (2019 Remaster)",
+     "artist": "Alphaville",
+     "audio_type": "music",
+     "duration": 226.0,
+     "is_ads_eligible": false,
+     "rank": 33,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1258821776191042",
+     "title": "Coming Up Roses",
+     "artist": "Harry Styles",
+     "audio_type": "music",
+     "duration": 248.9,
+     "is_ads_eligible": false,
+     "rank": 34,
+     "source": "trending"
+    },
+    {
+     "audio_id": "590138593391744",
+     "title": "O Children",
+     "artist": "Nick Cave & The Bad Seeds",
+     "audio_type": "music",
+     "duration": 402.3,
+     "is_ads_eligible": false,
+     "rank": 35,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2787384618329374",
+     "title": "Tu Mil Jaaye (From \"King\")",
+     "artist": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
+     "audio_type": "music",
+     "duration": 315.0,
+     "is_ads_eligible": false,
+     "rank": 36,
+     "source": "trending"
+    },
+    {
+     "audio_id": "281949936023356",
+     "title": "Celebration",
+     "artist": "Kool & The Gang",
+     "audio_type": "music",
+     "duration": 222.5,
+     "is_ads_eligible": false,
+     "rank": 37,
+     "source": "trending"
+    },
+    {
+     "audio_id": "166273016095004",
+     "title": "Natural",
+     "artist": "Florian Christl",
+     "audio_type": "music",
+     "duration": 151.4,
+     "is_ads_eligible": false,
+     "rank": 38,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1123789570166824",
+     "title": "Walking On A Dream",
+     "artist": "Empire Of The Sun",
+     "audio_type": "music",
+     "duration": 196.2,
+     "is_ads_eligible": false,
+     "rank": 39,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1060424295655488",
+     "title": "Let's Go",
+     "artist": "Jaden Bojsen, David Guetta, Sami Brielle",
+     "audio_type": "music",
+     "duration": 159.6,
+     "is_ads_eligible": false,
+     "rank": 40,
+     "source": "trending"
+    },
+    {
+     "audio_id": "160470464662909",
+     "title": "Come se non fosse stato mai amore",
+     "artist": "Laura Pausini",
+     "audio_type": "music",
+     "duration": 242.2,
+     "is_ads_eligible": false,
+     "rank": 41,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2010048905680499",
+     "title": "Oh la la amour",
+     "artist": "Julio Iglesias",
+     "audio_type": "music",
+     "duration": 223.4,
+     "is_ads_eligible": false,
+     "rank": 42,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1111829537166177",
+     "title": "It's Good To Be Home",
+     "artist": "Jonny Houlihan",
+     "audio_type": "music",
+     "duration": 220.2,
+     "is_ads_eligible": null,
+     "rank": 43,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1012549734039089",
+     "title": "Giving You Everything (Instrumental)",
+     "artist": "Jazmine",
+     "audio_type": "music",
+     "duration": 157.9,
+     "is_ads_eligible": null,
+     "rank": 44,
+     "source": "trending"
+    },
+    {
+     "audio_id": "4386721744899190",
+     "title": "Bring It",
+     "artist": "Mark Rudin",
+     "audio_type": "music",
+     "duration": 62.6,
+     "is_ads_eligible": null,
+     "rank": 45,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1826109161691075",
+     "title": "Awakening Orbit",
+     "artist": "Fellow Travelers",
+     "audio_type": "music",
+     "duration": 62.3,
+     "is_ads_eligible": null,
+     "rank": 46,
+     "source": "trending"
+    },
+    {
+     "audio_id": "567822229681461",
+     "title": "Too Much Fun To Quit",
+     "artist": "Global Genius",
+     "audio_type": "music",
+     "duration": 179.1,
+     "is_ads_eligible": null,
+     "rank": 47,
+     "source": "trending"
+    },
+    {
+     "audio_id": "819984569319987",
+     "title": "Chaco",
+     "artist": "Gunnar Olsen",
+     "audio_type": "music",
+     "duration": 206.6,
+     "is_ads_eligible": null,
+     "rank": 48,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1179765612975342",
+     "title": "Hiking",
+     "artist": "Sleeping Lion",
+     "audio_type": "music",
+     "duration": 179.4,
+     "is_ads_eligible": null,
+     "rank": 49,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1165760628546111",
+     "title": "Rooftop",
+     "artist": "Chela Rivas",
+     "audio_type": "music",
+     "duration": 169.6,
+     "is_ads_eligible": null,
+     "rank": 50,
+     "source": "trending"
+    }
+   ]
+  }
+ },
+ "artists": {
+  "coldplay": {
+   "known": 104,
+   "genres": [
+    "alternative rock",
+    "pop music"
+   ]
+  },
+  "adéla": {
+   "known": 0,
+   "genres": []
+  },
+  "jade": {
+   "known": 0,
+   "genres": []
+  },
+  "minchae777-2": {
+   "known": 0,
+   "genres": []
+  },
+  "lucio dalla": {
+   "known": 45,
+   "genres": [
+    "rock music"
+   ]
+  },
+  "john williams": {
+   "known": 78,
+   "genres": [
+    "contemporary classical music"
+   ]
+  },
+  "kusmanto chalay": {
+   "known": 0,
+   "genres": []
+  },
+  "moonlght": {
+   "known": 0,
+   "genres": []
+  },
+  "césar et le groupe temoignage": {
+   "known": 0,
+   "genres": []
+  },
+  "sia": {
+   "known": 82,
+   "genres": [
+    "electropop",
+    "indie pop"
+   ]
+  },
+  "ahl el ghiwane": {
+   "known": 0,
+   "genres": []
+  },
+  "dua lipa": {
+   "known": 116,
+   "genres": [
+    "dream pop",
+    "funktronica",
+    "house music",
+    "indie pop",
+    "pop music",
+    "post-disco",
+    "synth-pop"
+   ]
+  },
+  "franco bixio": {
+   "known": 0,
+   "genres": []
+  },
+  "louis armstrong": {
+   "known": 182,
+   "genres": [
+    "jazz"
+   ]
+  },
+  "the second voice": {
+   "known": 0,
+   "genres": []
+  },
+  "west coast 4 life": {
+   "known": 0,
+   "genres": []
+  },
+  "geolier": {
+   "known": 14,
+   "genres": [
+    "Italian hip-hop",
+    "hip-hop",
+    "trap music"
+   ]
+  },
+  "chilløut": {
+   "known": 0,
+   "genres": []
+  },
+  "carlos puebla y sus tradicionales": {
+   "known": 0,
+   "genres": []
+  },
+  "william jacobs": {
+   "known": 0,
+   "genres": []
+  },
+  "umberto scipione": {
+   "known": 0,
+   "genres": []
+  },
+  "lana del rey": {
+   "known": 162,
+   "genres": [
+    "baroque pop",
+    "dream pop",
+    "indie pop",
+    "indie rock",
+    "psychedelic pop",
+    "rhythm and blues",
+    "rock music",
+    "sadcore",
+    "slowcore",
+    "trip hop"
+   ]
+  },
+  "coolio": {
+   "known": 63,
+   "genres": [
+    "West Coast hip-hop",
+    "gangsta rap",
+    "pop rap"
+   ]
+  },
+  "buena vista social club": {
+   "known": 29,
+   "genres": [
+    "son cubano"
+   ]
+  },
+  "ryan sterling": {
+   "known": 0,
+   "genres": []
+  },
+  "sabrina carpenter": {
+   "known": 88,
+   "genres": [
+    "contemporary R&B",
+    "country pop",
+    "dance-pop",
+    "electropop",
+    "pop music"
+   ]
+  },
+  "scatman john": {
+   "known": 50,
+   "genres": [
+    "house music",
+    "jazz"
+   ]
+  },
+  "hans zimmer": {
+   "known": 92,
+   "genres": [
+    "film score",
+    "video game music"
+   ]
+  },
+  "the verve": {
+   "known": 42,
+   "genres": [
+    "alternative rock",
+    "psychedelic rock",
+    "space rock"
+   ]
+  },
+  "nerin": {
+   "known": 0,
+   "genres": []
+  },
+  "ankx": {
+   "known": 0,
+   "genres": []
+  },
+  "txmy": {
+   "known": 0,
+   "genres": []
+  },
+  "alphaville": {
+   "known": 41,
+   "genres": [
+    "synth-pop"
+   ]
+  },
+  "harry styles": {
+   "known": 83,
+   "genres": [
+    "Britpop",
+    "pop music",
+    "rock music",
+    "soft rock",
+    "traditional folk music"
+   ]
+  },
+  "nick cave": {
+   "known": 58,
+   "genres": [
+    "alternative rock",
+    "blues",
+    "country music",
+    "garage rock",
+    "gothic rock",
+    "rock music"
+   ]
+  },
+  "sachin-jigar": {
+   "known": 0,
+   "genres": []
+  },
+  "kool": {
+   "known": 0,
+   "genres": []
+  },
+  "florian christl": {
+   "known": 0,
+   "genres": []
+  },
+  "empire of the sun": {
+   "known": 0,
+   "genres": []
+  },
+  "jaden bojsen": {
+   "known": 0,
+   "genres": []
+  },
+  "laura pausini": {
+   "known": 74,
+   "genres": [
+    "pop music",
+    "rock music"
+   ]
+  },
+  "julio iglesias": {
+   "known": 87,
+   "genres": [
+    "French pop",
+    "Italo disco",
+    "Latin ballad",
+    "Latin pop",
+    "adult contemporary music",
+    "country music",
+    "pop music",
+    "soft rock",
+    "traditional pop"
+   ]
+  },
+  "jonny houlihan": {
+   "known": 0,
+   "genres": []
+  },
+  "jazmine": {
+   "known": 0,
+   "genres": []
+  },
+  "mark rudin": {
+   "known": 0,
+   "genres": []
+  },
+  "fellow travelers": {
+   "known": 19,
+   "genres": [
+    "historical romance",
+    "political drama",
+    "political thriller"
+   ]
+  },
+  "global genius": {
+   "known": 0,
+   "genres": []
+  },
+  "gunnar olsen": {
+   "known": 0,
+   "genres": []
+  },
+  "sleeping lion": {
+   "known": 5,
+   "genres": [
+    "public art"
+   ]
+  },
+  "chela rivas": {
+   "known": 0,
+   "genres": []
+  }
+ }
+}
