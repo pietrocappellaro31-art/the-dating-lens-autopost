@@ -33,6 +33,7 @@ A factor without data gives its weight to the others. Performance counts once a 
 Reels, and rises to 20% after 30 music Reels. It is a correlation, not proof. Instagram gives an order, not play counts.
 
 ## Settings: `ops/music.json`
+- `styles.dark_slowed.volumes`: songs under a voice play at 35% in this style (founder, 2026-12-30: louder); other films stay at 15%.
 - `enabled`: the switch. The repo variable `MUSIC_ENABLED=false` also turns it off, without a commit.
 - `channels`: handle -> profile, plus any setting to override for that channel.
 - `profiles`: dating, AI and technology, psychology, self-improvement, cybersecurity, AI money.
