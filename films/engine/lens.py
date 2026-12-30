@@ -100,6 +100,8 @@ def pill(c, s, x, y, t, t0, size=38, hot=False, out=None, rot=-1.5):
         else:
             rr(c, -w / 2, -h / 2, w, h, h * .28, F(BG0)); rr(c, -w / 2, -h / 2, w, h, h * .28, S(IVORY, 4))
         text(c, s, 0, size * .36, size)
+        sh = u(t, t0 + .25, .45)
+        if 0 < sh < 1: c.save(); q = skia.Path(); q.addRoundRect(skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h), h * .28, h * .28); c.clipPath(q, doAntiAlias=True); xx_ = lerp(-w, w, sh); c.drawPath(path([(xx_, -h), (xx_ + h * .7, -h), (xx_ + h * .1, h), (xx_ - h * .6, h)]), F("#FFFFFF", .35)); c.restore()
 
 def bubble(c, s, x, y, t, t0, size=36, hot=False, cps=26, out=None, tail=0, w=None, typed=True):
     """speech bubble whose tail tip sits at (x, y); the text types itself"""
@@ -128,6 +130,19 @@ def cross(c, x, y, r, t, t0, w=22):
     if a > 0: line(c, x - r, y - r * .8, x - r + 2 * r * a, y - r * .8 + 1.6 * r * a, S(WINE, w + 9)); line(c, x - r, y - r * .8, x - r + 2 * r * a, y - r * .8 + 1.6 * r * a, S(GOLD, w * .55))
     if b > 0: line(c, x + r, y - r * .8, x + r - 2 * r * b, y - r * .8 + 1.6 * r * b, S(WINE, w + 9)); line(c, x + r, y - r * .8, x + r - 2 * r * b, y - r * .8 + 1.6 * r * b, S(GOLD, w * .55))
 
+def burst(c, x, y, t, t0, n=14, r=170, d=.6, color=GOLD, seed=0):
+    """a crack of small streaks and dots"""
+    k = (t - t0) / d
+    if not 0 < k < 1: return
+    g = np.random.default_rng(seed)
+    for i in range(n):
+        a = 2 * math.pi * (i + g.random() * .7) / n; q = r * (.6 + .7 * g.random()); r0, r1 = q * eo(k) * .55, q * eo(k); al = 1 - k ** 2
+        if i % 2: line(c, x + r0 * math.cos(a), y + r0 * math.sin(a), x + r1 * math.cos(a), y + r1 * math.sin(a), S(color, 6 * (1 - k) + 1, al))
+        else: c.drawCircle(x + r1 * math.cos(a), y + r1 * math.sin(a) + 90 * k * k, 7 * (1 - k * .6), F(IVORY if i % 4 else color, al))
+def ring(c, x, y, t, t0, r=200, d=.5, color=IVORY):
+    k = (t - t0) / d
+    if 0 < k < 1: c.drawCircle(x, y, r * eo(k), S(color, 9 * (1 - k) + 1, 1 - k))
+
 def heart(s=1.0):
     p = skia.Path(); p.moveTo(0, 34 * s); p.cubicTo(-62 * s, -8 * s, -34 * s, -50 * s, 0, -20 * s); p.cubicTo(34 * s, -50 * s, 62 * s, -8 * s, 0, 34 * s); p.close(); return p
 
@@ -153,6 +168,20 @@ def lens(c, x, y, r, rot=45, glass=.10, a=1.0):
         k = math.sqrt(.5); line(c, r * k, r * k, r * k + r * .75, r * k + r * .75, S("#8A5B17", r * .22)); line(c, r * k, r * k, r * k + r * .75, r * k + r * .75, S(GOLD, r * .12))
         if glass: c.drawCircle(0, 0, r, F(IVORY, glass))
         c.drawCircle(0, 0, r, S(GOLD, r * .11)); c.drawArc(skia.Rect.MakeLTRB(-r * .78, -r * .78, r * .78, r * .78), 195, 50, False, S(IVORY, r * .05, .9))
+
+VOICE = None                                                          # loudness of the narration, 0..1 at 100 Hz (load_voice)
+def load_voice(p):
+    global VOICE
+    import wave
+    if not os.path.exists(p): return
+    with wave.open(p) as f: sr = f.getframerate(); x = np.frombuffer(f.readframes(-1), np.int16).astype(np.float32) / 32768
+    n = sr // 100; e = np.sqrt(np.add.reduceat(x[:len(x) // n * n] ** 2, np.arange(0, len(x) // n * n, n)) / n); VOICE = np.clip(np.convolve(e, np.ones(4) / 4, "same") / np.percentile(e, 92), 0, 1)
+PUNCH = []                                                            # times of the key words: the camera leans in on each
+def punch(t):
+    k = 0.0
+    for p in PUNCH:
+        if 0 <= t - p < .5: k = max(k, min(1, (t - p) / .07) * (1 - (t - p) / .5) ** 2)
+    return k
 
 # ------------------------------------------------------------------ characters: 500 units tall, feet at y=0, head radius 50
 def ik(ax, ay, bx, by, l1, l2, bend):
@@ -193,7 +222,9 @@ def face(c, t, eyes, mouth, brow, look, ink, talk, seed, tilt=0):
         elif brow == "sad": line(c, x - 9, by + (4 if sx < 0 else -3), x + 9, by + (-3 if sx < 0 else 4), S(ink, 4.5))
         elif brow == "flat": line(c, x - 9, by + 2, x + 9, by + 2, S(ink, 4))
     mx, my = lx * 7, 25 + ly * 3
-    if talk: o = abs(osc(t, 4.3, seed)) * .75 + .25; c.drawOval(skia.Rect.MakeLTRB(mx - 8, my - 8 * o, mx + 8, my + 9 * o), F(ink)); return
+    if talk:
+        o = float(VOICE[min(len(VOICE) - 1, int(t * 100 + 3))]) if VOICE is not None else abs(osc(t, 4.3, seed))
+        if o > .12: ww = 13 - 5 * abs(osc(t, 1.7)); c.drawOval(skia.Rect.MakeLTRB(mx - ww, my - 3 - 7 * o, mx + ww, my + 3 + 13 * o), F(ink)); c.drawOval(skia.Rect.MakeLTRB(mx - ww * .55, my + 1 + 5 * o, mx + ww * .55, my + 3 + 11 * o), F("#B5404F", min(1, o * 1.6))); return
     if mouth == "smile": c.drawArc(skia.Rect.MakeLTRB(mx - 15, my - 15, mx + 15, my + 7), 25, 130, False, S(ink, 5))
     elif mouth == "grin":
         p = skia.Path(); p.moveTo(mx - 16, my - 6); p.lineTo(mx + 16, my - 6); p.cubicTo(mx + 14, my + 17, mx - 14, my + 17, mx - 16, my - 6); p.close(); c.drawPath(p, F(ink)); c.drawPath(p, S(ink, 3))
@@ -250,7 +281,8 @@ def fig(c, who, x, y, s=1.0, t=0.0, arm="down", arm2=None, k=0.0, eyes="happy", 
     ol = GOLD if him else mix(G3, IVORY, .25 + .75 * dim); limb = WINED if him else SKIN; ink = "#FFF4DE" if him else mix(G4, IVORY, dim); lw = 4.5
     oc = oc if him else mix(G1, oc, .35 + .65 * dim); hc = hc if him else mix(G1, hc, .35 + .65 * dim); br = osc(t, .42, seed * 1.7) * bob
     hy, sy = -212, -372 + br * 2.5                                # hip, shoulder
-    A = arms(arm, arm2, k)
+    A = arms(arm, arm2, k); lv = 1 if legs in ("stand", "sit") else .4; rot += lv * (1.5 * osc(t, .31, seed * 2.1) + 1.6 * look[0]); headrot += 4.5 * look[0] + 2.4 * osc(t, .47, seed * 1.3)
+    if talk and VOICE is not None: hb = float(VOICE[min(len(VOICE) - 1, int(t * 100))]); headrot += 3.5 * hb * osc(t, .9); br -= 1.6 * hb
     def limbp(pts, w):
         p = skia.Path(); p.moveTo(*pts[0])
         for q in pts[1:]: p.lineTo(*q)
@@ -285,7 +317,7 @@ def fig(c, who, x, y, s=1.0, t=0.0, arm="down", arm2=None, k=0.0, eyes="happy", 
         # head
         with at(c, 0, sy - 76, 1, headrot):
             c.drawCircle(0, 0, 50, S(ol, 2 * lw)); hcol = "#6A1526" if him else SKIN; c.drawCircle(0, 0, 50, F(hcol)); _lid = hcol
-            hair_front(c, hk, hc, ol); face(c, t, eyes, mouth, brow, look, ink, talk, seed)
+            hair_front(c, hk, hc, ol); c.drawArc(skia.Rect.MakeLTRB(-40, -58 if hk != "swept" else -66, 34, 10), 215, 48, False, S(mix(hc, "#FFFFFF", .45), 5, .8)); face(c, t, eyes, mouth, brow, look, ink, talk, seed)
             if who == "her":
                 for q in (-1, 1): c.drawCircle(q * 50, 22, 6, F(IVORY))
         # arms
@@ -333,10 +365,19 @@ def plant(c, x, y, s=1.0, color=G1):
             a = math.radians(-160 + k * 17.5); p = skia.Path(); ex, ey = 150 * math.cos(a), 170 * math.sin(a); p.moveTo(-8, 0); p.quadTo(ex * .45 - 12, ey * .75, ex, ey); p.quadTo(ex * .45 + 14, ey * .55, 8, 0); p.close(); c.drawPath(p, F(color)); c.drawPath(p, S(G3, 2.5, .7))
         c.drawPath(path([(-44, 0), (44, 0), (34, 84), (-34, 84)]), F(G1)); c.drawPath(path([(-44, 0), (44, 0), (34, 84), (-34, 84)]), S(G3, 3))
 
+def near(c, pts=None, shape=None, blur=11):
+    """something dark and out of focus right in front of the camera"""
+    p = shape or path(pts); c.drawPath(p, F("#050406", 1, blur)); c.drawPath(p, S(G3, 5, .55, blur * .8))
+def near_leaves(c, x, y, s, t, side=1):
+    for k in range(6): a = math.radians(-150 + k * 24 + 3 * osc(t, .3, k)); p = skia.Path(); ex, ey = x + side * 420 * s * math.cos(a), y + 430 * s * math.sin(a); p.moveTo(x - 30, y); p.quadTo(lerp(x, ex, .4) - 50 * s, lerp(y, ey, .7), ex, ey); p.quadTo(lerp(x, ex, .5) + 60 * s, lerp(y, ey, .45), x + 40, y); p.close(); near(c, shape=p)
+def near_crowd(c, xs, t, y=1120, up=True):
+    for i, x in enumerate(xs):
+        j = 16 * abs(osc(t, 1.1, i * 1.3)); p = skia.Path(); p.addCircle(x, y - 120 - j, 92); p.addRoundRect(skia.Rect.MakeLTRB(x - 170, y - 40 - j, x + 170, y + 500), 90, 90); near(c, shape=p, blur=13)
+
 # ------------------------------------------------------------------ scenes, camera, finish
 class Scene:
     """bg(c): still scenery, cached, parallax depth .62 | draw(c, t): everything that moves | cam: [(t, (cx, cy, zoom, rot)), ...]"""
-    def __init__(s, t0, bg, draw, cam, into="whip", d=1, depth=.62, blur=2.0, over=None): s.over = over; s.t0, s.bg, s.draw, s.cam, s.into, s.d, s.depth, s.blur = t0, bg, draw, cam, into, d, depth, blur
+    def __init__(s, t0, bg, draw, cam, into="whip", d=1, depth=.62, blur=2.0, over=None, fg=None): s.over, s.fg = over, fg; s.t0, s.bg, s.draw, s.cam, s.into, s.d, s.depth, s.blur = t0, bg, draw, cam, into, d, depth, blur
 
 _bgc = {}
 OX, OY, BW, BH = 560, 420, 1920 + 1120, 1080 + 840
@@ -350,22 +391,23 @@ def _bg(sc):
     return _bgc[k]
 
 def draw_scene(c, sc, t, ox=0.0, oy=0.0, zoom=1.0, rot=0.0, over=False):
-    cx, cy, z, r = key(t, sc.cam); cx += 7 * osc(t, .13, 1) + ox; cy += 5 * osc(t, .17, 2) + oy; r += .45 * osc(t, .11, .5) + rot; z *= zoom * (1 + .006 * osc(t, .09))
+    cx, cy, z, r = key(t, sc.cam); cx += 7 * osc(t, .13, 1) + ox; cy += 5 * osc(t, .17, 2) + oy; r += .45 * osc(t, .11, .5) + rot; z *= zoom * (1 + .010 * osc(t, .21)) * (1 + .055 * punch(t)); cx += 9 * osc(t, .29, 2); cy += 6 * osc(t, .37, 1)
     if over: c.save(); c.translate(W / 2, H / 2); c.rotate(r); c.scale(z, z); c.translate(-cx, -cy); sc.over(c, t); c.restore(); return
     c.save(); c.translate(W / 2, H / 2); d = sc.depth; zb = 1 + (z - 1) * d; zb = max(zb, .75); c.rotate(r); c.scale(zb, zb); c.translate(-W / 2 - (cx - W / 2) * d, -H / 2 - (cy - H / 2) * d)
     c.drawImage(_bg(sc), -OX, -OY, skia.SamplingOptions(skia.FilterMode.kLinear)); c.restore()
     c.save(); c.translate(W / 2, H / 2); c.rotate(r); c.scale(z, z); c.translate(-cx, -cy); sc.draw(c, t); c.restore()
+    if sc.fg: c.save(); c.translate(W / 2, H / 2); c.rotate(r); zf = 1 + (z - 1) * 1.7; c.scale(zf, zf); c.translate(-W / 2 - (cx - W / 2) * 1.9, -H / 2 - (cy - H / 2) * 1.5); sc.fg(c, t); c.restore()
 
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-VIG = np.clip(1.10 - .62 * (((xx - W / 2) / (W * .62)) ** 2 + ((yy - H * .47) / (H * .72)) ** 2) ** 1.15, .16, 1)
-VIG *= 1 - .45 * np.clip((yy - H * .84) / (H * .16), 0, 1); VIG = VIG[..., None].astype(np.float32)
+VIG = np.clip(1.10 - .62 * (((xx - W / 2) / (W * .62)) ** 2 + ((yy - H * .47) / (H * .72)) ** 2) ** 1.15, .24, 1)
+VIG *= 1 - .34 * np.clip((yy - H * .84) / (H * .16), 0, 1); VIG = VIG[..., None].astype(np.float32)
 GRAIN = [cv2.GaussianBlur(np.random.default_rng(i).normal(0, 1, (H, W)).astype(np.float32), (0, 0), .7)[..., None] * 3.4 for i in range(4)]
 
 def finish(a, i):
     """neon bloom, vignette, grain. a: HxWx3 uint8"""
     s = cv2.resize(a, (W // 4, H // 4), interpolation=cv2.INTER_AREA).astype(np.float32); m = np.clip((s.max(2, keepdims=True) - 105) / 120, 0, 1); s *= m
     b = cv2.GaussianBlur(s, (0, 0), 3.2) * .50 + cv2.GaussianBlur(s, (0, 0), 13) * .34; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR)
-    x = a.astype(np.float32); x = x + b * (1 - x / 290); return np.clip(x * VIG + GRAIN[i % 4], 0, 255)
+    x = a.astype(np.float32); x = x + 9 * np.clip(1 - x / 60, 0, 1) * np.array([1.0, .92, 1.08], np.float32); x = x + b * (1 - x / 290); return np.clip(x * VIG + GRAIN[i % 4], 0, 255)
 
 def dust(c, t):
     for i in range(26):

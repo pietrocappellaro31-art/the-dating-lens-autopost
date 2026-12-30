@@ -15,25 +15,35 @@ def noise(d, lo, hi): x = flt(rng.normal(0, 1, int(d * SR)), lo, hi); return x /
 def glide(f0, f1, d, p=1.0): x = T(d) / d; return np.sin(2 * np.pi * np.cumsum(f0 + (f1 - f0) * x ** p) / SR)
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def pluck(m, d=.5, br=6): x = T(d); f = hz(m); return sum(np.sin(2 * np.pi * f * k * x) * np.exp(-x * (br + 5 * k)) / k ** 1.3 for k in range(1, 7)) * np.minimum(1, x / .002)
-# ---- music: a sly minor groove, 96 bpm; it opens into the relative major when the door opens
-B = 60 / 96; bar = 4 * B; chords = [(45, [57, 60, 64, 67]), (41, [57, 60, 65, 69]), (38, [57, 62, 65, 69]), (40, [56, 59, 64, 68])]; major = [(41, [57, 60, 65, 69]), (43, [59, 62, 67, 71]), (48, [60, 64, 67, 72]), (48, [60, 64, 67, 71])]
-kick = glide(120, 42, .28, .35) * np.exp(-T(.28) * 14); snap = noise(.12, 1100, 5200) * np.exp(-T(.12) * 42); hat = noise(.05, 6500, 14000) * np.exp(-T(.05) * 90)
-k = 0
-while k * bar < F.DUR:
-    b0 = k * bar; root, ch = (major if b0 >= S[11] - .4 else chords)[k % 4]; full = b0 > S[2] - bar / 2
-    for q in (0, 1.5, 2.5): x = T(.42); add(mus, (np.sin(2 * np.pi * hz(root) * x) + .35 * np.sin(4 * np.pi * hz(root) * x) + .12 * np.sin(6 * np.pi * hz(root) * x)) * np.exp(-x * 5) * np.minimum(1, x / .006), b0 + q * B, .30)
-    for j, n in enumerate([0, 2, 1, 3, 2, 1, 3, 2]): add(mus, pluck(ch[n] + (12 if j in (3, 6) else 0)), b0 + j * B / 2, .085 if j % 2 else .11, .45 * (-1) ** j)
-    for j in range(4): add(mus, kick, b0 + j * B, .42 if j % 2 == 0 else (.28 if full else 0))
-    for j in (1, 3): add(mus, snap, b0 + j * B, .13, .1)
-    if full:
-        for j in range(8): add(mus, hat, b0 + (j + (.12 if j % 2 else 0)) * B / 2, .028 if j % 2 else .045, .3)
-    x = T(bar + .4); pad = sum(np.sin(2 * np.pi * hz(n) * x + .5 * np.sin(2 * np.pi * .2 * x + n)) for n in ch) * np.minimum(1, x / .5) * np.minimum(1, (bar + .4 - x) / .4); add(mus, pad, b0, .016, -.3); add(mus, np.roll(pad, 700), b0, .016, .3); k += 1
+# ---- music: an original slowed, dark bed: sliding distorted 808, a detuned cowbell line, choir haze, half-time clap. F minor, 98 bpm in half time
+B = 60 / 98; bar = 4 * B; roots = [29, 29, 25, 27]; RIFF = [(0, 65), (.75, 68), (1.5, 72), (2, 70), (2.75, 68), (3.5, 67)]; RIFF2 = [(0, 65), (.75, 68), (1.5, 73), (2, 72), (2.75, 68), (3.25, 70), (3.5, 67)]
+def bell808(m, d=.75):                                    # two detuned squares through a band, like a pitched-down drum machine
+    x = T(d); f = hz(m - 12) * (1 + .004 * np.sin(2 * np.pi * 4.6 * x)); ph = 2 * np.pi * np.cumsum(f) / SR
+    y = np.tanh(3 * np.sin(ph)) + .7 * np.tanh(3 * np.sin(ph * 1.503)); return flt(y, 260, 2600) * np.exp(-x * 5.2) * np.minimum(1, x / .003)
+def sub808(m0, m1, d): x = T(d); f = hz(m0) + (hz(m1) - hz(m0)) * np.clip((x - d * .62) / (d * .2), 0, 1); f = f * (1 + 1.6 * np.exp(-x * 55)); return np.tanh(2.6 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.minimum(1, x / .004) * np.exp(-x * 1.15) * np.clip((d - x) / .05, 0, 1)
+clap = sum(np.pad(noise(.16, 900, 4800) * np.exp(-T(.16) * 30), (int(o * SR), int(.03 * SR) - int(o * SR))) for o in (0, .012, .026)); hat = noise(.04, 7000, 13000) * np.exp(-T(.04) * 100); bl = {m: bell808(m) for m in {n for _, n in RIFF + RIFF2} | {77, 60}}
+drop = S[1]; lead = np.zeros((N, 2)); k = 0; t00 = drop - 2 * bar                                  # the beat lands exactly on the cut after "chase her"
+while t00 + k * bar < F.DUR:
+    b0 = t00 + k * bar; R = roots[k % 4]; hit = b0 >= drop - .01
+    if hit: add(mus, sub808(R + 12, R + 12, B * 1.45), b0, .50); add(mus, sub808(R + 12, R + 12 + (3 if k % 2 else -2), B * 2.2), b0 + 1.75 * B, .46)
+    if hit:
+        add(mus, clap, b0 + 2 * B, .30, .05)
+        for q in range(8): add(mus, hat, b0 + q * B / 2, .055 if q % 2 == 0 else .03, .25)
+        for q in range(3): add(mus, hat, b0 + 3.5 * B + q * B / 6, .03, -.25)
+    for q, m in (RIFF2 if k % 2 else RIFF): add(lead, bl[m], b0 + q * B, .115 if hit else .075, .25 * (-1) ** int(q * 2))
+    x = T(bar * 1.15)
+    for v_, m in enumerate((R + 36, R + 43, R + 48, R + 51 if k % 4 < 2 else R + 52)): add(mus, flt(sum(np.sin(2 * np.pi * hz(m) * h * x * (1 + .0015 * (v_ - 1)) + 1.1 * np.sin(2 * np.pi * .23 * x + v_)) / h ** 1.6 for h in (1, 2, 3)), 150, 1500) * np.sin(np.pi * np.clip(x / x[-1], 0, 1)) ** .6, b0, .030, .5 * (-1) ** v_)
+    k += 1
+wet = np.zeros_like(lead)                                 # a long dark room on the lead
+for i_, d_ in enumerate((.053, .097, .171, .283, .431, .617, .853, 1.13)): q = int(d_ * SR); wet[q:] += lead[:-q, ::(1 if i_ % 2 else -1)] * .52 * .80 ** i_
+mus += lead + np.stack([flt(wet[:, 0], 200, 2200), flt(wet[:, 1], 200, 2200)], 1); mus += np.stack([noise(F.DUR + .01, 400, 5000)[:N], noise(F.DUR + .01, 400, 5000)[:N]], 1) * .010
+mus = np.stack([flt(mus[:, 0], 32, 7000), flt(mus[:, 1], 32, 7000)], 1); mus /= np.percentile(np.abs(mus), 99.5) / .55
 # ---- foley
 def whoosh(at, g=.22, d=.5, up=True): x = T(d); e = np.sin(np.pi * np.clip(x / d, 0, 1)) ** 2.2; add(sfx, (noise(d, 250, 1500) * (1 - x / d) + noise(d, 1200, 6000) * (x / d)) * e, at - d * .5, g, 0)
 def pop(at, g=.16, f=520): add(sfx, glide(f, f * 1.9, .07) * np.exp(-T(.07) * 38), at, g)
 def tick(at, g=.05): add(sfx, noise(.018, 2200, 9000) * np.exp(-T(.018) * 190), at, g, rng.uniform(-.2, .2))
 def typing(at, n, cps, g=.05): [tick(at + i / cps + rng.uniform(0, .01), g) for i in range(n)]
-def bell(at, m, g=.09, d=1.2): x = T(d); add(sfx, sum(np.sin(2 * np.pi * hz(m) * r * x) * np.exp(-x * (3.5 + 3 * r)) / r for r in (1, 2.76, 5.4)), at, g)
+def bell(at, m, g=.09, d=1.2): x = T(d); add(sfx, sum(np.sin(2 * np.pi * hz(m) * r * x) * np.exp(-x * (8 + 4 * r)) / r for r in (1, 2.76, 5.4)), at, g * .7)
 def thud(at, g=.5, f=95): add(sfx, glide(f, 38, .22, .4) * np.exp(-T(.22) * 17) + .25 * noise(.22, 150, 900) * np.exp(-T(.22) * 34), at, g)
 def buzz(at, g=.12): x = T(.3); add(sfx, np.sign(np.sin(2 * np.pi * 116 * x)) * .5 * np.exp(-x * 7) + np.sign(np.sin(2 * np.pi * 123 * x)) * .5 * np.exp(-x * 7), at, g)
 for s, sc in zip(S[1:], F.SC[1:]):
@@ -58,12 +68,14 @@ d = w(15, 0) - .1; x = T(.6); add(sfx, np.sin(2 * np.pi * np.cumsum(170 + 60 * n
 x = T(.8); add(sfx, noise(.8, 1500, 9000) * (x / .8) ** 3, S[12] - .8, .13); thud(S[12], .5, 80); [bell(S[12] + .05 + i * .03, m, .05, 2.2) for i, m in enumerate((72, 79, 84))]
 pop(w(16, 1) + .12, .2, 460); [pop(w(16, 4) + i * .16, .11, 520 + 70 * i) for i in range(4)]; [bell(w(16, 8) + i * .06, m, .045, 2) for i, m in enumerate((84, 88, 91, 96))]
 # ---- balance
-g = np.ones(N); seg = lambda a, b, v: np.interp(t, [a - .06, a, b, b + .25], [1, v, v, 1]); g *= seg(c + .02, S[1] - .05, .12) * seg(fall, fall + .62, .15) * seg(tp - .28, tp - .02, .2) * seg(w(14, 6) + .28, S[11] - .1, .3); g *= np.clip((F.DUR - t) / 1.0, 0, 1)
+# more weight on the big moments
+[thud(x_, .55, 70) for x_ in (S[1], S[4], S[9])]; g = np.ones(N); seg = lambda a, b, v: np.interp(t, [a - .06, a, b, b + .25], [1, v, v, 1]); g *= seg(c + .02, S[1] - .08, .05) * seg(fall, fall + .62, .15) * seg(tp - .28, tp - .02, .2) * seg(w(14, 6) + .28, S[11] - .1, .3); g *= np.clip((F.DUR - t) / 1.0, 0, 1)
 vw = wave.open(os.path.join(F.HERE, "voice.wav")); v = np.frombuffer(vw.readframes(-1), np.int16) / 32768; v = np.interp(np.arange(int(len(v) * 2)) / 2, np.arange(len(v)), v); V = np.zeros(N); V[:min(N, len(v))] = v[:N]; V = flt(V, 75, 11500); V = V + .22 * flt(V, 2200, 6500); V = np.tanh(V * 1.5) / 1.35
 e = np.zeros(N)
 for ln in F.LN: e[int(ln["start"] * SR):int((ln["end"] + .08) * SR)] = 1
-e = np.convolve(np.pad(e, 3000), np.ones(6000) / 6000, "same")[3000:-3000]; duck = 1 - .74 * e; sd = 1 - .64 * e
-bed = (mus * g[:, None] * duck[:, None]) * .74 + sfx * sd[:, None] * .95; x = bed + V[:, None] * .95
-r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[e > .9] ** 2)) + 1e-9); print("voice over bed while speaking: %.1f dB" % (r(np.stack([V * .95] * 2, 1)) - r(bed)))
-x = x / np.abs(x).max() * .9; out = sys.argv[1]
+e = np.convolve(np.pad(e, 3000), np.ones(6000) / 6000, "same")[3000:-3000]; duck = 1 - .78 * e; sd = 1 - .64 * e
+bed = (mus * g[:, None] * duck[:, None]) * .62 + sfx * sd[:, None] * .95; x = bed + V[:, None] * .95
+r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[e > .9] ** 2)) + 1e-9); sb = lambda a: flt(a.mean(1), 250, 4500)[:, None]; print("voice over bed while speaking, speech band: %.1f dB, all: %.1f dB" % (r(sb(np.stack([V * .95] * 2, 1))) - r(sb(bed)), r(np.stack([V * .95] * 2, 1)) - r(bed)))
+nb = sfx * sd[:, None] * .95 + V[:, None] * .95; k_ = .9 / np.abs(x).max(); x = x * k_; nb = nb * k_; out = sys.argv[1]
+with wave.open(out.replace(".wav", "_nobed.wav"), "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(nb, -1, 1) * 32767).astype(np.int16).tobytes())   # for an Instagram song
 with wave.open(out, "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((x * 32767).astype(np.int16).tobytes())
