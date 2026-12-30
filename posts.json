@@ -2189,8 +2189,10 @@
       "asset_hashes": {
         "films/TDL-F022/TDL-F022.mp4": "84580ce49106aa5cb6056c910cc4d69ba3874e6c0bd135da0a9da9deb31e032c",
         "films/TDL-F022/TDL-F022_cover.jpg": "ddc86b4e0b189c38aa67c4a23c8546610654ebc7a1dc810e96c189ac5d352139",
-        "caption": "af4c2e51a9baaa944d1674988c4fc986aabc29d081963e7cea7ae755493dad90"
-      }
+        "caption": "af4c2e51a9baaa944d1674988c4fc986aabc29d081963e7cea7ae755493dad90",
+        "films/TDL-F022/TDL-F022_nobed.mp4": "68f10b1dadfe32978d45d2cd722c59415c06a5989f2ee213aacd735092895804"
+      },
+      "nobed": "films/TDL-F022/TDL-F022_nobed.mp4"
     },
     {
       "id": "TDL-F023-v1",
@@ -2214,8 +2216,10 @@
       "asset_hashes": {
         "films/TDL-F023/TDL-F023.mp4": "34ff901061d798ff8b7496ba00a33b06489b1acd84ed44a49f4a72309f5d644b",
         "films/TDL-F023/TDL-F023_cover.jpg": "3dd2f168a2ea2231268ceba25c5d048dc3cd4a4a7dbd717311d09282000e1c03",
-        "caption": "642a352dcc5daccf8007d36da3e4485b4cc3df670f2e1829aea945abf9791215"
-      }
+        "caption": "642a352dcc5daccf8007d36da3e4485b4cc3df670f2e1829aea945abf9791215",
+        "films/TDL-F023/TDL-F023_nobed.mp4": "6416b261d3743e8e7de81158bfc5477d91cd0f4775a9b51850e3b7e58f63d801"
+      },
+      "nobed": "films/TDL-F023/TDL-F023_nobed.mp4"
     },
     {
       "id": "TDL-F024-v1",
@@ -2239,8 +2243,10 @@
       "asset_hashes": {
         "films/TDL-F024/TDL-F024.mp4": "ab98cb77754576a53a512efb22cb02b77eb6c69a72bc4155cebc710b3d689277",
         "films/TDL-F024/TDL-F024_cover.jpg": "971d820d129ab062ef99700e6627c8db102a8fbf4310bf85fbd7befee88aaaa8",
-        "caption": "fe68fdbce31ae8fbced01b4640b2649ff17eba623a4de8fce0582b9865e8d3d7"
-      }
+        "caption": "fe68fdbce31ae8fbced01b4640b2649ff17eba623a4de8fce0582b9865e8d3d7",
+        "films/TDL-F024/TDL-F024_nobed.mp4": "a1c817cf6aed3347d75ac889594943177dfebf70ae413fe7b4a2a6e6a5c600bc"
+      },
+      "nobed": "films/TDL-F024/TDL-F024_nobed.mp4"
     },
     {
       "id": "TDL-F025-v1",
@@ -2264,8 +2270,10 @@
       "asset_hashes": {
         "films/TDL-F025/TDL-F025.mp4": "d4fcfcd2eca0b4560c707c162defb4d550fb0caa216f6df8bf262ce7327dfa86",
         "films/TDL-F025/TDL-F025_cover.jpg": "dd47c86676c8ae7f7e3dd312f15de857eb7dad4bee8f6e8759002b4e0af920b0",
-        "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8"
-      }
+        "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8",
+        "films/TDL-F025/TDL-F025_nobed.mp4": "7194e0fe67a2a9ad5988e625a686661fcb605a8021c66526e3b11b09b07115a6"
+      },
+      "nobed": "films/TDL-F025/TDL-F025_nobed.mp4"
     },
     {
       "id": "TDL-F026-v1",
@@ -2289,8 +2297,10 @@
       "asset_hashes": {
         "films/TDL-F026/TDL-F026.mp4": "e8a161a9b76ee2f4376dc5d5db5ad8cfc7dea58851ca9da797b49130d77b3bc5",
         "films/TDL-F026/TDL-F026_cover.jpg": "c0028e58d6c1cb421d8b6c88da802fc3958ad1cf1f19ff87dbcb6552ad2e87c0",
-        "caption": "f0a64c9365d13b4debadc516c1cdaf2b448acb0f83989624f5ba957e79bfb070"
-      }
+        "caption": "f0a64c9365d13b4debadc516c1cdaf2b448acb0f83989624f5ba957e79bfb070",
+        "films/TDL-F026/TDL-F026_nobed.mp4": "62077230c15d94901fd7287e57cd2160048cb3aff6dab39793d246cc3effbf93"
+      },
+      "nobed": "films/TDL-F026/TDL-F026_nobed.mp4"
     },
     {
       "id": "TDL-F027-v1",
@@ -2314,8 +2324,10 @@
       "asset_hashes": {
         "films/TDL-F027/TDL-F027.mp4": "44ca99932d99dc6282e0b4b39901874ea1ea908456546f6aa91bb9d55d99508b",
         "films/TDL-F027/TDL-F027_cover.jpg": "745c1580a7316a99652dad63e7afded2157350586ce79cf314bfb3654153ca85",
-        "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b"
-      }
+        "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b",
+        "films/TDL-F027/TDL-F027_nobed.mp4": "776acf1aa612e15b5b27e47cc6cad843583610f885ad62fc5012bab711e5b994"
+      },
+      "nobed": "films/TDL-F027/TDL-F027_nobed.mp4"
     },
     {
       "id": "TDL-F028-v1",
@@ -2339,8 +2351,10 @@
       "asset_hashes": {
         "films/TDL-F028/TDL-F028.mp4": "884dbc0887d67b53c0076d6ffbe29216ec999554d4d6fcf7d367d9316098bb33",
         "films/TDL-F028/TDL-F028_cover.jpg": "01918cf7e02d17e3da51a18f219e6dd3915daef22086989c112659088acbae33",
-        "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997"
-      }
+        "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997",
+        "films/TDL-F028/TDL-F028_nobed.mp4": "28288147746795f80e29d383ce9b7bd0e94ccf678e14d0a6cb8967d8f8d36ac5"
+      },
+      "nobed": "films/TDL-F028/TDL-F028_nobed.mp4"
     },
     {
       "id": "TDL-F029-v1",
@@ -2364,8 +2378,10 @@
       "asset_hashes": {
         "films/TDL-F029/TDL-F029.mp4": "fa891165094c264643128ae069e75a92bd8de22552a1b254ebea4acb7e54945e",
         "films/TDL-F029/TDL-F029_cover.jpg": "b4b2019234176054bbaf5f8855ef53cc98be252bac1eb61818e34915e3ec1628",
-        "caption": "c5e3a41049ba8e4810b43de1d0f86d9b74617b693eaa3d4543d5201d57521f27"
-      }
+        "caption": "c5e3a41049ba8e4810b43de1d0f86d9b74617b693eaa3d4543d5201d57521f27",
+        "films/TDL-F029/TDL-F029_nobed.mp4": "c9b965d12cf11ccf3c8452e4227849b19b911785dd82bde00c883cdbd7758fcf"
+      },
+      "nobed": "films/TDL-F029/TDL-F029_nobed.mp4"
     },
     {
       "id": "TDL-F030-v1",
@@ -2389,8 +2405,10 @@
       "asset_hashes": {
         "films/TDL-F030/TDL-F030.mp4": "e32cc22f6be1c02e0ea0f6808fa23596a25c1dc41168b879dab9c7a411b876b3",
         "films/TDL-F030/TDL-F030_cover.jpg": "e63d9448368dc79378e7b9f49c286d1cf7c83ea8a700756484b3420c36cefd24",
-        "caption": "3c9cd0f13e8e37633fe71fc55f34d456bc8ac21796b673b2103f24abebe74d92"
-      }
+        "caption": "3c9cd0f13e8e37633fe71fc55f34d456bc8ac21796b673b2103f24abebe74d92",
+        "films/TDL-F030/TDL-F030_nobed.mp4": "d4f8cdef41d5ae03dd1e4b809161e3c276c90ed1d8767aed50035fedefff5ba8"
+      },
+      "nobed": "films/TDL-F030/TDL-F030_nobed.mp4"
     }
   ]
 }
