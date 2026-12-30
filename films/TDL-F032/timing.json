@@ -1,830 +1,932 @@
 {
  "voice": "am_michael",
- "end": 39.333,
+ "speed": 0.96,
+ "duration": 38.965,
  "lines": [
   {
    "text": "If I wanted her to fall for me,",
    "start": 0.12,
-   "end": 2.015,
+   "end": 2.012,
    "words": [
     {
      "w": "If",
+     "word": "If",
      "page": 0,
      "key": false,
-     "start": 0.169,
-     "end": 0.319
+     "start": 0.12,
+     "end": 0.269
     },
     {
      "w": "I",
+     "word": "I",
      "page": 0,
      "key": false,
-     "start": 0.369,
-     "end": 0.519
+     "start": 0.269,
+     "end": 0.482
     },
     {
      "w": "wanted",
+     "word": "wanted",
      "page": 0,
      "key": false,
-     "start": 0.594,
-     "end": 0.894
+     "start": 0.482,
+     "end": 0.844
     },
     {
      "w": "her",
+     "word": "her",
      "page": 1,
      "key": false,
-     "start": 0.944,
-     "end": 1.069
+     "start": 0.844,
+     "end": 1.019
     },
     {
      "w": "to",
+     "word": "to",
      "page": 1,
      "key": false,
-     "start": 1.119,
-     "end": 1.194
+     "start": 1.019,
+     "end": 1.157
     },
     {
      "w": "fall",
+     "word": "fall",
      "page": 1,
      "key": true,
-     "start": 1.269,
-     "end": 1.519
+     "start": 1.157,
+     "end": 1.482
     },
     {
      "w": "for",
+     "word": "for",
      "page": 2,
      "key": false,
-     "start": 1.594,
-     "end": 1.719
+     "start": 1.482,
+     "end": 1.669
     },
     {
      "w": "me,",
+     "word": "me,",
      "page": 2,
      "key": false,
-     "start": 1.769,
-     "end": 2.015
+     "start": 1.669,
+     "end": 2.012
     }
    ]
   },
   {
    "text": "I wouldn't chase her.",
-   "start": 2.115,
-   "end": 3.314,
+   "start": 2.112,
+   "end": 3.298,
    "words": [
     {
      "w": "I",
+     "word": "I",
      "page": 0,
      "key": false,
-     "start": 2.183,
-     "end": 2.308
+     "start": 2.112,
+     "end": 2.254
     },
     {
      "w": "wouldn't",
+     "word": "wouldn't",
      "page": 0,
      "key": false,
-     "start": 2.358,
-     "end": 2.558
+     "start": 2.254,
+     "end": 2.517
     },
     {
      "w": "chase",
+     "word": "chase",
      "page": 1,
      "key": true,
-     "start": 2.633,
-     "end": 2.983
+     "start": 2.517,
+     "end": 2.93
     },
     {
      "w": "her.",
+     "word": "her.",
      "page": 1,
      "key": false,
-     "start": 3.033,
-     "end": 3.314
+     "start": 2.93,
+     "end": 3.298
     }
    ]
   },
   {
    "text": "Everyone's already in her inbox.",
-   "start": 3.844,
-   "end": 5.9,
+   "start": 3.828,
+   "end": 5.859,
    "words": [
     {
      "w": "Everyone's",
+     "word": "Everyone's",
      "page": 0,
      "key": false,
-     "start": 3.915,
-     "end": 4.39
+     "start": 3.828,
+     "end": 4.337
     },
     {
      "w": "already",
+     "word": "already",
      "page": 1,
      "key": true,
-     "start": 4.465,
-     "end": 4.965
+     "start": 4.337,
+     "end": 4.875
     },
     {
      "w": "in",
+     "word": "in",
      "page": 2,
      "key": false,
-     "start": 5.015,
-     "end": 5.065
+     "start": 4.875,
+     "end": 4.962
     },
     {
      "w": "her",
+     "word": "her",
      "page": 2,
      "key": false,
-     "start": 5.09,
-     "end": 5.19
+     "start": 4.962,
+     "end": 5.112
     },
     {
      "w": "inbox.",
+     "word": "inbox.",
      "page": 2,
      "key": false,
-     "start": 5.265,
-     "end": 5.9
+     "start": 5.112,
+     "end": 5.859
     }
    ]
   },
   {
    "text": "I'd build a week she'd want to join.",
-   "start": 6.33,
-   "end": 8.242,
+   "start": 6.289,
+   "end": 8.171,
    "words": [
     {
      "w": "I'd",
+     "word": "I'd",
      "page": 0,
      "key": false,
-     "start": 6.392,
-     "end": 6.567
+     "start": 6.289,
+     "end": 6.488
     },
     {
      "w": "build",
+     "word": "build",
      "page": 0,
      "key": false,
-     "start": 6.642,
-     "end": 6.867
+     "start": 6.488,
+     "end": 6.775
     },
     {
      "w": "a",
+     "word": "a",
      "page": 1,
      "key": false,
-     "start": 6.917,
-     "end": 6.967
+     "start": 6.775,
+     "end": 6.9
     },
     {
      "w": "week",
+     "word": "week",
      "page": 1,
      "key": true,
-     "start": 7.067,
-     "end": 7.317
+     "start": 6.9,
+     "end": 7.225
     },
     {
      "w": "she'd",
+     "word": "she'd",
      "page": 2,
      "key": false,
-     "start": 7.367,
-     "end": 7.467
+     "start": 7.225,
+     "end": 7.375
     },
     {
      "w": "want",
+     "word": "want",
      "page": 2,
      "key": false,
-     "start": 7.517,
-     "end": 7.642
+     "start": 7.375,
+     "end": 7.538
     },
     {
      "w": "to",
+     "word": "to",
      "page": 3,
      "key": false,
-     "start": 7.667,
-     "end": 7.742
+     "start": 7.538,
+     "end": 7.663
     },
     {
      "w": "join.",
+     "word": "join.",
      "page": 3,
      "key": true,
-     "start": 7.817,
-     "end": 8.242
+     "start": 7.663,
+     "end": 8.171
     }
    ]
   },
   {
    "text": "Monday, I cook for friends.",
-   "start": 8.692,
-   "end": 10.388,
+   "start": 8.621,
+   "end": 10.29,
    "words": [
     {
      "w": "Monday,",
+     "word": "Monday,",
      "page": 0,
      "key": true,
-     "start": 8.808,
-     "end": 9.258
+     "start": 8.662,
+     "end": 9.087
     },
     {
      "w": "I",
+     "word": "I",
      "page": 1,
      "key": false,
-     "start": 9.308,
-     "end": 9.408
+     "start": 9.124,
+     "end": 9.262
     },
     {
      "w": "cook",
+     "word": "cook",
      "page": 1,
      "key": false,
-     "start": 9.458,
-     "end": 9.633
+     "start": 9.262,
+     "end": 9.487
     },
     {
      "w": "for",
+     "word": "for",
      "page": 2,
      "key": false,
-     "start": 9.683,
-     "end": 9.758
+     "start": 9.487,
+     "end": 9.624
     },
     {
      "w": "friends.",
+     "word": "friends.",
      "page": 2,
      "key": false,
-     "start": 9.833,
-     "end": 10.388
+     "start": 9.624,
+     "end": 10.29
     }
    ]
   },
   {
    "text": "Wednesday, I climb.",
-   "start": 10.768,
-   "end": 12.094,
+   "start": 10.67,
+   "end": 11.907,
    "words": [
     {
      "w": "Wednesday,",
+     "word": "Wednesday,",
      "page": 0,
      "key": true,
-     "start": 10.883,
-     "end": 11.433
+     "start": 10.711,
+     "end": 11.211
     },
     {
      "w": "I",
+     "word": "I",
      "page": 1,
      "key": false,
-     "start": 11.483,
-     "end": 11.583
+     "start": 11.248,
+     "end": 11.398
     },
     {
      "w": "climb.",
+     "word": "climb.",
      "page": 1,
      "key": false,
-     "start": 11.658,
-     "end": 12.094
+     "start": 11.398,
+     "end": 11.907
     }
    ]
   },
   {
    "text": "Badly.",
-   "start": 12.374,
-   "end": 13.124,
+   "start": 12.187,
+   "end": 12.92,
    "words": [
     {
      "w": "Badly.",
+     "word": "Badly.",
      "page": 0,
      "key": true,
-     "start": 12.516,
-     "end": 13.124
+     "start": 12.239,
+     "end": 12.92
     }
    ]
   },
   {
    "text": "So when I text her, I don't ask what she's doing.",
-   "start": 13.744,
-   "end": 16.621,
+   "start": 13.54,
+   "end": 16.412,
    "words": [
     {
      "w": "So",
+     "word": "So",
      "page": 0,
      "key": false,
-     "start": 13.86,
-     "end": 13.96
+     "start": 13.577,
+     "end": 13.689
     },
     {
      "w": "when",
+     "word": "when",
      "page": 0,
      "key": false,
-     "start": 13.985,
-     "end": 14.085
+     "start": 13.689,
+     "end": 13.814
     },
     {
      "w": "I",
+     "word": "I",
      "page": 1,
      "key": false,
-     "start": 14.11,
-     "end": 14.21
+     "start": 13.814,
+     "end": 13.964
     },
     {
      "w": "text",
+     "word": "text",
      "page": 1,
      "key": false,
-     "start": 14.285,
-     "end": 14.585
+     "start": 13.964,
+     "end": 14.314
     },
     {
      "w": "her,",
+     "word": "her,",
      "page": 1,
      "key": false,
-     "start": 14.61,
-     "end": 15.01
+     "start": 14.314,
+     "end": 14.727
     },
     {
      "w": "I",
+     "word": "I",
      "page": 2,
      "key": false,
-     "start": 15.16,
-     "end": 15.235
+     "start": 14.852,
+     "end": 14.964
     },
     {
      "w": "don't",
+     "word": "don't",
      "page": 2,
      "key": false,
-     "start": 15.26,
-     "end": 15.41
+     "start": 14.964,
+     "end": 15.164
     },
     {
      "w": "ask",
+     "word": "ask",
      "page": 2,
      "key": false,
-     "start": 15.485,
-     "end": 15.735
+     "start": 15.164,
+     "end": 15.464
     },
     {
      "w": "what",
+     "word": "what",
      "page": 3,
      "key": false,
-     "start": 15.76,
-     "end": 15.86
+     "start": 15.464,
+     "end": 15.602
     },
     {
      "w": "she's",
+     "word": "she's",
      "page": 3,
      "key": false,
-     "start": 15.91,
-     "end": 16.085
+     "start": 15.602,
+     "end": 15.839
     },
     {
      "w": "doing.",
+     "word": "doing.",
      "page": 3,
      "key": true,
-     "start": 16.16,
-     "end": 16.621
+     "start": 15.839,
+     "end": 16.412
     }
    ]
   },
   {
    "text": "I send one photo, and one line.",
-   "start": 17.051,
-   "end": 19.144,
+   "start": 16.842,
+   "end": 18.935,
    "words": [
     {
      "w": "I",
+     "word": "I",
      "page": 0,
      "key": false,
-     "start": 17.1,
-     "end": 17.225
+     "start": 16.842,
+     "end": 16.979
     },
     {
      "w": "send",
+     "word": "send",
      "page": 0,
      "key": false,
-     "start": 17.3,
-     "end": 17.525
+     "start": 16.979,
+     "end": 17.266
     },
     {
      "w": "one",
+     "word": "one",
      "page": 1,
      "key": false,
-     "start": 17.575,
-     "end": 17.75
+     "start": 17.266,
+     "end": 17.504
     },
     {
      "w": "photo,",
+     "word": "photo,",
      "page": 1,
      "key": true,
-     "start": 17.825,
-     "end": 18.275
+     "start": 17.504,
+     "end": 17.991
     },
     {
      "w": "and",
+     "word": "and",
      "page": 2,
      "key": false,
-     "start": 18.4,
-     "end": 18.475
+     "start": 18.091,
+     "end": 18.216
     },
     {
      "w": "one",
+     "word": "one",
      "page": 2,
      "key": false,
-     "start": 18.525,
-     "end": 18.725
+     "start": 18.216,
+     "end": 18.466
     },
     {
      "w": "line.",
+     "word": "line.",
      "page": 2,
      "key": false,
-     "start": 18.775,
-     "end": 19.144
+     "start": 18.466,
+     "end": 18.935
     }
    ]
   },
   {
    "text": "The wall won. Rematch, Saturday.",
-   "start": 19.524,
-   "end": 21.798,
+   "start": 19.315,
+   "end": 21.575,
    "words": [
     {
      "w": "The",
+     "word": "The",
      "page": 0,
      "key": false,
-     "start": 19.593,
-     "end": 19.693
+     "start": 19.315,
+     "end": 19.444
     },
     {
      "w": "wall",
+     "word": "wall",
      "page": 0,
      "key": true,
-     "start": 19.768,
-     "end": 20.043
+     "start": 19.444,
+     "end": 19.782
     },
     {
      "w": "won.",
+     "word": "won.",
      "page": 0,
      "key": false,
-     "start": 20.093,
-     "end": 20.493
+     "start": 19.782,
+     "end": 20.207
     },
     {
      "w": "Rematch,",
+     "word": "Rematch,",
      "page": 1,
      "key": false,
-     "start": 20.668,
-     "end": 21.118
+     "start": 20.344,
+     "end": 20.832
     },
     {
      "w": "Saturday.",
+     "word": "Saturday.",
      "page": 1,
      "key": true,
-     "start": 21.218,
-     "end": 21.798
+     "start": 20.894,
+     "end": 21.575
     }
    ]
   },
   {
    "text": "Now she's curious.",
-   "start": 22.328,
-   "end": 23.528,
+   "start": 22.105,
+   "end": 23.284,
    "words": [
     {
      "w": "Now",
+     "word": "Now",
      "page": 0,
      "key": false,
-     "start": 22.465,
-     "end": 22.64
+     "start": 22.166,
+     "end": 22.366
     },
     {
      "w": "she's",
+     "word": "she's",
      "page": 0,
      "key": false,
-     "start": 22.69,
-     "end": 22.865
+     "start": 22.366,
+     "end": 22.604
     },
     {
      "w": "curious.",
+     "word": "curious.",
      "page": 1,
      "key": true,
-     "start": 22.94,
-     "end": 23.528
+     "start": 22.604,
+     "end": 23.284
     }
    ]
   },
   {
    "text": "And if she's busy?",
-   "start": 24.148,
-   "end": 25.346,
+   "start": 23.904,
+   "end": 25.089,
    "words": [
     {
      "w": "And",
+     "word": "And",
      "page": 0,
      "key": false,
-     "start": 24.215,
-     "end": 24.34
+     "start": 23.904,
+     "end": 24.046
     },
     {
      "w": "if",
+     "word": "if",
      "page": 0,
      "key": false,
-     "start": 24.39,
-     "end": 24.49
+     "start": 24.046,
+     "end": 24.208
     },
     {
      "w": "she's",
+     "word": "she's",
      "page": 1,
      "key": false,
-     "start": 24.565,
-     "end": 24.79
+     "start": 24.208,
+     "end": 24.508
     },
     {
      "w": "busy?",
+     "word": "busy?",
      "page": 1,
      "key": true,
-     "start": 24.865,
-     "end": 25.346
+     "start": 24.508,
+     "end": 25.089
     }
    ]
   },
   {
    "text": "No pressure. I'm going anyway.",
-   "start": 25.726,
-   "end": 27.664,
+   "start": 25.469,
+   "end": 27.403,
    "words": [
     {
      "w": "No",
+     "word": "No",
      "page": 0,
      "key": true,
-     "start": 25.852,
-     "end": 26.052
+     "start": 25.52,
+     "end": 25.757
     },
     {
      "w": "pressure.",
+     "word": "pressure.",
      "page": 0,
      "key": true,
-     "start": 26.127,
-     "end": 26.602
+     "start": 25.757,
+     "end": 26.27
     },
     {
      "w": "I'm",
+     "word": "I'm",
      "page": 1,
      "key": false,
-     "start": 26.702,
-     "end": 26.827
+     "start": 26.345,
+     "end": 26.52
     },
     {
      "w": "going",
+     "word": "going",
      "page": 1,
      "key": false,
-     "start": 26.877,
-     "end": 27.152
+     "start": 26.52,
+     "end": 26.845
     },
     {
      "w": "anyway.",
+     "word": "anyway.",
      "page": 2,
      "key": true,
-     "start": 27.202,
-     "end": 27.664
+     "start": 26.845,
+     "end": 27.403
     }
    ]
   },
   {
    "text": "But on Saturday, guess who's at the wall?",
-   "start": 28.164,
-   "end": 30.467,
+   "start": 27.903,
+   "end": 30.182,
    "words": [
     {
      "w": "But",
+     "word": "But",
      "page": 0,
      "key": false,
-     "start": 28.201,
-     "end": 28.301
+     "start": 27.903,
+     "end": 27.977
     },
     {
      "w": "on",
+     "word": "on",
      "page": 0,
      "key": false,
-     "start": 28.326,
-     "end": 28.476
+     "start": 27.977,
+     "end": 28.19
     },
     {
      "w": "Saturday,",
+     "word": "Saturday,",
      "page": 0,
      "key": false,
-     "start": 28.576,
-     "end": 29.226
+     "start": 28.19,
+     "end": 28.89
     },
     {
      "w": "guess",
+     "word": "guess",
      "page": 1,
      "key": false,
-     "start": 29.351,
-     "end": 29.551
+     "start": 28.99,
+     "end": 29.24
     },
     {
      "w": "who's",
+     "word": "who's",
      "page": 1,
      "key": false,
-     "start": 29.601,
-     "end": 29.801
+     "start": 29.24,
+     "end": 29.477
     },
     {
      "w": "at",
+     "word": "at",
      "page": 2,
      "key": false,
-     "start": 29.826,
-     "end": 29.876
+     "start": 29.477,
+     "end": 29.565
     },
     {
      "w": "the",
+     "word": "the",
      "page": 2,
      "key": false,
-     "start": 29.926,
-     "end": 30.001
+     "start": 29.565,
+     "end": 29.702
     },
     {
      "w": "wall?",
+     "word": "wall?",
      "page": 2,
      "key": true,
-     "start": 30.076,
-     "end": 30.467
+     "start": 29.702,
+     "end": 30.182
     }
    ]
   },
   {
    "text": "So don't make her your whole world.",
-   "start": 31.407,
-   "end": 33.245,
+   "start": 31.122,
+   "end": 32.945,
    "words": [
     {
      "w": "So",
+     "word": "So",
      "page": 0,
      "key": false,
-     "start": 31.525,
-     "end": 31.625
+     "start": 31.163,
+     "end": 31.276
     },
     {
      "w": "don't",
+     "word": "don't",
      "page": 0,
      "key": false,
-     "start": 31.65,
-     "end": 31.8
+     "start": 31.276,
+     "end": 31.451
     },
     {
      "w": "make",
+     "word": "make",
      "page": 1,
      "key": false,
-     "start": 31.825,
-     "end": 31.975
+     "start": 31.451,
+     "end": 31.626
     },
     {
      "w": "her",
+     "word": "her",
      "page": 1,
      "key": false,
-     "start": 32.0,
-     "end": 32.125
+     "start": 31.626,
+     "end": 31.788
     },
     {
      "w": "your",
+     "word": "your",
      "page": 2,
      "key": false,
-     "start": 32.175,
-     "end": 32.325
+     "start": 31.788,
+     "end": 32.001
     },
     {
      "w": "whole",
+     "word": "whole",
      "page": 2,
      "key": false,
-     "start": 32.4,
-     "end": 32.7
+     "start": 32.001,
+     "end": 32.376
     },
     {
      "w": "world.",
+     "word": "world.",
      "page": 2,
      "key": true,
-     "start": 32.775,
-     "end": 33.245
+     "start": 32.376,
+     "end": 32.945
     }
    ]
   },
   {
    "text": "Build one she wants to walk into.",
-   "start": 33.685,
-   "end": 35.745,
+   "start": 33.385,
+   "end": 35.42,
    "words": [
     {
      "w": "Build",
+     "word": "Build",
      "page": 0,
      "key": false,
-     "start": 33.776,
-     "end": 34.026
+     "start": 33.401,
+     "end": 33.689
     },
     {
      "w": "one",
+     "word": "one",
      "page": 0,
      "key": false,
-     "start": 34.101,
-     "end": 34.426
+     "start": 33.689,
+     "end": 34.089
     },
     {
      "w": "she",
+     "word": "she",
      "page": 1,
      "key": false,
-     "start": 34.501,
-     "end": 34.601
+     "start": 34.089,
+     "end": 34.251
     },
     {
      "w": "wants",
+     "word": "wants",
      "page": 1,
      "key": false,
-     "start": 34.651,
-     "end": 34.851
+     "start": 34.251,
+     "end": 34.501
     },
     {
      "w": "to",
+     "word": "to",
      "page": 1,
      "key": false,
-     "start": 34.901,
-     "end": 34.976
+     "start": 34.501,
+     "end": 34.626
     },
     {
      "w": "walk",
+     "word": "walk",
      "page": 2,
      "key": true,
-     "start": 35.026,
-     "end": 35.276
+     "start": 34.626,
+     "end": 34.914
     },
     {
      "w": "into.",
+     "word": "into.",
      "page": 2,
      "key": true,
-     "start": 35.301,
-     "end": 35.745
+     "start": 34.914,
+     "end": 35.42
     }
    ]
   },
   {
    "text": "Follow The Dating Lens for a new law every day.",
-   "start": 36.435,
-   "end": 39.333,
+   "start": 36.11,
+   "end": 38.965,
    "words": [
     {
      "w": "Follow",
+     "word": "Follow",
      "page": 0,
      "key": false,
-     "start": 36.546,
-     "end": 36.846
+     "start": 36.138,
+     "end": 36.463
     },
     {
      "w": "The",
+     "word": "The",
      "page": 1,
      "key": true,
-     "start": 36.896,
-     "end": 36.971
+     "start": 36.463,
+     "end": 36.6
     },
     {
      "w": "Dating",
+     "word": "Dating",
      "page": 1,
      "key": true,
-     "start": 37.046,
-     "end": 37.446
+     "start": 36.6,
+     "end": 37.075
     },
     {
      "w": "Lens",
+     "word": "Lens",
      "page": 1,
      "key": true,
-     "start": 37.521,
-     "end": 37.871
+     "start": 37.075,
+     "end": 37.488
     },
     {
      "w": "for",
+     "word": "for",
      "page": 2,
      "key": false,
-     "start": 37.921,
-     "end": 37.996
+     "start": 37.488,
+     "end": 37.6
     },
     {
      "w": "a",
+     "word": "a",
      "page": 2,
      "key": false,
-     "start": 38.021,
-     "end": 38.071
+     "start": 37.6,
+     "end": 37.688
     },
     {
      "w": "new",
+     "word": "new",
      "page": 2,
      "key": false,
-     "start": 38.121,
-     "end": 38.296
+     "start": 37.688,
+     "end": 37.925
     },
     {
      "w": "law",
+     "word": "law",
      "page": 2,
      "key": false,
-     "start": 38.371,
-     "end": 38.646
+     "start": 37.925,
+     "end": 38.275
     },
     {
      "w": "every",
+     "word": "every",
      "page": 3,
      "key": true,
-     "start": 38.721,
-     "end": 38.996
+     "start": 38.275,
+     "end": 38.613
     },
     {
      "w": "day.",
+     "word": "day.",
      "page": 3,
      "key": true,
-     "start": 39.046,
-     "end": 39.333
+     "start": 38.613,
+     "end": 38.965
     }
    ]
   }

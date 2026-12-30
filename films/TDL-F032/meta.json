@@ -98,11 +98,16 @@
     "#textingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-30",
       "note": "First film of the LENS standard. The founder approved version 3 of the sample (\"make this the standard - music 10% louder than v3\"). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "approved on the founder's word. Reviewed the GitHub render (real voice, 40.5 s, QC pass): picture, cover, captions and cuts match version 3. The voice came out louder there, so every voice is now set to version 3's level and the bed sits exactly 10% above version 3; only the sound changes in the re-render. src 612fe883ce26"
     }
-  ]
+  ],
+  "approved_src_sha": "612fe883ce2643aa6b57d4ca1c51f138bebc296dd5e478c33ce8e13e8fd8d702"
 }
