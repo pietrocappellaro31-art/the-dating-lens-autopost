@@ -188,9 +188,13 @@ def describe_reel(post, meta=None):
 
 
 def is_wanted(track, wanted):
-    """the licensed track itself: song and artist both match, so a namesake or a re-upload never passes"""
-    return (track["audio_type"] == "music" and has_term(track["title"], [wanted["title"]]) is not None
-            and has_term(track["artist"], [wanted["artist"]]) is not None)
+    """The licensed track itself (song and artist both match), or a sound the artist posted from their own account
+    (`handle`). A namesake or somebody else's re-upload never passes."""
+    if has_term(track["title"], [wanted["title"]]) is None:
+        return False
+    if track["audio_type"] == "original_sound":
+        return bool(wanted.get("handle")) and plain(track["artist"]) == plain(wanted["handle"])
+    return has_term(track["artist"], [wanted["artist"]]) is not None
 
 
 def volumes(config, kind):
@@ -333,6 +337,29 @@ class Engine:
         lists[audio_type] = {"account": self.handle, "fetched_utc": self.now.isoformat(timespec="seconds"), "tracks": tracks}
         return tracks
 
+    def wanted(self, ig_user_id):
+        """The founder's songs that Instagram offers this account; the whole list is looked up at most once a day."""
+        entry = (self.cache.get("wanted") or {}).get(self.c["style"]) or {}
+        try:
+            fresh = timedelta(0) <= self.now - datetime.fromisoformat(entry["checked_utc"]) < timedelta(hours=20)
+        except (KeyError, ValueError):
+            fresh = False
+        if fresh and entry.get("account") == self.handle and entry.get("list") == self.c["wanted"]:
+            return entry["tracks"]
+        found = {}
+        for w in self.c["wanted"]:
+            looks = [("music", f"{w['title']} {w['artist']}")]
+            if w.get("handle"):
+                looks += [("original_sound", w["title"]), ("original_sound", w["artist"])]
+            for kind, query in looks:
+                for t in self._fetch(ig_user_id, kind, query=query):
+                    if is_wanted({**t, "audio_type": t["audio_type"] or kind}, w):
+                        found.setdefault(t["audio_id"], t)
+        tracks = sorted(found.values(), key=lambda t: -t["duration"])       # equal scores: the longest version
+        self.cache.setdefault("wanted", {})[self.c["style"]] = {"account": self.handle, "checked_utc": self.now.isoformat(timespec="seconds"),
+                                                                "list": self.c["wanted"], "tracks": tracks}
+        return tracks
+
     # -- eligibility
     def reject(self, t, reel, history):
         c = self.c
@@ -465,7 +492,7 @@ class Engine:
             return [r for r in rows if not (r["audio_id"] in seen or seen.add(r["audio_id"]))]
 
         def wanted():
-            return [t for w in c.get("wanted", []) for t in self._fetch(ig_user_id, "music", query=f"{w['title']} {w['artist']}") if is_wanted(t, w)]
+            return self.wanted(ig_user_id)
 
         if c.get("wanted"):                                   # songs named by the founder, the day Instagram licenses them
             tier("wanted", wanted, 0.0)

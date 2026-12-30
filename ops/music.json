@@ -36,12 +36,29 @@
   },
   "styles": {
     "dark_slowed": {
-      "description": "Founder, 2026-12-30: like Revenge, Particles, Metamorphosis and Death Is No More, all slowed. Films ask for it with meta.music_style",
+      "description": "Founder, 2026-12-30: like Revenge, Particles, Metamorphosis and Death Is No More, all slowed, and the founder's playlist. Films ask for it with meta.music_style",
       "wanted": [
         {"title": "Revenge", "artist": "1HXSX"},
         {"title": "Particles", "artist": "Viliam Lane"},
         {"title": "Metamorphosis", "artist": "INTERWORLD"},
-        {"title": "Death Is No More", "artist": "BLESSED MANE"}
+        {"title": "Death Is No More", "artist": "BLESSED MANE"},
+        {"title": "Make You Whole", "artist": "Andronicus"},
+        {"title": "The Lost Soul Down", "artist": "NBSPLV"},
+        {"title": "We Do What We Want", "artist": "Alan Fitzpatrick", "handle": "alanfitzpatrick"},
+        {"title": "Les", "artist": "Fironn"},
+        {"title": "INSONAMIA", "artist": "Ronald Figo"},
+        {"title": "SimpsonWave1995", "artist": "FrankJavCee"},
+        {"title": "Cult Classic", "artist": "ta2cute"},
+        {"title": "La leçon particulière", "artist": "Francis Lai"},
+        {"title": "Golden Brown", "artist": "The Stranglers"},
+        {"title": "God's promise", "artist": "daniel.mp3"},
+        {"title": "Chasing Cities", "artist": "Tyron"},
+        {"title": "lilacs", "artist": "azrxel"},
+        {"title": "Roi", "artist": "Mckyyy"},
+        {"title": "Everything In Its Right Place", "artist": "Alexandra Fever"},
+        {"title": "Liverpool Street In The Rain", "artist": "Mall Grab"},
+        {"title": "All For Nothing", "artist": "Zachariehs"},
+        {"title": "Goth", "artist": "Sidewalks and Skeletons"}
       ],
       "min_score": 0.7,
       "genres": {"phonk": 1.0, "horrorcore": 0.8, "dark wave": 0.85, "synthwave": 0.75, "industrial": 0.7, "ambient": 0.7, "techno": 0.6, "electronic": 0.6, "hip hop": 0.6},
