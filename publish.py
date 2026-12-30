@@ -376,7 +376,9 @@ def _read_json(relative, default):
 def music_choices(ig_user_id, manifest, post, fetch=None):
     """(settings, tracks to try in order). Empty whenever music is off or anything at all goes wrong."""
     try:
-        settings = trending_audio.load_config(os.environ.get("IG_EXPECTED_HANDLE", DEFAULT_HANDLE), os.path.join(HERE, "ops", "music.json"))
+        meta = _read_json(os.path.join("films", str(post.get("content_id")), "meta.json"), {})
+        settings = trending_audio.load_config(os.environ.get("IG_EXPECTED_HANDLE", DEFAULT_HANDLE), os.path.join(HERE, "ops", "music.json"),
+                                              meta.get("music_style"))
         if not settings:
             log("  music: Instagram music is off")
             return None, []
@@ -384,7 +386,6 @@ def music_choices(ig_user_id, manifest, post, fetch=None):
             log("  music: no version without our own music, so no second track is added")
             return settings, []
         verify_public_media(manifest, post, fetch, [post["nobed"]])
-        meta = _read_json(os.path.join("films", str(post.get("content_id")), "meta.json"), {})
         history = [{**p["music"], "published_id": p.get("published_id")}
                    for p in sorted((p for p in manifest["posts"] if p.get("status") == "published" and (p.get("music") or {}).get("attached")),
                                    key=lambda p: p.get("published_at_utc") or "")]

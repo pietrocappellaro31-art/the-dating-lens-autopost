@@ -23,4 +23,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python build/music_search.py "Revenge slowed" "Particles slowed" "metamorphosis slowed" "death is no more slowed" "Revenge" "Particles" "METAMORPHOSIS INTERWORLD" "DEATH IS NO MORE BLESSED MANE" "slowed" "slowed reverb" "phonk" "dark ambient" "sigma" "atmospheric phonk"
+      - run: python build/music_probe.py --container

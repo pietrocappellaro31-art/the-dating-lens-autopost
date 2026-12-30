@@ -36,6 +36,7 @@ KEEP_FACTS = 600
 
 # genre words -> moods; first match in a genre name counts, most specific first
 GENRE_MOODS = (
+    ("phonk", ("dark", "tense", "confident")), ("horrorcore", ("dark", "tense")), ("dark wave", ("dark", "dreamy")),
     ("trip hop", ("dark", "dreamy")), ("dream pop", ("dreamy", "romantic")), ("indie pop", ("dreamy", "playful", "uplifting")),
     ("synthwave", ("energetic", "dreamy")), ("synth-pop", ("energetic", "dreamy")), ("synthpop", ("energetic", "dreamy")),
     ("baroque pop", ("dreamy", "melancholic", "romantic")), ("alternative rock", ("uplifting", "confident", "melancholic")),
@@ -63,8 +64,8 @@ WORD_MOODS = {
     "uplifting": "wonderful sun summer light rise hope smile good alive life free warm".split(),
     "energetic": "run fast energy fire electric wild jump".split(),
     "melancholic": "sad alone goodbye cry tears lonely rain missing without".split(),
-    "dark": "dark shadow ghost secret black".split(),
-    "tense": "danger war fight fear trap suspense".split(),
+    "dark": "dark shadow ghost secret black phonk drift midnight psycho slowed".split(),
+    "tense": "danger war fight fear trap suspense phonk drift psycho".split(),
 }
 BED_MOODS = {"piano": ("calm", "romantic"), "lofi": ("calm", "playful"), "warm": ("romantic", "uplifting"), "jazz": ("romantic", "playful"),
              "ambient": ("dreamy", "calm"), "house": ("energetic", "confident"), "tension": ("tense", "dark")}
@@ -74,8 +75,8 @@ FOREIGN = {"it": "che della degli sono perché questa anno amore il gli una non 
 
 
 # ---------------------------------------------------------------- config
-def load_config(handle, path=CONFIG):
-    """The channel's settings: defaults <- profile <- channel overrides. None when music is off for this channel."""
+def load_config(handle, path=CONFIG, style=None):
+    """The channel's settings: defaults <- profile <- channel overrides <- the film's own style (meta.music_style). None when music is off for this channel."""
     switch = os.environ.get("MUSIC_ENABLED", "").strip().lower()
     if switch in ("false", "0", "off", "no"):
         return None
@@ -92,6 +93,9 @@ def load_config(handle, path=CONFIG):
             config[key].update(value)
         else:
             config[key] = value
+    config["style"] = style if style in raw.get("styles", {}) else None
+    if config["style"]:
+        config.update(json.loads(json.dumps(raw["styles"][style])))      # a style replaces genres, moods and searches as a whole
     return config
 
 
@@ -181,6 +185,12 @@ def describe_reel(post, meta=None):
         kind = meta.get("audio_profile") if meta.get("audio_profile") in ("text_only", "cinematic") else "cinematic"
     return {"id": post.get("id"), "text": text, "moods": moods, "kind": kind,
             "sponsored": bool(meta.get("sponsored") or post.get("sponsored"))}
+
+
+def is_wanted(track, wanted):
+    """the licensed track itself: song and artist both match, so a namesake or a re-upload never passes"""
+    return (track["audio_type"] == "music" and has_term(track["title"], [wanted["title"]]) is not None
+            and has_term(track["artist"], [wanted["artist"]]) is not None)
 
 
 def volumes(config, kind):
@@ -430,6 +440,8 @@ class Engine:
         """Best choices first, across the tiers. Any problem shortens the list; it never raises."""
         c, limit, choices = self.c, self.c["max_attempts"], []
         history = [h for h in history if h.get("audio_id")]
+        if c.get("style"):
+            reel = {**reel, "moods": dict(c["moods"])}         # the founder's sound for this format outranks the script's mood
         index = performance_index(history, insights, c["min_reels_for_performance"])
         voice = reel["kind"] in ("voiceover", "tutorial")
 
@@ -451,6 +463,11 @@ class Engine:
                 rows += self._fetch(ig_user_id, "music", query=q)
             return list({r["audio_id"]: r for r in reversed(rows)}.values())      # two searches can share a track
 
+        def wanted():
+            return [t for w in c.get("wanted", []) for t in self._fetch(ig_user_id, "music", query=f"{w['title']} {w['artist']}") if is_wanted(t, w)]
+
+        if c.get("wanted"):                                   # songs named by the founder, the day Instagram licenses them
+            tier("wanted", wanted, 0.0)
         tier("trending", lambda: self.trending(ig_user_id, "music"), c["min_score"])
         if not voice or c["original_sounds_under_voice"]:     # creators' sounds usually contain talking
             tier("original_sound", lambda: [t for t in self.trending(ig_user_id, "original_sound")
@@ -469,4 +486,4 @@ def record(choice, config):
     """What is stored with the post: facts the API gave, how it was chosen, and how loud it is."""
     keys = ("audio_id", "title", "artist", "audio_type", "duration", "is_ads_eligible", "source", "rank", "genres", "known",
             "tier", "score", "parts", "audio_volume", "video_volume")
-    return {"attached": True, "profile": config["profile"], **{k: choice.get(k) for k in keys}}
+    return {"attached": True, "profile": config["profile"], "style": config.get("style"), **{k: choice.get(k) for k in keys}}
