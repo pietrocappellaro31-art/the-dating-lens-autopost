@@ -74,6 +74,27 @@ def refresh_queued(posts, media):
     return changed
 
 
+def attach_nobed(posts, media):
+    """Gives queued films the hash of their version without a music bed (nobed.py), the only one Instagram music goes on."""
+    changed = 0
+    for p in posts:
+        fid = str(p.get("content_id", ""))
+        if p.get("status") not in ("approved", "retryable_error") or not fid.startswith("TDL-F"):
+            continue
+        name = f"films/{fid}/{fid}_nobed.mp4"; info_f = media / "films" / fid / "nobed.json"; mp4 = media / name
+        info = json.loads(info_f.read_text()) if info_f.exists() else {}
+        good = (info.get("pass") and mp4.exists() and info.get("of_mp4_sha") == p["asset_hashes"].get(p["media"][0])
+                and sha(mp4.read_bytes()) == info["mp4_sha"])
+        before = (p.get("nobed"), p["asset_hashes"].get(name))
+        if good:
+            p["nobed"] = name; p["asset_hashes"][name] = info["mp4_sha"]
+        else:
+            p.pop("nobed", None); p["asset_hashes"].pop(name, None)
+        if (p.get("nobed"), p["asset_hashes"].get(name)) != before:
+            changed += 1; print(f"{fid}: {'ready for Instagram music' if good else 'posts with its own music'}")
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--media-dir", required=True); ap.add_argument("--dry", action="store_true"); a = ap.parse_args()
     media = Path(a.media_dir)
@@ -119,6 +140,7 @@ def main():
             posts.append(post)
         room -= 1; queued += 1
     posts.sort(key=lambda p: p["scheduled_utc"])
+    changed += attach_nobed(posts, media)
     if not a.dry and (queued or changed):
         (ROOT / "posts.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     ready = [m for m in (ROOT / "films").glob("TDL-F*/meta.json") if json.loads(m.read_text()).get("status") == "approved"

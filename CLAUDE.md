@@ -79,6 +79,18 @@ Every law must give the viewer a reason to follow, not only to watch:
   3 words a second), close enough to compose; the final review is always of the GitHub render (media branch).
 - The text and voice are part of the approved hash. Older films use `films/engine/voice.py` unchanged.
 
+## Instagram music (founder, 2026-12-30)
+- When a Reel is published, `publish.py` attaches a trending song from Instagram's own library through Meta's Audio API.
+  `trending_audio.py` picks it (trend, relevance, mood, past results, variety); settings are in `ops/music.json`. Full
+  guide: `ops/MUSIC.md`.
+- Two songs never play together: the song goes on `<ID>_nobed.mp4` (same picture, voice and foley, no music bed), made by
+  `films/engine/nobed.py` in films.yml. It needs `audio.py` to end as in TDL-F022 with the names `mus`, `g` and `sfx`
+  (x = mus * g + sfx). Keep that ending in every new film, and keep making films with their licensed bed: it is the fallback.
+- If anything about the music fails, the approved film posts with its own bed. Music never delays or blocks a post.
+- Off switch: repo variable `MUSIC_ENABLED=false` (founder), or `"enabled": false` in `ops/music.json`.
+- A film with a sponsor needs `"sponsored": true` in meta.json: then only songs cleared for ads are used.
+- Never download songs, never put a song inside the MP4, and never reuse a Reel with Instagram music on another platform.
+
 ## Caption and hashtag standard (founder, 2026-12-22; enforced by `films/engine/caption.py`, checked before queueing)
 - Instagram allows at most 5 hashtags per Reel, counted across caption and comments, and its search reads caption keywords.
 - meta.json has `hook`, `body`, `cta`, `keywords` and `hashtags`. The disclaimer is added automatically.
@@ -96,7 +108,8 @@ Every law must give the viewer a reason to follow, not only to watch:
   `meta.json` approval matches the rendered code (`films/engine/queue_films.py`).
 - `publish.yml` publishes due posts: 3 a day at 08:00, 12:00 and 19:00 New York time (morning, lunch, evening), capped at
   3 a day and 21 a week by founder decision of 2026-12-22. Never raise the caps without him.
-- `insights.yml` (Mondays) writes read-only Instagram metrics to `08_Analytics/insights.json`.
+- `insights.yml` (Mondays) writes read-only Instagram metrics to `08_Analytics/insights.json`, and per song to
+  `08_Analytics/music_performance.json`.
 - Before pushing code, run `python -m unittest discover -s tests` and `python build/verify_public.py`.
 
 ## Never

@@ -1,0 +1,26 @@
+name: TDL music check
+
+# Shows what Instagram offers right now and what would be picked for every queued Reel, and tests one UNPUBLISHED
+# container with a song attached. Publishes nothing. See ops/MUSIC.md.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
+      META_API_VERSION: ${{ vars.META_API_VERSION }}
+      MUSIC_ENABLED: ${{ vars.MUSIC_ENABLED }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build/music_probe.py --container

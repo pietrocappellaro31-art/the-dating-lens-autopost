@@ -14,6 +14,8 @@ from The Dating Lens business portfolio), Graph host graph.facebook.com.
   BEFORE media_publish, so a run that dies mid-publish can never cause a blind second publish
 * idle runs (nothing due) touch no network at all; the token never appears in output
 * every Reel is flagged is_ai_generated (narration is synthetic, Kokoro TTS)
+* Instagram music (trending_audio.py, ops/music.json) goes on the film's version without our music bed; whenever
+  that isn't possible the approved film is published with its own licensed music, exactly as before
 
 Modes:
   python publish.py --dryrun     validate + show what would publish; no network
@@ -26,6 +28,7 @@ Environment:
   IG_USER_ID          optional non-secret override of the discovered account id
   META_API_VERSION    pinned Graph API version (repo variable)
   PUBLISH_ENABLED     repo variable; anything other than "true" means paused (overrides posts.json)
+  MUSIC_ENABLED       optional repo variable; "false" turns Instagram music off at once (ops/music.json is the other switch)
   STATE_PUSH          "1" in CI: commit + push posts.json at each critical step
 """
 
@@ -41,10 +44,14 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import trending_audio
+
 EASTERN = ZoneInfo("America/New_York")
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(HERE, "posts.json")
 
+MUSIC_CACHE = os.path.join("08_Analytics", "trending_audio.json")
+INSIGHTS = os.path.join("08_Analytics", "insights.json")
 BRAND = "the-dating-lens"
 DEFAULT_HANDLE = "thedatinglens_"
 FORMATS = ("reel",)
@@ -53,7 +60,7 @@ MAX_PER_WEEK = 21
 GRACE_HOURS = 8            # GitHub cron can be hours late; after this a slot is missed, never dumped later
 MAX_ATTEMPTS = 3
 POLL_SECONDS = 10
-POLL_ATTEMPTS = {"reel": 60, "selftest": 30}
+POLL_ATTEMPTS = {"reel": 60, "music": 24, "selftest": 30}
 HTTP_TIMEOUT = 60
 ALLOWED_MEDIA_HOST = "raw.githubusercontent.com"
 AUDIO_KINDS = ("synthetic_narration", "original_music")   # original_music: premium films (films/), composed in code, no narration
@@ -133,7 +140,8 @@ def persist(manifest, message, path=MANIFEST):
     save_manifest(manifest, path)
     if os.environ.get("STATE_PUSH") != "1":
         return
-    for cmd in (["git", "add", os.path.relpath(path, HERE)], ["git", "commit", "-q", "-m", f"state: {message}"]):
+    files = [os.path.relpath(path, HERE)] + ([MUSIC_CACHE] if os.path.exists(os.path.join(HERE, MUSIC_CACHE)) else [])
+    for cmd in (["git", "add"] + files, ["git", "commit", "-q", "-m", f"state: {message}"]):
         subprocess.run(cmd, cwd=HERE, check=False, capture_output=True)
     for _ in range(3):
         if subprocess.run(["git", "push", "-q"], cwd=HERE, capture_output=True).returncode == 0:
@@ -322,9 +330,9 @@ def _fetch(url):
         return response.read()
 
 
-def verify_public_media(manifest, post, fetch=None):
+def verify_public_media(manifest, post, fetch=None, names=None):
     fetch = fetch or _fetch
-    for name in post["media"] + ([post["cover"]] if post.get("cover") else []):
+    for name in names or post["media"] + ([post["cover"]] if post.get("cover") else []):
         data = fetch(media_url(manifest, name))
         if not data:
             raise RuntimeError(f"{name}: empty response")
@@ -345,33 +353,179 @@ def read_caption(post):
     return caption
 
 
-def create_container(ig_user_id, manifest, post):
-    params = {"media_type": "REELS", "video_url": media_url(manifest, post["media"][0]),
+def create_container(ig_user_id, manifest, post, music=None):
+    video = post["nobed"] if music else post["media"][0]
+    params = {"media_type": "REELS", "video_url": media_url(manifest, video),
               "caption": read_caption(post), "share_to_feed": "true", "is_ai_generated": "true"}
     if post.get("cover"):
         params["cover_url"] = media_url(manifest, post["cover"])
+    if music:
+        params["audio_configuration"] = trending_audio.audio_configuration(music)
     return call_graph(f"{ig_user_id}/media", params, "POST")["id"]
+
+
+# ---------------------------------------------------------------- Instagram music
+def _read_json(relative, default):
+    try:
+        with open(os.path.join(HERE, relative), encoding="utf-8") as handle:
+            return json.load(handle)
+    except (OSError, ValueError):
+        return default
+
+
+def music_choices(ig_user_id, manifest, post, fetch=None):
+    """(settings, tracks to try in order). Empty whenever music is off or anything at all goes wrong."""
+    try:
+        settings = trending_audio.load_config(os.environ.get("IG_EXPECTED_HANDLE", DEFAULT_HANDLE), os.path.join(HERE, "ops", "music.json"))
+        if not settings:
+            log("  music: Instagram music is off")
+            return None, []
+        if not post.get("nobed"):
+            log("  music: no version without our own music, so no second track is added")
+            return settings, []
+        verify_public_media(manifest, post, fetch, [post["nobed"]])
+        meta = _read_json(os.path.join("films", str(post.get("content_id")), "meta.json"), {})
+        history = [{**p["music"], "published_id": p.get("published_id")}
+                   for p in sorted((p for p in manifest["posts"] if p.get("status") == "published" and (p.get("music") or {}).get("attached")),
+                                   key=lambda p: p.get("published_at_utc") or "")]
+        engine = trending_audio.Engine(call_graph, manifest["expected_handle"], settings, os.path.join(HERE, MUSIC_CACHE), log=log)
+        choices = engine.plan(ig_user_id, trending_audio.describe_reel(post, meta), history, _read_json(INSIGHTS, {}).get("reels", []))
+        engine.save_cache()
+        for i, c in enumerate(choices, 1):
+            log(f"  music choice {i}: {c['title']} / {c['artist']} ({c['tier']}, score {c['score']}, {c['parts']})")
+        return settings, choices
+    except Exception as error:
+        warn(f"  music skipped: {redact(error)[:300]}")
+        return None, []
+
+
+def account_wide(error):
+    return isinstance(error, StopRun) and any(m in str(error) for m in STOP_MARKERS)
+
+
+def copyright_match(container_id):
+    """True only when Meta's check reports a match. It gets two minutes; no answer is not treated as a match."""
+    check = {}
+    for _ in range(12):
+        try:
+            check = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
+        except Exception:
+            check = {"status": "unavailable"}
+        if check.get("status") not in ("in_progress", "not_started"):
+            break
+        time.sleep(POLL_SECONDS)
+    log(f"  music: copyright check {check.get('status')}, match {check.get('matches_found')}")
+    return check.get("matches_found") is True
+
+
+def container_with_music(ig_user_id, manifest, post, persist_fn):
+    """Leaves a FINISHED container with Instagram music on the post and returns True, or returns False with nothing kept."""
+    before = post["status"]
+    settings, choices = music_choices(ig_user_id, manifest, post)
+    deadline = time.monotonic() + (settings or {}).get("time_budget_seconds", 0)
+    for choice in choices:
+        if time.monotonic() > deadline:
+            log("  music: out of time")
+            break
+        try:
+            container = create_container(ig_user_id, manifest, post, choice)
+        except Exception as error:
+            if account_wide(error):
+                raise
+            warn(f"  music: {choice['title']} not accepted: {redact(error)[:300]}")
+            continue
+        post["container_id"], post["status"] = container, "container_created"
+        post["music"] = trending_audio.record(choice, settings)
+        persist_fn(f"{post['id']} container_created with music")
+        try:
+            wait_until_finished(container, "music")
+            if not copyright_match(container):
+                log(f"  music: attached {choice['title']} / {choice['artist']} at {choice['audio_volume']}%")
+                return True
+            warn(f"  music: Meta reports a copyright match for {choice['title']}")
+        except Exception as error:
+            if account_wide(error):
+                raise
+            warn(f"  music: {choice['title']} did not process: {redact(error)[:300]}")
+        post["container_id"], post["status"] = None, before      # never published; an unused container simply expires
+        post.pop("music", None)
+    return False
+
+
+def container_without_music(ig_user_id, manifest, post, persist_fn):
+    post["music"] = {"attached": False}
+    post["container_id"] = create_container(ig_user_id, manifest, post)
+    post["status"] = "container_created"
+    persist_fn(f"{post['id']} container_created")
+    wait_until_finished(post["container_id"], "reel")
+
+
+def find_published(ig_user_id, post):
+    """The id of this Reel if it is already on the profile (same caption, posted since the last attempt), else None."""
+    if not post.get("last_attempt_utc"):
+        return None
+    since = utc(post["last_attempt_utc"]) - timedelta(minutes=2)
+    caption = read_caption(post)
+    result = call_graph(f"{ig_user_id}/media", {"fields": "id,caption,timestamp", "limit": 15})
+    for media in result.get("data", []):
+        if (media.get("caption") or "").strip() == caption and media.get("timestamp") and utc(media["timestamp"]) >= since:
+            return media["id"]
+    return None
+
+
+def mark_published(post, media_id):
+    post["published_id"] = media_id
+    post["published_at_utc"] = post.get("published_at_utc") or now_iso()
+    post["status"] = "published"
+    post["last_error"] = None
+
+
+def music_refused_at_publish(ig_user_id, post, error):
+    """True only when Meta clearly refused (HTTP 400), the container is still unpublished and the Reel isn't on the profile."""
+    if account_wide(error) or not str(error).startswith("Graph API 400 ") or not (post.get("music") or {}).get("attached"):
+        return False
+    try:
+        time.sleep(POLL_SECONDS)
+        return container_status(post["container_id"]) in ("FINISHED", "ERROR") and find_published(ig_user_id, post) is None
+    except Exception:
+        return False
 
 
 def publish_post(ig_user_id, manifest, post, persist_fn):
     post["attempts"] = post.get("attempts", 0) + 1
     post["last_attempt_utc"] = now_iso()
-    post["container_id"] = create_container(ig_user_id, manifest, post)
-    post["status"] = "container_created"
-    persist_fn(f"{post['id']} container_created")
-    wait_until_finished(post["container_id"], "reel")
+    if not container_with_music(ig_user_id, manifest, post, persist_fn):
+        container_without_music(ig_user_id, manifest, post, persist_fn)
     post["status"] = "publish_pending"
     persist_fn(f"{post['id']} publish_pending")          # durable BEFORE media_publish
-    result = call_graph(f"{ig_user_id}/media_publish", {"creation_id": post["container_id"]}, "POST")
-    post["published_id"] = result["id"]
-    post["published_at_utc"] = now_iso()
-    post["status"] = "published"
-    post["last_error"] = None
+    try:
+        result = call_graph(f"{ig_user_id}/media_publish", {"creation_id": post["container_id"]}, "POST")
+    except (RuntimeError, StopRun) as error:
+        if not music_refused_at_publish(ig_user_id, post, error):
+            raise
+        warn(f"  music: refused at publication, posting with our own music instead: {redact(error)[:300]}")
+        container_without_music(ig_user_id, manifest, post, persist_fn)
+        post["status"] = "publish_pending"
+        persist_fn(f"{post['id']} publish_pending")
+        result = call_graph(f"{ig_user_id}/media_publish", {"creation_id": post["container_id"]}, "POST")
+    mark_published(post, result["id"])
     persist_fn(f"{post['id']} published")
     log(f"  published {post['id']}")
 
 
-def reconcile(post):
+def reconcile(post, ig_user_id=None):
+    """Settles a post whose outcome is unknown. The profile itself is checked first, so nothing is ever posted twice."""
+    if ig_user_id:
+        try:
+            media_id = find_published(ig_user_id, post)
+        except (RuntimeError, TimeoutError, OSError) as error:
+            media_id = None
+            warn(f"  profile check failed for {post['id']}: {redact(error)[:200]}")
+        if media_id:
+            mark_published(post, media_id)
+            return
+    if post["status"] == "needs_reconciliation":
+        return                                            # still unknown: stays frozen until it is on the profile or a person decides
     cid = post.get("container_id")
     if not cid:
         post["status"], post["last_error"] = "needs_reconciliation", "open state without container id"
@@ -416,7 +570,7 @@ def run_publish(manifest, now, persist_fn=None):
             warn(f"INVALID: {problem}")
         warn("Manifest invalid: nothing published.")
         return 1
-    open_posts = [p for p in manifest["posts"] if p.get("status") in OPEN_STATES]
+    open_posts = [p for p in manifest["posts"] if p.get("status") in OPEN_STATES + ("needs_reconciliation",)]
     due, missed = select_due(manifest, now)
     if not due and not open_posts and not missed:
         log("Nothing due.")
@@ -432,7 +586,7 @@ def run_publish(manifest, now, persist_fn=None):
     try:
         ig_user_id = resolve_identity()
         for post in open_posts:
-            reconcile(post)
+            reconcile(post, ig_user_id)
             log(f"Reconciled {post['id']}: {post['status']}")
         if open_posts:
             persist_fn("reconciliation")
