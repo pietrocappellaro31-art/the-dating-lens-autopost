@@ -1,0 +1,77 @@
+{
+  "enabled": true,
+  "channels": {
+    "thedatinglens_": {"profile": "dating_attraction"}
+  },
+  "defaults": {
+    "weights": {"trend": 0.35, "relevance": 0.30, "emotion": 0.20, "performance": 0.10, "variety": 0.05},
+    "volumes": {
+      "voiceover": {"music": 12, "video": 100, "range": [8, 15]},
+      "tutorial": {"music": 9, "video": 100, "range": [5, 12]},
+      "text_only": {"music": 45, "video": 100, "range": [30, 60]},
+      "cinematic": {"music": 60, "video": 100, "range": [40, 80]}
+    },
+    "min_score": 0.42,
+    "max_attempts": 3,
+    "time_budget_seconds": 480,
+    "trending_pages": 2,
+    "cache_hours": 3,
+    "repeat_after_posts": 21,
+    "repeat_if_performance_at_least": 0.75,
+    "artist_repeat_after_posts": 6,
+    "require_ads_eligible": false,
+    "original_sounds_under_voice": false,
+    "min_duration_seconds": 30,
+    "min_reels_for_performance": 3,
+    "min_reels_to_raise_performance_weight": 30,
+    "raised_performance_weight": 0.20,
+    "languages": ["en"],
+    "avoid_genres": ["protest", "propaganda", "anthem", "nueva trova", "nueva canción", "canto nuevo", "children", "gospel", "christian", "worship", "christmas", "comedy", "martial", "march", "drill", "gangsta", "death metal", "black metal", "grindcore"],
+    "avoid_words": ["guevara", "comandante", "revolucion", "revolución", "revolution", "anthem", "inno", "hymn", "karaoke", "nursery", "lullaby", "trump", "putin", "palestine", "israel", "ukraine", "jesus", "allah", "fuck", "bitch", "sex", "sexy", "porn", "nigga", "pussy", "cocaine", "murder", "suicide", "kill", "gun", "gangsta", "gangsta's", "toxic", "harry potter"],
+    "seasonal_words": ["christmas", "xmas", "natale", "navidad", "noel", "noël", "santa", "jingle", "snowman", "halloween"]
+  },
+  "profiles": {
+    "dating_attraction": {
+      "description": "Seduction and attraction for adult men, cinematic golden-hour silhouettes",
+      "genres": {"r&b": 1.0, "soul": 1.0, "indie pop": 0.95, "dream pop": 0.95, "jazz": 0.85, "bossa": 0.9, "alternative rock": 0.75, "pop rock": 0.8, "indie": 0.85, "synth-pop": 0.85, "pop": 0.8, "singer-songwriter": 0.75, "folk": 0.65, "funk": 0.75, "disco": 0.7, "house": 0.65, "dance": 0.6, "electronic": 0.6, "hip hop": 0.45, "rock": 0.55, "latin": 0.5, "classical": 0.45, "film score": 0.3, "soundtrack": 0.35},
+      "title_words": ["love", "lover", "heart", "kiss", "baby", "angel", "dream", "dreams", "dreaming", "night", "tonight", "eyes", "date", "crush", "beautiful", "wonderful", "touch", "close", "girl", "boy", "honey", "summer", "sunset", "golden", "dance", "dancing", "romantic", "romance", "darling"],
+      "moods": {"romantic": 1.0, "playful": 0.8, "confident": 0.8, "calm": 0.7, "dreamy": 0.7, "uplifting": 0.7},
+      "searches": ["romantic", "soul", "lofi", "r&b", "dreamy", "jazz"]
+    },
+    "ai_technology": {
+      "description": "AI, technology and automation",
+      "genres": {"electronic": 1.0, "synthwave": 1.0, "synth-pop": 0.85, "techno": 0.9, "house": 0.85, "dance": 0.8, "trance": 0.85, "ambient": 0.7, "film score": 0.7, "hip hop": 0.6, "pop": 0.55},
+      "title_words": ["future", "digital", "machine", "robot", "electric", "neon", "cyber", "system", "energy", "power", "code", "space"],
+      "moods": {"energetic": 1.0, "confident": 0.8, "uplifting": 0.7, "tense": 0.5},
+      "searches": ["electronic", "futuristic", "technology", "synthwave"]
+    },
+    "psychology_persuasion": {
+      "description": "Human psychology and persuasion",
+      "genres": {"ambient": 1.0, "film score": 0.95, "classical": 0.85, "trip hop": 0.95, "electronic": 0.7, "alternative rock": 0.6, "dream pop": 0.75, "indie": 0.6, "r&b": 0.5, "pop": 0.4},
+      "title_words": ["mind", "secret", "mystery", "shadow", "dark", "dream", "silence", "strange", "psycho", "control", "eyes"],
+      "moods": {"dark": 1.0, "tense": 0.9, "dreamy": 0.8, "melancholic": 0.6, "calm": 0.5},
+      "searches": ["mysterious", "suspense", "cinematic", "ambient"]
+    },
+    "self_improvement": {
+      "description": "Self-improvement, discipline and recovery",
+      "genres": {"film score": 1.0, "classical": 0.8, "pop rock": 0.85, "alternative rock": 0.85, "rock": 0.8, "hip hop": 0.7, "electronic": 0.65, "ambient": 0.6, "pop": 0.6, "folk": 0.5},
+      "title_words": ["rise", "strong", "stronger", "unstoppable", "power", "fight", "fighter", "champion", "believe", "hope", "free", "freedom", "alive", "life", "warrior", "run"],
+      "moods": {"uplifting": 1.0, "confident": 0.9, "energetic": 0.8, "melancholic": 0.4, "calm": 0.4},
+      "searches": ["motivational", "inspirational", "epic", "cinematic"]
+    },
+    "cybersecurity_scams": {
+      "description": "Cybersecurity and scam prevention",
+      "genres": {"electronic": 0.9, "techno": 0.85, "industrial": 0.95, "film score": 1.0, "trip hop": 0.85, "ambient": 0.8, "synthwave": 0.85, "alternative rock": 0.5, "hip hop": 0.5, "pop": 0.3},
+      "title_words": ["danger", "dark", "shadow", "secret", "lies", "liar", "trap", "run", "watching", "ghost", "system", "cyber"],
+      "moods": {"tense": 1.0, "dark": 1.0, "energetic": 0.5},
+      "searches": ["suspense", "investigation", "dark electronic", "thriller"]
+    },
+    "ai_money": {
+      "description": "Making money with Claude and AI tools",
+      "genres": {"electronic": 0.95, "house": 0.95, "dance": 0.9, "hip hop": 0.9, "pop": 0.8, "funk": 0.8, "disco": 0.75, "synth-pop": 0.8, "rock": 0.5},
+      "title_words": ["money", "rich", "gold", "golden", "billion", "million", "work", "power", "boss", "win", "winner", "success", "higher", "level"],
+      "moods": {"energetic": 1.0, "confident": 1.0, "uplifting": 0.8, "playful": 0.6},
+      "searches": ["upbeat", "motivational", "electronic", "hip hop"]
+    }
+  }
+}

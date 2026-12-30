@@ -94,6 +94,13 @@ jobs:
           done
           echo "changed=$changed" >> "$GITHUB_ENV"
 
+      # Same film without our music bed, so Instagram's own music (trending_audio.py) never plays over a second track.
+      # Never blocks the queue: a film without this version posts with its licensed bed, as before.
+      - name: Versions for Instagram music
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python films/engine/nobed.py --media-dir _media
+
       - name: Publish media branch
         if: env.changed == '1'
         run: |

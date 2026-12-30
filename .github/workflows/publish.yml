@@ -26,6 +26,7 @@ env:
   META_API_VERSION: ${{ vars.META_API_VERSION }}
   IG_USER_ID: ${{ vars.IG_USER_ID }}
   PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
+  MUSIC_ENABLED: ${{ vars.MUSIC_ENABLED }}     # set to false to stop adding Instagram music at once; posting carries on
 
 jobs:
   wait:
