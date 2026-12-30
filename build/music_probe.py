@@ -24,7 +24,7 @@ def main(argv):
     tracks = engine.trending(uid)
     print(f"trending now: {len(tracks)} songs")
     for t in engine._measure(tracks, ({}, 0)):
-        print(f"  {t['rank']:2d}. {t['title']} / {t['artist']} | ads {t['is_ads_eligible']} | known {t['known']} | {', '.join(t['genres'][:4])}")
+        print(f"  {t['rank']:2d}. {t['title']} / {t['artist']} | ads {t['is_ads_eligible']} | known {t['known']} | {', '.join(t['genres'][:5])}")
     engine.save_cache()
     queued = [p for p in manifest["posts"] if p["status"] == "approved"]
     first, history = None, []

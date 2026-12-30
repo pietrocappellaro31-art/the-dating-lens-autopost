@@ -20,7 +20,6 @@ import json
 import os
 import re
 import statistics
-import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -30,9 +29,9 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG = os.path.join(HERE, "ops", "music.json")
 CACHE = os.path.join(HERE, "08_Analytics", "trending_audio.json")
-WIKIDATA = "https://www.wikidata.org/w/api.php"
+WIKIDATA = "https://query.wikidata.org/sparql"
 AGENT = "trending-audio-engine/1.0 (python-urllib)"
-ENRICH_SECONDS = 75
+FACTS_SECONDS = 45
 KEEP_FACTS = 600
 
 # genre words -> moods; first match in a genre name counts, most specific first
@@ -212,60 +211,35 @@ def performance_index(history, insights, minimum):
 
 
 # ---------------------------------------------------------------- Wikidata (free, open data)
-def _wikidata(params):
-    url = WIKIDATA + "?" + urllib.parse.urlencode({**params, "format": "json"})
-    for wait in (2, 6, None):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=10) as response:
-                data = json.loads(response.read())
-            break
-        except urllib.error.HTTPError as error:
-            if wait is None or error.code not in (429, 503):
-                raise RuntimeError(f"HTTP {error.code}: {error.read()[:160]!r}") from None
-            time.sleep(wait)
-    if "error" in data:
-        raise RuntimeError(data["error"].get("code"))
-    return data
+def _sparql(query, timeout):
+    request = urllib.request.Request(WIKIDATA, data=urllib.parse.urlencode({"query": query, "format": "json"}).encode(),
+                                     headers={"User-Agent": AGENT, "Accept": "application/sparql-results+json"})
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            return json.loads(response.read())["results"]["bindings"]
+    except urllib.error.HTTPError as error:
+        raise RuntimeError(f"HTTP {error.code}: {error.read()[:120]!r}") from None
 
 
-def _ids(entity, prop):
-    out = []
-    for claim in entity.get("claims", {}).get(prop, []):
-        value = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
-        if isinstance(value, dict) and value.get("id"):
-            out.append(value["id"])
-    return out
-
-
-def _entities(ids, props="claims|sitelinks|labels"):
-    out = {}
-    ids = list(dict.fromkeys(ids))
-    for i in range(0, len(ids), 50):
-        out.update(_wikidata({"action": "wbgetentities", "ids": "|".join(ids[i:i + 50]), "props": props, "languages": "en"}).get("entities", {}))
-    return out
-
-
-def lookup_facts(tracks, deadline):
-    """{artist key: {"known": sitelinks, "genres": [...]}} for artists found in time. An artist Wikidata does not
-    list gets known=0; one that could not be looked up is left out, so its score never pretends to know."""
-    found = {}
-    for artist in dict.fromkeys(primary_artist(t["artist"]) for t in tracks if t.get("artist")):
-        if time.monotonic() > deadline:
-            break
-        hits = _wikidata({"action": "wbsearchentities", "search": artist, "language": "en", "type": "item", "limit": 6}).get("search", [])
-        found[artist] = [h["id"] for h in hits]
-        time.sleep(0.1)
-    entities = _entities([i for ids in found.values() for i in ids], "claims|sitelinks") if found else {}
-    chosen = {}
-    for artist, ids in found.items():
-        musical = [entities[i] for i in ids if i in entities and _ids(entities[i], "P136")
-                   and not _ids(entities[i], "P175")]                 # has a genre and is not itself a recording
-        chosen[artist] = max(musical, key=lambda e: len(e.get("sitelinks", {})), default=None)
-    labels = _entities([g for e in chosen.values() if e for g in _ids(e, "P136")[:6]], "labels")
-    facts = {}
-    for artist, entity in chosen.items():
-        names = [labels.get(g, {}).get("labels", {}).get("en", {}).get("value") for g in (_ids(entity, "P136")[:6] if entity else [])]
-        facts[plain(artist)] = {"known": len(entity.get("sitelinks", {})) if entity else 0, "genres": [n for n in names if n]}
+def lookup_facts(tracks, timeout=FACTS_SECONDS):
+    """{artist key: {"known": sitelinks, "genres": [...]}}, with ONE polite request for all new artists together.
+    An artist Wikidata does not list gets known=0 and no genres."""
+    artists = [a for a in dict.fromkeys(primary_artist(t["artist"]) for t in tracks) if a][:80]
+    if not artists:
+        return {}
+    quoted = [json.dumps(a, ensure_ascii=False) for a in artists]
+    names = " ".join(f"{q}@en {q}@mul" for q in quoted)
+    rows = _sparql(f"""SELECT ?name ?a ?n (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) WHERE {{
+      VALUES ?name {{ {names} }}
+      ?a rdfs:label ?name ; wdt:P136 ?g ; wikibase:sitelinks ?n .
+      ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en")
+      FILTER NOT EXISTS {{ ?a wdt:P175 [] }}
+    }} GROUP BY ?name ?a ?n""", timeout)
+    facts = {plain(a): {"known": 0, "genres": []} for a in artists}
+    for row in rows:                                         # namesakes: the most widely known one
+        key, known = plain(row["name"]["value"]), int(row["n"]["value"])
+        if key in facts and known > facts[key]["known"]:
+            facts[key] = {"known": known, "genres": sorted(row["genres"]["value"].split("|"))[:12]}
     return facts
 
 
@@ -421,7 +395,7 @@ class Engine:
         if missing:
             try:
                 if not self.facts_down:
-                    known.update(self.facts_fn(missing, time.monotonic() + ENRICH_SECONDS))
+                    known.update(self.facts_fn(missing))
             except Exception as error:
                 self.facts_down = True                       # one failure is enough: don't ask again in this run
                 self.log(f"  music: artist facts unavailable ({str(error)[:200]}); scoring without them")

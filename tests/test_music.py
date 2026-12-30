@@ -43,7 +43,7 @@ class Base(unittest.TestCase):
         self.config = T.load_config("thedatinglens_")
         self.calls = []
 
-    def engine(self, api=audio_api, config=None, facts=lambda tracks, deadline: FACTS, now=NOW):
+    def engine(self, api=audio_api, config=None, facts=lambda tracks: FACTS, now=NOW):
         def call(path, params=None, method="GET"):
             self.calls.append(params)
             return api(params)
@@ -69,7 +69,7 @@ class Selection(Base):
         self.assertEqual(self.engine(down).plan("178", self.reel), [])
 
     def test_facts_down_never_picks_blind(self):
-        def boom(tracks, deadline):
+        def boom(tracks):
             raise RuntimeError("offline")
         plan = self.engine(facts=boom).plan("178", self.reel)
         self.assertNotIn("Unknown Thing", [c["title"] for c in plan])
@@ -144,8 +144,8 @@ class Publishing(Base):
         (self.here / "ops" / "music.json").write_text((ROOT / "ops" / "music.json").read_text())
         (self.here / "08_Analytics").mkdir()
         for patch in (mock.patch.object(publish, "HERE", str(self.here)), mock.patch.object(publish.time, "sleep", lambda s: None),
-                      mock.patch.object(T, "lookup_facts", lambda tracks, deadline: FACTS),
-                      mock.patch.object(T.Engine.__init__, "__defaults__", (T.CACHE, lambda tracks, deadline: FACTS, print, None)),
+                      mock.patch.object(T, "lookup_facts", lambda tracks: FACTS),
+                      mock.patch.object(T.Engine.__init__, "__defaults__", (T.CACHE, lambda tracks: FACTS, print, None)),
                       mock.patch.object(publish, "_fetch", lambda url: VIDEO)):
             patch.start()
             self.addCleanup(patch.stop)
