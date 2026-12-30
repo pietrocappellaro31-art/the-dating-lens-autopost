@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 20
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      IG_EXPECTED_HANDLE: ${{ vars.EXPECTED_USERNAME || 'thedatinglens_' }}
       META_API_VERSION: ${{ vars.META_API_VERSION }}
     steps:
       - uses: actions/checkout@v4

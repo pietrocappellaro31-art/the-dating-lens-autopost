@@ -77,6 +77,8 @@ def main(argv):
     row = take(now)
     OUT.write_text(json.dumps({"source": "Instagram Graph API (read-only)", "days": merge(load(), row)}, indent=1) + "\n")
     print("snapshot:", json.dumps(row))
+    granted, err = graph("me/permissions")     # names only: shows what the token still lacks
+    print("token permissions:", ", ".join(sorted(p["permission"] for p in (granted or {}).get("data", []) if p.get("status") == "granted")) or err)
     return 0
 
 
