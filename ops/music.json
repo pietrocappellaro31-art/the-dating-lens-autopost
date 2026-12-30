@@ -45,7 +45,7 @@
       ],
       "min_score": 0.7,
       "volumes": {
-        "voiceover": {"music": 35, "video": 100, "range": [20, 45]},
+        "voiceover": {"music": 39, "video": 100, "range": [20, 45]},
         "tutorial": {"music": 9, "video": 100, "range": [5, 12]},
         "text_only": {"music": 45, "video": 100, "range": [30, 60]},
         "cinematic": {"music": 60, "video": 100, "range": [40, 80]}

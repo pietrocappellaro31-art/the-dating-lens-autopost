@@ -1,15 +1,17 @@
-"""Sample in the LENS format: "I wouldn't chase her." 13 short scenes, first person, 16:9, every beat on the narrator's words."""
-import json, math, os, sys
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "../../engine"))
+"""Law 31: Have a life she wants to join. The first film of the LENS standard (founder, 2026-12-30): start new films from it.
+
+13 short scenes, first person, 16:9, every beat on the narrator's words. w(i, k) is the second word k of line i starts,
+e(i) the second line i ends. The camera keys and cues all come from those, never from fixed numbers.
+"""
+import math, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(HERE, "../engine")]
 import numpy as np, cv2, skia
 from lens import *
 import lens as L
 
-TM = json.load(open(os.path.join(HERE, "timing.json"))); LN = TM["lines"]
-def w(i, k=0): return LN[i]["words"][k]["start"]
-def e(i): return LN[i]["end"]
-L.load_voice(os.path.join(HERE, "voice.wav")); L.PUNCH[:] = [x["start"] for l in LN for x in l["words"] if x["key"] and l is not LN[16]]
-DUR = round(e(16) + 1.5, 2); PAGES = pages_from(TM); HANDLE = "@thedatinglens_"
+TM = L.timing(HERE); LN = TM["lines"]; w, e = L.clock(TM)
+DUR = round(e(16) + 1.5, 2); PAGES = pages_from(TM); SHOW_TEXT = True
+L.PUNCH[:] = L.key_times(TM, skip=(16,))
 
 # ================================================================== 1. the tower of messages
 MSG = ["hey", "hey :)", "you up?", "how was your day?", "hello??", "?", "did you see my text?", "hey again", "just checking in", "??", "good morning!", "hey stranger", "hi", "you there?", "hellooo"]
@@ -76,7 +78,7 @@ def dr2(c, t):
             text(c, a, -146, -6, 27, G5, "bold", "l"); text(c, m, -146, 32, 34, IVORY, "bold", "l")
     c.restore(); counter(c, "UNREAD", str(int(key(t, [(t0, 61), (e(2) + .3, 99)], lambda x: x))) + ("+" if t > e(2) + .25 else ""), 1715, 330, t, t0 + .3, 100, bump=t0 + int((t - t0) * 6) / 6)
     bubble(c, "...", 640, 470, t, w(2, 2), 44)
-S2 = Scene(e(1) + .33, bg2, dr2, [(3.6, (900, 560, 1.0, 1.2)), (6.3, (1015, 580, 1.10, -1.2))], into="whip", fg=lambda c, t: near_leaves(c, 1960, 1200, .9, t, 1))
+S2 = Scene(e(1) + .33, bg2, dr2, [(e(1) + 0.286, (900, 560, 1.0, 1.2)), (w(3, 0) - 0.092, (1015, 580, 1.10, -1.2))], into="whip", fg=lambda c, t: near_leaves(c, 1960, 1200, .9, t, 1))
 
 # ================================================================== 3. a week worth joining
 DAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
@@ -105,7 +107,7 @@ def dr3(c, t):
                 else: line(c, -26, 36, 26, 36, S(G3, 6))
     for i, tt in enumerate(ts): burst(c, 312 + i * 216, 350, t, tt + .12, 12, 190, .45, seed=i)
     j = w(3, 7); fig(c, "him", 960, 1190, 1.32, t, arm="point", arm2="wave", k=u(t, ts[1], .3) - u(t, ts[3], .3) + u(t, ts[5] - .1, .3), eyes="smug" if t < j else "happy", mouth="smirk" if t < j else "grin", brow="cocky", look=(.6 * osc(t, .5), -.9), talk=t < e(3) and t > w(3, 0))
-S3 = Scene(e(2) + .28, bg3, dr3, [(6.1, (700, 480, 1.34, -2.4)), (w(3, 4), (960, 500, 1.18, 1.0)), (8.5, (1130, 520, 1.12, 2.0))], into="lens", fg=lambda c, t: near_leaves(c, 40, 1180, .9, t))
+S3 = Scene(e(2) + .28, bg3, dr3, [(e(2) + 0.2, (700, 480, 1.34, -2.4)), (w(3, 4), (960, 500, 1.18, 1.0)), (e(3) + 0.258, (1130, 520, 1.12, 2.0))], into="lens", fg=lambda c, t: near_leaves(c, 40, 1180, .9, t))
 
 # ================================================================== 4. Monday: dinner
 def bg4(c):
@@ -132,7 +134,7 @@ def dr4(c, t):
     rr(c, 130, 905, 1660, 300, 14, F("#1F1B22")); rr(c, 110, 880, 1700, 40, 14, F(G2)); rr(c, 110, 880, 1700, 40, 14, S(IVORY, 5))
     for x in (300, 520, 1330, 1580): c.drawOval(skia.Rect.MakeLTRB(x - 74, 862, x + 74, 886), F(IVORY)); c.drawOval(skia.Rect.MakeLTRB(x - 44, 852, x + 44, 876), F(G3))
     pill(c, "MONDAY", 960, 336, t, w(4, 0), 52, hot=True); bubble(c, "again!!", 420, 480, t, w(4, 4) + .1, 40)
-S4 = Scene(e(3) + .25, bg4, dr4, [(8.4, (1080, 640, 1.42, 2.2)), (9.45, (1040, 610, 1.26, -.6)), (10.6, (950, 560, 1.0, -1.8))], into="whip", d=-1, fg=lambda c, t: near_crowd(c, (150, 1800), t, 1130))
+S4 = Scene(e(3) + .25, bg4, dr4, [(e(3) + 0.158, (1080, 640, 1.42, 2.2)), (w(4, 2) - 0.008, (1040, 610, 1.26, -.6)), (e(4) + 0.212, (950, 560, 1.0, -1.8))], into="whip", d=-1, fg=lambda c, t: near_crowd(c, (150, 1800), t, 1130))
 
 # ================================================================== 5 and 10. the climbing wall
 HOLDS = [(np.random.default_rng(100 + i).uniform(-400, 2300), np.random.default_rng(200 + i).uniform(-820, 960), 14 + (i * 7) % 20, i) for i in range(120)]
@@ -160,7 +162,7 @@ def dr5(c, t):
     ring(c, X, wy - 260, t, tb + .3, 260); burst(c, hx, wy - 255, t, tb + .28, 16, 300, .6, IVORY, 5)
     pill(c, "WEDNESDAY", 450, 300, t, w(5, 0), 56, hot=True); pill(c, "BEGINNERS' WALL", 450, 420, t, S5.t0 + .25, 34)
     counter(c, "TIMES HE FELL", "7" if f > .2 else "6", 1590, 640, t, w(5, 2), 150, bump=tb + .2)
-S5 = Scene(e(4) + .22, bg5, dr5, [(10.5, (960, 560, 1.0, 1.5)), (w(6, 0), (980, 520, 1.16, -2.2)), (w(6, 0) + .35, (980, 660, 1.0, 3.6)), (13.6, (980, 600, 1.12, -.8))], into="up", depth=.85, blur=.8, fg=lambda c, t: near_crowd(c, (1840,), t, 1160))
+S5 = Scene(e(4) + .22, bg5, dr5, [(e(4) + 0.112, (960, 560, 1.0, 1.5)), (w(6, 0), (980, 520, 1.16, -2.2)), (w(6, 0) + .35, (980, 660, 1.0, 3.6)), (w(7, 0) - 0.26, (980, 600, 1.12, -.8))], into="up", depth=.85, blur=.8, fg=lambda c, t: near_crowd(c, (1840,), t, 1160))
 
 # ================================================================== 6. not "what are you doing"
 def bg6(c):
@@ -179,7 +181,7 @@ def dr6(c, t):
         if 0 < q < 1: bubble(c, ("wyd", "hey, wyd?", "wyd rn")[i % 3], sx, yy, t, k0, 32, typed=False, out=k0 + 1.25)
     burst(c, 960, y - 172, t, td + .1, 18, 420, .5, seed=9); cross(c, 960, y - 172, 210, t, td, 30); pill(c, "EVERY GUY'S FIRST TEXT", 960, y + 60, t, td + .22, 40, hot=True)
     fig(c, "him", 1530, 1150, 1.22, t, arm="phone", arm2="shrug", k=u(t, td, .25), eyes="smug", mouth="smirk", brow="cocky", look=(-.9, -.1), talk=w(7, 0) < t < td, hold=held_phone if t < td else None)
-S6 = Scene(e(6) + .36, bg6, dr6, [(13.4, (1330, 660, 1.42, -2.2)), (w(7, 5), (1180, 630, 1.26, -.6)), (w(7, 8), (960, 560, 1.10, 1.0)), (17.0, (960, 540, 1.24, 2.0))], into="whip", fg=lambda c, t: near_crowd(c, (-60, 1990), t, 1180))
+S6 = Scene(e(6) + .36, bg6, dr6, [(e(6) + 0.276, (1330, 660, 1.42, -2.2)), (w(7, 5), (1180, 630, 1.26, -.6)), (w(7, 8), (960, 560, 1.10, 1.0)), (w(8, 0) - 0.1, (960, 540, 1.24, 2.0))], into="whip", fg=lambda c, t: near_crowd(c, (-60, 1990), t, 1180))
 
 # ================================================================== 7. one photo, one line
 def dr7(c, t):
@@ -203,7 +205,7 @@ def dr7(c, t):
         if 0 < k < 1:
             with at(c, 640 - 190 * k + 22 * math.sin(i * 2 + 5 * k), 700 - 330 * k - i * 14, .55 + .2 * (i % 2), 15 * math.sin(i), 1 - k): c.drawPath(L.heart(), F(GOLD))
     fig(c, "him", 1530, 1150, 1.22, t, arm="phone", eyes="smug" if t < tl else "happy", mouth="smirk" if t < tl else "grin", brow="cocky", look=(-.8, .4), talk=w(8, 0) < t < e(8) or w(9, 0) < t < e(9), hold=held_phone)
-S7 = Scene(e(7) + .24, bg6, dr7, [(16.8, (1260, 620, 1.22, 2.0)), (w(8, 3) + .3, (980, 540, 1.12, -1.6)), (w(9, 0), (1040, 590, 1.22, -.4)), (w(9, 3) + .2, (985, 640, 1.16, .8)), (22.2, (800, 660, 1.22, 2.0))], into="zoom", fg=lambda c, t: near_leaves(c, 1990, 1250, .8, t))
+S7 = Scene(e(7) + .24, bg6, dr7, [(e(7) + 0.179, (1260, 620, 1.22, 2.0)), (w(8, 3) + .3, (980, 540, 1.12, -1.6)), (w(9, 0), (1040, 590, 1.22, -.4)), (w(9, 3) + .2, (985, 640, 1.16, .8)), (w(10, 0) - 0.265, (800, 660, 1.22, 2.0))], into="zoom", fg=lambda c, t: near_leaves(c, 1990, 1250, .8, t))
 
 # ================================================================== 8. curious
 def bg8(c):
@@ -217,7 +219,7 @@ def dr8(c, t):
     c.drawCircle(960, 720, 330, radial(960, 720, 330, IVORY, .12))
     for i in range(7): k_ = (t * .8 + i / 7) % 1; c.save(); c.translate(960 + (300 + 40 * (i % 3)) * (1 if i % 2 else -1) + 20 * osc(t, .6, i), 860 - 420 * k_); c.scale(.6, .6); c.drawPath(L.heart(), F(GOLD, .8 * math.sin(math.pi * k_))); c.restore()
     bubble(c, "wait... can I come?", 1010, 455, t, tc - .1, 58, cps=30); 
-S8 = Scene(e(9) + .26, bg8, dr8, [(22.0, (900, 660, 1.0, -2.4)), (24.2, (990, 560, 1.46, 2.0))], into="lens", fg=lambda c, t: near_leaves(c, 0, 1200, 1.0, t))
+S8 = Scene(e(9) + .26, bg8, dr8, [(e(9) + 0.202, (900, 660, 1.0, -2.4)), (w(11, 0) - 0.015, (990, 560, 1.46, 2.0))], into="lens", fg=lambda c, t: near_leaves(c, 0, 1200, 1.0, t))
 
 # ================================================================== 9. busy? no pressure
 def bg9(c):
@@ -245,7 +247,7 @@ def dr9(c, t):
 def fg9(c, t):
     D = 1100 * max(0, t - w(12, 2) - .1)
     for i in range(6): x = 260 + i * 1500 - D; p = skia.Path(); p.addRect(skia.Rect.MakeLTRB(x - 34, -300, x + 34, 1500)); near(c, shape=p, blur=14)
-S9 = Scene(e(10) + .34, bg9, dr9, [(24.0, (1060, 650, 1.34, 2.0)), (w(12, 0), (1000, 600, 1.2, -1.2)), (w(12, 2), (1040, 600, 1.04, .2)), (28.2, (1180, 620, 1.08, 1.8))], into="whip", d=1, depth=.4, fg=fg9)
+S9 = Scene(e(10) + .34, bg9, dr9, [(w(11, 0) - 0.215, (1060, 650, 1.34, 2.0)), (w(12, 0), (1000, 600, 1.2, -1.2)), (w(12, 2), (1040, 600, 1.04, .2)), (w(13, 0) - 0.001, (1180, 620, 1.08, 1.8))], into="whip", d=1, depth=.4, fg=fg9)
 
 # ================================================================== 10. Saturday
 def dr10(c, t):
@@ -262,7 +264,7 @@ def dr10(c, t):
         if a_ > 0: g_ = np.random.default_rng(700 + i); x_ = HX + g_.uniform(-760, 760); y_ = -420 + g_.uniform(-260, 60) + 520 * a_ + 30 * osc(t, 1, i); c.save(); c.translate(x_, y_); c.rotate(200 * a_ * g_.uniform(-2, 2)); c.drawRect(skia.Rect.MakeLTRB(-11, -6, 11, 6), F([GOLD, IVORY, WINE, G5][i % 4])); c.restore()
     pill(c, "SATURDAY", 300, 470, t, ts, 60, hot=True, out=w(13, 3)); bubble(c, "keep up!", HX + 96, -60, t, tw_ + .05, 60, tail=210)
     counter(c, "HER FIRST TIME", "TOP", 385, 330, t, tw_ + .35, 110)
-S10 = Scene(e(12) + .26, bg5, dr10, [(28.0, (760, 640, 1.12, -2.4)), (w(13, 3), (960, 620, 1.02, .4)), (w(13, 7), (980, 270, 1.0, 2.6)), (31.4, (1000, 240, 1.10, -1.2))], into="up", depth=.85, blur=.8)
+S10 = Scene(e(12) + .26, bg5, dr10, [(w(13, 0) - 0.201, (760, 640, 1.12, -2.4)), (w(13, 3), (960, 620, 1.02, .4)), (w(13, 7), (980, 270, 1.0, 2.6)), (w(14, 0) - 0.125, (1000, 240, 1.10, -1.2))], into="up", depth=.85, blur=.8)
 
 # ================================================================== 11. your whole world
 def bg11(c):
@@ -278,7 +280,7 @@ def dr11(c, t):
     c.translate(0, 330); fig(c, "her", 0, 330, 1.75, t, eyes="open", mouth="smile", brow="up", look=(cl((px - X) / 400, -1, 1), cl((py - Y) / 300, -1, 1)), arm="down"); c.restore(); c.drawCircle(0, 0, R, S(IVORY, 9)); c.restore()
     if front: him()
     burst(c, X, Y, t, w(14, 6) + .38, 26, 620, .7, seed=31); cross(c, X, Y, 330, t, w(14, 6) + .28, 44); pill(c, "YOUR WHOLE WORLD", X, 120, t, w(14, 5), 52, rot=-2)
-S11 = Scene(e(13) + .62, bg11, dr11, [(31.2, (960, 540, .82, -5)), (33.6, (960, 520, 1.12, 4))], into="lens", depth=.3)
+S11 = Scene(e(13) + .62, bg11, dr11, [(w(14, 0) - 0.325, (960, 540, .82, -5)), (w(15, 0) - 0.176, (960, 520, 1.12, 4))], into="lens", depth=.3)
 
 # ================================================================== 12. a life she walks into
 def bg12(c):
@@ -300,90 +302,25 @@ def dr12(c, t):
     fig(c, "him", 1540, 1130, 1.2, t, arm="hips", arm2=((-150, 34), (46, 128), -1, -1), k=u(t, w(15, 2) - .1, .35), eyes="happy" if t > w(15, 2) else "smug", mouth="grin", brow="up", look=(-.9, 0), talk=w(15, 0) < t < w(15, 2))
     p = key(t, [(w(15, 2) - .3, 0.0), (tw_ + .35, 1.0)], lambda x: x); st = (t - S12.t0) * 9; mv = 0 < p < 1
     fig(c, "her", lerp(120, 880, p), lerp(1130, 1040, p), lerp(1.18, 1.0, p), t, arm=((-72 + 46 * math.sin(st), 146), (72 + 46 * math.sin(st), 146), 1, -1) if mv else "down", arm2="wave", k=u(t, tw_ + .4, .25), legs="walk" if mv else "stand", step=st, eyes="open" if p < .9 else "happy", mouth="smile" if p < .9 else "grin", brow="up", look=(.9, -.1))
-S12 = Scene(e(14) + .22, bg12, dr12, [(33.4, (1120, 620, 1.16, 2.4)), (w(15, 2), (800, 590, 1.04, .6)), (w(15, 5), (880, 580, 1.16, -1.2)), (e(15) + .05, (890, 560, 1.3, -.8)), (e(15) + .5, (890, 560, 3.0, 0))], into="whip", d=-1, fg=lambda c, t: near_leaves(c, 1990, 1220, .9, t))
+S12 = Scene(e(14) + .22, bg12, dr12, [(e(14) + 0.155, (1120, 620, 1.16, 2.4)), (w(15, 2), (800, 590, 1.04, .6)), (w(15, 5), (880, 580, 1.16, -1.2)), (e(15) + .05, (890, 560, 1.3, -.8)), (e(15) + .5, (890, 560, 3.0, 0))], into="whip", d=-1, fg=lambda c, t: near_leaves(c, 1990, 1220, .9, t))
 
-# ================================================================== 13. the studio of the lens: follow
-CARD = [(300, 470, "chat"), (300, 700, "heart"), (1620, 470, "cal"), (1620, 700, "lens")]
-def bg13(c):
-    wall(c, "#1B1319", BG0, 960); bricks(c, y1=960, a=.6); c.drawCircle(960, 330, 640, radial(960, 330, 640, "#8A3040", .30))
-    for x0 in (-160, 1600):
-        rr(c, x0, 60, 480, 900, 10, F("#110E13")); rr(c, x0, 60, 480, 900, 10, S(G2, 5))
-        for r in range(5):
-            y = 220 + r * 165; line(c, x0, y, x0 + 480, y, S(G3, 6)); x = x0 + 18; g = np.random.default_rng(r + x0 + 500)
-            while x < x0 + 440: ww = int(g.integers(18, 38)); hh = int(g.integers(76, 126)); rr(c, x, y - hh, ww, hh, 3, F([G1, G2, G3, "#4A1A26"][int(g.integers(0, 4))])); x += ww + 5
-def dr13(c, t):
-    t0 = S13.t0; tl, tn, te = w(16, 1), w(16, 4), w(16, 8); X, Y = 960, 300
-    # the round window is the lens of the profile picture
-    k = pop(t, t0 + .02, .5); 
-    with at(c, X, Y, max(.01, k)):
-        c.drawCircle(0, 0, 232, F("#D9CFBD")); c.drawCircle(0, 0, 232, radial(-60, -80, 330, "#FFFFFF", .3, 0)); lens(c, 0, 0, 232, 45, 0)
-        pass
-    a = eo(u(t, tl, .4)); text(c, "the", X - 268 - 20 * (1 - a), 332, 84, "#F1DCC8", "it", "r", a); text(c, "lens", X + 268 + 20 * (1 - a), 332, 84, "#F1DCC8", "it", "l", a)
-    spot(c, 960, 400, 1150, 200, 380, .22, "#E8A060")
-    kk = eo(u(t, tl - .2, .35)); fig(c, "him", 960, 1405, 1.3, t, arm="hips", arm2=((-150, -40), (150, -40), -1, 1), k=kk, eyes="smug" if t < te else "happy", mouth="smirk" if t < te else "grin", brow="cocky", look=(0, -.1), talk=w(16, 0) < t < e(16))
-    p = pop(t, tl + .12, .4); burst(c, 960, 612, t, tl + .2, 30, 700, .7, seed=41)
-    if p > .01:
-        with at(c, 960, 612, p * (1 + .02 * osc(t, 1.2)), -1): s = "FOLLOW  @THEDATINGLENS_"; ww = tw(s, 56) + 110; rr(c, -ww / 2, -56, ww, 112, 56, F(WINE, .8, 26)); rr(c, -ww / 2, -56, ww, 112, 56, F(WINE)); rr(c, -ww / 2, -56, ww, 112, 56, S(GOLD, 5)); text(c, s, 0, 20, 56)
-    for i, (x, y, n) in enumerate(CARD):
-        z = pop(t, tn + i * .16)
-        if z <= .01: continue
-        with at(c, x, y + 8 * osc(t, .4, i), z, 3 * math.sin(i * 2 + 1)):
-            rr(c, -78, -88, 156, 176, 24, F(BG0)); rr(c, -78, -88, 156, 176, 24, S(IVORY, 6)); g = S(GOLD, 8)
-            if n == "chat": rr(c, -46, -40, 92, 62, 18, g); c.drawPath(path([(-18, 22), (-24, 46), (8, 22)], False), g)
-            elif n == "heart": c.drawPath(L.heart(1.1), g)
-            elif n == "cal": rr(c, -44, -36, 88, 78, 12, g); line(c, -44, -12, 44, -12, g); line(c, -20, -48, -20, -30, g); line(c, 20, -48, 20, -30, g)
-            else: c.drawCircle(-8, -8, 34, g); line(c, 18, 18, 46, 46, S(GOLD, 13))
-def over13(c, t):
-    k = pop(t, S13.t0 + .02, .5)
-    if k > .01:
-        with at(c, 960, 300, k): text(c, "dating", 0, 44, 176, "#6A1526", "it")
-S13 = Scene(e(15) + .42, bg13, dr13, [(36.1, (960, 380, 1.5, 3.0)), (w(16, 1) + .3, (960, 540, 1.02, -1.0)), (DUR, (960, 530, 1.10, 1.0))], into="flash", over=over13)
+# ================================================================== 13. the studio of the lens: follow (the same end card in every film)
+S13 = follow_scene(e(15) + .42, w(16, 1), w(16, 4), w(16, 8), e(16), DUR)
 
 SC = [S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13]
 # how curious she is: a meter that only moves when he lives his life
 HUD = [(S2.t0 + .3, 3), (w(2, 2), 2), (w(3, 7), 9), (w(4, 4), 18), (w(6, 0) + .3, 27), (w(7, 10) + .1, 21), (w(8, 3) + .3, 48), (w(9, 4), 72), (w(10, 2), 88), (w(12, 0) + .2, 91), (w(13, 7), 100)]
-def hud(c, t):
-    a = u(t, HUD[0][0], .3) * (1 - u(t, S11.t0 - .1, .2))
-    if a <= 0: return
-    v = HUD[0][1]; j = -9
-    for (ta, va), (tb, vb) in zip(HUD, HUD[1:]):
-        if t >= tb: v = vb; j = tb
-        if tb <= t < tb + .4: v = lerp(va, vb, eo((t - tb) / .4))
-    x, y, ww = 660, 62, 600; hot = 1 - u(t, j, .5); c.saveLayerAlpha(None, int(255 * a)); rr(c, x - 30, y - 50, ww + 60, 92, 30, F("#000000", .5, 20))
-    text(c, "HER CURIOSITY", x, y - 12, 25, align="l"); text(c, f"{int(round(v))}%", x + ww, y - 12, 27, GOLD, align="r"); rr(c, x, y, ww, 22, 11, F(BG0)); rr(c, x + 3, y + 3, max(16, (ww - 6) * v / 100), 16, 8, F(mix(GOLD, "#FFFFFF", hot * .7))); rr(c, x, y, ww, 22, 11, S(IVORY, 3.5)); c.restore()
+def hud(c, t): meter(c, t, "HER CURIOSITY", HUD, S11.t0 - .1)
 
-TR = dict(whip=.17, up=.17, lens=.42, zoom=.20, flash=.30)
-def surf(): return skia.Surface(W, H)
-def shot(sc, t, **k):
-    s = surf(); c = s.getCanvas(); c.clear(col(BG0)); draw_scene(c, sc, t, **k); return s
-def rgb(s): return np.ascontiguousarray(s.toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3])
 MB = [(T_CH, T_CH + .75), (w(6, 0), w(6, 0) + .4)]                      # real motion blur (averaged sub-frames) on the falls
 
-def render_frame(t, i=None):
-    i = int(round(t * FPS)) if i is None else i; n = max(k for k, s in enumerate(SC) if t >= s.t0 or k == 0); sc = SC[n]; nx = SC[n + 1] if n + 1 < len(SC) else None; img = None
-    if nx and nx.into in ("whip", "up", "zoom") and t > nx.t0 - TR[nx.into]:         # leaving
-        k = ei((t - nx.t0 + TR[nx.into]) / TR[nx.into])
-        if nx.into == "zoom": img = rgb(shot(sc, t, zoom=1 + 1.0 * k))
-        else: img = rgb(shot(sc, t, **({"ox": 1500 * k * nx.d} if nx.into == "whip" else {"oy": -900 * k})))
-        b = int(1 + 210 * k)
-        img = cv2.GaussianBlur(img, (0, 0), 1 + 7 * k) if nx.into == "zoom" else cv2.blur(img, (b, 1) if nx.into == "whip" else (1, b))
-    elif n and sc.into in ("whip", "up", "zoom") and t < sc.t0 + .26:                  # arriving
-        k = 1 - eo((t - sc.t0) / .26); b = int(1 + 210 * k * k)
-        if sc.into == "zoom": img = cv2.GaussianBlur(rgb(shot(sc, t, zoom=1 - .28 * k)), (0, 0), .01 + 6 * k)
-        else: img = cv2.blur(rgb(shot(sc, t, **({"ox": -1100 * k * sc.d} if sc.into == "whip" else {"oy": 700 * k}))), (b, 1) if sc.into == "whip" else (1, b))
-    elif any(a <= t < b for a, b in MB): img = np.mean([rgb(shot(sc, t + j / FPS / 10 * .6)).astype(np.float32) for j in range(10)], 0).astype(np.uint8)
-    else: s = shot(sc, t); img = None
-    if img is not None: s = surf(); s.getCanvas().drawImage(skia.Image.fromarray(np.ascontiguousarray(np.dstack([img, np.full(img.shape[:2], 255, np.uint8)])), colorType=skia.kRGBA_8888_ColorType), 0, 0)
-    c = s.getCanvas()
-    if n and sc.into == "lens" and t < sc.t0 + TR["lens"]:                           # our own cut: the magnifying glass opens the next scene
-        k = (t - sc.t0) / TR["lens"]; r = 60 + 1300 * k ** 2.2; old = shot(SC[n - 1], sc.t0 + (t - sc.t0) * .5, zoom=1 + .1 * k); new = s; s = old; c = s.getCanvas(); c.save(); p = skia.Path(); x, y = W / 2, H / 2; p.addCircle(x, y, r); c.clipPath(p, doAntiAlias=True)
-        c.translate(x, y); m = 1.5 - .5 * eo(k); c.scale(m, m); c.translate(-x, -y); c.drawImage(new.makeImageSnapshot(), 0, 0, skia.SamplingOptions(skia.FilterMode.kLinear)); c.restore(); lens(c, x, y, r, 45, 0)
-    if sc.into == "flash" and t < sc.t0 + .35: c.drawRect(skia.Rect.MakeWH(W, H), F("#FFF1D6", 1 - eo((t - sc.t0) / .35)))
-    if nx and nx.into == "flash" and t > nx.t0 - .16: c.drawRect(skia.Rect.MakeWH(W, H), F("#FFF1D6", ei((t - nx.t0 + .16) / .16)))
-    dust(c, t); x = finish(rgb(s), i)
-    # the interface stays sharp and out of the vignette, as in the examples
-    o = skia.Surface(W, H); c = o.getCanvas(); c.clear(0)
-    if sc.over and t > sc.t0 + .02: draw_scene(c, sc, t, over=True)
-    hud(c, t); caption(c, t, PAGES); text(c, HANDLE, W - 48, 58, 24, G5, "bold", "r", .8)
-    z = o.toarray(colorType=skia.kRGBA_8888_ColorType).astype(np.float32); al = z[..., 3:] / 255; x = x * (1 - al) + z[..., :3] * al
-    end = 1 - eo(u(t, DUR - .4, .36)); return np.clip(x * end, 0, 255).astype(np.uint8)
+# ================================================================== the cover, drawn upright (1080x1920) under the title
+def cover_art(c):
+    t = w(15, 0) + .58; c.save(); c.translate(540, 1330); c.scale(1.16, 1.16); c.translate(-890, -560); bg12(c); dr12(c, t); c.restore()     # the open door of scene 12
+    fig(c, "her", 850, 1890, 1.42, t, arm="phone", eyes="wide", mouth="smile", brow="up", look=(-.9, -.4), hold=held_phone)
+    fig(c, "him", 235, 1890, 1.6, t, arm="hips", eyes="smug", mouth="smirk", brow="cocky", look=(.8, 0))
+
+MOVIE = Movie(SC, PAGES, DUR, hud, MB); render_frame = MOVIE.frame
+def frame(t): return MOVIE.frame(t, ui=SHOW_TEXT)
+
+if __name__ == "__main__": L.stills(MOVIE, sys.argv[1:], HERE)        # python film.py 0.5 2 4 ... -> still.png

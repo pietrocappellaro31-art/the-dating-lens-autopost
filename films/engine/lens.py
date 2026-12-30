@@ -2,10 +2,11 @@
 
 The narrator is the only figure in colour: burgundy with a gold rim, as in the profile picture. Everybody and everything
 else is graphite and ivory. Gold marks the key words, numbers and labels. Drawn with skia; glow, vignette, grain and whip
-blur are added in numpy. A film builds a list of Scene objects and calls render_frame(t).
+blur are added in numpy. A film builds a list of Scene objects and a Movie; see films/TDL-F032, the first film of this standard (founder, 2026-12-30).
 """
 import json, math, os
 import numpy as np, cv2, skia
+cv2.setNumThreads(1)                                                  # render.py runs one process per core
 
 W, H, FPS = 1920, 1080, 30
 FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
@@ -432,3 +433,113 @@ def pages_from(tm, hold=.28):
             ws = [w for w in ln["words"] if w["page"] == pi]; P.append([ws[0]["start"] - .07, ws[-1]["end"] + hold, [(w["w"], w["start"], w["key"]) for w in ws]])
     for p, q in zip(P, P[1:]): p[1] = min(p[1], q[0]) if q[0] - p[1] < .25 else p[1]; p[1] = q[0] if q[0] - p[1] < .25 else p[1]
     return P
+
+# ------------------------------------------------------------------ the end card of every film: our lens, the handle, FOLLOW
+_CARD = [(300, 470, "chat"), (300, 700, "heart"), (1620, 470, "cal"), (1620, 700, "lens")]
+def follow_scene(t0, tl, tn, te, t_end, dur, into="flash"):
+    """t0: the cut. tl: "The" of the channel name (the button pops). tn: "for a new law" (the cards). te: the last words. t_end: voice ends"""
+    def bg13(c):
+        wall(c, "#1B1319", BG0, 960); bricks(c, y1=960, a=.6); c.drawCircle(960, 330, 640, radial(960, 330, 640, "#8A3040", .30))
+        for x0 in (-160, 1600):
+            rr(c, x0, 60, 480, 900, 10, F("#110E13")); rr(c, x0, 60, 480, 900, 10, S(G2, 5))
+            for r in range(5):
+                y = 220 + r * 165; line(c, x0, y, x0 + 480, y, S(G3, 6)); x = x0 + 18; g = np.random.default_rng(r + x0 + 500)
+                while x < x0 + 440: ww = int(g.integers(18, 38)); hh = int(g.integers(76, 126)); rr(c, x, y - hh, ww, hh, 3, F([G1, G2, G3, "#4A1A26"][int(g.integers(0, 4))])); x += ww + 5
+    def dr13(c, t):
+        X, Y = 960, 300
+        # the round window is the lens of the profile picture
+        k = pop(t, t0 + .02, .5); 
+        with at(c, X, Y, max(.01, k)):
+            c.drawCircle(0, 0, 232, F("#D9CFBD")); c.drawCircle(0, 0, 232, radial(-60, -80, 330, "#FFFFFF", .3, 0)); lens(c, 0, 0, 232, 45, 0)
+            pass
+        a = eo(u(t, tl, .4)); text(c, "the", X - 268 - 20 * (1 - a), 332, 84, "#F1DCC8", "it", "r", a); text(c, "lens", X + 268 + 20 * (1 - a), 332, 84, "#F1DCC8", "it", "l", a)
+        spot(c, 960, 400, 1150, 200, 380, .22, "#E8A060")
+        kk = eo(u(t, tl - .2, .35)); fig(c, "him", 960, 1405, 1.3, t, arm="hips", arm2=((-150, -40), (150, -40), -1, 1), k=kk, eyes="smug" if t < te else "happy", mouth="smirk" if t < te else "grin", brow="cocky", look=(0, -.1), talk=tl - .4 < t < t_end)
+        p = pop(t, tl + .12, .4); burst(c, 960, 612, t, tl + .2, 30, 700, .7, seed=41)
+        if p > .01:
+            with at(c, 960, 612, p * (1 + .02 * osc(t, 1.2)), -1): s = "FOLLOW  @THEDATINGLENS_"; ww = tw(s, 56) + 110; rr(c, -ww / 2, -56, ww, 112, 56, F(WINE, .8, 26)); rr(c, -ww / 2, -56, ww, 112, 56, F(WINE)); rr(c, -ww / 2, -56, ww, 112, 56, S(GOLD, 5)); text(c, s, 0, 20, 56)
+        for i, (x, y, n) in enumerate(_CARD):
+            z = pop(t, tn + i * .16)
+            if z <= .01: continue
+            with at(c, x, y + 8 * osc(t, .4, i), z, 3 * math.sin(i * 2 + 1)):
+                rr(c, -78, -88, 156, 176, 24, F(BG0)); rr(c, -78, -88, 156, 176, 24, S(IVORY, 6)); g = S(GOLD, 8)
+                if n == "chat": rr(c, -46, -40, 92, 62, 18, g); c.drawPath(path([(-18, 22), (-24, 46), (8, 22)], False), g)
+                elif n == "heart": c.drawPath(heart(1.1), g)
+                elif n == "cal": rr(c, -44, -36, 88, 78, 12, g); line(c, -44, -12, 44, -12, g); line(c, -20, -48, -20, -30, g); line(c, 20, -48, 20, -30, g)
+                else: c.drawCircle(-8, -8, 34, g); line(c, 18, 18, 46, 46, S(GOLD, 13))
+    def over13(c, t):
+        k = pop(t, t0 + .02, .5)
+        if k > .01:
+            with at(c, 960, 300, k): text(c, "dating", 0, 44, 176, "#6A1526", "it")
+    return Scene(t0, bg13, dr13, [(t0, (960, 380, 1.5, 3.0)), (tl + .3, (960, 540, 1.02, -1.0)), (dur, (960, 530, 1.10, 1.0))], into=into, over=over13)
+
+# ------------------------------------------------------------------ the running meter at the top
+def meter(c, t, label, HUD, out):
+    """HUD: [(second, percent), ...]; it only moves when something earns it. It leaves at `out`."""
+    a = u(t, HUD[0][0], .3) * (1 - u(t, out, .2))
+    if a <= 0: return
+    v = HUD[0][1]; j = -9
+    for (ta, va), (tb, vb) in zip(HUD, HUD[1:]):
+        if t >= tb: v = vb; j = tb
+        if tb <= t < tb + .4: v = lerp(va, vb, eo((t - tb) / .4))
+    x, y, ww = 660, 62, 600; hot = 1 - u(t, j, .5); c.saveLayerAlpha(None, int(255 * a)); rr(c, x - 30, y - 50, ww + 60, 92, 30, F("#000000", .5, 20))
+    text(c, label, x, y - 12, 25, align="l"); text(c, f"{int(round(v))}%", x + ww, y - 12, 27, GOLD, align="r"); rr(c, x, y, ww, 22, 11, F(BG0)); rr(c, x + 3, y + 3, max(16, (ww - 6) * v / 100), 16, 8, F(mix(GOLD, "#FFFFFF", hot * .7))); rr(c, x, y, ww, 22, 11, S(IVORY, 3.5)); c.restore()
+
+# ------------------------------------------------------------------ the film: scenes, cuts, finish, interface
+HANDLE = "@thedatinglens_"
+TR = dict(whip=.17, up=.17, lens=.42, zoom=.20, flash=.30)
+def surf(): return skia.Surface(W, H)
+def shot(sc, t, **k):
+    s = surf(); c = s.getCanvas(); c.clear(col(BG0)); draw_scene(c, sc, t, **k); return s
+def rgb(s): return np.ascontiguousarray(s.toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3])
+
+class Movie:
+    """sc: scenes in order | pages: caption pages | hud(c, t): the meter | mb: [(from, to)] real motion blur (averaged sub-frames)"""
+    def __init__(self, sc, pages, dur, hud=None, mb=()): self.sc, self.pages, self.dur, self.hud, self.mb = sc, pages, dur, hud, mb
+    def frame(self, t, i=None, ui=True):
+        SC, MB = self.sc, self.mb
+        i = int(round(t * FPS)) if i is None else i; n = max(k for k, s in enumerate(SC) if t >= s.t0 or k == 0); sc = SC[n]; nx = SC[n + 1] if n + 1 < len(SC) else None; img = None
+        if nx and nx.into in ("whip", "up", "zoom") and t > nx.t0 - TR[nx.into]:         # leaving
+            k = ei((t - nx.t0 + TR[nx.into]) / TR[nx.into])
+            if nx.into == "zoom": img = rgb(shot(sc, t, zoom=1 + 1.0 * k))
+            else: img = rgb(shot(sc, t, **({"ox": 1500 * k * nx.d} if nx.into == "whip" else {"oy": -900 * k})))
+            b = int(1 + 210 * k)
+            img = cv2.GaussianBlur(img, (0, 0), 1 + 7 * k) if nx.into == "zoom" else cv2.blur(img, (b, 1) if nx.into == "whip" else (1, b))
+        elif n and sc.into in ("whip", "up", "zoom") and t < sc.t0 + .26:                  # arriving
+            k = 1 - eo((t - sc.t0) / .26); b = int(1 + 210 * k * k)
+            if sc.into == "zoom": img = cv2.GaussianBlur(rgb(shot(sc, t, zoom=1 - .28 * k)), (0, 0), .01 + 6 * k)
+            else: img = cv2.blur(rgb(shot(sc, t, **({"ox": -1100 * k * sc.d} if sc.into == "whip" else {"oy": 700 * k}))), (b, 1) if sc.into == "whip" else (1, b))
+        elif any(a <= t < b for a, b in MB): img = np.mean([rgb(shot(sc, t + j / FPS / 10 * .6)).astype(np.float32) for j in range(10)], 0).astype(np.uint8)
+        else: s = shot(sc, t); img = None
+        if img is not None: s = surf(); s.getCanvas().drawImage(skia.Image.fromarray(np.ascontiguousarray(np.dstack([img, np.full(img.shape[:2], 255, np.uint8)])), colorType=skia.kRGBA_8888_ColorType), 0, 0)
+        c = s.getCanvas()
+        if n and sc.into == "lens" and t < sc.t0 + TR["lens"]:                           # our own cut: the magnifying glass opens the next scene
+            k = (t - sc.t0) / TR["lens"]; r = 60 + 1300 * k ** 2.2; old = shot(SC[n - 1], sc.t0 + (t - sc.t0) * .5, zoom=1 + .1 * k); new = s; s = old; c = s.getCanvas(); c.save(); p = skia.Path(); x, y = W / 2, H / 2; p.addCircle(x, y, r); c.clipPath(p, doAntiAlias=True)
+            c.translate(x, y); m = 1.5 - .5 * eo(k); c.scale(m, m); c.translate(-x, -y); c.drawImage(new.makeImageSnapshot(), 0, 0, skia.SamplingOptions(skia.FilterMode.kLinear)); c.restore(); lens(c, x, y, r, 45, 0)
+        if sc.into == "flash" and t < sc.t0 + .35: c.drawRect(skia.Rect.MakeWH(W, H), F("#FFF1D6", 1 - eo((t - sc.t0) / .35)))
+        if nx and nx.into == "flash" and t > nx.t0 - .16: c.drawRect(skia.Rect.MakeWH(W, H), F("#FFF1D6", ei((t - nx.t0 + .16) / .16)))
+        dust(c, t); x = finish(rgb(s), i)
+        # the interface stays sharp and out of the vignette, as in the examples
+        o = skia.Surface(W, H); c = o.getCanvas(); c.clear(0)
+        if ui and sc.over and t > sc.t0 + .02: draw_scene(c, sc, t, over=True)
+        if ui:
+            if self.hud: self.hud(c, t)
+            caption(c, t, self.pages); text(c, HANDLE, W - 48, 58, 24, G5, "bold", "r", .8)
+        z = o.toarray(colorType=skia.kRGBA_8888_ColorType).astype(np.float32); al = z[..., 3:] / 255; x = x * (1 - al) + z[..., :3] * al
+        end = 1 - eo(u(t, self.dur - .4, .36)); return np.clip(x * end, 0, 255).astype(np.uint8)
+
+# ------------------------------------------------------------------ the voice's clock
+def timing(here):
+    """word times: the render's own ($FILM_TIMING), else a timing.json beside the film (copy it from the media branch), else an estimate"""
+    import voice_lens as V
+    p = os.environ.get("FILM_TIMING") or os.path.join(here, "timing.json"); v = os.environ.get("FILM_VOICE")
+    if v: load_voice(v)                                                # the mouth follows the real voice
+    if os.path.exists(p): return json.load(open(p))
+    return V.estimate(json.load(open(os.path.join(here, "meta.json"))))
+def clock(tm): return (lambda i, k=0: tm["lines"][i]["words"][k]["start"]), (lambda i: tm["lines"][i]["end"])
+def key_times(tm, skip=()): return [x["start"] for i, l in enumerate(tm["lines"]) if i not in skip for x in l["words"] if x["key"]]
+
+def stills(movie, args, here):
+    ts = [float(x) for x in args] or [movie.dur * (k + .5) / 12 for k in range(12)]; T = [cv2.resize(movie.frame(t), (960, 540), interpolation=cv2.INTER_AREA) for t in ts]
+    if len(T) % 2: T.append(T[0] * 0)
+    p = os.path.join(here, "still.png"); cv2.imwrite(p, np.vstack([np.hstack(T[i:i + 2]) for i in range(0, len(T), 2)])[..., ::-1]); print(p, "film length", movie.dur)

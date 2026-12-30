@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 04_Audio/Music_Library/prepared/
+films/*/still.png
+films/**/*.wav
