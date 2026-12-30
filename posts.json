@@ -2341,6 +2341,56 @@
         "films/TDL-F028/TDL-F028_cover.jpg": "01918cf7e02d17e3da51a18f219e6dd3915daef22086989c112659088acbae33",
         "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997"
       }
+    },
+    {
+      "id": "TDL-F029-v1",
+      "type": "reel",
+      "content_id": "TDL-F029",
+      "title": "Law 28: Laugh off the slip",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-01T17:00:00Z",
+      "media": [
+        "films/TDL-F029/TDL-F029.mp4"
+      ],
+      "cover": "films/TDL-F029/TDL-F029_cover.jpg",
+      "caption_file": "build/captions/TDL-F029.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-30-TDL-F029",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F029/TDL-F029.mp4": "fa891165094c264643128ae069e75a92bd8de22552a1b254ebea4acb7e54945e",
+        "films/TDL-F029/TDL-F029_cover.jpg": "b4b2019234176054bbaf5f8855ef53cc98be252bac1eb61818e34915e3ec1628",
+        "caption": "c5e3a41049ba8e4810b43de1d0f86d9b74617b693eaa3d4543d5201d57521f27"
+      }
+    },
+    {
+      "id": "TDL-F030-v1",
+      "type": "reel",
+      "content_id": "TDL-F030",
+      "title": "Law 29: Answer with a wink",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-02T00:00:00Z",
+      "media": [
+        "films/TDL-F030/TDL-F030.mp4"
+      ],
+      "cover": "films/TDL-F030/TDL-F030_cover.jpg",
+      "caption_file": "build/captions/TDL-F030.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-30-TDL-F030",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F030/TDL-F030.mp4": "e32cc22f6be1c02e0ea0f6808fa23596a25c1dc41168b879dab9c7a411b876b3",
+        "films/TDL-F030/TDL-F030_cover.jpg": "e63d9448368dc79378e7b9f49c286d1cf7c83ea8a700756484b3420c36cefd24",
+        "caption": "3c9cd0f13e8e37633fe71fc55f34d456bc8ac21796b673b2103f24abebe74d92"
+      }
     }
   ]
 }
