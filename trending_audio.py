@@ -461,7 +461,8 @@ class Engine:
             rows = []
             for q in best[:2]:
                 rows += self._fetch(ig_user_id, "music", query=q)
-            return list({r["audio_id"]: r for r in reversed(rows)}.values())      # two searches can share a track
+            seen = set()                                      # two searches can share a track; keep Instagram's order
+            return [r for r in rows if not (r["audio_id"] in seen or seen.add(r["audio_id"]))]
 
         def wanted():
             return [t for w in c.get("wanted", []) for t in self._fetch(ig_user_id, "music", query=f"{w['title']} {w['artist']}") if is_wanted(t, w)]

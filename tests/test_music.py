@@ -122,7 +122,7 @@ class Style(Base):
             q = p.get("search_query") or ""
             if "INTERWORLD" in q:
                 return {"audio": [fan, namesake] + ([song(9, "METAMORPHOSIS (Slowed)", "INTERWORLD")] if licensed else [])}
-            return {"audio": [song(50, "Drift Skunk", "Company Money", ads=None)] if q in ("phonk", "drift") else [] if q else TREND}
+            return {"audio": [song(50, "Drift Skunk", "Company Money", ads=None)] if q == "phonk" else [] if q else TREND}
         return [c["audio_id"] for c in self.engine(api, T.load_config("thedatinglens_", style="dark_slowed")).plan("178", self.reel)]
 
     def test_licensed_song_goes_first(self):
