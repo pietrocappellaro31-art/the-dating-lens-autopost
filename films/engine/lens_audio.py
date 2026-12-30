@@ -23,7 +23,7 @@ def noise(d, lo, hi): x = flt(rng.normal(0, 1, int(d * SR)), lo, hi); return x /
 def glide(f0, f1, d, p=1.0): x = T(d) / d; return np.sin(2 * np.pi * np.cumsum(f0 + (f1 - f0) * x ** p) / SR)
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def pluck(m, d=.5, br=6): x = T(d); f = hz(m); return sum(np.sin(2 * np.pi * f * k * x) * np.exp(-x * (br + 5 * k)) / k ** 1.3 for k in range(1, 7)) * np.minimum(1, x / .002)
-MUSIC = 1.10
+MUSIC = 1.10; VOICE = 0.0762
 
 # ---- music: an original slowed, dark bed: sliding distorted 808, a detuned cowbell line, choir haze, half-time clap. F minor, 98 bpm in half time
 ROOTS = [29, 29, 25, 27]; RIFF = [(0, 65), (.75, 68), (1.5, 72), (2, 70), (2.75, 68), (3.5, 67)]; RIFF2 = [(0, 65), (.75, 68), (1.5, 73), (2, 72), (2.75, 68), (3.25, 70), (3.5, 67)]
@@ -72,7 +72,9 @@ def finish(dips=()):
     vw = wave.open(os.environ["FILM_VOICE"]); v = np.frombuffer(vw.readframes(-1), np.int16) / 32768; v = np.interp(np.arange(int(len(v) * 2)) / 2, np.arange(len(v)), v); V = np.zeros(N); V[:min(N, len(v))] = v[:N]; V = flt(V, 75, 11500); V = V + .22 * flt(V, 2200, 6500); V = np.tanh(V * 1.5) / 1.35
     sp = np.zeros(N)
     for ln in F.LN: sp[int(ln["start"] * SR):int((ln["end"] + .08) * SR)] = 1
-    sp = np.convolve(np.pad(sp, 3000), np.ones(6000) / 6000, "same")[3000:-3000]; duck = 1 - .64 * sp; sd = 1 - .64 * sp
+    sp = np.convolve(np.pad(sp, 3000), np.ones(6000) / 6000, "same")[3000:-3000]
+    lv = np.sqrt(np.mean(V[sp > .9] ** 2)); print("voice level %.4f" % lv); V *= VOICE / lv      # every voice render sits at version 3's level, so MUSIC always means the same
+    duck = 1 - .64 * sp; sd = 1 - .64 * sp
     under = (mus * g[:, None] * duck[:, None]) * MUSIC + sfx * sd[:, None] * .95; x = under + V[:, None] * .95
     r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[sp > .9] ** 2)) + 1e-9); sb = lambda a: flt(a.mean(1), 250, 4500)[:, None]; print("voice over bed while speaking, speech band: %.1f dB, all: %.1f dB" % (r(sb(np.stack([V * .95] * 2, 1))) - r(sb(under)), r(np.stack([V * .95] * 2, 1)) - r(under)))
     nb = sfx * sd[:, None] * .95 + V[:, None] * .95; k_ = .9 / np.abs(x).max(); x = x * k_; nb = nb * k_; out = os.environ["FILM_RAW_WAV"]
