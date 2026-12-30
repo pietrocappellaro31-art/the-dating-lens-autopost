@@ -252,5 +252,37 @@ class Publishing(Base):
         self.assertEqual((self.p["status"], self.created), ("needs_reconciliation", []))
 
 
+class Tracking(unittest.TestCase):
+    def test_rows_keep_unknown_metrics_null(self):
+        sys.path.insert(0, str(ROOT / "build"))
+        import insights
+        posts = [{"status": "published", "published_id": "M1", "content_id": "A", "music": {"attached": True, "title": "S", "audio_id": "1", "audio_volume": 12}},
+                 {"status": "published", "published_id": "M2", "content_id": "B", "music": {"attached": False}},
+                 {"status": "published", "published_id": "M3", "content_id": "C"}]
+        reels = [{"media_id": f"M{i}", "metrics": {"views": None, "likes": None}, "basic": {"like_count": 4, "comments_count": 0}} for i in (1, 2, 3)]
+        rows = insights.music_rows(posts, reels, "thedatinglens_")
+        self.assertEqual([r["content_id"] for r in rows], ["A", "B"])
+        self.assertEqual((rows[0]["song"]["title"], rows[0]["views"], rows[0]["likes"], rows[1]["song"]), ("S", None, 4, None))
+
+
+class Queue(unittest.TestCase):
+    def test_nobed_hash_follows_the_approved_render(self):
+        sys.path.insert(0, str(ROOT / "films" / "engine"))
+        import queue_films
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "films" / "TDL-F099"
+            d.mkdir(parents=True)
+            (d / "TDL-F099_nobed.mp4").write_bytes(b"nobed")
+            info = {"pass": True, "of_mp4_sha": "orig", "mp4_sha": H(b"nobed")}
+            (d / "nobed.json").write_text(json.dumps(info))
+            p = {"content_id": "TDL-F099", "status": "approved", "media": ["films/TDL-F099/TDL-F099.mp4"], "asset_hashes": {"films/TDL-F099/TDL-F099.mp4": "orig"}}
+            self.assertEqual(queue_films.attach_nobed([p], Path(tmp)), 1)
+            self.assertEqual(p["asset_hashes"][p["nobed"]], H(b"nobed"))
+            self.assertEqual(queue_films.attach_nobed([p], Path(tmp)), 0)
+            p["asset_hashes"]["films/TDL-F099/TDL-F099.mp4"] = "re-rendered"
+            self.assertEqual(queue_films.attach_nobed([p], Path(tmp)), 1)
+            self.assertNotIn("nobed", p)
+
+
 if __name__ == "__main__":
     unittest.main()

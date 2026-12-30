@@ -70,12 +70,14 @@ jobs:
       - run: |
           python films/engine/nobed.py --media-dir _media --only TDL-F022,TDL-F027
           cat _media/films/*/nobed.json
-          for i in TDL-F022 TDL-F027; do for v in "" _nobed; do ffmpeg -hide_banner -i _media/films/$i/$i$v.mp4 -lavfi "showwavespic=s=1200x300:split_channels=0" -frames:v 1 _media/$i$v.png -y 2>/dev/null
-          ffmpeg -hide_banner -i _media/films/$i/$i$v.mp4 -vn -c:a copy _media/$i$v.m4a -y 2>/dev/null; done; done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: check
-          retention-days: 1
-          path: |
-            _media/*.png
-            _media/*.m4a
+          python - <<'E'
+          import json, subprocess, numpy as np
+          for i in ("TDL-F022", "TDL-F027"):
+              tm = json.load(open(f"_media/films/{i}/timing.json"))
+              for v in ("", "_nobed"):
+                  raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"_media/films/{i}/{i}{v}.mp4", "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+                  x = np.frombuffer(raw, np.float32); m = np.zeros(len(x), bool)
+                  for l in tm["lines"]: m[int(l["start"] * 16000):int((l["end"] + .1) * 16000)] = 1
+                  db = lambda a: round(20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9), 1)
+                  print(i, v or "normal", "voice", db(x[m]), "between lines", db(x[~m]))
+          E

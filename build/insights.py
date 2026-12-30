@@ -29,10 +29,30 @@ def graph(path, **params):
         return None, f"HTTP {e.code}: {msg[:160]}"
 
 
+MUSIC_FIELDS = ("title", "artist", "audio_id", "audio_type", "is_ads_eligible", "genres", "profile", "tier", "source", "rank", "score", "audio_volume", "video_volume")
+
+
+def music_rows(posts, reels, account):
+    """One row per Reel published since Instagram music arrived: the song, how it was chosen, and what was measured.
+    A Reel doing well next to a song is a correlation; it does not show the song caused it."""
+    by_id = {r["media_id"]: r for r in reels}; rows = []
+    for p in posts:
+        r = by_id.get(p.get("published_id"))
+        if not r or p.get("status") != "published" or "music" not in p:
+            continue
+        m = p["music"]; got = m.get("attached") is True; x = r["metrics"]; b = r.get("basic") or {}
+        likes, comments = (x.get(a) if x.get(a) is not None else b.get(c) for a, c in (("likes", "like_count"), ("comments", "comments_count")))
+        rows.append({"account": account, "media_id": p["published_id"], "content_id": p["content_id"], "published_at_utc": p.get("published_at_utc"),
+                     "content_category": p.get("experiment"), "instagram_music": got, "song": {k: m.get(k) for k in MUSIC_FIELDS} if got else None,
+                     "views": x.get("views"), "reach": x.get("reach"), "likes": likes, "comments": comments, "shares": x.get("shares"), "saves": x.get("saved"),
+                     "avg_watch_time_ms": x.get("ig_reels_avg_watch_time"), "total_watch_time_ms": x.get("ig_reels_video_view_total_time")})
+    return sorted(rows, key=lambda r: r["published_at_utc"] or "")
+
+
 def main():
     if not os.environ.get("IG_ACCESS_TOKEN"):
         print("IG_ACCESS_TOKEN not set; nothing to do"); return 0
-    posts = json.loads((ROOT / "posts.json").read_text())["posts"]
+    manifest = json.loads((ROOT / "posts.json").read_text()); posts = manifest["posts"]
     rows = []
     for p in posts:
         if p.get("status") != "published" or not p.get("published_id"):
@@ -56,6 +76,9 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"collected_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "source": "Instagram Graph API (read-only insights)", "reels": rows}, indent=2) + "\n")
+    music = music_rows(posts, rows, manifest.get("expected_handle"))
+    (OUT.parent / "music_performance.json").write_text(json.dumps({"collected_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "note": "null means Instagram did not report it; differences between songs are correlations, not causes", "reels": music}, indent=2, ensure_ascii=False) + "\n")
     ok = sum(1 for r in rows for v in r["metrics"].values() if v is not None)
     nb = sum(1 for r in rows if r.get("basic"))
     print(f"insights: {len(rows)} published Reels, {ok} insight values, {nb} with likes/comments")
