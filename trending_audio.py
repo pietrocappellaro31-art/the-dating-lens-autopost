@@ -346,8 +346,9 @@ class Engine:
             fresh = False
         if fresh and entry.get("account") == self.handle and entry.get("list") == self.c["wanted"]:
             return entry["tracks"]
-        found = {}
+        tracks = []
         for w in self.c["wanted"]:
+            found = {}
             looks = [("music", f"{w['title']} {w['artist']}")]
             if w.get("handle"):
                 looks += [("original_sound", w["title"]), ("original_sound", w["artist"])]
@@ -355,7 +356,8 @@ class Engine:
                 for t in self._fetch(ig_user_id, kind, query=query):
                     if is_wanted({**t, "audio_type": t["audio_type"] or kind}, w):
                         found.setdefault(t["audio_id"], t)
-        tracks = sorted(found.values(), key=lambda t: -t["duration"])       # equal scores: the longest version
+            if found:                                        # one version per song, the longest
+                tracks.append(max(found.values(), key=lambda t: t["duration"]))
         self.cache.setdefault("wanted", {})[self.c["style"]] = {"account": self.handle, "checked_utc": self.now.isoformat(timespec="seconds"),
                                                                 "list": self.c["wanted"], "tracks": tracks}
         return tracks
