@@ -176,12 +176,15 @@ def draw_glints(base, v, t):
 
 # ---------------------------------------------------------------- frame
 PHR = D.phrases(TM, skip=(0, 1, 3, 4, 6, 7, 8, 9), max_words=8)
-PHR = [p for p in PHR if not (S[2] - 0.1 <= p[0] < E[2] + 0.1)]
+PHR = [p for p in PHR if not (S[2] - 0.1 <= p[0] < E[2] + 0.1) and not (S[5] - 0.1 <= p[0] < E[5] + 0.1)]
+_w5 = LN[5]["words"]
 _w2 = LN[2]["words"]
 PHR = sorted(PHR + [(S[1] - 0.06, T_I - 0.08, "Most men say:"),
                     (_w2[0]["start"] - 0.06, _w2[1]["start"] - 0.08, "Safe,"),
                     (_w2[1]["start"] - 0.06, _w2[5]["start"] - 0.08, "and it gives her"),
-                    (_w2[5]["start"] - 0.06, min(E[2] + 0.6, S[3] - 0.1), "nothing to play with.")])
+                    (_w2[5]["start"] - 0.06, min(E[2] + 0.6, S[3] - 0.1), "nothing to play with."),
+                    (_w5[0]["start"] - 0.06, _w5[2]["start"] - 0.08, "Honest, playful,"),
+                    (_w5[2]["start"] - 0.06, min(E[5] + 0.6, S[6] - 0.1), "and she hears the compliment.")])
 
 
 def frame(t):

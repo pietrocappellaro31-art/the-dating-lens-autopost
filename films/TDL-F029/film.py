@@ -112,11 +112,13 @@ def poses(t):
         turn = cl(back_out((t - (T_OKAY - 0.25)) / 0.45, 1.2))
         B.yaw = lerp(B.yaw, -0.8, turn)
         bow = io((t - (T_MOM - 0.05)) / 0.35) * (1 - io((t - (T_HER_LAUGH + 0.25)) / 0.45))
-        B.pitch = 0.1 * pulse(t, T_OKAY, 0.4) + 0.42 * bow
+        B.pitch = 0.1 * pulse(t, T_OKAY, 0.4) + 0.75 * bow
+        B.roll = 4 * bow
         B.slump = 0.0
         B.shrug = 0.6 * laugh(t, T_HER_LAUGH + 0.3, 0.6)
         if t > T_SHE: B.pitch += 0.08 * math.sin((t - T_SHE) * 3.8) * cl((t - T_SHE) / 0.8)
-    B.lean = -2 * io((t - T_OKAY) / 0.6) - 3 * io((t - T_SHE) / 0.8) - 2 * io((t - S[7]) / 1.0)
+    B.lean = 5 * bow if t > T_OKAY - 0.25 else 0.0
+    B.lean += -2 * io((t - T_OKAY) / 0.6) - 3 * io((t - T_SHE) / 0.8) - 2 * io((t - S[7]) / 1.0)
     return A, B
 
 
@@ -136,8 +138,9 @@ def rings(t):
     if t > T_FLAT:                                    # the flat joke: one dull ring that widens and fades
         u = t - T_FLAT
         gold = smooth((t - (T_HER_LAUGH - 0.1)) / 0.4)
-        a = (0.75 * math.exp(-u / 3.0)) * (1 - gold) + gold
-        out.append((18 + 46 * u ** 0.6, a, gold, 1.0))
+        a = (0.95 * math.exp(-u / 4.0)) * (1 - gold) + gold
+        out.append((18 + 46 * u ** 0.6, a, gold, 1.3))
+        if u > 0.25: out.append((10 + 34 * (u - 0.25) ** 0.6, a * 0.8, gold, 1.1))
     if t > T_HER_LAUGH - 0.1:                        # her laugh: rings of light spread across the lake
         for j in range(6):
             t0 = T_HER_LAUGH - 0.1 + 0.32 * j
@@ -167,7 +170,8 @@ def draw_rings(base, v, t):
     band = np.zeros((H, 1), np.float32); band[max(0, int(y0)):max(0, min(H, int(y1)))] = 1
     dull *= band; gold *= band
     if dull.max() > 0:
-        base = base * (1 - 0.35 * dull[..., None]) + np.array([60, 52, 58], np.float32) * (0.35 * dull[..., None])
+        dm = np.clip(dull + cv2.GaussianBlur(dull, (0, 0), 2.0) * 0.5, 0, 1)[..., None] * 0.7
+        base = base * (1 - dm) + np.array([196, 190, 200], np.float32) * dm
     if gold.max() > 0:
         halo = cv2.GaussianBlur(gold, (0, 0), 5.0) * 0.8
         m = np.clip(gold + halo, 0, 1)[..., None]
