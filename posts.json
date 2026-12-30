@@ -2507,6 +2507,33 @@
         "films/TDL-F031/TDL-F031_nobed.mp4": "c9f5feae95c76bfb2687e357d961a4f318e4cb614f3cf921076c519ee80030fa"
       },
       "nobed": "films/TDL-F031/TDL-F031_nobed.mp4"
+    },
+    {
+      "id": "TDL-F032-v1",
+      "type": "reel",
+      "content_id": "TDL-F032",
+      "title": "Law 31: Have a life she wants to join",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-02T17:00:00Z",
+      "media": [
+        "films/TDL-F032/TDL-F032.mp4"
+      ],
+      "cover": "films/TDL-F032/TDL-F032_cover.jpg",
+      "caption_file": "build/captions/TDL-F032.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-30-TDL-F032",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F032/TDL-F032.mp4": "c6a980e8654049e4415d205cebf0f10ed7cf5fcd3bfa9c28860ee7d7a9af3e53",
+        "films/TDL-F032/TDL-F032_cover.jpg": "8f0747d31bb332cf1cda338fddc4c13b45004a8c0eafc4d11872b33e442ed922",
+        "caption": "a95e8312317044072be81d2b894b1e89d5e993b0661bcf759af5df4dc59f2110",
+        "films/TDL-F032/TDL-F032_nobed.mp4": "f5a4d19235d5e7b7bf75c7faa1b0123faf47e2f8b17008c1863f3ca15fb9fb43"
+      },
+      "nobed": "films/TDL-F032/TDL-F032_nobed.mp4"
     }
   ]
 }
