@@ -55,7 +55,7 @@ click(F.T_NO + 0.04, .06); tone(1046.5, .9, .02, F.T_NO + 0.06, a=.002); tone(15
 rustle(F.T_WRONG0 - 0.25, .4, .035, 400, 2600)
 notes = (523.25, 587.33, 659.25, 783.99)
 for i, (x, ring) in enumerate(F.LAMPS[1:], 1):
-    at = F.T_HER_LAUGH + 0.05 + 0.32 * (ring - 1) + 0.06 * (i % 2)
+    at = F.lamp_t0(i, ring)
     click(at, .03); tone(notes[(ring - 1) % 4] * (2 if i % 2 else 1), .6, .012, at + 0.01, a=.002)
 rustle(F.T_HER_LAUGH + 0.1, .4, .03)
 shimmer(F.T_HER_LAUGH + 0.3, 1.2, .016)

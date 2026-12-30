@@ -6,23 +6,53 @@
   "series": "Premium Film",
   "kind": "practical_guidance",
   "law": 30,
-  "logline": "A bench on a promenade over the city in rose light, a row of unlit street lamps along the railing. She asks, half laughing: \"Pineapple on pizza, yes or no?\" He shrugs, \"I don't mind, either is fine,\" and she turns back to the view. Then he has an opinion: \"No. And I will die on this hill.\" On \"No.\" the lamp beside them clicks on; she spins round to tell him he's wrong, they both laugh, and the lamps along the promenade come on one by one. As the camera rises the city lights up below.",
-  "cover_line": "Don't just agree. Have an opinion.",
+  "logline": "A bench on a promenade over the city in rose light, a row of unlit street lamps along the railing. She asks, half laughing: \"Pineapple on pizza, yes or no?\" He shrugs, \"I don't mind, either is fine,\" and she turns back to the view. Then he has an opinion: \"No. And I will die on this hill.\" On \"No.\" the lamp beside them clicks on; she spins round to tell him he's wrong, they both laugh, and the lamp beside her comes on; as the camera rises the lamps along the promenade come on one by one. As the camera rises the city lights up below.",
+  "cover_line": "Pick a side. Say it with a smile.",
   "cover_title": "Law 30: Have an opinion",
   "voice": "af_heart",
   "voice_speed": 1.0,
   "music": "jazz-566129",
   "voiceover": [
-    {"text": "She asks: pineapple on pizza, yes or no?", "pause": 0.4},
-    {"text": "Most men say: I don't mind, either is fine.", "pause": 0.3},
-    {"text": "Polite. And she learns nothing about you.", "pause": 0.45},
-    {"text": "Have an opinion.", "pause": 0.9},
-    {"text": "No. And I will die on this hill.", "pause": 0.45},
-    {"text": "She says you're wrong. Now you're both laughing.", "pause": 0.4},
-    {"text": "Agreeing is polite. A real opinion, said lightly, makes you someone to know.", "pause": 0.45},
-    {"text": "Don't just agree.", "pause": 0.2},
-    {"text": "Have an opinion.", "pause": 0.35},
-    {"text": "Follow for a new law every day.", "pause": 0.0}
+    {
+      "text": "She asks: pineapple on pizza, yes or no?",
+      "pause": 0.4
+    },
+    {
+      "text": "Most men say: I don't mind, either is fine.",
+      "pause": 0.3
+    },
+    {
+      "text": "Polite. And she learns nothing about you.",
+      "pause": 0.45
+    },
+    {
+      "text": "Have an opinion.",
+      "pause": 0.9
+    },
+    {
+      "text": "No. And I will die on this hill.",
+      "pause": 0.45
+    },
+    {
+      "text": "She says you're wrong. Now you're both laughing.",
+      "pause": 0.4
+    },
+    {
+      "text": "Agreeing is polite. A real opinion, said lightly, makes you someone to know.",
+      "pause": 0.45
+    },
+    {
+      "text": "Don't just agree.",
+      "pause": 0.2
+    },
+    {
+      "text": "Have an opinion.",
+      "pause": 0.35
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "pause": 0.0
+    }
   ],
   "hook": "What to say when she asks \"pineapple on pizza, yes or no?\": skip \"I don't mind\" and have an opinion.",
   "body": [
@@ -30,10 +60,22 @@
     "Pick a side and say it with a smile: \"No. And I will die on this hill.\" Light, playful disagreement is flirting, and it gives her someone real to talk to. Keep it to small things and stay curious about her side."
   ],
   "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
-  "keywords": ["what to say", "first date", "flirting"],
-  "hashtags": ["#thedatinglens", "#flirtingtips", "#firstdatetips", "#datingadvice"],
+  "keywords": [
+    "what to say",
+    "first date",
+    "flirting"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#flirtingtips",
+    "#firstdatetips",
+    "#datingadvice"
+  ],
   "status": "draft",
   "history": [
-    {"date": "2026-12-30", "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."}
+    {
+      "date": "2026-12-30",
+      "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    }
   ]
 }

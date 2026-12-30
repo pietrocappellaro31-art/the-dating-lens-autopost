@@ -7,7 +7,7 @@ light, a row of unlit street lamps along it.
   AFTER   "Have an opinion." (in the sky, held through the pause) He straightens, a breath.
           "No. And I will die on this hill." He turns to her; on "No." a firm small nod, and the lamp beside them clicks
           on. "She says you're wrong." She spins round to him, a hand to his arm; "Now you're both laughing": they laugh,
-          and the lamps along the promenade come on one by one, out from theirs (the signature moment).
+          and the lamps along the promenade the lamp beside her comes on; as the camera rises the rest come on down the promenade (the signature).
   WHY     The camera cranes up into the sky, the city lighting up below: "Agreeing is polite. A real opinion, said
           lightly, makes you someone to know."
   CLOSE   Back down to the couple under their lamp. "Don't just agree. Have an opinion." Follow for a new law every day,
@@ -47,10 +47,10 @@ LABEL = (250, 230, 196) if PRESET == "dusk" else (96, 62, 50)
 CAM = Cam([
     (0.00, 570, 1170, 1.44), (S[1] - 0.01, 584, 1172, 1.58),               # 1 medium: she asks
     (S[1], 596, 1176, 2.6), (S[2] - 0.05, 604, 1180, 2.72),                # 2 close over her shoulder: the shrug
-    (S[2], 552, 1166, 1.7), (S[3] - 0.05, 548, 1166, 1.76),                #   medium on her: she turns back to the view
+    (S[2], 600, 1166, 1.7), (S[3] - 0.05, 598, 1166, 1.76),                #   medium on her: she turns back to the view
     (S[3] + 0.7, 640, 1150, 1.3), (S[5] - 0.1, 640, 1150, 1.36),           # 3 medium-wide, their lamp in frame: "No."
     (S[5] + 0.3, 560, 1110, 0.9), (S[6] - 0.1, 560, 1104, 0.94),          # 4 wider: she spins round, the lamps come on
-    (S[6] + 1.3, 560, 700, 0.62), (S[7] - 0.25, 560, 690, 0.60),           # 5 crane up into the sky: why it works
+    (S[6] + 1.3, 560, 720, 0.56), (S[7] - 0.25, 560, 710, 0.54),           # 5 crane up into the sky: why it works
     (S[7] + 0.85, 600, 1150, 1.5), (DUR, 600, 1146, 1.58),                 # 6 down to the couple: resolution
 ])
 
@@ -128,13 +128,29 @@ def hair_lag(t):
 
 
 # ---------------------------------------------------------------- the lamps come on: the signature
-LAMPS = [(900, 0), (150, 1), (1650, 1), (-600, 2), (2400, 2), (-1350, 3), (3150, 3)]   # (x, ring outward from theirs)
+LAMPS = [(900, 0), (150, 1), (1500, 2), (-450, 2), (2100, 3), (-1050, 3)]   # (x, ring outward from theirs)
 L_TOP, L_GROUND = 930, 1520
+
+
+def lamp_t0(i, ring):
+    """theirs on "No."; the one beside her as they laugh; the rest down the promenade as the camera rises."""
+    return (T_NO + 0.04, T_HER_LAUGH + 0.1, S[6] + 0.45, S[6] + 1.0)[ring] + 0.12 * (i % 2)
+
+
+def halo(base, pts, col, r, a):
+    """a wide soft halo (no visible edge): small discs blurred hard at quarter size."""
+    m = np.zeros((H // 4, W // 4), np.float32)
+    for (x, y, k) in pts:
+        if k > 0.01: cv2.circle(m, (int(x / 4), int(y / 4)), max(1, int(r / 12)), k, -1, cv2.LINE_AA)
+    m = cv2.GaussianBlur(m, (0, 0), max(1.0, r / 10))
+    m = m / max(1e-6, float(m.max()) / max(k for *_, k in pts)) if m.max() > 0 else m
+    m = np.clip(cv2.resize(m, (W, H)) * a, 0, 1)[..., None]
+    return base * (1 - m) + np.array(col, np.float32) * m
 
 
 def lamp_k(i, ring, t):
     """how lit lamp i is: theirs clicks on with "No." (a small flicker), the rest ripple on as they laugh."""
-    t0 = T_NO + 0.04 if ring == 0 else T_HER_LAUGH + 0.05 + 0.32 * (ring - 1) + 0.06 * (i % 2)
+    t0 = lamp_t0(i, ring)
     if t < t0: return 0.0
     u = t - t0
     k = ease_out(u / 0.12)
@@ -150,10 +166,10 @@ def draw_lamps_light(base, v, t):
             pts.append((*v.p(x - 46, L_TOP + 30), k))
     if not pts: return base
     s = v.s(1.0)
-    base = D.glow_points(base, [(x, y + 60 * s, k * 0.5) for x, y, k in pts], col=(255, 190, 120), r=210 * s, a=0.5)
-    base = D.glow_points(base, [(x, y, k * 0.9) for x, y, k in pts], col=(255, 212, 146), r=70 * s, a=0.85)
+    base = halo(base, [(x, y + 40 * s, k) for x, y, k in pts], (255, 196, 128), 220 * s, 0.75)
+    base = halo(base, [(x, y, k) for x, y, k in pts], (255, 214, 150), 80 * s, 0.9)
     gy = v.p(0, 1380)[1]                                   # a warm pool of light on the promenade under each lamp
-    base = D.glow_points(base, [(x, gy, k * 0.5) for x, y, k in pts], col=(214, 150, 96), r=160 * s, a=0.5)
+    base = halo(base, [(x, gy, k) for x, y, k in pts], (214, 150, 96), 170 * s, 0.5)
     return base
 
 
