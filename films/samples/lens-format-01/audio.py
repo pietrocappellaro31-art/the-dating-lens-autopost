@@ -73,8 +73,8 @@ pop(w(16, 1) + .12, .2, 460); [pop(w(16, 4) + i * .16, .11, 520 + 70 * i) for i 
 vw = wave.open(os.path.join(F.HERE, "voice.wav")); v = np.frombuffer(vw.readframes(-1), np.int16) / 32768; v = np.interp(np.arange(int(len(v) * 2)) / 2, np.arange(len(v)), v); V = np.zeros(N); V[:min(N, len(v))] = v[:N]; V = flt(V, 75, 11500); V = V + .22 * flt(V, 2200, 6500); V = np.tanh(V * 1.5) / 1.35
 e = np.zeros(N)
 for ln in F.LN: e[int(ln["start"] * SR):int((ln["end"] + .08) * SR)] = 1
-e = np.convolve(np.pad(e, 3000), np.ones(6000) / 6000, "same")[3000:-3000]; duck = 1 - .78 * e; sd = 1 - .64 * e
-bed = (mus * g[:, None] * duck[:, None]) * .62 + sfx * sd[:, None] * .95; x = bed + V[:, None] * .95
+e = np.convolve(np.pad(e, 3000), np.ones(6000) / 6000, "same")[3000:-3000]; duck = 1 - .64 * e; sd = 1 - .64 * e
+bed = (mus * g[:, None] * duck[:, None]) * 1.0 + sfx * sd[:, None] * .95; x = bed + V[:, None] * .95
 r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[e > .9] ** 2)) + 1e-9); sb = lambda a: flt(a.mean(1), 250, 4500)[:, None]; print("voice over bed while speaking, speech band: %.1f dB, all: %.1f dB" % (r(sb(np.stack([V * .95] * 2, 1))) - r(sb(bed)), r(np.stack([V * .95] * 2, 1)) - r(bed)))
 nb = sfx * sd[:, None] * .95 + V[:, None] * .95; k_ = .9 / np.abs(x).max(); x = x * k_; nb = nb * k_; out = sys.argv[1]
 with wave.open(out.replace(".wav", "_nobed.wav"), "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(nb, -1, 1) * 32767).astype(np.int16).tobytes())   # for an Instagram song
