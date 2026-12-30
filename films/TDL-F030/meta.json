@@ -71,11 +71,16 @@
     "#firstdatetips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-30",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 24.4 s of 26.0; licensed music warm-632900; QC pass). Preview fixed: the wink moved from behind their heads to a window right of his shoulder; orphan caption word split. Round 1 fixed: comma flashes ('Safe,', 'Honest,', 'playful,') merged into whole phrases. Signature: on 'so far, so good' one window winks, then a ripple of glints runs across the skyline as she laughs. Cover inside grid and feed crops. No study cited: practical advice. src e3f5c82ad7b0"
     }
-  ]
+  ],
+  "approved_src_sha": "e3f5c82ad7b0d7421410d5d61abac6e801164f99fcd65a3035e4bad6b1b853b8"
 }

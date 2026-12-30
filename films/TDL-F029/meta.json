@@ -72,11 +72,16 @@
     "#flirtingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-30",
       "note": "draft by Claude's film studio (v7 standard, follow conversion). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "approved by Claude's film gate (v7 standard, follow conversion). Reviewed 2 GitHub renders (real voice: 10 lines, 23.0 s of 24.6; licensed music warm-636136; QC pass). Preview fixed: ring moved beside him, hook held to 'sorry', medium shot for her comforting turn. Round 1 fixed: the flat-joke ring made visible (pale double ring), the mock-solemn bow on 'moment of silence' deepened. Signature: the dull ring on the lake turns gold and spreads in rings of light as she laughs. Cover inside grid and feed crops. No study cited: practical advice. src c2060e0d846e"
     }
-  ]
+  ],
+  "approved_src_sha": "c2060e0d846e218d0cb3af6d42759ad9dfcfb5b38edcfa8a47d1a72f2cc530a4"
 }
