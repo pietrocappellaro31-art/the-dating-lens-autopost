@@ -5,7 +5,6 @@
     python build/music_probe.py [--container]
 """
 import sys
-import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -21,10 +20,13 @@ def main(argv):
         print("Instagram music is off for this channel")
         return 0
     engine = T.Engine(publish.call_graph, manifest["expected_handle"], settings, log=print)
+    tests = []
     for style in publish._read_json("ops/music.json", {}).get("styles", {}):
         styled = T.Engine(publish.call_graph, manifest["expected_handle"], T.load_config(manifest["expected_handle"], style=style), log=print)
         print(f"style {style}:")
-        for c in styled.plan(uid, {"id": style, "text": "", "moods": {}, "kind": "voiceover", "sponsored": False}):
+        picks = styled.plan(uid, {"id": style, "text": "", "moods": {}, "kind": "voiceover", "sponsored": False})
+        tests += picks[:1]
+        for c in picks:
             print(f"    {c['score']} {c['title']} / {c['artist']} [{c['tier']}] {c['source']} {c['parts']} id {c['audio_id']}")
     tracks = engine.trending(uid)
     print(f"trending now: {len(tracks)} songs")
@@ -47,20 +49,14 @@ def main(argv):
             first = first or (post, choices[0])
     if "--container" in argv and first:
         post, choice = first
-        test = {**post, "nobed": post.get("nobed") or post["media"][0]}
-        cid = publish.create_container(uid, manifest, test, choice)
-        print(f"unpublished container created with {choice['title']}")
-        for i in range(30):
+        for choice in tests + [choice]:
+            test = {**post, "nobed": post.get("nobed") or post["media"][0]}
             try:
-                code = publish.container_status(cid)
-            except RuntimeError as error:
-                code = f"error: {error}"
-            print(f"  {i * 10:3d} s: {code}")
-            if code in ("FINISHED", "ERROR", "EXPIRED"):
-                break
-            time.sleep(10)
-        print(f"  copyright match: {publish.copyright_match(cid)}")
-        print(f"  on the profile: {publish.find_published(uid, {**post, 'last_attempt_utc': publish.now_iso()})}")
+                cid = publish.create_container(uid, manifest, test, choice)
+                publish.wait_until_finished(cid, "music")
+                print(f"unpublished container with {choice['title']}: ready, copyright match {publish.copyright_match(cid)}")
+            except Exception as error:
+                print(f"unpublished container with {choice['title']}: FAILED {publish.redact(error)[:300]}")
     print("Nothing was published.")
     return 0
 

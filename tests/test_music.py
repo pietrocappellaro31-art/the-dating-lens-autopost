@@ -131,6 +131,22 @@ class Style(Base):
     def test_never_a_fan_upload_a_namesake_or_a_pop_hit(self):
         self.assertEqual(self.plan(False), ["50"])
 
+    def test_artists_own_sound_counts_but_not_a_copy(self):
+        w = {"title": "We Do What We Want", "artist": "Alan Fitzpatrick", "handle": "alanfitzpatrick"}
+        t = {"title": "We Do What We Want ‘26", "audio_type": "original_sound"}
+        self.assertTrue(T.is_wanted({**t, "artist": "alanfitzpatrick"}, w))
+        self.assertFalse(T.is_wanted({**t, "artist": "alanfitzpatrick_fan"}, w))
+        self.assertFalse(T.is_wanted({**t, "artist": "alanfitzpatrick"}, {k: w[k] for k in ("title", "artist")}))
+
+    def test_wanted_list_is_looked_up_once_a_day(self):
+        config = T.load_config("thedatinglens_", style="dark_slowed")
+        first = self.engine(lambda p: {"audio": []}, config)
+        first.wanted("178")
+        first.save_cache()
+        n = len(self.calls)
+        self.engine(lambda p: {"audio": []}, config, now=NOW + timedelta(hours=5)).wanted("178")
+        self.assertEqual(len(self.calls), n)
+
     def test_other_films_keep_the_channel_sound(self):
         for style in (None, "no-such-style"):
             self.assertEqual(T.load_config("thedatinglens_", style=style)["genres"], self.config["genres"])

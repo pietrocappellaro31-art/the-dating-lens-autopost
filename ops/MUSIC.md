@@ -38,8 +38,10 @@ Reels, and rises to 20% after 30 music Reels. It is a correlation, not proof. In
 - `channels`: handle -> profile, plus any setting to override for that channel.
 - `profiles`: dating, AI and technology, psychology, self-improvement, cybersecurity, AI money.
 - `styles`: a sound for one film format, chosen with `"music_style": "dark_slowed"` in the film's meta.json. `wanted` lists
-  songs to use first if Instagram ever offers the licensed track. On 2026-12-30 it offered none of the four: only fan
-  uploads ("original sounds") of them, which we don't use because the uploader doesn't own the song.
+  songs to use first when Instagram offers them: the licensed track, or a sound posted by the artist's own account
+  (`handle`). The founder's 21 songs were looked up on 2026-12-30: only "We Do What We Want '26", posted by
+  @alanfitzpatrick, was there. The rest exist only as other people's uploads, which we don't use because the uploader
+  doesn't own the song. The list is checked again every day a film needs it.
 - `volumes`: percent per kind of Reel, held inside `range`. Voiceover 15%, the top of its 8-15% range.
 - `require_ads_eligible`: true limits the channel to songs Meta clears for ads. Trending hits are normally not cleared.
 
