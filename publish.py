@@ -60,6 +60,7 @@ CAPS = {"reel": (3, 21), "carousel": (1, 7), "story": (1, 7)}      # per Eastern
 GRACE_HOURS = 8            # GitHub cron can be hours late; after this a slot is missed, never dumped later
 MAX_ATTEMPTS = 3
 POLL_SECONDS = 10
+SELFTEST_PROMO = "promos/TDL-P001/TDL-P001"      # here, not in posts.json: a publish run in progress writes its own copy of that file
 POLL_ATTEMPTS = {"reel": 60, "music": 24, "carousel": 30, "story": 30, "selftest": 30}
 HTTP_TIMEOUT = 60
 ALLOWED_MEDIA_HOST = "raw.githubusercontent.com"
@@ -698,8 +699,7 @@ def run_selftest(manifest):
         cid = call_graph(f"{ig_user_id}/media",
                          {"image_url": media_url(manifest, image), "is_carousel_item": "true"}, "POST")["id"]
         wait_until_finished(cid, "selftest")
-        promo = manifest.get("selftest_promo")
-        for kind, names in ((("story", [f"{promo}_story.jpg"]), ("carousel", [f"{promo}_1.jpg", f"{promo}_2.jpg"])) if promo else ()):
+        for kind, names in (("story", [f"{SELFTEST_PROMO}_story.jpg"]), ("carousel", [f"{SELFTEST_PROMO}_1.jpg", f"{SELFTEST_PROMO}_2.jpg"])):
             probe = {"id": f"selftest-{kind}", "type": kind, "media": names}       # never published; unused containers expire by themselves
             container_for_promo(ig_user_id, manifest, probe, lambda msg: None)
             log(f"{kind}: Instagram accepted the container")
