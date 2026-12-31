@@ -2,7 +2,7 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2026-12-31T13:01:45+00:00",
+   "fetched_utc": "2026-12-31T17:01:43+00:00",
    "tracks": [
     {
      "audio_id": "370698360073920",
@@ -375,131 +375,131 @@
      "source": "trending"
     },
     {
-     "audio_id": "1004747001898458",
-     "title": "Shape Of Us",
-     "artist": "Fellow Travelers",
+     "audio_id": "729263029005564",
+     "title": "Move",
+     "artist": "Tony Dark Eyes",
      "audio_type": "music",
-     "duration": 232.3,
+     "duration": 105.4,
      "is_ads_eligible": null,
      "rank": 38,
      "source": "trending"
     },
     {
-     "audio_id": "1783251686346770",
-     "title": "Blue Horizon (Instrumental)",
-     "artist": "Giulio Cercato",
+     "audio_id": "1095836491482272",
+     "title": "Young Snow Dragon Dances In Moonlight",
+     "artist": "Makana",
      "audio_type": "music",
-     "duration": 159.7,
+     "duration": 177.6,
      "is_ads_eligible": null,
      "rank": 39,
      "source": "trending"
     },
     {
-     "audio_id": "1443026022985628",
-     "title": "West Of California",
-     "artist": "Makana",
+     "audio_id": "1949007665469799",
+     "title": "Soulstice",
+     "artist": "CALIDAD",
      "audio_type": "music",
-     "duration": 176.9,
+     "duration": 159.6,
      "is_ads_eligible": null,
      "rank": 40,
      "source": "trending"
     },
     {
-     "audio_id": "1831384287679095",
-     "title": "Harmonic Havoc",
-     "artist": "The Death Beats",
+     "audio_id": "557830636154312",
+     "title": "Christmas Piano",
+     "artist": "Ella Joy Meir",
      "audio_type": "music",
-     "duration": 131.4,
+     "duration": 122.7,
      "is_ads_eligible": null,
      "rank": 41,
      "source": "trending"
     },
     {
-     "audio_id": "31321557970793341",
-     "title": "Monster Dance (Instrumental)",
-     "artist": "Ella Joy Meir",
+     "audio_id": "1607391367587645",
+     "title": "Daydream",
+     "artist": "Bryan Todd",
      "audio_type": "music",
-     "duration": 148.1,
+     "duration": 64.6,
      "is_ads_eligible": null,
      "rank": 42,
      "source": "trending"
     },
     {
-     "audio_id": "1217996993184468",
-     "title": "They Come In Peace (Instrumental)",
-     "artist": "Alex Blue",
+     "audio_id": "1809555779591792",
+     "title": "Find My Way",
+     "artist": "Bryan Todd",
      "audio_type": "music",
-     "duration": 197.6,
+     "duration": 180.5,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "1292944428452592",
-     "title": "Nope, Not Me (Reels Sound - Before And After)",
-     "artist": "POTG",
+     "audio_id": "2071479946909992",
+     "title": "Ice Cream Robot",
+     "artist": "Bloom",
      "audio_type": "music",
-     "duration": 16.9,
+     "duration": 61.8,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "174020782380726",
-     "title": "Beautifully Stranded",
-     "artist": "Kensun",
+     "audio_id": "28569337609333979",
+     "title": "Matter Of Mind",
+     "artist": "Auralux",
      "audio_type": "music",
-     "duration": 188.0,
+     "duration": 60.6,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "1011542459931363",
-     "title": "Resting Pizz Face",
-     "artist": "Global Genius",
+     "audio_id": "1008845156750435",
+     "title": "Take Me To Paris (Instrumental)",
+     "artist": "Jennah Bell",
      "audio_type": "music",
-     "duration": 156.3,
+     "duration": 221.8,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "1723067628897957",
-     "title": "Harvest",
-     "artist": "Jesse Robitaille",
+     "audio_id": "304453548832048",
+     "title": "Sweater (Instrumental)",
+     "artist": "Sleeping Lion",
      "audio_type": "music",
-     "duration": 73.3,
+     "duration": 191.3,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "502665208689808",
-     "title": "Automatic",
-     "artist": "Reijy",
+     "audio_id": "856537059890281",
+     "title": "Morning After The Rain (feat. Manonmani)",
+     "artist": "Prashanth Techno",
      "audio_type": "music",
-     "duration": 180.1,
+     "duration": 186.1,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "1446369899595714",
-     "title": "Sunshine Daydream",
-     "artist": "Paul Goldo",
+     "audio_id": "1358169835449964",
+     "title": "World Keeps Spinning (Instrumental)",
+     "artist": "Julia Gartha",
      "audio_type": "music",
-     "duration": 158.9,
+     "duration": 165.5,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "571413298618714",
-     "title": "Knock Knock (Reels Sound - Listicle)",
-     "artist": "POTG",
+     "audio_id": "753397543195494",
+     "title": "Fire (feat. Elle)",
+     "artist": "Bryan Todd",
      "audio_type": "music",
-     "duration": 11.0,
+     "duration": 164.1,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -942,6 +942,40 @@
    "genres": []
   },
   "paul goldo": {
+   "known": 0,
+   "genres": []
+  },
+  "tony dark eyes": {
+   "known": 0,
+   "genres": []
+  },
+  "calidad": {
+   "known": 0,
+   "genres": []
+  },
+  "bryan todd": {
+   "known": 2,
+   "genres": [
+    "pop music"
+   ]
+  },
+  "bloom": {
+   "known": 3,
+   "genres": [
+    "documentary film"
+   ]
+  },
+  "auralux": {
+   "known": 2,
+   "genres": [
+    "real-time strategy"
+   ]
+  },
+  "jennah bell": {
+   "known": 0,
+   "genres": []
+  },
+  "prashanth techno": {
    "known": 0,
    "genres": []
   }
