@@ -1,0 +1,135 @@
+"""Minimal covers, one style for both formats: one flat object, "LAW N" and the law, on graphite, ivory or burgundy.
+
+    python films/covers/minimal.py --media-dir _media            swaps the cover of every approved film not yet posted
+    python films/covers/minimal.py --preview DIR [TDL-F032 ...]  only writes PNGs to look at
+
+This file is outside films/engine on purpose: it is in no film's approved hash, so changing it never re-renders a film or
+takes it out of the queue. The swap writes <ID>_cover.jpg and its cover_sha in qc.json (the film's src_sha and MP4 stay);
+queue_films.py then puts the new hash into the queue entry. A law without a drawing in OBJECTS keeps its own cover.
+Everything that matters is inside the 3:4 band the profile grid shows (y 240-1680).
+"""
+import argparse, hashlib, io, json, math, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT / "films" / "engine")]
+import skia                                                            # noqa: E402
+import lens as L                                                       # noqa: E402
+from lens import F, S, GOLD, IVORY, WINE, at, heart, line, path, rr, text, tw   # noqa: E402
+from cover_lens import law_and_title                                   # noqa: E402
+
+CW, CH = 1080, 1920
+INK, CREAM, BURGUNDY, GRAPHITE = "#17121A", "#F3EADB", "#7E1730", "#17131A"
+GROUNDS = [(BURGUNDY, IVORY, GOLD), (CREAM, INK, WINE), (GRAPHITE, IVORY, GOLD)]        # ground, ink, key word; turns with the law number
+R = skia.Rect.MakeLTRB
+
+
+# each object is drawn around (0, 0) in about 580 x 600; g = ground, k = ink
+def photo(c, g, k):
+    with at(c, -30, -20, 1, -6): rr(c, -220, -250, 440, 500, 18, F(k)); c.drawRect(R(-185, -215, 185, 130), F(GOLD)); c.drawPath(path([(-185, 130), (-60, -20), (30, 70), (90, 10), (185, 130)]), F(WINE))
+    c.drawCircle(130, 110, 112, F(IVORY)); c.drawPath(path([(75, 125), (185, 125), (160, 160), (100, 160)]), F(INK)); c.drawPath(path([(132, 40), (132, 112), (80, 112)]), F(WINE)); c.drawCircle(130, 110, 112, S(INK, 26)); line(c, 216, 196, 290, 270, S(INK, 46))
+
+
+def spool(c, g, k):
+    p = skia.Path(); p.moveTo(130, 120); p.cubicTo(330, 170, 300, 330, 60, 300); p.cubicTo(-120, 280, -200, 330, -285, 270); c.drawPath(p, S(GOLD, 18))
+    rr(c, -140, -190, 280, 350, 20, F(GOLD))
+    for y in range(-150, 150, 46): line(c, -136, y + 22, 136, y - 6, S(L.mix(GOLD, "#000000", .3), 9))
+    for y in (-250, 150): rr(c, -195, y, 390, 74, 30, F(k))
+
+
+def rosette(c, g, k):
+    for q in (-1, 1): c.drawPath(path([(q * 20, 60), (q * 150, 30), (q * 190, 330), (q * 110, 285), (q * 50, 345)]), F(k))
+    for i in range(16): a = i * math.pi / 8; c.drawCircle(165 * math.cos(a), -60 + 165 * math.sin(a), 46, F(GOLD))
+    c.drawCircle(0, -60, 172, F(GOLD)); c.drawCircle(0, -60, 138, F(g))
+    with at(c, 0, -48): c.drawPath(heart(1.75), F(k))
+
+
+def wet_floor(c, g, k):
+    c.drawPath(path([(70, -250), (130, -250), (265, 300), (175, 300)]), F(L.mix(GOLD, "#000000", .35)))
+    p = path([(-95, -260), (95, -260), (215, 300), (-215, 300)]); c.drawPath(p, F(GOLD)); c.drawPath(p, S(GOLD, 30)); rr(c, -46, -236, 92, 26, 13, F(g))
+    for q in (-1, 1): c.drawArc(R(q * 62 - 34, -30, q * 62 + 34, 46), 200, 140, False, S(INK, 17))
+    p = skia.Path(); p.moveTo(-88, 100); p.lineTo(88, 100); p.cubicTo(76, 222, -76, 222, -88, 100); p.close(); c.drawPath(p, F(INK))
+
+
+def wink(c, g, k):
+    c.drawCircle(0, 0, 270, F(GOLD)); c.drawCircle(-95, -50, 34, F(INK)); c.drawArc(R(45, -88, 155, 22), 200, 140, False, S(INK, 24))
+    p = skia.Path(); p.moveTo(-105, 95); p.quadTo(20, 185, 125, 62); c.drawPath(p, S(INK, 24))
+
+
+def pizza(c, g, k):
+    with at(c, rot=9):
+        p = path([(-215, -160), (215, -160), (0, 310)]); c.drawPath(p, F(GOLD)); c.drawPath(p, S(GOLD, 26)); rr(c, -262, -250, 524, 108, 54, F(k))
+        for x, y, r in ((-85, -55, 46), (78, -30, 46), (-8, 110, 42)): c.drawCircle(x, y, r, F(WINE))
+
+
+def door(c, g, k):
+    c.drawPath(path([(-150, 290), (110, 290), (330, 400), (-250, 400)]), F(GOLD, .3)); c.drawRect(R(-150, -290, 150, 290), F(GOLD))
+    c.drawPath(path([(-150, -290), (20, -235), (20, 350), (-150, 290)]), F(k)); c.drawCircle(-14, 62, 15, F(g))
+    for q in (-1, 1): line(c, q * 290, 290, q * 150, 290, S(k, 12))
+    c.drawPath(path([(-150, 290), (-150, -290), (150, -290), (150, 290)], False), S(k, 18))
+
+
+def one_line(c, g, k):
+    rr(c, -290, -190, 580, 330, 90, F(k)); c.drawPath(path([(110, 100), (235, 100), (262, 262)]), F(k)); line(c, -165, -25, 165, -25, S(GOLD, 40))
+
+
+OBJECTS = {25: (photo, "detail"), 26: (spool, "thread"), 27: (rosette, "compliment"), 28: (wet_floor, "slip"), 29: (wink, "wink"),
+           30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one")}               # law: (drawing, the word in colour)
+
+
+def rows(ws, z, maxw):
+    """the title on as few lines as fit, as even as possible (never one short word alone)"""
+    width = lambda q: sum(tw(w, z) + z * .26 for w in q) - z * .26
+    if width(ws) <= maxw: return [ws]
+    two = [r for r in ([ws[:i], ws[i:]] for i in range(1, len(ws))) if max(map(width, r)) <= maxw]
+    if two: return min(two, key=lambda r: max(map(width, r)))
+    three = [r for r in ([ws[:i], ws[i:j], ws[j:]] for i in range(1, len(ws)) for j in range(i + 1, len(ws))) if max(map(width, r)) <= maxw]
+    return min(three, key=lambda r: max(map(width, r))) if three else None
+
+
+def make_cover(meta):
+    """RGB array, or None when this law has no drawing yet"""
+    law, title = law_and_title(meta)
+    if law not in OBJECTS: return None
+    draw, key = OBJECTS[law]; g, ink, hot = GROUNDS[law % 3]; ws = title.replace("*", "").split()
+    s = skia.Surface(CW, CH); c = s.getCanvas(); c.clear(L.col(g))
+    with at(c, 540, 760): draw(c, g, ink)
+    text(c, f"LAW {law}", 540, 1230, 38, hot, track=8)
+    z = next(z for z in (108, 96, 84, 72) if rows(ws, z, 900)); y = 1360
+    for r in rows(ws, z, 900):
+        x = 540 - (sum(tw(w, z) + z * .26 for w in r) - z * .26) / 2
+        for w in r: text(c, w, x, y, z, hot if w.strip(".,!?").lower() == key else ink, align="l"); x += tw(w, z) + z * .26
+        y += z * 1.08
+    return L.rgb(s)
+
+
+def swap(media, posts):
+    """new covers for approved films that are not posted yet; returns how many changed"""
+    from PIL import Image
+    status = {p["content_id"]: p.get("status") for p in posts}; n = 0
+    for f in sorted((ROOT / "films").glob("TDL-F*/meta.json")):
+        meta = json.loads(f.read_text()); fid = meta["id"]; out = media / "films" / fid; qc_f = out / "qc.json"
+        if meta.get("status") != "approved" or status.get(fid, "approved") != "approved" or not qc_f.exists(): continue
+        img = make_cover(meta)
+        if img is None: continue
+        b = io.BytesIO(); Image.fromarray(img).save(b, "JPEG", quality=94, subsampling=0); sha = hashlib.sha256(b.getvalue()).hexdigest(); qc = json.loads(qc_f.read_text())
+        if qc.get("cover_sha") == sha: continue
+        (out / f"{fid}_cover.jpg").write_bytes(b.getvalue()); qc["cover_sha"] = sha; qc_f.write_text(json.dumps(qc, indent=2) + "\n")
+        n += 1; print(f"{fid}: minimal cover")
+    return n
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--media-dir"); ap.add_argument("--preview"); ap.add_argument("ids", nargs="*"); a = ap.parse_args()
+    if a.preview:
+        from PIL import Image
+        Path(a.preview).mkdir(parents=True, exist_ok=True)
+        for f in sorted((ROOT / "films").glob("TDL-F*/meta.json")):
+            meta = json.loads(f.read_text()); img = make_cover(meta) if not a.ids or meta["id"] in a.ids else None
+            if img is not None: Image.fromarray(img).save(Path(a.preview) / f"{meta['id']}.png")
+        return
+    n = swap(Path(a.media_dir), json.loads((ROOT / "posts.json").read_text())["posts"]); print(f"SUMMARY covers={n}")
+
+
+if __name__ == "__main__":
+    main()

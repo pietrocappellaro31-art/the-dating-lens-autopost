@@ -101,6 +101,14 @@ jobs:
         timeout-minutes: 30
         run: python films/engine/nobed.py --media-dir _media
 
+      # One minimal cover style for both formats. Outside every film's hash: no re-render, the film stays queued.
+      # If it fails, films keep the covers they have.
+      - name: Minimal covers
+        continue-on-error: true
+        run: |
+          python films/covers/minimal.py --media-dir _media | tee /tmp/covers.log
+          if grep -q "minimal cover" /tmp/covers.log; then echo "changed=1" >> "$GITHUB_ENV"; fi
+
       - name: Publish media branch
         if: env.changed == '1'
         run: |
