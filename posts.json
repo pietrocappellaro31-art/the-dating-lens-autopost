@@ -2443,7 +2443,7 @@
         "promos/TDL-P001/TDL-P001_6.jpg"
       ],
       "caption_file": "build/captions/TDL-P001.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "promo-gate-2026-12-31-TDL-P001",
       "ai_generated": true,
       "src_sha": "3b1d7e43df60d8899f5ee1169c42f94cdcf6614f848be542704948b4cda7463a",
@@ -2455,7 +2455,10 @@
         "promos/TDL-P001/TDL-P001_5.jpg": "40ba3010de306567e5d5f0dd99c7b6202596a5ee9d6c56a03a268baed1952073",
         "promos/TDL-P001/TDL-P001_6.jpg": "5065071df974b4233b7ee192df25ea4bcfc55232e66bbcfd99e8e1c1cda7f639",
         "caption": "3169b8c95df4d7c55ed450a4399878e491e9f1d4e9467969815c027f4f92b000"
-      }
+      },
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-31T15:26:01+00:00",
+      "container_id": "18130847755755953"
     },
     {
       "id": "TDL-F026-v1",
