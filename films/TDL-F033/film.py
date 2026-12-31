@@ -219,7 +219,7 @@ def dr5(c, t):
     for i in range(5):
         k0 = w(5, 2) + i * .2; q = u(t, k0, 1.2)
         if 0 < q < 1: note(c, wx - 60 - 90 * q - 40 * i, 420 - 260 * q + 20 * math.sin(i * 3 + 6 * q), .9 + .2 * (i % 2), F(GOLD, 1 - q * q))
-    bubble(c, "happy birthday, GERALD!", wx - 70, 330, t, w(5, 2), 40, tail=-60, out=tw_ - .05)
+    bubble(c, "happy birthday, GERALD!", wx - 70, 330, t, w(5, 2), 40, tail=-60, out=tw_ - .05, cps=42)
     bubble(c, "...who's Gerald?", 560, 400, t, tw_ + .05, 42, tail=-40)
     pill(c, "WRONG TABLE", 400, 200, t, tw_, 52, hot=True, rot=-4); burst(c, 1420, 430, t, tw_ + .2, 16, 300, .5, IVORY, 13)
 S5 = Scene(e(4) + .3, bg5, dr5, [(e(4) + .25, (1060, 560, 1.0, 1.6)), (w(5, 3), (800, 560, 1.04, -1.0)), (w(5, 6), (900, 560, .96, .6)), (e(5) + .35, (1080, 560, 1.0, 1.8))], into="zoom", fg=lambda c, t: near_crowd(c, (-80,), t, 1180))
@@ -241,7 +241,7 @@ def dr6(c, t):
     a = u(t, w(7, 5), .3)
     if a > 0: text(c, "delivered", 1386, 620, 26, G4, "bold", "r", a)
     burst(c, 1150, 380, t, ts + .05, 14, 300, .5, seed=12)
-    counter(c, "WORDS", "8" if t > w(7, 2) else "2", 1700, 700, t, ts + .1, 130, bump=w(7, 2))
+    counter(c, "WORDS", "8" if t > w(7, 2) else "2", 1580, 620, t, ts + .1, 130, bump=w(7, 2))
     pill(c, "ONE LINE", 1150, 900 - 70, t, w(7, 6), 50, hot=True, rot=2)
 S6 = Scene(e(5) + .35, bg6, dr6, [(e(5) + .3, (800, 520, 1.12, -2.0)), (w(7, 0), (1080, 500, 1.06, .8)), (w(7, 6), (1150, 520, 1.18, -.4)), (e(7) + .35, (1180, 530, 1.24, 1.2))], into="whip", fg=lambda c, t: near_leaves(c, -40, 1200, .9, t))
 
@@ -323,7 +323,7 @@ def bg9(c):
 def dr9(c, t):
     t0, tth, tsi, tus = S9.t0, w(12, 2), w(12, 5), w(12, 7)
     fig(c, "her", 700, 880, 1.16, t, arm="hips", arm2=((-40, -60), (60, 120), -1, -1), k=u(t, tsi, .3), legs="sit", eyes="happy", mouth="grin", brow="up", look=(.9, -.4), headrot=7 * osc(t, 2.4) * (t > tsi))
-    shr = u(t, tus, .3)
+    shr = u(t, tsi + .1, .3)
     fig(c, "him", 1180, 880, 1.16, t, arm="hips", arm2=((-46, 128), (-10, 70), 1, -1), k=shr, eyes="wide" if t < tus else "happy", mouth="o" if tsi < t < tus else "grin", brow="up", look=(.7, -.5) if t < tus else (-.6, -.2), talk=False)
     table(c, 960, 860, 520); glass(c, 860, 848, .85); glass(c, 1060, 848, .85)
     cake(c, 960, 840, .8, t, t > tsi - .2) if t > tsi - .2 else None
@@ -334,8 +334,8 @@ def dr9(c, t):
     for i in range(6):
         k0 = tsi + i * .17; q = u(t, k0, 1.2)
         if 0 < q < 1: note(c, wx - 70 - 70 * q - 30 * i, 420 - 260 * q + 20 * math.sin(i * 3 + 6 * q), .9 + .2 * (i % 2), F(GOLD, 1 - q * q))
-    bubble(c, "happy birthday, GERALD!", wx - 60, 300, t, tsi, 40, tail=-160)
-    bubble(c, "...that's me now.", 1150, 360, t, tus + .1, 40, tail=-80, hot=True)
+    bubble(c, "happy birthday, GERALD!", wx - 40, 360, t, w(12, 3), 40, tail=0, cps=42)
+    bubble(c, "...that's me now.", 1130, 320, t, tsi + .1, 44, tail=-190, hot=True, cps=40)
     for i in range(36):
         a_ = t - tus - .05
         if a_ > 0: g_ = np.random.default_rng(900 + i); x_ = 960 + g_.uniform(-800, 800); y_ = -60 + g_.uniform(-260, 60) + 520 * a_ + 30 * osc(t, 1, i); c.save(); c.translate(x_, y_); c.rotate(200 * a_ * g_.uniform(-2, 2)); c.drawRect(skia.Rect.MakeLTRB(-11, -6, 11, 6), F([GOLD, IVORY, WINE, G5][i % 4])); c.restore()
