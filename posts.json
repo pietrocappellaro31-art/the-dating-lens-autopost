@@ -2537,7 +2537,7 @@
         "promos/TDL-P001/TDL-P001_story.jpg"
       ],
       "caption_file": "build/captions/TDL-P001.txt",
-      "status": "container_created",
+      "status": "publish_pending",
       "approval_id": "promo-gate-2026-12-31-TDL-P001",
       "ai_generated": true,
       "src_sha": "3b1d7e43df60d8899f5ee1169c42f94cdcf6614f848be542704948b4cda7463a",
