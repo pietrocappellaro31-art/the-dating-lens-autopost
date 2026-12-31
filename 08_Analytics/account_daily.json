@@ -12,6 +12,18 @@
     "views_last_7_days": "HTTP 400: (#10) Application does not have permission for this action",
     "views_previous_7_days": "HTTP 400: (#10) Application does not have permission for this action"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "taken_at_utc": "2026-12-31T12:45:10Z",
+   "followers": 84,
+   "media_count": 9,
+   "views_last_7_days": null,
+   "views_previous_7_days": null,
+   "errors": {
+    "views_last_7_days": "HTTP 400: (#10) Application does not have permission for this action",
+    "views_previous_7_days": "HTTP 400: (#10) Application does not have permission for this action"
+   }
   }
  ]
 }
