@@ -2306,7 +2306,7 @@
       ],
       "cover": "films/TDL-F024/TDL-F024_cover.jpg",
       "caption_file": "build/captions/TDL-F024.txt",
-      "status": "publish_pending",
+      "status": "published",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F024",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2356,7 +2356,10 @@
         },
         "audio_volume": 15,
         "video_volume": 100
-      }
+      },
+      "published_id": "18123230123123186",
+      "published_at_utc": "2026-12-31T00:03:08+00:00",
+      "last_error": null
     },
     {
       "id": "TDL-F025-v1",
