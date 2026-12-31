@@ -99,6 +99,10 @@
     {
       "date": "2026-12-31",
       "note": "draft, LENS standard (from TDL-F032). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "round 1 review of the GitHub render (39.1 s, QC pass): voice only 6.9 dB over the bed in the speech band, so the bed moves to key -4 (MUSIC stays 1.10); 'we've met twice.' types faster so it finishes before the cut; her 'call you in 5?' arrives before the cut; the small things orbit clear of the lens. timing.json copied from the media branch."
     }
   ]
 }

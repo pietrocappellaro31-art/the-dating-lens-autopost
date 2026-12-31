@@ -1,6 +1,6 @@
 """Sound for Law 33, all placed on the film's own word times. The bed, the foley kit and the mix are films/engine/lens_audio.py."""
 from lens_audio import *
-bed(drop=S[1], key=3, bpm=86)                             # a step up and slower than Law 32; the beat lands on the cut into the band
+bed(drop=S[1], key=-4, bpm=86)                            # lower and slower than Law 32; the beat lands on the cut into the band
 cuts()
 gi = F.T_GI
 for i in range(int(gi * 3.5)): add(sfx, noise(.09, 120, 900) * np.exp(-T(.09) * 20), .2 + i / 3.5, .08)          # the box's wheels, rolling
@@ -22,9 +22,9 @@ bell(w(8, 0), 86, .05, .6); bell(w(8, 0) + .15, 86, .05, .6); pop(w(8, 3), .15, 
 for x_ in (w(9, 0), w(9, 3)): add(sfx, glide(420, 980, .13, .6) * np.sin(np.pi * T(.13) / .13), x_, .13)
 buzz(w(9, 0) + .2, .1); [bell(w(9, 7) + .1 + i * .07, m, .035, 1.4) for i, m in enumerate((72, 76, 79, 84))]
 pop(w(10, 1), .14, 460); add(sfx, glide(420, 980, .13, .6) * np.sin(np.pi * T(.13) / .13), w(11, 0), .13)
-rp = w(11, 3) + .35; buzz(rp, .14); thud(rp, .3)
+rp = w(11, 3) + .18; buzz(rp, .14); thud(rp, .3)
 [add(sfx, noise(.05, 900, 6000) * np.exp(-T(.05) * 60), rp + .05 + i * .045 + rng.uniform(0, .03), .07, rng.uniform(-.6, .6)) for i in range(40)]   # applause
-buzz(rp + .5, .12); pop(rp + .5, .12, 640)
+buzz(rp + .3, .12); pop(rp + .3, .12, 640)
 typing(w(12, 4) - .05, 26, 30, .035); pop(w(12, 5) + .1, .16, 380); thud(w(12, 5) + .62, .25, 140)               # the croissant drops
 [pop(w(12, 5) + .2 + i * .12, .07, 760 + 50 * i) for i in range(6)]
 x = T(.3); add(sfx, np.sign(np.sin(2 * np.pi * 60 * x)) * .3 * np.exp(-x * 3), w(13, 4) - .05, .05); bell(w(13, 4), 67, .06, .8)   # the neon hums on

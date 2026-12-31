@@ -182,7 +182,7 @@ def dr2(c, t):
             if t > T_TWO + .7: wv = pop(t, T_TWO + .7); c.drawCircle(1150, 700 - 24 * abs(osc(t, 2.5)) * wv, 24 * wv, F(WINED)); c.drawCircle(1150, 700 - 24 * abs(osc(t, 2.5)) * wv, 24 * wv, S(GOLD, 4))
     counter(c, "ROSES", str(int(key(t, [(tr - .1, 0.0), (e(2), 99.0)], lambda x: x))), 1750, 470, t, tr - .05, 110, bump=tr + int((t - tr) * 6) / 6 if t > tr else None)
     pill(c, "A BAND", 360, 210, t, tb, 46, rot=-3, out=w(3, 0)); pill(c, "DATE 2", 560, 210, t, w(3, 1), 60, hot=True, rot=4)
-    bubble(c, "we've met twice.", 1440, 300, t, T_TWO + .15, 42, tail=60, cps=30)
+    bubble(c, "we've met twice.", 1440, 300, t, T_TWO + .02, 42, tail=60, cps=44)
     burst(c, 930, 560, t, T_TWO + .3, 16, 320, .5, IVORY, 9)
 S2 = Scene(e(1) + .3, bg2, dr2, [(e(1) + .25, (760, 540, 1.08, 1.6)), (w(2, 3), (900, 500, 1.0, -.8)), (w(2, 5), (1080, 540, 1.02, .8)), (T_TWO, (1000, 560, 1.04, -1.4)), (e(3) + .3, (1000, 570, 1.08, 1.0))], into="whip", depth=.55)
 
@@ -315,7 +315,7 @@ def bg7(c):
     rr(c, 1350, 110, 460, 440, 14, S(G4, 7)); line(c, 1580, 110, 1580, 550, S(G4, 5)); lamp(c, 160, 920, 400, .26)
 def dr7(c, t):
     t0, tq, tc = S7.t0, w(11, 0), w(11, 3)
-    rep = tc + .35
+    rep = tc + .18
     sofa(c, 540, 1010 - 212 * 1.18 + 60, 640)
     jit = 6 * osc(t, 25) if rep < t < rep + .6 else 0
     def ph(c, q, x, y):
@@ -326,7 +326,7 @@ def dr7(c, t):
     c.drawCircle(X - 160, 226, 26, F(IVORY)); c.drawCircle(X - 160, 218, 10, F(G2)); text(c, "her", X - 120, 238, 34, align="l"); line(c, X - 230, 270, X + 230, 270, S(G2, 4))
     chat2(c, ["so? did they clap?"], X + 230, 360, t, tq, "r", True, 40, typed=True)
     chat2(c, ["THEY CLAPPED."], X - 230, 480, t, rep, "l", False, 46)
-    chat2(c, ["call you in 5?"], X - 230, 600, t, rep + .5, "l", False, 42)
+    chat2(c, ["call you in 5?"], X - 230, 600, t, rep + .3, "l", False, 42)
     clap(c, 1640, 640, 1.0, t, rep + .05); clap(c, 820, 330, .8, t, rep + .25)
     ring(c, X, 480, t, rep, 330, .5, GOLD)
     pill(c, "THAT NIGHT", 430, 170, t, w(10, 1), 48, hot=True, rot=-3)
@@ -394,7 +394,7 @@ def dr10(c, t):
     for i in range(4):
         q = pop(t, t0 + .15 + i * .18)
         if q <= .01: continue
-        a = math.radians(-150 + i * 100 + 18 * (t - t0)); x, y = X + 400 * math.cos(a), Y + 300 * math.sin(a)
+        a = math.radians(-150 + i * 70 + 16 * (t - t0)); x, y = X + 380 * math.cos(a), Y + 290 * math.sin(a)
         with at(c, x, y, q):
             rr(c, -78, -78, 156, 156, 30, F(BG0)); rr(c, -78, -78, 156, 156, 30, S(GOLD if t > ts else IVORY, 5))
             if i == 0: cup(c, 0, 56, .75, 1.0, t)
@@ -404,8 +404,8 @@ def dr10(c, t):
     see = t > ts
     fig(c, "her", X, 1060, 1.25, t, arm="hips", arm2=((-46, 128), (-6, 70), 1, -1), k=eo(u(t, ts, .4)), eyes="happy" if see else "open", mouth="grin" if see else "smile", brow="up", look=(-.7, -.4), headrot=5 * osc(t, 2.2) * see)
     def hold(c, q, x, y):
-        if q > 0: lens(c, x + 64, y - 64, 80, 45 + 4 * osc(t, .9), .14)
-    fig(c, "him", 400, 1120, 1.18, t, arm="lens", eyes="happy", mouth="smile" if not see else "grin", brow="up", look=(1, -.6), hold=hold, talk=t0 < t < e(14))
+        if q > 0: lens(c, x + 70, y - 70, 92, 45 + 4 * osc(t, .9), .14)
+    fig(c, "him", 470, 1120, 1.18, t, arm="lens", eyes="happy", mouth="smile" if not see else "grin", brow="up", look=(1, -.6), hold=hold, talk=t0 < t < e(14))
     ring(c, X, 560, t, ts, 520, .6, GOLD); burst(c, X, 520, t, ts + .05, 22, 460, .7, seed=61)
     pill(c, "I SEE YOU", 470, 260, t, ts, 56, hot=True, rot=-3)
 S10 = Scene(e(13) + .3, bg10, dr10, [(e(13) + .25, (900, 600, .94, -2.0)), (w(14, 4), (960, 540, 1.02, 1.2)), (e(14) + .3, (1040, 500, 1.14, -.6))], into="lens", depth=.3)
