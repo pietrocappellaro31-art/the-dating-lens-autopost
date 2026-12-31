@@ -65,5 +65,6 @@
     "#goodlistener",
     "#selfimprovementformen"
   ],
-  "status": "draft"
+  "status": "approved",
+  "approved_src_sha": "c50f9238801f658deb0bab8d4e6e7af928eb7211650cac07b2306d192999aa8c"
 }

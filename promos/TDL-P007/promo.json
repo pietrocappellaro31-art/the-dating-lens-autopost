@@ -69,5 +69,6 @@
     "#attractiontips",
     "#datingadvice"
   ],
-  "status": "draft"
+  "status": "approved",
+  "approved_src_sha": "072ac674a9d0155e596739ec4a85acd6bb2761e6061ea702e59693bd74bf6afb"
 }
