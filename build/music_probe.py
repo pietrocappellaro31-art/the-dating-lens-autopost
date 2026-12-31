@@ -33,7 +33,7 @@ def main(argv):
     for t in engine._measure(tracks, ({}, 0)):
         print(f"  {t['rank']:2d}. {t['title']} / {t['artist']} | ads {t['is_ads_eligible']} | known {t['known']} | {', '.join(t['genres'][:5])}")
     engine.save_cache()
-    queued = [p for p in manifest["posts"] if p["status"] == "approved"]
+    queued = [p for p in manifest["posts"] if p["status"] == "approved" and p["type"] == "reel"]
     first = None
     history = [p["music"] for p in manifest["posts"] if p["status"] == "published" and (p.get("music") or {}).get("attached")]
     for post in queued:

@@ -1,0 +1,69 @@
+{
+  "id": "TDL-P005",
+  "version": 1,
+  "title": "Four questions about your last dates",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Your last three dates. *Be honest.*",
+      "figures": [
+        {
+          "who": "him",
+          "x": 540,
+          "s": 1.25,
+          "arm": "lens",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "brow": "cocky",
+          "prop": "lens"
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "How many questions did *you* ask?",
+      "note": "And how many were follow-ups, built on something she had just said?"
+    },
+    {
+      "kind": "say",
+      "text": "Who makes you feel *listened to?*",
+      "note": "What do they actually do? Write down two things. Which one could you borrow?"
+    },
+    {
+      "kind": "say",
+      "text": "When were you just *waiting* for your turn?",
+      "note": "What were you getting ready to say? What might you have missed?"
+    },
+    {
+      "kind": "say",
+      "text": "On dates, are you the one who *asks* or answers?",
+      "note": "Try one small way to play the other role next time."
+    },
+    {
+      "kind": "offer",
+      "text": "A page to write on after *every chapter.*"
+    }
+  ],
+  "story": {
+    "text": "Did you ask, or just *wait your turn?*",
+    "note": "One of the questions from the book. There’s a page to write on after every chapter."
+  },
+  "hook": "Better first date conversation starts with four honest questions about your last three dates.",
+  "body": [
+    "How many questions did you ask? How many followed up on something she’d just said? Swipe, answer them in your notes, and pick one thing to change on the next first date.",
+    "They come from a page in our book. Every chapter ends with one, because good listening takes practice."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "first date",
+    "listening"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#goodlistener",
+    "#selfimprovementformen"
+  ],
+  "status": "draft"
+}

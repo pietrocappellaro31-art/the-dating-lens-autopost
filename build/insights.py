@@ -55,9 +55,9 @@ def main():
     manifest = json.loads((ROOT / "posts.json").read_text()); posts = manifest["posts"]
     rows = []
     for p in posts:
-        if p.get("status") != "published" or not p.get("published_id"):
+        if p.get("status") != "published" or not p.get("published_id") or p.get("type") == "story":      # a story's numbers vanish after 24 h
             continue
-        mid = p["published_id"]; row = {"content_id": p["content_id"], "title": p.get("title"), "format": p.get("audio_kind"),
+        mid = p["published_id"]; row = {"content_id": p["content_id"], "title": p.get("title"), "type": p.get("type"), "format": p.get("audio_kind"),
                                          "published_at_utc": p.get("published_at_utc"), "media_id": mid, "metrics": {}, "errors": {}}
         for m in METRICS:
             data, err = graph(f"{mid}/insights", metric=m)

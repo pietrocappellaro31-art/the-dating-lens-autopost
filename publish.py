@@ -1,5 +1,5 @@
 """
-The Dating Lens (TDL) publisher: Instagram Reels for @thedatinglens_.
+The Dating Lens (TDL) publisher: Instagram Reels, promo carousels and promo stories for @thedatinglens_.
 
 Ported from the founder's proven IBI publisher (pietrocappellaro31-art/italian-before-italy-autopost),
 reduced to Reels and adapted to TDL's cadence. Instagram API with Facebook Login (system-user token
@@ -54,13 +54,13 @@ MUSIC_CACHE = os.path.join("08_Analytics", "trending_audio.json")
 INSIGHTS = os.path.join("08_Analytics", "insights.json")
 BRAND = "the-dating-lens"
 DEFAULT_HANDLE = "thedatinglens_"
-FORMATS = ("reel",)
-MAX_PER_DAY = 3
-MAX_PER_WEEK = 21
+FORMATS = ("reel", "carousel", "story")
+PROMOS = ("carousel", "story")      # promos/: they sell a product, so they also need ops/products.json to say it is on sale
+CAPS = {"reel": (3, 21), "carousel": (1, 7), "story": (1, 7)}      # per Eastern day, per Eastern Mon-Sun week; each format has its own
 GRACE_HOURS = 8            # GitHub cron can be hours late; after this a slot is missed, never dumped later
 MAX_ATTEMPTS = 3
 POLL_SECONDS = 10
-POLL_ATTEMPTS = {"reel": 60, "music": 24, "selftest": 30}
+POLL_ATTEMPTS = {"reel": 60, "music": 24, "carousel": 30, "story": 30, "selftest": 30}
 HTTP_TIMEOUT = 60
 ALLOWED_MEDIA_HOST = "raw.githubusercontent.com"
 AUDIO_KINDS = ("synthetic_narration", "original_music")   # original_music: premium films (films/), composed in code, no narration
@@ -171,6 +171,20 @@ def validate_manifest(manifest):
     return problems
 
 
+def validate_media(post):
+    media = post["media"]
+    if not isinstance(media, list) or not all(isinstance(n, str) for n in media):
+        return ["media must be a list of file names"]
+    lower = [n.lower() for n in media]
+    if post["type"] == "reel" and (len(media) != 1 or not lower[0].endswith(".mp4")):
+        return ["reel needs exactly one MP4"]
+    if post["type"] == "carousel" and (not 2 <= len(media) <= 10 or not all(n.endswith(".jpg") for n in lower)):
+        return ["carousel needs 2-10 JPGs"]
+    if post["type"] == "story" and (len(media) != 1 or not lower[0].endswith(".jpg")):
+        return ["story needs exactly one JPG"]
+    return []
+
+
 def validate_post(post):
     p = []
     if post.get("type") not in FORMATS:
@@ -185,12 +199,14 @@ def validate_post(post):
     except ValueError as error:
         p.append(str(error))
     media = post["media"]
-    if not isinstance(media, list) or len(media) != 1 or not media[0].lower().endswith(".mp4"):
-        return p + ["reel needs exactly one MP4"]
+    if validate_media(post):
+        return p + validate_media(post)
     for name in media + ([post["cover"]] if post.get("cover") else []):
         if name.startswith(("/", "http")) or ".." in name or "\\" in name:
             p.append(f"media path not allowed: {name}")
-    if post.get("audio_kind") not in AUDIO_KINDS:
+    if post["type"] in PROMOS and not post.get("product"):
+        p.append("missing product")
+    if post["type"] == "reel" and post.get("audio_kind") not in AUDIO_KINDS:
         p.append(f"audio_kind must be one of {AUDIO_KINDS}")
     if post["status"] in ("approved",) + OPEN_STATES + FINAL_STATES:
         if post.get("ai_generated") is not True:
@@ -220,13 +236,23 @@ def cap_time(post):
     return published_at(post) or utc(post["scheduled_utc"])
 
 
+def promo_live(post):
+    """True for every Reel. A promo is live only while promos are enabled and its product is on sale with a link."""
+    if post["type"] not in PROMOS:
+        return True
+    shop = _read_json(os.path.join("ops", "products.json"), {})
+    item = shop.get("products", {}).get(post.get("product"), {})
+    return (shop.get("enabled") is True and item.get("on_sale") is True and str(item.get("url", "")).startswith("https://")
+            and bool(item.get("bio_link_checked")))
+
+
 def select_due(manifest, now):
     posts = manifest["posts"]
     today, week = eastern_day(now), eastern_week(now)
     counted = [p for p in posts if counts_toward_caps(p)]
-    day_total = sum(1 for p in counted if eastern_day(cap_time(p)) == today)
-    week_total = sum(1 for p in counted if eastern_week(cap_time(p)) == week)
-    frozen = any(p.get("status") == "needs_reconciliation" for p in posts)
+    day_total = {f: sum(1 for p in counted if p["type"] == f and eastern_day(cap_time(p)) == today) for f in FORMATS}
+    week_total = {f: sum(1 for p in counted if p["type"] == f and eastern_week(cap_time(p)) == week) for f in FORMATS}
+    frozen = {p["type"] for p in posts if p.get("status") == "needs_reconciliation"}      # a stuck promo never holds the Reels
     due, missed = [], []
     for post in sorted((p for p in posts if p.get("status") in ("approved", "retryable_error")),
                        key=lambda p: p["scheduled_utc"]):
@@ -236,16 +262,20 @@ def select_due(manifest, now):
         if eastern_day(slot) != today or now - slot > timedelta(hours=GRACE_HOURS):
             missed.append(post)
             continue
-        if frozen:
-            log(f"Holding {post['id']}: an earlier Reel needs reconciliation")
+        kind = post["type"]
+        if not promo_live(post):
+            log(f"Holding {post['id']}: promos are off or the product is not on sale (ops/products.json)")
             continue
-        if day_total >= MAX_PER_DAY or week_total >= MAX_PER_WEEK:
+        if kind in frozen:
+            log(f"Holding {post['id']}: an earlier {kind} needs reconciliation")
+            continue
+        if day_total[kind] >= CAPS[kind][0] or week_total[kind] >= CAPS[kind][1]:
             log(f"Cap reached, holding {post['id']}")
             continue
         due.append(post)
-        day_total += 1
-        week_total += 1
-    return due, missed
+        day_total[kind] += 1
+        week_total[kind] += 1
+    return sorted(due, key=lambda p: p["type"] in PROMOS), missed      # one post per run, and Reels go first
 
 
 # ---------------------------------------------------------------- Graph API
@@ -461,11 +491,32 @@ def container_without_music(ig_user_id, manifest, post, persist_fn):
     wait_until_finished(post["container_id"], "reel")
 
 
+def container_for_promo(ig_user_id, manifest, post, persist_fn):
+    """A carousel is one container per picture plus a parent; a story is a single picture. Neither carries music."""
+    kind, urls = post["type"], [media_url(manifest, name) for name in post["media"]]
+    if kind == "story":
+        params = {"media_type": "STORIES", "image_url": urls[0]}        # Instagram ignores captions and has no link sticker here
+    else:
+        caption = read_caption(post) if post.get("caption_file") else "self-test"
+        children = [call_graph(f"{ig_user_id}/media", {"image_url": u, "is_carousel_item": "true"}, "POST")["id"] for u in urls]
+        for child in children:
+            wait_until_finished(child, kind)
+        params = {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}
+    post["container_id"] = call_graph(f"{ig_user_id}/media", {**params, "is_ai_generated": "true"}, "POST")["id"]
+    post["status"] = "container_created"
+    persist_fn(f"{post['id']} container_created")
+    wait_until_finished(post["container_id"], kind)
+
+
 def find_published(ig_user_id, post):
     """The id of this Reel if it is already on the profile (same caption, posted since the last attempt), else None."""
     if not post.get("last_attempt_utc"):
         return None
     since = utc(post["last_attempt_utc"]) - timedelta(minutes=2)
+    if post["type"] == "story":      # stories have no caption to compare: only one that went up right after the attempt counts
+        result = call_graph(f"{ig_user_id}/stories", {"fields": "id,timestamp"})
+        fresh = [m["id"] for m in result.get("data", []) if m.get("timestamp") and since <= utc(m["timestamp"]) <= since + timedelta(minutes=15)]
+        return fresh[0] if len(fresh) == 1 else None
     caption = read_caption(post)
     result = call_graph(f"{ig_user_id}/media", {"fields": "id,caption,timestamp", "limit": 15})
     for media in result.get("data", []):
@@ -495,7 +546,9 @@ def music_refused_at_publish(ig_user_id, post, error):
 def publish_post(ig_user_id, manifest, post, persist_fn):
     post["attempts"] = post.get("attempts", 0) + 1
     post["last_attempt_utc"] = now_iso()
-    if not container_with_music(ig_user_id, manifest, post, persist_fn):
+    if post["type"] in PROMOS:
+        container_for_promo(ig_user_id, manifest, post, persist_fn)
+    elif not container_with_music(ig_user_id, manifest, post, persist_fn):
         container_without_music(ig_user_id, manifest, post, persist_fn)
     post["status"] = "publish_pending"
     persist_fn(f"{post['id']} publish_pending")          # durable BEFORE media_publish
@@ -594,7 +647,7 @@ def run_publish(manifest, now, persist_fn=None):
         due, _ = select_due(manifest, now)
         quota = remaining_quota(ig_user_id)
         log(f"{len(due)} due, {quota} left in Meta's 24 h window")
-        due = due[:max(quota, 0)][:1]        # at most one Reel per run
+        due = due[:max(quota, 0)][:1]        # at most one post per run
     except StopRun as error:
         warn(f"STOP: {error}")
         return 1
@@ -645,6 +698,11 @@ def run_selftest(manifest):
         cid = call_graph(f"{ig_user_id}/media",
                          {"image_url": media_url(manifest, image), "is_carousel_item": "true"}, "POST")["id"]
         wait_until_finished(cid, "selftest")
+        promo = manifest.get("selftest_promo")
+        for kind, names in ((("story", [f"{promo}_story.jpg"]), ("carousel", [f"{promo}_1.jpg", f"{promo}_2.jpg"])) if promo else ()):
+            probe = {"id": f"selftest-{kind}", "type": kind, "media": names}       # never published; unused containers expire by themselves
+            container_for_promo(ig_user_id, manifest, probe, lambda msg: None)
+            log(f"{kind}: Instagram accepted the container")
     except (StopRun, RuntimeError, TimeoutError) as error:
         warn(f"SELFTEST FAILED: {error}")
         return 1

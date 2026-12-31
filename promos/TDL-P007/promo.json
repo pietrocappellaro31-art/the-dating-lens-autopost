@@ -1,0 +1,73 @@
+{
+  "id": "TDL-P007",
+  "version": 1,
+  "title": "What’s inside The Dating Lens",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "The laws tell you *what.* The book tells you *why.*",
+      "figures": [
+        {
+          "who": "him",
+          "x": 540,
+          "s": 1.2,
+          "arm": "lens",
+          "eyes": "happy",
+          "mouth": "smile",
+          "prop": "lens"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "title": "Four parts, *twelve chapters*",
+      "items": [
+        "Attraction: the spark, and the slow spark",
+        "Conversation: closeness, and the inner critic",
+        "Choosing: apps, flags, ghosting and clarity",
+        "Keeping it going: the first conflict and the long game"
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "37 studies, *in plain words.*",
+      "note": "What the researchers found, and what it can’t tell you about one person."
+    },
+    {
+      "kind": "say",
+      "text": "Every chapter gives you *something to try.*",
+      "note": "There’s a page to write on after each one, thirty questions to ask, and messages for awkward moments."
+    },
+    {
+      "kind": "say",
+      "text": "No *games.*",
+      "note": "No jealousy tricks, no pushing past a no. She still decides. The book makes you clearer and better company."
+    },
+    {
+      "kind": "offer",
+      "text": "Read it on your phone *tonight.*"
+    }
+  ],
+  "story": {
+    "text": "The laws say what. The book says *why.*",
+    "note": "Twelve chapters on why people like each other."
+  },
+  "hook": "Why do people like each other? Our dating book reads the research and says where it stops.",
+  "body": [
+    "Twelve chapters on attraction, conversation, choosing well and keeping it going. Each one ends with something to try this week and a page to write on.",
+    "There are 37 studies in plain words, a twelve-week plan and thirty questions to ask. No games and no promises: she still decides."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "dating book",
+    "attraction"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#datingbook",
+    "#attractiontips",
+    "#datingadvice"
+  ],
+  "status": "draft"
+}

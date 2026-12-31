@@ -1,0 +1,72 @@
+name: TDL promos
+
+# Product carousels and stories (founder, 2026-12-31). Renders promos/<ID>/ whose text or look changed, puts the pictures on the
+# `media` branch under promos/<ID>/, and queues approved ones. While ops/products.json has "enabled": false it only renders.
+# Same concurrency group as the other workflows that write the media branch or posts.json. Free: public-repo Actions minutes.
+on:
+  push:
+    branches: [main]
+    paths: ["promos/**", "ops/products.json", "films/engine/lens.py", "films/engine/caption.py"]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdl-state
+  cancel-in-progress: false
+
+jobs:
+  promos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libfontconfig1 >/dev/null
+          pip install -q "skia-python==144.1" numpy opencv-python-headless
+      - name: Current media branch
+        run: |
+          mkdir -p _media
+          git fetch -q --depth 1 origin media
+          git archive FETCH_HEAD | tar -x -C _media
+      - name: Render promos whose text or look changed
+        run: |
+          for d in promos/TDL-P*/; do
+            id=$(basename "$d")
+            want=$(python promos/engine/promo.py "$d" --sha-only)
+            have=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['src_sha'])" "_media/promos/$id/qc.json" 2>/dev/null || echo none)
+            if [ "$want" != "$have" ]; then
+              python promos/engine/promo.py "$d" --out "_media/promos/$id" || echo "::warning::$id did not pass (see promos/$id/qc.json on the media branch)"
+              echo "changed=1" >> "$GITHUB_ENV"
+            fi
+          done
+      - name: Publish media branch
+        if: env.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_INDEX_FILE=$RUNNER_TEMP/media.index
+          (cd _media && git --git-dir=../.git --work-tree=. add -A)
+          commit=$(git commit-tree "$(git write-tree)" -m "media promos $(date -u +%FT%TZ)")
+          git push -f origin "$commit:refs/heads/media"
+      - name: Queue approved promos
+        run: |
+          python promos/engine/queue_promos.py --media-dir _media
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json build/captions
+          if git diff --cached --quiet; then echo "nothing to queue"; exit 0; fi
+          git commit -q -m "promos: queue $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
+      - name: Pre-flight (publisher dry run on the queue)
+        run: python publish.py --dryrun

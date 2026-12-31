@@ -1,0 +1,86 @@
+{
+  "id": "TDL-P001",
+  "version": 1,
+  "title": "She probably liked you more than you think",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "She probably liked you *more* than you think.",
+      "figures": [
+        {
+          "who": "him",
+          "x": 340,
+          "s": 1.2,
+          "arm": "head",
+          "eyes": "wide",
+          "mouth": "flat",
+          "brow": "sad",
+          "look": [
+            -0.4,
+            0.2
+          ]
+        },
+        {
+          "who": "her",
+          "x": 790,
+          "s": 1.12,
+          "arm": "phone",
+          "eyes": "happy",
+          "mouth": "smile",
+          "prop": "phone"
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "You walk home and replay *every sentence.*",
+      "note": "The joke that landed late. The pause after the menu. The goodbye that was half a hug."
+    },
+    {
+      "kind": "study",
+      "found": "After a first conversation, people tend to be liked *more* than they guess.",
+      "limit": "That one particular person liked you. It’s an average, and most of those talks weren’t dates.",
+      "source": "Boothby and others, 2018, Psychological Science"
+    },
+    {
+      "kind": "say",
+      "text": "So don’t mark your *own* exam on the walk home.",
+      "note": "You remember your worst line. She may remember the walk, the laugh and the question you asked."
+    },
+    {
+      "kind": "chat",
+      "title": "Then send one light line.",
+      "her": "home! that was fun",
+      "weak": "Sorry if I talked too much, I was a bit nervous",
+      "strong": "It was. You still owe me the end of the airport story.",
+      "why": "No apology for a mistake she never mentioned. Just the next conversation."
+    },
+    {
+      "kind": "offer",
+      "text": "The book has a *whole chapter* on this."
+    }
+  ],
+  "story": {
+    "text": "Replaying the date *again?*",
+    "note": "People tend to be liked more than they guess. The book has a chapter on it."
+  },
+  "hook": "First date overthinking? After a first conversation, people tend to be liked more than they guess.",
+  "body": [
+    "Researchers call it the liking gap (Boothby and others, 2018). It’s an average, so it can’t tell you what one person thinks. It does say you’re a harsh judge on the walk home.",
+    "Swipe for what to text after a first date instead of an apology. The full chapter is in our book, The Dating Lens."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "first date",
+    "what to text after a first date",
+    "overthinking"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#overthinking",
+    "#datingadvice"
+  ],
+  "status": "draft"
+}

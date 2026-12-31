@@ -1,0 +1,87 @@
+{
+  "id": "TDL-P003",
+  "version": 1,
+  "title": "Don’t flirt with the whole room",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Don’t flirt with the *whole room.*",
+      "figures": [
+        {
+          "who": "f2",
+          "x": 190,
+          "s": 0.98,
+          "arm": "down",
+          "eyes": "flat",
+          "mouth": "flat"
+        },
+        {
+          "who": "him",
+          "x": 540,
+          "s": 1.2,
+          "arm": "shrug",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "f4",
+          "x": 890,
+          "s": 0.98,
+          "arm": "down",
+          "eyes": "flat",
+          "mouth": "flat"
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "Charm everyone and nobody feels *chosen.*",
+      "note": "If the same line went to three people tonight, it isn’t about any of them."
+    },
+    {
+      "kind": "study",
+      "found": "Interest aimed at *one person* tends to be returned. Interest in everyone doesn’t.",
+      "limit": "That wanting someone makes them want you. It was measured at speed-dating events, between strangers.",
+      "source": "Eastwick and others, 2007, Psychological Science"
+    },
+    {
+      "kind": "chat",
+      "title": "Say what you noticed.",
+      "her": "so what made you come over?",
+      "weak": "You’re the prettiest girl here",
+      "strong": "You laughed at your own joke before you finished it. I wanted to hear the end.",
+      "why": "The first line fits anyone. The second only fits her."
+    },
+    {
+      "kind": "say",
+      "text": "If she isn’t interested, *that’s your answer.*",
+      "note": "Say it was nice to meet her, mean it, and enjoy your evening."
+    },
+    {
+      "kind": "offer",
+      "text": "Chapter 2: liking people *who like us.*"
+    }
+  ],
+  "story": {
+    "text": "One person. *One* real line.",
+    "note": "The book reads the research on why interest gets returned, and where it stops."
+  },
+  "hook": "How to flirt so she feels chosen: notice one thing that only fits her.",
+  "body": [
+    "At speed-dating events in a 2007 study, interest aimed at one person tended to be returned. Interest in everyone didn’t. It doesn’t mean that wanting someone makes them want you.",
+    "So skip the line that fits the whole room and say what you noticed. If she isn’t interested, that’s your answer. The book has a chapter on attraction that goes both ways."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "how to flirt",
+    "attraction"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#howtoflirt",
+    "#attractiontips",
+    "#datingadvice"
+  ],
+  "status": "draft"
+}
