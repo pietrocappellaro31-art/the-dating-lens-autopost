@@ -105,7 +105,7 @@ class Publishing(unittest.TestCase):
         def graph(path, params=None, method="GET"):
             paths.append((path, (params or {}).get("media_type")))
             return {"id": "C1", "status_code": "FINISHED"}
-        m = {**manifest([]), "selftest_image": "a.jpg", "selftest_promo": "promos/TDL-P001/TDL-P001"}
+        m = {**manifest([]), "selftest_image": "a.jpg"}
         with mock.patch.object(publish, "call_graph", graph), mock.patch.object(publish, "resolve_identity", lambda: "178"), \
              mock.patch.object(publish, "remaining_quota", lambda u: 100):
             self.assertEqual(publish.run_selftest(m), 0)
