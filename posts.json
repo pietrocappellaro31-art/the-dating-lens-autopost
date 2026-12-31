@@ -2426,6 +2426,38 @@
       "last_error": null
     },
     {
+      "id": "TDL-P001-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P001",
+      "title": "She probably liked you more than you think",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2026-12-31T15:00:00Z",
+      "media": [
+        "promos/TDL-P001/TDL-P001_1.jpg",
+        "promos/TDL-P001/TDL-P001_2.jpg",
+        "promos/TDL-P001/TDL-P001_3.jpg",
+        "promos/TDL-P001/TDL-P001_4.jpg",
+        "promos/TDL-P001/TDL-P001_5.jpg",
+        "promos/TDL-P001/TDL-P001_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P001.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P001",
+      "ai_generated": true,
+      "src_sha": "3b1d7e43df60d8899f5ee1169c42f94cdcf6614f848be542704948b4cda7463a",
+      "asset_hashes": {
+        "promos/TDL-P001/TDL-P001_1.jpg": "e73197d6e6ca7fd7cec534b8e14926b94b3325adf169e7643e9df9c896bead75",
+        "promos/TDL-P001/TDL-P001_2.jpg": "f5d491be1950137518c96a55c23cf408d449ddbd9e9de5716321efce4a8e36cc",
+        "promos/TDL-P001/TDL-P001_3.jpg": "5e3e25b27a111f2502bb9a7267ed1106c49bf7996f50af132e2edf36b3c5d39f",
+        "promos/TDL-P001/TDL-P001_4.jpg": "41ed80304b04c7424812161e343ab3cfe8f87a7e284d45703ea68a6134da1766",
+        "promos/TDL-P001/TDL-P001_5.jpg": "40ba3010de306567e5d5f0dd99c7b6202596a5ee9d6c56a03a268baed1952073",
+        "promos/TDL-P001/TDL-P001_6.jpg": "5065071df974b4233b7ee192df25ea4bcfc55232e66bbcfd99e8e1c1cda7f639",
+        "caption": "3169b8c95df4d7c55ed450a4399878e491e9f1d4e9467969815c027f4f92b000"
+      }
+    },
+    {
       "id": "TDL-F026-v1",
       "type": "reel",
       "content_id": "TDL-F026",
@@ -2451,6 +2483,28 @@
         "films/TDL-F026/TDL-F026_nobed.mp4": "62077230c15d94901fd7287e57cd2160048cb3aff6dab39793d246cc3effbf93"
       },
       "nobed": "films/TDL-F026/TDL-F026_nobed.mp4"
+    },
+    {
+      "id": "TDL-P001-v1-story",
+      "type": "story",
+      "content_id": "TDL-P001",
+      "title": "She probably liked you more than you think",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2026-12-31T22:00:00Z",
+      "media": [
+        "promos/TDL-P001/TDL-P001_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P001.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P001",
+      "ai_generated": true,
+      "src_sha": "3b1d7e43df60d8899f5ee1169c42f94cdcf6614f848be542704948b4cda7463a",
+      "asset_hashes": {
+        "promos/TDL-P001/TDL-P001_story.jpg": "62bf35d481a7f0f97242e7915746fcc976c6a2980bef484590cc1e2e7e75b353",
+        "caption": "3169b8c95df4d7c55ed450a4399878e491e9f1d4e9467969815c027f4f92b000"
+      }
     },
     {
       "id": "TDL-F027-v1",
@@ -2507,6 +2561,38 @@
       "nobed": "films/TDL-F028/TDL-F028_nobed.mp4"
     },
     {
+      "id": "TDL-P002-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P002",
+      "title": "Ask one more question",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-01T15:00:00Z",
+      "media": [
+        "promos/TDL-P002/TDL-P002_1.jpg",
+        "promos/TDL-P002/TDL-P002_2.jpg",
+        "promos/TDL-P002/TDL-P002_3.jpg",
+        "promos/TDL-P002/TDL-P002_4.jpg",
+        "promos/TDL-P002/TDL-P002_5.jpg",
+        "promos/TDL-P002/TDL-P002_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P002.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P002",
+      "ai_generated": true,
+      "src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b",
+      "asset_hashes": {
+        "promos/TDL-P002/TDL-P002_1.jpg": "90cef93ae365fe600ca595eba2ae96c1d6c7fea0802524d9c30355b6387c4039",
+        "promos/TDL-P002/TDL-P002_2.jpg": "dd5ce31f641410e1edce655fe06a8c7143edecd6ca589bdd42777979545d6ad4",
+        "promos/TDL-P002/TDL-P002_3.jpg": "710ffefbb025337c78ea75acc5032f5d311f79cbf1e097adc06a4fc8006c91d3",
+        "promos/TDL-P002/TDL-P002_4.jpg": "e19255646b00f015f954daaf06ae650c726bcfc926204060267b675381c68d2e",
+        "promos/TDL-P002/TDL-P002_5.jpg": "20be21f777dd9e569cac5dcd263c160c374983d0e50088f9c6cd3051c4d64551",
+        "promos/TDL-P002/TDL-P002_6.jpg": "21778692c90ad4b328c9333ac1bc0cea60c3bf4048f455a47997f00075ff63dd",
+        "caption": "be066e10bfcbfd7317ee47377cb8290a5e023207428c5f48473275500004a368"
+      }
+    },
+    {
       "id": "TDL-F029-v1",
       "type": "reel",
       "content_id": "TDL-F029",
@@ -2532,6 +2618,28 @@
         "films/TDL-F029/TDL-F029_nobed.mp4": "c9b965d12cf11ccf3c8452e4227849b19b911785dd82bde00c883cdbd7758fcf"
       },
       "nobed": "films/TDL-F029/TDL-F029_nobed.mp4"
+    },
+    {
+      "id": "TDL-P002-v1-story",
+      "type": "story",
+      "content_id": "TDL-P002",
+      "title": "Ask one more question",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-01T22:00:00Z",
+      "media": [
+        "promos/TDL-P002/TDL-P002_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P002.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P002",
+      "ai_generated": true,
+      "src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b",
+      "asset_hashes": {
+        "promos/TDL-P002/TDL-P002_story.jpg": "c586d08ddc11fdf974a3c691991e197abbe7e8422e3c5f803225ceb76058703f",
+        "caption": "be066e10bfcbfd7317ee47377cb8290a5e023207428c5f48473275500004a368"
+      }
     },
     {
       "id": "TDL-F030-v1",
@@ -2588,6 +2696,38 @@
       "nobed": "films/TDL-F031/TDL-F031_nobed.mp4"
     },
     {
+      "id": "TDL-P003-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P003",
+      "title": "Don’t flirt with the whole room",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-02T15:00:00Z",
+      "media": [
+        "promos/TDL-P003/TDL-P003_1.jpg",
+        "promos/TDL-P003/TDL-P003_2.jpg",
+        "promos/TDL-P003/TDL-P003_3.jpg",
+        "promos/TDL-P003/TDL-P003_4.jpg",
+        "promos/TDL-P003/TDL-P003_5.jpg",
+        "promos/TDL-P003/TDL-P003_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P003.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P003",
+      "ai_generated": true,
+      "src_sha": "9bdcf864fdd169909474460ea5071257e24914316ec864aac11e1cd1740675a8",
+      "asset_hashes": {
+        "promos/TDL-P003/TDL-P003_1.jpg": "795c0545657a59a7c3a0cb2341392eb83bf8958f68aa748c2257396b57181341",
+        "promos/TDL-P003/TDL-P003_2.jpg": "9f996a5a73bc828850e009f6c3a5750829ee951824eba7aab7e2121e19673f87",
+        "promos/TDL-P003/TDL-P003_3.jpg": "8f7707f76ab7f38fc5f5a65341a1ce2757aad3feb8ebf783f3b57e288c9faa8c",
+        "promos/TDL-P003/TDL-P003_4.jpg": "a9f7a201fe8338941ceffa418197f8f0ac68767ffe6053b4e89fc377e28999dd",
+        "promos/TDL-P003/TDL-P003_5.jpg": "e8585a5d8a805f02d942754c1d4c3ee450dfe5e7be115d911cd26c616cc6f16d",
+        "promos/TDL-P003/TDL-P003_6.jpg": "e326fd455f5348a85e6b674c5a24415e8c5ca285550ff12cef0cc233d954aae4",
+        "caption": "2abfb799456d835bcad3dc6a0431914a860b47ecbc57fdda66ee25246a828b3a"
+      }
+    },
+    {
       "id": "TDL-F032-v1",
       "type": "reel",
       "content_id": "TDL-F032",
@@ -2615,6 +2755,28 @@
       "nobed": "films/TDL-F032/TDL-F032_nobed.mp4"
     },
     {
+      "id": "TDL-P003-v1-story",
+      "type": "story",
+      "content_id": "TDL-P003",
+      "title": "Don’t flirt with the whole room",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-02T22:00:00Z",
+      "media": [
+        "promos/TDL-P003/TDL-P003_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P003.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P003",
+      "ai_generated": true,
+      "src_sha": "9bdcf864fdd169909474460ea5071257e24914316ec864aac11e1cd1740675a8",
+      "asset_hashes": {
+        "promos/TDL-P003/TDL-P003_story.jpg": "72f209b4df0943731bdd08831523059bc824cc7c1da5f532ea688f3e2a50ed0b",
+        "caption": "2abfb799456d835bcad3dc6a0431914a860b47ecbc57fdda66ee25246a828b3a"
+      }
+    },
+    {
       "id": "TDL-F033-v1",
       "type": "reel",
       "content_id": "TDL-F033",
@@ -2640,6 +2802,60 @@
         "films/TDL-F033/TDL-F033_nobed.mp4": "02de6422c98a77760442d53e2605e102dd8743b3057d9d5ea43ccc3ac01126b8"
       },
       "nobed": "films/TDL-F033/TDL-F033_nobed.mp4"
+    },
+    {
+      "id": "TDL-P004-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P004",
+      "title": "Ten facts about her, and still strangers",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-03T15:00:00Z",
+      "media": [
+        "promos/TDL-P004/TDL-P004_1.jpg",
+        "promos/TDL-P004/TDL-P004_2.jpg",
+        "promos/TDL-P004/TDL-P004_3.jpg",
+        "promos/TDL-P004/TDL-P004_4.jpg",
+        "promos/TDL-P004/TDL-P004_5.jpg",
+        "promos/TDL-P004/TDL-P004_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P004.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P004",
+      "ai_generated": true,
+      "src_sha": "1483b6451ee7ba4370ca093b44d7ed52f235a125e2641bb31c577b2175f27822",
+      "asset_hashes": {
+        "promos/TDL-P004/TDL-P004_1.jpg": "2da1e4b44c17f0ecc07b45a7263704398ed4b52b70e67c44f7de8f330a0f84db",
+        "promos/TDL-P004/TDL-P004_2.jpg": "ebfd781bc0d4a0d0d0dc1c0983a97e24372dfd4afe63d1cb32e3e78dfd759076",
+        "promos/TDL-P004/TDL-P004_3.jpg": "e68c2b02dff78bf4a2f7cfbd0ae55fb3257d26063af61ba30e9168d916ff1371",
+        "promos/TDL-P004/TDL-P004_4.jpg": "83b551134742f9e6f3cb28e82fd75b7b1f4666a62c08c887f2fc31fc8af84f31",
+        "promos/TDL-P004/TDL-P004_5.jpg": "35a97eb538eb0f2f2043ba1b850fe411a9aa3814ef7d9b8181515ebef3d789d9",
+        "promos/TDL-P004/TDL-P004_6.jpg": "16d423428f3ea639a38c2e748fb10241e0d63155506af131091c38b98546f9b5",
+        "caption": "842f7195ece203e16b81fdd1b41fff47a9c3dccf347254b20e64c6c86f4aeddf"
+      }
+    },
+    {
+      "id": "TDL-P004-v1-story",
+      "type": "story",
+      "content_id": "TDL-P004",
+      "title": "Ten facts about her, and still strangers",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-03T22:00:00Z",
+      "media": [
+        "promos/TDL-P004/TDL-P004_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P004.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2026-12-31-TDL-P004",
+      "ai_generated": true,
+      "src_sha": "1483b6451ee7ba4370ca093b44d7ed52f235a125e2641bb31c577b2175f27822",
+      "asset_hashes": {
+        "promos/TDL-P004/TDL-P004_story.jpg": "edd13a9988cd790e696980ade1bf6aa4b148e56563fb5563b630d0464ae7e145",
+        "caption": "842f7195ece203e16b81fdd1b41fff47a9c3dccf347254b20e64c6c86f4aeddf"
+      }
     }
   ]
 }
