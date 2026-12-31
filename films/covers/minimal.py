@@ -73,8 +73,18 @@ def one_line(c, g, k):
     rr(c, -290, -190, 580, 330, 90, F(k)); c.drawPath(path([(110, 100), (235, 100), (262, 262)]), F(k)); line(c, -165, -25, 165, -25, S(GOLD, 40))
 
 
+def coffee(c, g, k):
+    """a small paper cup: the order she told you once"""
+    with at(c, 0, 40, 1.05):
+        c.drawPath(path([(-150, -170), (150, -170), (115, 260), (-115, 260)]), F(k)); c.drawPath(path([(-140, -60), (140, -60), (128, 110), (-128, 110)]), F(GOLD))
+        rr(c, -180, -236, 360, 78, 30, F(k)); rr(c, -120, -270, 240, 50, 20, F(k)); c.drawCircle(70, -256, 12, F(g))
+        for q in (-1, 1):
+            p = skia.Path(); x0 = q * 52; p.moveTo(x0, -300); p.cubicTo(x0 - 50, -350, x0 + 50, -400, x0, -450); c.drawPath(p, S(GOLD, 22))
+
+
 OBJECTS = {25: (photo, "detail"), 26: (spool, "thread"), 27: (rosette, "compliment"), 28: (wet_floor, "slip"), 29: (wink, "wink"),
-           30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one")}               # law: (drawing, the word in colour)
+           30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one"),
+           33: (coffee, "small")}               # law: (drawing, the word in colour)
 
 
 def rows(ws, z, maxw):

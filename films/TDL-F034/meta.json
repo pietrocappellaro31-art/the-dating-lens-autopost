@@ -1,0 +1,104 @@
+{
+  "id": "TDL-F034",
+  "version": 1,
+  "style": "lens",
+  "title": "Law 33: Small things, often",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 33,
+  "logline": "If I wanted her to fall for me, I wouldn't plan one giant gesture: on date two I turn up with a band, a banner and ninety-nine roses, and the banner lands on me. I'd do small things, often: remember her coffee (\"Oat flat white, extra hot. Right?\"), text before her big meeting (\"Go get them. Tell me how it goes.\"), and ask that night (\"So? Did they clap?\"). She tells her friend he remembers everything. HER WARMTH falls with the roses and climbs with every small thing.",
+  "cover_title": "Law 33: *Small* things, often",
+  "voice": "am_michael",
+  "voice_speed": 0.96,
+  "music_style": "dark_slowed",
+  "voiceover": [
+    {
+      "text": "If I wanted her | to *fall* for me,",
+      "pause": 0.1
+    },
+    {
+      "text": "I wouldn't | plan one | *giant* gesture.",
+      "pause": 0.5
+    },
+    {
+      "text": "A *band.* | A *banner.* | Ninety-nine *roses.*",
+      "pause": 0.5
+    },
+    {
+      "text": "On date | *two.*",
+      "pause": 0.55
+    },
+    {
+      "text": "I'd do | *small* things. | *Often.*",
+      "pause": 0.45
+    },
+    {
+      "text": "I'd remember | her *coffee.*",
+      "pause": 0.3
+    },
+    {
+      "text": "*Oat* flat white, | extra *hot.* | Right?",
+      "pause": 0.5
+    },
+    {
+      "text": "She mentions | a big *meeting* | on Friday.",
+      "pause": 0.35
+    },
+    {
+      "text": "Friday morning, | one *text.*",
+      "pause": 0.3
+    },
+    {
+      "text": "Go get them. | Tell me | how it *goes.*",
+      "pause": 0.5
+    },
+    {
+      "text": "And that night, | I *ask.*",
+      "pause": 0.3
+    },
+    {
+      "text": "So? | Did they | *clap?*",
+      "pause": 0.55
+    },
+    {
+      "text": "She tells | her friend, | he *remembers* everything.",
+      "pause": 0.6
+    },
+    {
+      "text": "A big gesture | says, | *look* at me.",
+      "pause": 0.4
+    },
+    {
+      "text": "Small things | say, | I *see* you.",
+      "pause": 0.65
+    },
+    {
+      "text": "Follow | *The Dating Lens* | for a new law | *every day.*",
+      "pause": 0.0
+    }
+  ],
+  "hook": "How to make her fall for you: skip the giant gesture. Small things, often, like remembering her coffee order.",
+  "body": [
+    "Not a band, a banner and ninety-nine roses on date two. Remember what she told you: \"Oat flat white, extra hot. Right?\"",
+    "She has a big meeting on Friday? What to text her that morning: \"Go get them. Tell me how it goes.\" That night, ask: \"So? Did they clap?\" Small, steady attention is how you build attraction, far more than one grand gesture."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "how to make her fall for you",
+    "build attraction",
+    "what to text her"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#attraction",
+    "#datingadvice",
+    "#textingtips"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "note": "draft, LENS standard (from TDL-F032). No study cited: practical advice."
+    }
+  ]
+}
