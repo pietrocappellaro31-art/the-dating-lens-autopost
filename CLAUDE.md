@@ -114,7 +114,7 @@ Every law must give the viewer a reason to follow, not only to watch:
 - 7 carousels a week, one a day at 10:00 New York time, plus a story at 17:00, to promote our products. Guide: `promos/README.md`.
 - They post only while `ops/products.json` says promos are enabled and the product is on sale with a checked link. Prices and
   product facts live only there. Never invent a product, price, review, result or discount.
-- `promos.yml` renders and queues them. They don't count toward the Reels' 3 a day and 21 a week.
+- `films.yml` renders and queues them. They don't count toward the Reels' 3 a day and 21 a week.
 
 ## How it runs (GitHub Actions, $0)
 - `films.yml` renders films whose code changed, puts outputs on the `media` branch (`films/<ID>/`), and queues films whose
