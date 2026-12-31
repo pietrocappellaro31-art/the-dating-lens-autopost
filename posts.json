@@ -2376,7 +2376,7 @@
       ],
       "cover": "films/TDL-F025/TDL-F025_cover.jpg",
       "caption_file": "build/captions/TDL-F025.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F025",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2387,7 +2387,41 @@
         "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8",
         "films/TDL-F025/TDL-F025_nobed.mp4": "7194e0fe67a2a9ad5988e625a686661fcb605a8021c66526e3b11b09b07115a6"
       },
-      "nobed": "films/TDL-F025/TDL-F025_nobed.mp4"
+      "nobed": "films/TDL-F025/TDL-F025_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-31T13:01:45+00:00",
+      "container_id": "18130807033755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "3066000936878288",
+        "title": "is it new years yet?",
+        "artist": "Sabrina Carpenter",
+        "audio_type": "music",
+        "duration": 158.6,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 9,
+        "genres": [
+          "contemporary R&B",
+          "country pop",
+          "dance-pop",
+          "electropop",
+          "pop music"
+        ],
+        "known": 88,
+        "tier": "trending",
+        "score": 0.9189,
+        "parts": {
+          "trend": 0.92,
+          "relevance": 0.85,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F026-v1",
@@ -2410,7 +2444,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F026/TDL-F026.mp4": "e8a161a9b76ee2f4376dc5d5db5ad8cfc7dea58851ca9da797b49130d77b3bc5",
-        "films/TDL-F026/TDL-F026_cover.jpg": "c0028e58d6c1cb421d8b6c88da802fc3958ad1cf1f19ff87dbcb6552ad2e87c0",
+        "films/TDL-F026/TDL-F026_cover.jpg": "4131890c7b3c710b0b60ca14603c2af71443d97e411cc82ee070f893009b0d3b",
         "caption": "f0a64c9365d13b4debadc516c1cdaf2b448acb0f83989624f5ba957e79bfb070",
         "films/TDL-F026/TDL-F026_nobed.mp4": "62077230c15d94901fd7287e57cd2160048cb3aff6dab39793d246cc3effbf93"
       },
@@ -2437,7 +2471,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F027/TDL-F027.mp4": "44ca99932d99dc6282e0b4b39901874ea1ea908456546f6aa91bb9d55d99508b",
-        "films/TDL-F027/TDL-F027_cover.jpg": "745c1580a7316a99652dad63e7afded2157350586ce79cf314bfb3654153ca85",
+        "films/TDL-F027/TDL-F027_cover.jpg": "32c46aee14ad80c9ee4a4ebb035562eefa3683d840901691a177e8e60dd9a843",
         "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b",
         "films/TDL-F027/TDL-F027_nobed.mp4": "776acf1aa612e15b5b27e47cc6cad843583610f885ad62fc5012bab711e5b994"
       },
@@ -2464,7 +2498,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F028/TDL-F028.mp4": "884dbc0887d67b53c0076d6ffbe29216ec999554d4d6fcf7d367d9316098bb33",
-        "films/TDL-F028/TDL-F028_cover.jpg": "01918cf7e02d17e3da51a18f219e6dd3915daef22086989c112659088acbae33",
+        "films/TDL-F028/TDL-F028_cover.jpg": "051470e100ba2eb3ec9213631ae62aa42d5c8c2afd48b7f8f17f9231f54c1cc9",
         "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997",
         "films/TDL-F028/TDL-F028_nobed.mp4": "28288147746795f80e29d383ce9b7bd0e94ccf678e14d0a6cb8967d8f8d36ac5"
       },
@@ -2491,7 +2525,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F029/TDL-F029.mp4": "fa891165094c264643128ae069e75a92bd8de22552a1b254ebea4acb7e54945e",
-        "films/TDL-F029/TDL-F029_cover.jpg": "b4b2019234176054bbaf5f8855ef53cc98be252bac1eb61818e34915e3ec1628",
+        "films/TDL-F029/TDL-F029_cover.jpg": "89ba468201555bc56ebd97008a704069011165ac4f8e189af3d204b8eb974158",
         "caption": "c5e3a41049ba8e4810b43de1d0f86d9b74617b693eaa3d4543d5201d57521f27",
         "films/TDL-F029/TDL-F029_nobed.mp4": "c9b965d12cf11ccf3c8452e4227849b19b911785dd82bde00c883cdbd7758fcf"
       },
@@ -2518,7 +2552,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F030/TDL-F030.mp4": "e32cc22f6be1c02e0ea0f6808fa23596a25c1dc41168b879dab9c7a411b876b3",
-        "films/TDL-F030/TDL-F030_cover.jpg": "e63d9448368dc79378e7b9f49c286d1cf7c83ea8a700756484b3420c36cefd24",
+        "films/TDL-F030/TDL-F030_cover.jpg": "cf3a2bbb6faf230adbf595f69573c8a6f364e35f2204ed890be9dfffa79d7f46",
         "caption": "3c9cd0f13e8e37633fe71fc55f34d456bc8ac21796b673b2103f24abebe74d92",
         "films/TDL-F030/TDL-F030_nobed.mp4": "d4f8cdef41d5ae03dd1e4b809161e3c276c90ed1d8767aed50035fedefff5ba8"
       },
@@ -2545,7 +2579,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F031/TDL-F031.mp4": "4e46550b6829b7797f9663fcfda25309b65807a1b4707b7ddb6cdbfb81d049f3",
-        "films/TDL-F031/TDL-F031_cover.jpg": "2f53eb5ec5120407ac7ba3f05bda5ddafe24510672162b8be9b9bd1894039b61",
+        "films/TDL-F031/TDL-F031_cover.jpg": "0aefedcf4fe0b12e71bbcf9dcb909036d85936bc24802c9618ce5bcabfbbdee4",
         "caption": "1cc04f8455ed92b3de78838b405ebc43551f65616e33df31a4fd02845a80d8f5",
         "films/TDL-F031/TDL-F031_nobed.mp4": "c9f5feae95c76bfb2687e357d961a4f318e4cb614f3cf921076c519ee80030fa"
       },
@@ -2572,7 +2606,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F032/TDL-F032.mp4": "c6a980e8654049e4415d205cebf0f10ed7cf5fcd3bfa9c28860ee7d7a9af3e53",
-        "films/TDL-F032/TDL-F032_cover.jpg": "8f0747d31bb332cf1cda338fddc4c13b45004a8c0eafc4d11872b33e442ed922",
+        "films/TDL-F032/TDL-F032_cover.jpg": "c83ea593296949a71a6033a4577c80389a5911f8dd18902e1d334897f4b9b82d",
         "caption": "a95e8312317044072be81d2b894b1e89d5e993b0661bcf759af5df4dc59f2110",
         "films/TDL-F032/TDL-F032_nobed.mp4": "f5a4d19235d5e7b7bf75c7faa1b0123faf47e2f8b17008c1863f3ca15fb9fb43"
       },
@@ -2599,7 +2633,7 @@
       "render_version": "film-engine-1",
       "asset_hashes": {
         "films/TDL-F033/TDL-F033.mp4": "37b617cab286e472949cba49552c6851b739a6351ca2bbe4c26127fe441c242c",
-        "films/TDL-F033/TDL-F033_cover.jpg": "c96fe96f57c3b72ddb421fe5f514481fbc38c76959e05e4080a8a0665c93f2ec",
+        "films/TDL-F033/TDL-F033_cover.jpg": "e2ac3548fd0cbb9be40b10e167059dc9132622067425e27671f015991e20bce9",
         "caption": "8796fadcdf6c266034bbf41492890e7e7932d3bce68c0934e01b7750f0f989db",
         "films/TDL-F033/TDL-F033_nobed.mp4": "02de6422c98a77760442d53e2605e102dd8743b3057d9d5ea43ccc3ac01126b8"
       },
