@@ -1,0 +1,89 @@
+{
+  "id": "TDL-P002",
+  "version": 1,
+  "title": "Ask one more question",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "The question that makes you *likeable.*",
+      "figures": [
+        {
+          "who": "her",
+          "x": 340,
+          "s": 1.12,
+          "arm": "shrug",
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "who": "him",
+          "x": 770,
+          "s": 1.2,
+          "arm": "hips",
+          "eyes": "open",
+          "mouth": "smile",
+          "look": [
+            -0.7,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "It isn’t your *first* question.",
+      "note": "“What do you do?” gets you a job title. It’s what you ask after her answer that shows you heard it."
+    },
+    {
+      "kind": "study",
+      "found": "People who ask *follow-up* questions tend to be liked more.",
+      "limit": "That firing off questions works. A 2019 reanalysis disputed the speed-dating part; the authors defended it.",
+      "source": "Huang and others, 2017, Journal of Personality and Social Psychology"
+    },
+    {
+      "kind": "chat",
+      "title": "She gives you a thread.",
+      "her": "I nearly moved to Oslo once",
+      "weak": "Cool. I’ve been to Sweden",
+      "strong": "What happened?",
+      "why": "Two words. She gets to tell the story, and you get to hear it."
+    },
+    {
+      "kind": "list",
+      "title": "Three ways to go from *there*",
+      "items": [
+        "Deeper: “What made you want to go?”",
+        "Closer: “What would your week look like there?”",
+        "Inward: “Do you still think about it?”"
+      ]
+    },
+    {
+      "kind": "offer",
+      "text": "Chapter 5 is all about *that question.*"
+    }
+  ],
+  "story": {
+    "text": "She said something *interesting.*",
+    "note": "Ask one more question about it. Chapter 5 of the book shows you how."
+  },
+  "hook": "First date questions: the one people like you for is the second one, the follow-up.",
+  "body": [
+    "She says she nearly moved to Oslo. You can talk about your own trip, or ask “What happened?”. In a 2017 study, people who asked more follow-up questions tended to be liked more, though the speed-dating part has been disputed.",
+    "The book has a chapter on how to keep a conversation going this way, with a page to practise on."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "first date questions",
+    "follow-up",
+    "keep a conversation going"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatequestions",
+    "#conversationtips",
+    "#datingadvice"
+  ],
+  "status": "approved",
+  "approved_src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b"
+}

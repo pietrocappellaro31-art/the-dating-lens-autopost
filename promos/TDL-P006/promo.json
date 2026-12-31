@@ -1,0 +1,73 @@
+{
+  "id": "TDL-P006",
+  "version": 1,
+  "title": "One chapter a week",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Twelve weeks. *One* small thing at a time.",
+      "figures": [
+        {
+          "who": "him",
+          "x": 540,
+          "s": 1.25,
+          "arm": "hips",
+          "eyes": "smug",
+          "mouth": "smirk",
+          "brow": "cocky"
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "You don’t need a new *personality.*",
+      "note": "You need a few better habits, tried on real people, one week at a time."
+    },
+    {
+      "kind": "list",
+      "title": "Week 1: *the spark*",
+      "items": [
+        "On your own: sort your list of what you want. Cross out one preference that was never really yours.",
+        "With someone: talk to somebody you’d normally have passed over.",
+        "On Sunday: what made you want to keep talking?"
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "You don’t have to be *dating* to start.",
+      "note": "Most of it works on friends, sisters and the man at the bakery."
+    },
+    {
+      "kind": "say",
+      "text": "Bad week? *Carry on* with the next one.",
+      "note": "Nobody’s marking it. There are twelve."
+    },
+    {
+      "kind": "offer",
+      "text": "The *twelve-week plan* is in the book."
+    }
+  ],
+  "story": {
+    "text": "Your *first week* starts with one talk.",
+    "note": "With somebody you’d normally have passed over. It’s in the twelve-week plan."
+  },
+  "hook": "Better at dating in twelve weeks? Start with one conversation this week.",
+  "body": [
+    "Week one: cross out one preference that was never really yours, and have a conversation with someone you’d normally have passed over. It doesn’t have to be a date.",
+    "The twelve-week plan in our book gives you a chapter a week, one thing to do alone and one with somebody else. It’s practice, and no outcome is promised."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "better at dating",
+    "conversation"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#datingtipsformen",
+    "#selfimprovementformen",
+    "#datingadvice"
+  ],
+  "status": "approved",
+  "approved_src_sha": "f3ea0d421a5e9fecc87f7b1e0e733242af4068e03106acb1fd5014a84ccda413"
+}

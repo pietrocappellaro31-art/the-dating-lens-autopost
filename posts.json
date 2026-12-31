@@ -4,6 +4,7 @@
   "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/media/",
   "publishing_enabled": false,
   "selftest_image": "media/selftest.jpg",
+  "selftest_promo": "promos/TDL-P001/TDL-P001",
   "posts": [
     {
       "id": "TDL-0001-v1",

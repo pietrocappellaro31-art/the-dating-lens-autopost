@@ -1,0 +1,83 @@
+{
+  "id": "TDL-P004",
+  "version": 1,
+  "title": "Ten facts about her, and still strangers",
+  "product": "book",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "You know *ten facts* about her. You’re still strangers.",
+      "figures": [
+        {
+          "who": "him",
+          "x": 330,
+          "s": 1.12,
+          "arm": "fold",
+          "eyes": "flat",
+          "mouth": "flat"
+        },
+        {
+          "who": "her",
+          "x": 770,
+          "s": 1.06,
+          "arm": "fold",
+          "eyes": "flat",
+          "mouth": "flat"
+        }
+      ]
+    },
+    {
+      "kind": "say",
+      "text": "Job. City. *Siblings.* Favourite holiday.",
+      "note": "You’ve covered it all politely, like two people filling in each other’s forms."
+    },
+    {
+      "kind": "chat",
+      "title": "Give her something real.",
+      "her": "so, what else?",
+      "weak": "Do you have any pets?",
+      "strong": "Can I tell you something slightly embarrassing?",
+      "why": "You go first. It’s small, it’s true, and she can laugh with you."
+    },
+    {
+      "kind": "say",
+      "text": "“I failed my driving test *four times.*”",
+      "note": "“Then a pigeon walked into the road.” That’s Felix in chapter 4. Noor laughed properly for the first time that evening."
+    },
+    {
+      "kind": "list",
+      "title": "Pick a story that is…",
+      "items": [
+        "Small. A pigeon, not a heartbreak",
+        "True. She’ll ask what happened next",
+        "Finished. You can laugh about it now"
+      ]
+    },
+    {
+      "kind": "offer",
+      "text": "Chapter 4: conversations that *create closeness.*"
+    }
+  ],
+  "story": {
+    "text": "Stop asking about *pets.*",
+    "note": "Tell her one small, true, slightly embarrassing story."
+  },
+  "hook": "What to say on a first date when it feels like a job interview: tell one small, true story.",
+  "body": [
+    "Job, city, siblings, pets. You can know ten facts about someone and still be strangers. Go first with something small and slightly embarrassing, and see if the evening loosens up.",
+    "Felix and Noor are invented; you’ll meet them in chapter 4 of our book, on conversations that create closeness."
+  ],
+  "cta": "The book is a PDF. You’ll find it at the link in our bio.",
+  "keywords": [
+    "what to say on a first date",
+    "first date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdatetips",
+    "#conversationtips",
+    "#datingadvice"
+  ],
+  "status": "approved",
+  "approved_src_sha": "1483b6451ee7ba4370ca093b44d7ed52f235a125e2641bb31c577b2175f27822"
+}

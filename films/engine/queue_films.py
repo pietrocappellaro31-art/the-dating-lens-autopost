@@ -102,7 +102,7 @@ def main():
     changed = refresh_queued(posts, media)
     have = {p["content_id"] for p in posts}
     now = dt.datetime.now(dt.timezone.utc)
-    pending = [p for p in posts if p.get("status") == "approved"]
+    pending = [p for p in posts if p.get("status") == "approved" and p.get("type") == "reel"]      # promos have their own queue
     room = PER_DAY * BUFFER_DAYS - len(pending)
     slots = free_slots(posts, now)
     queued = 0
