@@ -4,11 +4,12 @@ name: TDL films
 # Claude's daily studio session writes films/<ID>/ (film.py, audio.py, meta.json) with the shared engine in films/engine/.
 # This workflow renders every film whose code changed, puts the MP4, cover, a 16-frame review sheet, qc.json and the
 # render log on the `media` branch under films/<ID>/, then queues films whose approval in meta.json matches the
-# rendered code (films/engine/queue_films.py). Free: public-repo Actions minutes.
+# rendered code (films/engine/queue_films.py). It does the same for product carousels and stories (promos/README.md): they
+# share this run because GitHub keeps only one waiting run per concurrency group and cancels the others. Free: public-repo Actions minutes.
 on:
   push:
     branches: [main]
-    paths: ["films/**"]
+    paths: ["films/**", "promos/**", "ops/products.json"]
   schedule:
     - cron: "37 */6 * * *"     # queue approved films as slots open up
   workflow_dispatch:
@@ -109,6 +110,20 @@ jobs:
           python films/covers/minimal.py --media-dir _media | tee /tmp/covers.log
           if grep -q "minimal cover" /tmp/covers.log; then echo "changed=1" >> "$GITHUB_ENV"; fi
 
+      # Product carousels and stories. A problem here never stops the films.
+      - name: Render promos whose text or look changed
+        continue-on-error: true
+        run: |
+          for d in promos/TDL-P*/; do
+            id=$(basename "$d")
+            want=$(python promos/engine/promo.py "$d" --sha-only)
+            have=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['src_sha'])" "_media/promos/$id/qc.json" 2>/dev/null || echo none)
+            if [ "$want" != "$have" ]; then
+              python promos/engine/promo.py "$d" --out "_media/promos/$id" || echo "::warning::$id did not pass (see promos/$id/qc.json on the media branch)"
+              echo "changed=1" >> "$GITHUB_ENV"
+            fi
+          done
+
       - name: Publish media branch
         if: env.changed == '1'
         run: |
@@ -120,9 +135,10 @@ jobs:
           commit=$(git commit-tree "$tree" -m "media films $(date -u +%FT%TZ)")
           git push -f origin "$commit:refs/heads/media"
 
-      - name: Queue approved films
+      - name: Queue approved films and promos
         run: |
           python films/engine/queue_films.py --media-dir _media
+          python promos/engine/queue_promos.py --media-dir _media || echo "::warning::promos were not queued"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add posts.json build/captions
