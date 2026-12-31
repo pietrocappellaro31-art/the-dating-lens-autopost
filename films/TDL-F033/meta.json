@@ -1,0 +1,104 @@
+{
+  "id": "TDL-F033",
+  "version": 1,
+  "style": "lens",
+  "title": "Law 32: After the date, send one line",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 32,
+  "logline": "If I wanted a second date, I wouldn't send her an essay after the first: a river of paper chases her taxi (nine paragraphs, two apologies, one poem) and her phone buzzes all the way home. I'd pick one moment from the night, the waiter who sang to the wrong table, and send that: \"Home safe? Still laughing about that waiter.\" Then one plan: \"Round two, Thursday? No singing.\" She just replies, and on Thursday the waiter sings to us. HER SMILE climbs as the message gets shorter.",
+  "cover_title": "Law 32: After the date, send *one* line",
+  "voice": "am_michael",
+  "voice_speed": 0.96,
+  "music_style": "dark_slowed",
+  "voiceover": [
+    {
+      "text": "If I wanted | a *second* date,",
+      "pause": 0.1
+    },
+    {
+      "text": "I wouldn't | send her | an *essay* | after the first.",
+      "pause": 0.5
+    },
+    {
+      "text": "Nine *paragraphs.* | Two *apologies.* | One *poem.*",
+      "pause": 0.55
+    },
+    {
+      "text": "She's not | even *home* yet.",
+      "pause": 0.5
+    },
+    {
+      "text": "I'd pick | *one* moment | from the night.",
+      "pause": 0.35
+    },
+    {
+      "text": "The waiter | who sang | to the *wrong* table.",
+      "pause": 0.45
+    },
+    {
+      "text": "And I'd | send her | *that.*",
+      "pause": 0.3
+    },
+    {
+      "text": "*Home* safe? | Still laughing | about that *waiter.*",
+      "pause": 0.45
+    },
+    {
+      "text": "Then | *one* plan.",
+      "pause": 0.3
+    },
+    {
+      "text": "Round two, | *Thursday?* | No *singing.*",
+      "pause": 0.55
+    },
+    {
+      "text": "She doesn't | have to | *decode* anything.",
+      "pause": 0.35
+    },
+    {
+      "text": "She just | *replies.*",
+      "pause": 0.55
+    },
+    {
+      "text": "And on Thursday, | the waiter | sings to *us.*",
+      "pause": 0.75
+    },
+    {
+      "text": "An essay | makes her | *grade* the night.",
+      "pause": 0.4
+    },
+    {
+      "text": "One line | lets her | *live it* again.",
+      "pause": 0.65
+    },
+    {
+      "text": "Follow | *The Dating Lens* | for a new law | *every day.*",
+      "pause": 0.0
+    }
+  ],
+  "hook": "What to text after a first date: one line about one moment from the night, then one plan. Not an essay.",
+  "body": [
+    "Skip the midnight essay with nine paragraphs and two apologies. Pick one moment you both laughed at and send that: \"Home safe? Still laughing about that waiter.\"",
+    "Then one easy plan to ask her out again: \"Round two, Thursday?\" A short text after the first date is easy to answer and lets her enjoy the night again instead of grading it."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to text after a first date",
+    "ask her out again",
+    "first date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdate",
+    "#textingtips",
+    "#datingadvice"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "note": "draft, LENS standard (from TDL-F032). No study cited: practical advice."
+    }
+  ]
+}
