@@ -38,8 +38,9 @@ class Gate(unittest.TestCase):
         with shop(value):
             return [p["id"] for p in publish.select_due(manifest(posts), self.now)[0]]
 
-    def test_the_repository_ships_switched_off(self):
-        self.assertFalse(publish.promo_live(pic("story", "2027-01-05T15:00:00Z")))
+    def test_an_unknown_product_is_never_live(self):
+        with shop(LIVE):
+            self.assertFalse(publish.promo_live(pic("story", "2027-01-05T15:00:00Z", product="course")))
 
     def test_every_condition_is_needed(self):
         p = pic("carousel", "2027-01-05T15:00:00Z")
