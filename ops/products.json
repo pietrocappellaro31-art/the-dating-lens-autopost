@@ -1,6 +1,6 @@
 {
   "about": "What the promo carousels and stories may sell. Nothing is queued or posted until enabled is true AND the product is on_sale with a working link. See promos/README.md.",
-  "enabled": false,
+  "enabled": true,
   "products": {
     "book": {
       "name": "The Dating Lens",
@@ -9,9 +9,9 @@
       "what": "243-page PDF",
       "facts": ["12 chapters", "37 studies, in plain words", "A 12-week plan"],
       "refund": "30 days to change your mind. Full refund.",
-      "on_sale": false,
-      "url": "",
-      "bio_link_checked": ""
+      "on_sale": true,
+      "url": "https://payhip.com/b/I502A",
+      "bio_link_checked": "2026-12-31"
     }
   }
 }
