@@ -2375,7 +2375,7 @@
       ],
       "cover": "films/TDL-F025/TDL-F025_cover.jpg",
       "caption_file": "build/captions/TDL-F025.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F025",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2386,7 +2386,41 @@
         "caption": "2ccc47cf629f9cda9e7e024b5f0a5afd4601c51d4aab4965e8b52bca34b945b8",
         "films/TDL-F025/TDL-F025_nobed.mp4": "7194e0fe67a2a9ad5988e625a686661fcb605a8021c66526e3b11b09b07115a6"
       },
-      "nobed": "films/TDL-F025/TDL-F025_nobed.mp4"
+      "nobed": "films/TDL-F025/TDL-F025_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-31T13:01:45+00:00",
+      "container_id": "18130807033755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "3066000936878288",
+        "title": "is it new years yet?",
+        "artist": "Sabrina Carpenter",
+        "audio_type": "music",
+        "duration": 158.6,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 9,
+        "genres": [
+          "contemporary R&B",
+          "country pop",
+          "dance-pop",
+          "electropop",
+          "pop music"
+        ],
+        "known": 88,
+        "tier": "trending",
+        "score": 0.9189,
+        "parts": {
+          "trend": 0.92,
+          "relevance": 0.85,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F026-v1",
