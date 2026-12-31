@@ -4,7 +4,6 @@
   "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/the-dating-lens-autopost/media/",
   "publishing_enabled": false,
   "selftest_image": "media/selftest.jpg",
-  "selftest_promo": "promos/TDL-P001/TDL-P001",
   "posts": [
     {
       "id": "TDL-0001-v1",
@@ -2376,7 +2375,7 @@
       ],
       "cover": "films/TDL-F025/TDL-F025_cover.jpg",
       "caption_file": "build/captions/TDL-F025.txt",
-      "status": "publish_pending",
+      "status": "published",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F025",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2421,7 +2420,10 @@
         },
         "audio_volume": 15,
         "video_volume": 100
-      }
+      },
+      "published_id": "18160364086537508",
+      "published_at_utc": "2026-12-31T13:04:44+00:00",
+      "last_error": null
     },
     {
       "id": "TDL-F026-v1",
