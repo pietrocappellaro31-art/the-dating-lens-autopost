@@ -3,8 +3,8 @@
     {
       "key": "insights-permission",
       "date": "2026-12-31",
-      "status": "open",
-      "note": "insights.yml: every metric returns (#10) Application does not have permission (since 2026-12-22); asked founder to add instagram_manage_insights to the system-user token. Reminder sent 2026-12-31 (still failing on 2026-12-30 runs)."
+      "status": "resolved",
+      "note": "RESOLVED 2026-12-31: new token has instagram_manage_insights and account views read correctly. Was: insights.yml: every metric returns (#10) Application does not have permission (since 2026-12-22); asked founder to add instagram_manage_insights to the system-user token. Reminder sent 2026-12-31 (still failing on 2026-12-30 runs)."
     }
   ]
 }

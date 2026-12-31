@@ -19,8 +19,19 @@ class Approvals(unittest.TestCase):
     def test_queued_films_keep_their_approval(self):
         queued = {p["content_id"] for p in json.loads((ROOT / "posts.json").read_text())["posts"] if p.get("status") == "approved"}
         for fid in queued:
+            if (ROOT / "promos" / fid / "promo.json").exists(): continue    # carousels and stories: the next test
             meta = json.loads((ROOT / "films" / fid / "meta.json").read_text())
             self.assertEqual(render.src_sha(ROOT / "films" / fid), meta["approved_src_sha"], fid)
+
+    def test_queued_promos_keep_their_approval(self):
+        sys.path.insert(0, str(ROOT / "promos" / "engine"))
+        import promo
+        for p in json.loads((ROOT / "posts.json").read_text())["posts"]:
+            folder = ROOT / "promos" / p["content_id"]
+            if p.get("status") != "approved" or not (folder / "promo.json").exists(): continue
+            meta = json.loads((folder / "promo.json").read_text())
+            self.assertEqual(promo.src_sha(folder), meta["approved_src_sha"], p["id"])
+            self.assertEqual(p["src_sha"], meta["approved_src_sha"], p["id"])
 
 
 @unittest.skipIf(np is None, "numpy not installed")
