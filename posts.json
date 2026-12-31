@@ -2576,6 +2576,33 @@
         "films/TDL-F032/TDL-F032_nobed.mp4": "f5a4d19235d5e7b7bf75c7faa1b0123faf47e2f8b17008c1863f3ca15fb9fb43"
       },
       "nobed": "films/TDL-F032/TDL-F032_nobed.mp4"
+    },
+    {
+      "id": "TDL-F033-v1",
+      "type": "reel",
+      "content_id": "TDL-F033",
+      "title": "Law 32: After the date, send one line",
+      "series": "Premium Film",
+      "palette": null,
+      "experiment": "practical_guidance",
+      "scheduled_utc": "2027-01-03T00:00:00Z",
+      "media": [
+        "films/TDL-F033/TDL-F033.mp4"
+      ],
+      "cover": "films/TDL-F033/TDL-F033_cover.jpg",
+      "caption_file": "build/captions/TDL-F033.txt",
+      "status": "approved",
+      "approval_id": "claude-film-gate-2026-12-31-TDL-F033",
+      "ai_generated": true,
+      "audio_kind": "synthetic_narration",
+      "render_version": "film-engine-1",
+      "asset_hashes": {
+        "films/TDL-F033/TDL-F033.mp4": "37b617cab286e472949cba49552c6851b739a6351ca2bbe4c26127fe441c242c",
+        "films/TDL-F033/TDL-F033_cover.jpg": "c96fe96f57c3b72ddb421fe5f514481fbc38c76959e05e4080a8a0665c93f2ec",
+        "caption": "8796fadcdf6c266034bbf41492890e7e7932d3bce68c0934e01b7750f0f989db",
+        "films/TDL-F033/TDL-F033_nobed.mp4": "02de6422c98a77760442d53e2605e102dd8743b3057d9d5ea43ccc3ac01126b8"
+      },
+      "nobed": "films/TDL-F033/TDL-F033_nobed.mp4"
     }
   ]
 }
