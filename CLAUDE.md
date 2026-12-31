@@ -64,9 +64,12 @@ Every law must give the viewer a reason to follow, not only to watch:
 - LENS films are 1920x1080 (16:9), H.264, Rec.709, 30 fps, as in his examples. QC checks this. (Older films are 1080x1920.)
 - People watch it small on a phone: no text under 24 px, labels 34 px or more, nothing important within 40 px of an edge.
 - Type is Nunito Sans Black and Bold; Crimson Text italic only for our wordmark. Captions are 58 px.
-- The cover is upright, 1080x1920, because the profile grid crops to 3:4. `cover_lens.py` sets "THE DATING LENS · LAW N", the
-  law (`meta.cover_title`, with its `*key*` word in gold) and FOLLOW FOR THE NEXT LAW. The film draws the picture in
-  `cover_art(c)`: the narrator big, below y 800. Everything inside y 240-1680. Check it before approving.
+- The cover is upright, 1080x1920, in the minimal "One object" style (founder, 2026-12-31): one flat object, "LAW N" and the law with
+  its key word in colour, on graphite, ivory or burgundy (turns with the law number). No people, no follow line, nothing else.
+  For every new law, add a drawing and its key word to `OBJECTS` in `films/covers/minimal.py`: one instantly readable object that
+  stands for that law, never one used in the last 12. Look at it with `python films/covers/minimal.py --preview DIR TDL-F0NN`.
+  `films.yml` puts it on every approved film not yet posted. That file is in no film's hash, so covers change without a re-render.
+- `cover_lens.py` and `cover_art(c)` in film.py still make the render's fallback cover; keep `cover_art` simple. Everything inside y 240-1680.
 - Every film.py must support `SHOW_TEXT` (False = no captions, no meter, no handle).
 
 ## Voiceover (founder, 2026-12-30)
