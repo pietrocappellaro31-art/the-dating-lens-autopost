@@ -38,6 +38,7 @@ how to make her fall for you. Since 2026-12-30 each film is one law told in the 
 | 29 | TDL-F030 Law 29: Answer with a wink | She asks "what's your type?": skip "I don't really have one", answer with a wink ("People who laugh at their own jokes. So far, so good.") | approved 2026-12-30 |
 | 30 | TDL-F031 Law 30: Have an opinion | She asks "pineapple on pizza, yes or no?": skip "I don't mind, either is fine", pick a side with a smile ("No. And I will die on this hill.") | approved 2026-12-30 |
 | 31 | TDL-F032 Law 31: Have a life she wants to join | Skip the tower of "hey" and "what are you doing"; build a week she'd want to join, send one photo and one line ("The wall won. Rematch, Saturday."), go anyway if she's busy | first LENS film, 2026-12-30 |
+| 32 | TDL-F033 Law 32: After the date, send one line | After the first date: skip the midnight essay (nine paragraphs, two apologies, one poem); send one moment you both laughed at ("Home safe? Still laughing about that waiter."), then one plan ("Round two, Thursday?") | approved 2026-12-31 |
 
 ## Bank (pick, then move to Used)
 Texting and replies

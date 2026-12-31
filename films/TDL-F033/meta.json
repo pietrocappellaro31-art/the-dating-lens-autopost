@@ -94,11 +94,16 @@
     "#textingtips",
     "#datingadvice"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-31",
       "note": "draft, LENS standard (from TDL-F032). No study cited: practical advice."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "approved after 1 review round of the GitHub render (real voice, 39.9 s, QC pass, voice 8.7 dB over the bed in the speech band). Round 1: the Thursday bubbles sit side by side and stay up long enough to read, the waiter's song types faster, and the WORDS counter is clear of the plant. Two lens cuts, 12 scenes, cover checked full and in the grid crop. src 2ac2d2b6e1d4"
     }
-  ]
+  ],
+  "approved_src_sha": "2ac2d2b6e1d4abd5eebf67b880ea09e99105ef2345c9d05996cbce1218298324"
 }
