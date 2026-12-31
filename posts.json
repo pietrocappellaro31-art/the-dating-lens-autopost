@@ -2306,7 +2306,7 @@
       ],
       "cover": "films/TDL-F024/TDL-F024_cover.jpg",
       "caption_file": "build/captions/TDL-F024.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-28-TDL-F024",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2317,7 +2317,46 @@
         "caption": "fe68fdbce31ae8fbced01b4640b2649ff17eba623a4de8fce0582b9865e8d3d7",
         "films/TDL-F024/TDL-F024_nobed.mp4": "a1c817cf6aed3347d75ac889594943177dfebf70ae413fe7b4a2a6e6a5c600bc"
       },
-      "nobed": "films/TDL-F024/TDL-F024_nobed.mp4"
+      "nobed": "films/TDL-F024/TDL-F024_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-31T00:01:44+00:00",
+      "container_id": "18130651126755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "569044154048742",
+        "title": "Video Games",
+        "artist": "Lana Del Rey",
+        "audio_type": "music",
+        "duration": 282.4,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 22,
+        "genres": [
+          "baroque pop",
+          "dream pop",
+          "indie pop",
+          "indie rock",
+          "psychedelic pop",
+          "rhythm and blues",
+          "rock music",
+          "sadcore",
+          "slowcore",
+          "trip hop"
+        ],
+        "known": 162,
+        "tier": "trending",
+        "score": 0.8112,
+        "parts": {
+          "trend": 0.79,
+          "relevance": 0.85,
+          "emotion": 0.743,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F025-v1",
