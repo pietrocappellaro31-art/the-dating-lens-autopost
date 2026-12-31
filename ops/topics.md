@@ -39,6 +39,7 @@ how to make her fall for you. Since 2026-12-30 each film is one law told in the 
 | 30 | TDL-F031 Law 30: Have an opinion | She asks "pineapple on pizza, yes or no?": skip "I don't mind, either is fine", pick a side with a smile ("No. And I will die on this hill.") | approved 2026-12-30 |
 | 31 | TDL-F032 Law 31: Have a life she wants to join | Skip the tower of "hey" and "what are you doing"; build a week she'd want to join, send one photo and one line ("The wall won. Rematch, Saturday."), go anyway if she's busy | first LENS film, 2026-12-30 |
 | 32 | TDL-F033 Law 32: After the date, send one line | After the first date: skip the midnight essay (nine paragraphs, two apologies, one poem); send one moment you both laughed at ("Home safe? Still laughing about that waiter."), then one plan ("Round two, Thursday?") | approved 2026-12-31 |
+| 33 | TDL-F034 Law 33: Small things, often | To make her fall for you: skip the giant gesture (a band, a banner, ninety-nine roses on date two); remember her coffee ("Oat flat white, extra hot. Right?"), text before her big meeting ("Go get them. Tell me how it goes."), ask that night ("So? Did they clap?") | approved 2026-12-31 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -48,7 +49,6 @@ What to say, in person
 - Slow down your words: calm voice, pauses, eye contact read as confidence (partly used by Law 23, silence).
 
 Building attraction ("how to make her fall for you")
-- Small consistent gestures beat one grand one (The Usual).
 - Light physical intent shown respectfully, and always with her clear yes.
 - Handle a full no gracefully (not just a rain check): it is the most attractive thing a rejected man can do (partly used by Law 24).
 

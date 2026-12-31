@@ -94,7 +94,7 @@
     "#datingadvice",
     "#textingtips"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2026-12-31",
@@ -103,6 +103,11 @@
     {
       "date": "2026-12-31",
       "note": "round 1 review of the GitHub render (39.1 s, QC pass): voice only 6.9 dB over the bed in the speech band, so the bed moves to key -4 (MUSIC stays 1.10); 'we've met twice.' types faster so it finishes before the cut; her 'call you in 5?' arrives before the cut; the small things orbit clear of the lens. timing.json copied from the media branch."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "approved after 2 review rounds of the GitHub render (real voice, 39.1 s, QC pass, nobed pass, voice 9.2 dB over the bed in the speech band). 11 scenes, two lens cuts, the jokes on me (the gift that won't fit her door, the banner landing on me, the audience asleep). Cover: minimal coffee cup, key word 'small'. src 05a601db9e98"
     }
-  ]
+  ],
+  "approved_src_sha": "05a601db9e98074dfd8eaf7cce385ebdeab9711d8de023c802bf04dce2a312c2"
 }
