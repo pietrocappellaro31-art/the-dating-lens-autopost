@@ -2,38 +2,8 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2027-01-01T00:01:59+00:00",
+   "fetched_utc": "2027-01-01T13:02:01+00:00",
    "tracks": [
-    {
-     "audio_id": "370698360073920",
-     "title": "Viva La Vida",
-     "artist": "Coldplay",
-     "audio_type": "music",
-     "duration": 241.4,
-     "is_ads_eligible": false,
-     "rank": 1,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1198704012730343",
-     "title": "Black and white",
-     "artist": "Kusmanto Chalay",
-     "audio_type": "music",
-     "duration": 241.0,
-     "is_ads_eligible": false,
-     "rank": 2,
-     "source": "trending"
-    },
-    {
-     "audio_id": "800344256434955",
-     "title": "Ain't In LA",
-     "artist": "ADÉLA",
-     "audio_type": "music",
-     "duration": 184.9,
-     "is_ads_eligible": false,
-     "rank": 3,
-     "source": "trending"
-    },
     {
      "audio_id": "1823943161243641",
      "title": "L'anno che verrà",
@@ -41,47 +11,7 @@
      "audio_type": "music",
      "duration": 266.2,
      "is_ads_eligible": false,
-     "rank": 4,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2261645517401537",
-     "title": "Hasta siempre comandante Che Guevara",
-     "artist": "César et le Groupe Temoignage",
-     "audio_type": "music",
-     "duration": 197.0,
-     "is_ads_eligible": false,
-     "rank": 5,
-     "source": "trending"
-    },
-    {
-     "audio_id": "929702656684530",
-     "title": "Free Bird",
-     "artist": "MOONLGHT",
-     "audio_type": "music",
-     "duration": 114.5,
-     "is_ads_eligible": false,
-     "rank": 6,
-     "source": "trending"
-    },
-    {
-     "audio_id": "3771442676501811",
-     "title": "Training Season (Live from the Royal Albert Hall)",
-     "artist": "Dua Lipa",
-     "audio_type": "music",
-     "duration": 220.9,
-     "is_ads_eligible": false,
-     "rank": 7,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1157578668836108",
-     "title": "Angel Of My Dreams",
-     "artist": "JADE",
-     "audio_type": "music",
-     "duration": 197.6,
-     "is_ads_eligible": false,
-     "rank": 8,
+     "rank": 1,
      "source": "trending"
     },
     {
@@ -91,67 +21,7 @@
      "audio_type": "music",
      "duration": 158.6,
      "is_ads_eligible": false,
-     "rank": 9,
-     "source": "trending"
-    },
-    {
-     "audio_id": "281949936023356",
-     "title": "Celebration",
-     "artist": "Kool & The Gang",
-     "audio_type": "music",
-     "duration": 222.5,
-     "is_ads_eligible": false,
-     "rank": 10,
-     "source": "trending"
-    },
-    {
-     "audio_id": "29476896421995291",
-     "title": "Champagne Under Christmas",
-     "artist": "minchae777-2",
-     "audio_type": "music",
-     "duration": 164.1,
-     "is_ads_eligible": false,
-     "rank": 11,
-     "source": "trending"
-    },
-    {
-     "audio_id": "834026479668975",
-     "title": "Unstoppable",
-     "artist": "Sia",
-     "audio_type": "music",
-     "duration": 217.7,
-     "is_ads_eligible": false,
-     "rank": 12,
-     "source": "trending"
-    },
-    {
-     "audio_id": "452443500573853",
-     "title": "Chan Chan (2021 Remaster)",
-     "artist": "Buena Vista Social Club",
-     "audio_type": "music",
-     "duration": 258.3,
-     "is_ads_eligible": false,
-     "rank": 13,
-     "source": "trending"
-    },
-    {
-     "audio_id": "922731251234261",
-     "title": "Bitter Sweet Symphony",
-     "artist": "The Verve",
-     "audio_type": "music",
-     "duration": 358.7,
-     "is_ads_eligible": false,
-     "rank": 14,
-     "source": "trending"
-    },
-    {
-     "audio_id": "858417963764061",
-     "title": "STELLE",
-     "artist": "Geolier",
-     "audio_type": "music",
-     "duration": 206.4,
-     "is_ads_eligible": false,
-     "rank": 15,
+     "rank": 2,
      "source": "trending"
     },
     {
@@ -161,57 +31,17 @@
      "audio_type": "music",
      "duration": 141.2,
      "is_ads_eligible": false,
-     "rank": 16,
+     "rank": 3,
      "source": "trending"
     },
     {
-     "audio_id": "1213759944403168",
-     "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-     "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+     "audio_id": "3771442676501811",
+     "title": "Training Season (Live from the Royal Albert Hall)",
+     "artist": "Dua Lipa",
      "audio_type": "music",
-     "duration": 296.7,
+     "duration": 220.9,
      "is_ads_eligible": false,
-     "rank": 17,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2163538184479393",
-     "title": "Solace",
-     "artist": "Txmy",
-     "audio_type": "music",
-     "duration": 140.6,
-     "is_ads_eligible": false,
-     "rank": 18,
-     "source": "trending"
-    },
-    {
-     "audio_id": "515214156369024",
-     "title": "Cuba No Está Sola (2021 Remastered Version)",
-     "artist": "Carlos Puebla Y Sus Tradicionales",
-     "audio_type": "music",
-     "duration": 161.7,
-     "is_ads_eligible": false,
-     "rank": 19,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1123789570166824",
-     "title": "Walking On A Dream",
-     "artist": "Empire Of The Sun",
-     "audio_type": "music",
-     "duration": 196.2,
-     "is_ads_eligible": false,
-     "rank": 20,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1372163200760919",
-     "title": "Disco Samba",
-     "artist": "Two Man Sound",
-     "audio_type": "music",
-     "duration": 423.6,
-     "is_ads_eligible": false,
-     "rank": 21,
+     "rank": 4,
      "source": "trending"
     },
     {
@@ -221,37 +51,27 @@
      "audio_type": "music",
      "duration": 264.1,
      "is_ads_eligible": false,
-     "rank": 22,
+     "rank": 5,
      "source": "trending"
     },
     {
-     "audio_id": "2172957566799532",
-     "title": "Extraordinary Moment",
-     "artist": "Chilløut, D'Michel Leb",
+     "audio_id": "1614697563446126",
+     "title": "Skit",
+     "artist": "The Lekhak, Bad Junkie",
      "audio_type": "music",
-     "duration": 64.2,
+     "duration": 63.0,
      "is_ads_eligible": false,
-     "rank": 23,
+     "rank": 6,
      "source": "trending"
     },
     {
-     "audio_id": "998519650568880",
-     "title": "Someone To You",
-     "artist": "BANNERS",
+     "audio_id": "1372163200760919",
+     "title": "Disco Samba",
+     "artist": "Two Man Sound",
      "audio_type": "music",
-     "duration": 219.8,
+     "duration": 423.6,
      "is_ads_eligible": false,
-     "rank": 24,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2141197403260645",
-     "title": "What's Up - Deep house",
-     "artist": "HARDMAX",
-     "audio_type": "music",
-     "duration": 515.5,
-     "is_ads_eligible": false,
-     "rank": 25,
+     "rank": 7,
      "source": "trending"
     },
     {
@@ -261,7 +81,227 @@
      "audio_type": "music",
      "duration": 234.9,
      "is_ads_eligible": false,
+     "rank": 8,
+     "source": "trending"
+    },
+    {
+     "audio_id": "281949936023356",
+     "title": "Celebration",
+     "artist": "Kool & The Gang",
+     "audio_type": "music",
+     "duration": 222.5,
+     "is_ads_eligible": false,
+     "rank": 9,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1198704012730343",
+     "title": "Black and white",
+     "artist": "Kusmanto Chalay",
+     "audio_type": "music",
+     "duration": 241.0,
+     "is_ads_eligible": false,
+     "rank": 10,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2261645517401537",
+     "title": "Hasta siempre comandante Che Guevara",
+     "artist": "César et le Groupe Temoignage",
+     "audio_type": "music",
+     "duration": 197.0,
+     "is_ads_eligible": false,
+     "rank": 11,
+     "source": "trending"
+    },
+    {
+     "audio_id": "922731251234261",
+     "title": "Bitter Sweet Symphony",
+     "artist": "The Verve",
+     "audio_type": "music",
+     "duration": 358.7,
+     "is_ads_eligible": false,
+     "rank": 12,
+     "source": "trending"
+    },
+    {
+     "audio_id": "832229768738606",
+     "title": "End of Beginning",
+     "artist": "Djo",
+     "audio_type": "music",
+     "duration": 159.2,
+     "is_ads_eligible": false,
+     "rank": 13,
+     "source": "trending"
+    },
+    {
+     "audio_id": "929702656684530",
+     "title": "Free Bird",
+     "artist": "MOONLGHT",
+     "audio_type": "music",
+     "duration": 114.5,
+     "is_ads_eligible": false,
+     "rank": 14,
+     "source": "trending"
+    },
+    {
+     "audio_id": "998519650568880",
+     "title": "Someone To You",
+     "artist": "BANNERS",
+     "audio_type": "music",
+     "duration": 219.8,
+     "is_ads_eligible": false,
+     "rank": 15,
+     "source": "trending"
+    },
+    {
+     "audio_id": "296928131130166",
+     "title": "The Months of the Year",
+     "artist": "The Kiboomers",
+     "audio_type": "music",
+     "duration": 89.7,
+     "is_ads_eligible": false,
+     "rank": 16,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2141197403260645",
+     "title": "What's Up - Deep house",
+     "artist": "HARDMAX",
+     "audio_type": "music",
+     "duration": 515.5,
+     "is_ads_eligible": false,
+     "rank": 17,
+     "source": "trending"
+    },
+    {
+     "audio_id": "452443500573853",
+     "title": "Chan Chan (2021 Remaster)",
+     "artist": "Buena Vista Social Club",
+     "audio_type": "music",
+     "duration": 258.3,
+     "is_ads_eligible": false,
+     "rank": 18,
+     "source": "trending"
+    },
+    {
+     "audio_id": "834026479668975",
+     "title": "Unstoppable",
+     "artist": "Sia",
+     "audio_type": "music",
+     "duration": 217.7,
+     "is_ads_eligible": false,
+     "rank": 19,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1157578668836108",
+     "title": "Angel Of My Dreams",
+     "artist": "JADE",
+     "audio_type": "music",
+     "duration": 197.6,
+     "is_ads_eligible": false,
+     "rank": 20,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2163538184479393",
+     "title": "Solace",
+     "artist": "Txmy",
+     "audio_type": "music",
+     "duration": 140.6,
+     "is_ads_eligible": false,
+     "rank": 21,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1830986458218570",
+     "title": "Bye Bye 2026",
+     "artist": "Bradley McFly, The Christmas Collective",
+     "audio_type": "music",
+     "duration": 161.9,
+     "is_ads_eligible": false,
+     "rank": 22,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1368038301525543",
+     "title": "New Year",
+     "artist": "Sound Gallery by Dmitry Taras",
+     "audio_type": "music",
+     "duration": 112.8,
+     "is_ads_eligible": false,
+     "rank": 23,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2172957566799532",
+     "title": "Extraordinary Moment",
+     "artist": "Chilløut, D'Michel Leb",
+     "audio_type": "music",
+     "duration": 64.2,
+     "is_ads_eligible": false,
+     "rank": 24,
+     "source": "trending"
+    },
+    {
+     "audio_id": "370698360073920",
+     "title": "Viva La Vida",
+     "artist": "Coldplay",
+     "audio_type": "music",
+     "duration": 241.4,
+     "is_ads_eligible": false,
+     "rank": 25,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1123789570166824",
+     "title": "Walking On A Dream",
+     "artist": "Empire Of The Sun",
+     "audio_type": "music",
+     "duration": 196.2,
+     "is_ads_eligible": false,
      "rank": 26,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1213759944403168",
+     "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+     "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+     "audio_type": "music",
+     "duration": 296.7,
+     "is_ads_eligible": false,
+     "rank": 27,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1530170644279159",
+     "title": "That’s So True",
+     "artist": "Gracie Abrams",
+     "audio_type": "music",
+     "duration": 166.3,
+     "is_ads_eligible": false,
+     "rank": 28,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1416558626810690",
+     "title": "Runaway (Piano Version)",
+     "artist": "Piano Glow",
+     "audio_type": "music",
+     "duration": 80.5,
+     "is_ads_eligible": false,
+     "rank": 29,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1155747540078034",
+     "title": "Can't Stop",
+     "artist": "Bare Up",
+     "audio_type": "music",
+     "duration": 212.6,
+     "is_ads_eligible": false,
+     "rank": 30,
      "source": "trending"
     },
     {
@@ -271,87 +311,17 @@
      "audio_type": "music",
      "duration": 194.1,
      "is_ads_eligible": false,
-     "rank": 27,
-     "source": "trending"
-    },
-    {
-     "audio_id": "3079937549009756",
-     "title": "Photograph in Time",
-     "artist": "Sandy Knox",
-     "audio_type": "music",
-     "duration": 254.0,
-     "is_ads_eligible": false,
-     "rank": 28,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1560255296100542",
-     "title": "LET ME BE",
-     "artist": "The Second Voice",
-     "audio_type": "music",
-     "duration": 189.9,
-     "is_ads_eligible": false,
-     "rank": 29,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1740768646322806",
-     "title": "Se lo senti lo sai",
-     "artist": "Jovanotti",
-     "audio_type": "music",
-     "duration": 224.3,
-     "is_ads_eligible": false,
-     "rank": 30,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1463260305912799",
-     "title": "My Life,My Rules",
-     "artist": "Ryan Sterling",
-     "audio_type": "music",
-     "duration": 159.2,
-     "is_ads_eligible": false,
      "rank": 31,
      "source": "trending"
     },
     {
-     "audio_id": "1258821776191042",
-     "title": "Coming Up Roses",
-     "artist": "Harry Styles",
+     "audio_id": "515214156369024",
+     "title": "Cuba No Está Sola (2021 Remastered Version)",
+     "artist": "Carlos Puebla Y Sus Tradicionales",
      "audio_type": "music",
-     "duration": 248.9,
+     "duration": 161.7,
      "is_ads_eligible": false,
      "rank": 32,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2185070328934272",
-     "title": "Little Moments",
-     "artist": "Nerin",
-     "audio_type": "music",
-     "duration": 125.1,
-     "is_ads_eligible": false,
-     "rank": 33,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1299070119012046",
-     "title": "the person you are trying to reach is chilling in mountains",
-     "artist": "Ankx",
-     "audio_type": "music",
-     "duration": 100.2,
-     "is_ads_eligible": false,
-     "rank": 34,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1319810572700836",
-     "title": "Don't Stop 'Til You Get Enough",
-     "artist": "Michael Jackson",
-     "audio_type": "music",
-     "duration": 364.4,
-     "is_ads_eligible": false,
-     "rank": 35,
      "source": "trending"
     },
     {
@@ -361,7 +331,67 @@
      "audio_type": "music",
      "duration": 159.6,
      "is_ads_eligible": false,
+     "rank": 33,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2093573184244327",
+     "title": "The Invisibility Cloak and the Library Scene",
+     "artist": "John Williams",
+     "audio_type": "music",
+     "duration": 196.2,
+     "is_ads_eligible": false,
+     "rank": 34,
+     "source": "trending"
+    },
+    {
+     "audio_id": "602373346883275",
+     "title": "Dog Days Are Over",
+     "artist": "Florence + The Machine",
+     "audio_type": "music",
+     "duration": 252.9,
+     "is_ads_eligible": false,
+     "rank": 35,
+     "source": "trending"
+    },
+    {
+     "audio_id": "596041699747104",
+     "title": "Gangsta's Paradise",
+     "artist": "Coolio, L.V.",
+     "audio_type": "music",
+     "duration": 242.0,
+     "is_ads_eligible": false,
      "rank": 36,
+     "source": "trending"
+    },
+    {
+     "audio_id": "3079937549009756",
+     "title": "Photograph in Time",
+     "artist": "Sandy Knox",
+     "audio_type": "music",
+     "duration": 254.0,
+     "is_ads_eligible": false,
+     "rank": 37,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1752659651707815",
+     "title": "In The Mood",
+     "artist": "Glenn Miller Orchestra",
+     "audio_type": "music",
+     "duration": 220.7,
+     "is_ads_eligible": false,
+     "rank": 38,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1670535227978184",
+     "title": "vintage vuitton",
+     "artist": "earfzilla",
+     "audio_type": "music",
+     "duration": 87.0,
+     "is_ads_eligible": false,
+     "rank": 39,
      "source": "trending"
     },
     {
@@ -371,135 +401,105 @@
      "audio_type": "music",
      "duration": 245.1,
      "is_ads_eligible": false,
-     "rank": 37,
-     "source": "trending"
-    },
-    {
-     "audio_id": "3272325979694678",
-     "title": "The Show",
-     "artist": "Black Box",
-     "audio_type": "music",
-     "duration": 180.0,
-     "is_ads_eligible": null,
-     "rank": 38,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1809346549878279",
-     "title": "Festival",
-     "artist": "Sam Marshall",
-     "audio_type": "music",
-     "duration": 185.1,
-     "is_ads_eligible": null,
-     "rank": 39,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1272695997296663",
-     "title": "Sweet Like Sugar",
-     "artist": "half.cool",
-     "audio_type": "music",
-     "duration": 126.6,
-     "is_ads_eligible": null,
      "rank": 40,
      "source": "trending"
     },
     {
-     "audio_id": "3832084910370431",
-     "title": "Color Moka",
-     "artist": "MrMusik Man",
+     "audio_id": "24240820445613182",
+     "title": "Want Me Too",
+     "artist": "Julia Gartha",
      "audio_type": "music",
-     "duration": 144.7,
+     "duration": 166.4,
      "is_ads_eligible": null,
      "rank": 41,
      "source": "trending"
     },
     {
-     "audio_id": "1076353250147005",
-     "title": "Che Dalil Remix (Zahra)",
-     "artist": "Sleeping Lion",
+     "audio_id": "1585019126501747",
+     "title": "Dusty Record",
+     "artist": "Danny Peter Wolf",
      "audio_type": "music",
-     "duration": 162.7,
+     "duration": 61.7,
      "is_ads_eligible": null,
      "rank": 42,
      "source": "trending"
     },
     {
-     "audio_id": "1390366003187063",
-     "title": "Had To Be There",
-     "artist": "Auralux",
+     "audio_id": "2910436472462822",
+     "title": "Mama's Meatballs",
+     "artist": "Giulio Cercato",
      "audio_type": "music",
-     "duration": 62.9,
+     "duration": 125.7,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "514485613839243",
-     "title": "Steady On Course",
-     "artist": "Trout Recording",
+     "audio_id": "1357933949777776",
+     "title": "Dungeons And Dragons",
+     "artist": "Summer Islands",
      "audio_type": "music",
-     "duration": 178.9,
+     "duration": 69.7,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "774064811750469",
-     "title": "Hey Ma",
-     "artist": "Kolektivo",
+     "audio_id": "976388320867538",
+     "title": "I Love You But (بحبِك، بس)",
+     "artist": "Futch",
      "audio_type": "music",
-     "duration": 187.9,
+     "duration": 213.0,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "1340693491516808",
-     "title": "Electric Arcade",
-     "artist": "Fellow Travelers",
+     "audio_id": "840121230560886",
+     "title": "Scirocco",
+     "artist": "Global Genius",
      "audio_type": "music",
-     "duration": 156.9,
+     "duration": 168.2,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "810571761909854",
-     "title": "Yummylicious",
-     "artist": "PiNKSHGRFNGR",
+     "audio_id": "2634273647006506",
+     "title": "Turn Back Time",
+     "artist": "Danny Peter Wolf",
      "audio_type": "music",
-     "duration": 158.4,
+     "duration": 63.3,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "1436329540537190",
-     "title": "Reflect And Rise 10s",
-     "artist": "Abby Posner",
+     "audio_id": "7935044723212099",
+     "title": "Can't Forget Me (feat. Danelle Sandoval)",
+     "artist": "Giulio Cercato",
      "audio_type": "music",
-     "duration": 10.0,
+     "duration": 167.8,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "739108178545320",
-     "title": "Move My Body (Instrumental)",
-     "artist": "Ella Joy Meir",
+     "audio_id": "8344195318938437",
+     "title": "Good Day",
+     "artist": "Alex Blue",
      "audio_type": "music",
-     "duration": 114.6,
+     "duration": 160.1,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "1043753270542365",
-     "title": "Jaadugar (Instrumental)",
-     "artist": "Haji Springer",
+     "audio_id": "492594529822059",
+     "title": "Woke Up Like This (Reels Sound - Reactions)",
+     "artist": "Sugartapes",
      "audio_type": "music",
-     "duration": 148.5,
+     "duration": 22.0,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -1011,6 +1011,72 @@
    "genres": []
   },
   "haji springer": {
+   "known": 0,
+   "genres": []
+  },
+  "the lekhak": {
+   "known": 0,
+   "genres": []
+  },
+  "djo": {
+   "known": 0,
+   "genres": []
+  },
+  "the kiboomers": {
+   "known": 0,
+   "genres": []
+  },
+  "bradley mcfly": {
+   "known": 0,
+   "genres": []
+  },
+  "sound gallery by dmitry taras": {
+   "known": 0,
+   "genres": []
+  },
+  "gracie abrams": {
+   "known": 54,
+   "genres": [
+    "bedroom pop",
+    "folk-pop",
+    "pop music"
+   ]
+  },
+  "piano glow": {
+   "known": 0,
+   "genres": []
+  },
+  "bare up": {
+   "known": 0,
+   "genres": []
+  },
+  "florence + the machine": {
+   "known": 0,
+   "genres": []
+  },
+  "glenn miller orchestra": {
+   "known": 2,
+   "genres": [
+    "jazz"
+   ]
+  },
+  "earfzilla": {
+   "known": 0,
+   "genres": []
+  },
+  "danny peter wolf": {
+   "known": 0,
+   "genres": []
+  },
+  "summer islands": {
+   "known": 0,
+   "genres": []
+  },
+  "futch": {
+   "known": 0,
+   "genres": []
+  },
+  "sugartapes": {
    "known": 0,
    "genres": []
   }

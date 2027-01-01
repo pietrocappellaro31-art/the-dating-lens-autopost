@@ -2627,7 +2627,7 @@
       ],
       "cover": "films/TDL-F028/TDL-F028_cover.jpg",
       "caption_file": "build/captions/TDL-F028.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-29-TDL-F028",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2638,7 +2638,45 @@
         "caption": "6c16639797ab188cb429a25e79170305d3c7e699141d9728fe329504fa66b997",
         "films/TDL-F028/TDL-F028_nobed.mp4": "28288147746795f80e29d383ce9b7bd0e94ccf678e14d0a6cb8967d8f8d36ac5"
       },
-      "nobed": "films/TDL-F028/TDL-F028_nobed.mp4"
+      "nobed": "films/TDL-F028/TDL-F028_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-01T13:02:01+00:00",
+      "container_id": "18131173972755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "1569361427996417",
+        "title": "Happy New Year",
+        "artist": "ABBA",
+        "audio_type": "music",
+        "duration": 264.1,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 5,
+        "genres": [
+          "Eurodisco",
+          "Europop",
+          "Scandinavian pop",
+          "dance music",
+          "disco",
+          "glam rock",
+          "music of Sweden",
+          "pop music",
+          "pop rock"
+        ],
+        "known": 162,
+        "tier": "trending",
+        "score": 0.8778,
+        "parts": {
+          "trend": 0.96,
+          "relevance": 0.68,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-P002-v1-carousel",
