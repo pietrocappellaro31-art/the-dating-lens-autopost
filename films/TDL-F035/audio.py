@@ -1,6 +1,6 @@
 """Sound for Law 34, all placed on the film's own word times. The bed, the foley kit and the mix are films/engine/lens_audio.py."""
 from lens_audio import *
-bed(drop=S[1], key=2, bpm=92)                             # a step up from Law 33; the beat lands on the cut into the word storm
+bed(drop=S[1], key=-3, bpm=92)                            # between Laws 32 and 33, lower under the voice; the beat lands on the cut into the word storm
 cuts()
 for i in range(8): tick(.3 + i * .32, .05)                                                                        # my footsteps to the bar
 db = F.T_DB; pop(db, .16, 900); add(sfx, glide(300, 1400, .35) * np.exp(-T(.35) * 4), db, .06)                   # fast-forward

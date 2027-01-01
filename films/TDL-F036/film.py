@@ -100,16 +100,20 @@ def dr1(c, t):
     rr(c, 1130, 600, 180, 300, 10, F(G2)); rr(c, 1130, 600, 180, 300, 10, S(G5, 4))
     fig(c, "f3", 1220, 900, 1.05, t, arm=((-60, 60), (60, 60), 1, -1), eyes="open" if t < T_4H else "wide", mouth="smile" if t < T_4H else "o", brow="up", look=(-.8, 0), seed=2, dim=.8, flip=True)
     rr(c, 1120, 590, 200, 26, 8, F(IVORY))
-    # the booking card on the board, with its four hours
-    a = pop(t, T_4H - .1, .35)
+    # the booking card on the board: at "four-hour" it stretches to 11 PM
+    a = pop(t, .15, .35); g = back(u(t, T_4H - .05, .35), 2.4) if t > T_4H - .05 else 0
     if a > .01:
-        with at(c, 1500, 560, a, 3): rr(c, -140, -110, 280, 220, 12, F(IVORY)); text(c, "TABLE 2", 0, -40, 40, INK); text(c, "7 PM", 0, 14, 44, WINE); text(c, "to 11 PM", 0, 66, 40, WINE)
+        with at(c, 1500, 520, a * (1 + .12 * g), 3):
+            h = 170 + 110 * g; rr(c, -150, -85, 300, h, 12, F(IVORY)); rr(c, -150, -85, 300, h, 12, S(GOLD if g > 0 else G5, 5))
+            text(c, "TABLE 2", 0, -30, 40, INK); text(c, "7 PM", 0, 26, 48, WINE)
+            if g > 0: text(c, "to 11 PM", 0, 26 + 80 * min(1, g), 52, WINE, a=min(1, g))
+    burst(c, 1500, 560, t, T_4H + .1, 14, 260, .5, seed=1)
     x = key(t, [(0, 260.0), (w(1, 0) - .2, 700.0)], lambda q: io(q))
     proud = t > T_4H
     fig(c, "him", x, 900, 1.12, t, arm="down" if not proud else "hips", arm2=((-46, 128), (120, -120), 1, 1), k=eo(u(t, T_4H, .3)), legs="walk" if t < w(1, 0) - .2 else "stand", step=t * 6,
         eyes="happy", mouth="grin", brow="up", look=(1, -.1), talk=t > w(1, 0) - .3 and t < e(1) + .2)
-    pill(c, "4 HOURS", 700, 240, t, T_4H + .1, 56, hot=True, rot=-3)
-    pill(c, "FIRST DATE", 420, 360, t, w(0, 4), 44, rot=3, out=T_4H)
+    pill(c, "4 HOURS", 1500, 250, t, T_4H + .15, 56, hot=True, rot=-3)
+    pill(c, "FIRST DATE", 960, 330, t, .2, 48, rot=3, out=T_4H)
 S1 = Scene(0, bg1, dr1, [(0, (820, 540, 1.12, -1.4)), (w(1, 0), (960, 520, 1.04, .6)), (T_4H, (1060, 520, 1.0, 1.4)), (e(1) + .3, (1080, 520, 1.06, -.6))], depth=.45, fg=lambda c, t: near_leaves(c, -40, 1200, 1.0, t))
 
 # ================================================================== 2. three courses, two silences, one bill
@@ -196,14 +200,24 @@ S5 = Scene(e(4) + .3, bg5, dr5, [(e(4) + .25, (900, 560, 1.12, -1.6)), (w(5, 3),
 def dr6(c, t):
     t0, tw_ = S6.t0, w(6, 1)
     up = eo(u(t, tw_ - .2, .4))
-    fig(c, "him", 700, 1080, 1.12, t, arm="hips", arm2=((-46, 128), (140, -20), 1, 1), k=up, eyes="smug", mouth="smirk", brow="cocky", look=(1, -.1), talk=t0 < t < e(6))
+    fig(c, "him", 900, 900, 1.08, t, arm="hips", arm2=((-46, 128), (140, -20), 1, 1), k=up, eyes="smug", mouth="smirk", brow="cocky", look=(1, -.1), talk=t0 < t < e(6))
     yes = t > w(6, 4)
-    fig(c, "her", 1220, 1080, 1.12, t, arm="hips", arm2=((-46, 128), (-120, -20), 1, 1), k=eo(u(t, w(6, 4), .4)), eyes="open" if not yes else "happy", mouth="smile" if not yes else "grin", brow="up", look=(-1, -.1), headrot=-3)
-    # the door, glowing at the end of the bar
-    rr(c, 1560, 500, 220, 400, 8, F("#E9D9BC")); c.drawCircle(1670, 700, 300, radial(1670, 700, 300, "#F1C98A", .2)); rr(c, 1560, 500, 220, 400, 8, S(IVORY, 5)); text(c, "EXIT", 1670, 470, 36, GOLD)
-    bubble(c, "Let's walk.\nI know a place.", 700, 380, t, tw_ - .05, 48, hot=True, tail=60, cps=22)
-    pill(c, "THEN", 470, 200, t, t0 + .05, 48, rot=-3)
-S6 = Scene(e(5) + .3, bg5, dr6, [(e(5) + .25, (1020, 540, 1.1, 1.6)), (w(6, 1), (940, 520, 1.0, -.6)), (e(6) + .3, (980, 520, 1.08, .8))], into="whip", d=-1, depth=.5)
+    fig(c, "her", 1200, 900, 1.08, t, arm="hips", arm2=((-46, 128), (-120, -20), 1, 1), k=eo(u(t, w(6, 4), .4)), eyes="open" if not yes else "happy", mouth="smile" if not yes else "grin", brow="up", look=(-1, -.1), headrot=-3)
+    # the street ahead, and an arrow to the place I know
+    ap = pop(t, w(6, 4), .3)
+    if ap > .01:
+        with at(c, 1600, 560, ap, 0): c.drawPath(path([(-120, -40), (60, -40), (60, -80), (140, 0), (60, 80), (60, 40), (-120, 40)]), F(GOLD)); c.drawPath(path([(-120, -40), (60, -40), (60, -80), (140, 0), (60, 80), (60, 40), (-120, 40)]), S(GOLDHI, 4))
+    bubble(c, "Let's walk.\nI know a place.", 640, 420, t, tw_ - .1, 48, hot=True, tail=160, cps=24)
+    pill(c, "OUTSIDE", 1320, 200, t, t0 + .05, 46, rot=3)
+def bg6(c):
+    c.drawRect(skia.Rect.MakeLTRB(-700, -500, 2700, 1700), grad((0, -400), (0, 900), "#1A1420", "#0B090D")); stars(c, 29, 60, 300)
+    c.drawRect(skia.Rect.MakeLTRB(-700, 60, 1300, 900), F("#1E1921")); bricks(c, -700, 1300, 60, 900, .5)
+    rr(c, 300, 300, 520, 600, 10, F("#E9D9BC")); c.drawCircle(560, 600, 520, radial(560, 600, 520, "#F1C98A", .22)); rr(c, 300, 300, 520, 600, 10, S(IVORY, 6))
+    c.drawPath(path([(220, 300), (900, 300), (960, 190), (160, 190)]), F(WINE)); [line(c, 160 + k * 80, 190, 220 + k * 85, 300, S("#5A1424", 10)) for k in range(9)]
+    with at(c, 200, 520, 1, -2): rr(c, -130, -50, 260, 100, 20, F("#120E14")); rr(c, -130, -50, 260, 100, 20, S(GOLD, 5)); text(c, "BAR", 0, 20, 60, GOLD, track=6)
+    c.drawRect(skia.Rect.MakeLTRB(-700, 900, 2700, 1700), F("#0E0C10")); line(c, -700, 900, 2700, 900, S(G4, 6))
+    lamp(c, 1560, 900, 560, .3); skyline(c, 12, 900, 120, 380, "#120F15", x0=1300)
+S6 = Scene(e(5) + .3, bg6, dr6, [(e(5) + .25, (1020, 540, 1.1, 1.6)), (w(6, 1), (940, 520, 1.0, -.6)), (e(6) + .3, (980, 520, 1.08, .8))], into="whip", d=-1, depth=.5)
 
 # ================================================================== 7. stop two: mini golf, two streets away
 def bg7(c):

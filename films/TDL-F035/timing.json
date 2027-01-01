@@ -1,0 +1,877 @@
+{
+ "voice": "am_michael",
+ "speed": 0.96,
+ "duration": 37.578,
+ "lines": [
+  {
+   "text": "If I wanted her to hang on my words,",
+   "start": 0.12,
+   "end": 2.327,
+   "words": [
+    {
+     "w": "If",
+     "word": "If",
+     "page": 0,
+     "key": false,
+     "start": 0.12,
+     "end": 0.224
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 0.224,
+     "end": 0.362
+    },
+    {
+     "w": "wanted",
+     "word": "wanted",
+     "page": 0,
+     "key": false,
+     "start": 0.362,
+     "end": 0.674
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 0,
+     "key": false,
+     "start": 0.674,
+     "end": 0.837
+    },
+    {
+     "w": "to",
+     "word": "to",
+     "page": 1,
+     "key": false,
+     "start": 0.837,
+     "end": 0.974
+    },
+    {
+     "w": "hang",
+     "word": "hang",
+     "page": 1,
+     "key": true,
+     "start": 0.974,
+     "end": 1.324
+    },
+    {
+     "w": "on",
+     "word": "on",
+     "page": 2,
+     "key": false,
+     "start": 1.324,
+     "end": 1.462
+    },
+    {
+     "w": "my",
+     "word": "my",
+     "page": 2,
+     "key": false,
+     "start": 1.462,
+     "end": 1.674
+    },
+    {
+     "w": "words,",
+     "word": "words,",
+     "page": 2,
+     "key": false,
+     "start": 1.674,
+     "end": 2.327
+    }
+   ]
+  },
+  {
+   "text": "I wouldn't say them at double speed.",
+   "start": 2.427,
+   "end": 4.434,
+   "words": [
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 2.427,
+     "end": 2.539
+    },
+    {
+     "w": "wouldn't",
+     "word": "wouldn't",
+     "page": 0,
+     "key": false,
+     "start": 2.539,
+     "end": 2.789
+    },
+    {
+     "w": "say",
+     "word": "say",
+     "page": 1,
+     "key": false,
+     "start": 2.789,
+     "end": 3.089
+    },
+    {
+     "w": "them",
+     "word": "them",
+     "page": 1,
+     "key": false,
+     "start": 3.089,
+     "end": 3.314
+    },
+    {
+     "w": "at",
+     "word": "at",
+     "page": 2,
+     "key": false,
+     "start": 3.314,
+     "end": 3.476
+    },
+    {
+     "w": "double",
+     "word": "double",
+     "page": 2,
+     "key": true,
+     "start": 3.476,
+     "end": 3.851
+    },
+    {
+     "w": "speed.",
+     "word": "speed.",
+     "page": 2,
+     "key": false,
+     "start": 3.851,
+     "end": 4.434
+    }
+   ]
+  },
+  {
+   "text": "Nine jokes, two stories, zero breaths.",
+   "start": 4.934,
+   "end": 7.279,
+   "words": [
+    {
+     "w": "Nine",
+     "word": "Nine",
+     "page": 0,
+     "key": true,
+     "start": 4.968,
+     "end": 5.256
+    },
+    {
+     "w": "jokes,",
+     "word": "jokes,",
+     "page": 0,
+     "key": false,
+     "start": 5.256,
+     "end": 5.618
+    },
+    {
+     "w": "two",
+     "word": "two",
+     "page": 1,
+     "key": false,
+     "start": 5.668,
+     "end": 5.868
+    },
+    {
+     "w": "stories,",
+     "word": "stories,",
+     "page": 1,
+     "key": false,
+     "start": 5.868,
+     "end": 6.293
+    },
+    {
+     "w": "zero",
+     "word": "zero",
+     "page": 2,
+     "key": true,
+     "start": 6.343,
+     "end": 6.693
+    },
+    {
+     "w": "breaths.",
+     "word": "breaths.",
+     "page": 2,
+     "key": false,
+     "start": 6.693,
+     "end": 7.279
+    }
+   ]
+  },
+  {
+   "text": "I said more. She heard less.",
+   "start": 7.779,
+   "end": 9.432,
+   "words": [
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 7.779,
+     "end": 7.907
+    },
+    {
+     "w": "said",
+     "word": "said",
+     "page": 0,
+     "key": false,
+     "start": 7.907,
+     "end": 8.169
+    },
+    {
+     "w": "more.",
+     "word": "more.",
+     "page": 0,
+     "key": true,
+     "start": 8.169,
+     "end": 8.444
+    },
+    {
+     "w": "She",
+     "word": "She",
+     "page": 1,
+     "key": false,
+     "start": 8.507,
+     "end": 8.644
+    },
+    {
+     "w": "heard",
+     "word": "heard",
+     "page": 1,
+     "key": false,
+     "start": 8.644,
+     "end": 8.919
+    },
+    {
+     "w": "less.",
+     "word": "less.",
+     "page": 2,
+     "key": true,
+     "start": 8.919,
+     "end": 9.432
+    }
+   ]
+  },
+  {
+   "text": "Her answer? Sorry, what?",
+   "start": 9.882,
+   "end": 11.345,
+   "words": [
+    {
+     "w": "Her",
+     "word": "Her",
+     "page": 0,
+     "key": false,
+     "start": 9.882,
+     "end": 10.039
+    },
+    {
+     "w": "answer?",
+     "word": "answer?",
+     "page": 0,
+     "key": false,
+     "start": 10.039,
+     "end": 10.526
+    },
+    {
+     "w": "Sorry,",
+     "word": "Sorry,",
+     "page": 1,
+     "key": true,
+     "start": 10.589,
+     "end": 10.951
+    },
+    {
+     "w": "what?",
+     "word": "what?",
+     "page": 1,
+     "key": false,
+     "start": 11.001,
+     "end": 11.345
+    }
+   ]
+  },
+  {
+   "text": "I'd slow down.",
+   "start": 11.945,
+   "end": 13.026,
+   "words": [
+    {
+     "w": "I'd",
+     "word": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 11.945,
+     "end": 12.153
+    },
+    {
+     "w": "slow",
+     "word": "slow",
+     "page": 0,
+     "key": false,
+     "start": 12.153,
+     "end": 12.49
+    },
+    {
+     "w": "down.",
+     "word": "down.",
+     "page": 1,
+     "key": true,
+     "start": 12.49,
+     "end": 13.026
+    }
+   ]
+  },
+  {
+   "text": "Half the speed. One idea.",
+   "start": 13.476,
+   "end": 15.331,
+   "words": [
+    {
+     "w": "Half",
+     "word": "Half",
+     "page": 0,
+     "key": false,
+     "start": 13.487,
+     "end": 13.737
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 0,
+     "key": false,
+     "start": 13.737,
+     "end": 13.837
+    },
+    {
+     "w": "speed.",
+     "word": "speed.",
+     "page": 0,
+     "key": false,
+     "start": 13.837,
+     "end": 14.362
+    },
+    {
+     "w": "One",
+     "word": "One",
+     "page": 1,
+     "key": true,
+     "start": 14.475,
+     "end": 14.75
+    },
+    {
+     "w": "idea.",
+     "word": "idea.",
+     "page": 1,
+     "key": false,
+     "start": 14.75,
+     "end": 15.331
+    }
+   ]
+  },
+  {
+   "text": "A pause before the point.",
+   "start": 15.681,
+   "end": 17.228,
+   "words": [
+    {
+     "w": "A",
+     "word": "A",
+     "page": 0,
+     "key": false,
+     "start": 15.697,
+     "end": 15.784
+    },
+    {
+     "w": "pause",
+     "word": "pause",
+     "page": 0,
+     "key": true,
+     "start": 15.784,
+     "end": 16.247
+    },
+    {
+     "w": "before",
+     "word": "before",
+     "page": 1,
+     "key": false,
+     "start": 16.247,
+     "end": 16.584
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 2,
+     "key": false,
+     "start": 16.584,
+     "end": 16.697
+    },
+    {
+     "w": "point.",
+     "word": "point.",
+     "page": 2,
+     "key": false,
+     "start": 16.697,
+     "end": 17.228
+    }
+   ]
+  },
+  {
+   "text": "Eyes on hers when it lands.",
+   "start": 17.578,
+   "end": 19.337,
+   "words": [
+    {
+     "w": "Eyes",
+     "word": "Eyes",
+     "page": 0,
+     "key": true,
+     "start": 17.592,
+     "end": 17.892
+    },
+    {
+     "w": "on",
+     "word": "on",
+     "page": 0,
+     "key": false,
+     "start": 17.892,
+     "end": 18.117
+    },
+    {
+     "w": "hers",
+     "word": "hers",
+     "page": 0,
+     "key": false,
+     "start": 18.117,
+     "end": 18.404
+    },
+    {
+     "w": "when",
+     "word": "when",
+     "page": 1,
+     "key": false,
+     "start": 18.404,
+     "end": 18.529
+    },
+    {
+     "w": "it",
+     "word": "it",
+     "page": 1,
+     "key": false,
+     "start": 18.529,
+     "end": 18.667
+    },
+    {
+     "w": "lands.",
+     "word": "lands.",
+     "page": 1,
+     "key": false,
+     "start": 18.667,
+     "end": 19.337
+    }
+   ]
+  },
+  {
+   "text": "Then the line, slowly.",
+   "start": 19.737,
+   "end": 21.06,
+   "words": [
+    {
+     "w": "Then",
+     "word": "Then",
+     "page": 0,
+     "key": false,
+     "start": 19.755,
+     "end": 19.917
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 0,
+     "key": false,
+     "start": 19.917,
+     "end": 20.03
+    },
+    {
+     "w": "line,",
+     "word": "line,",
+     "page": 0,
+     "key": false,
+     "start": 20.03,
+     "end": 20.405
+    },
+    {
+     "w": "slowly.",
+     "word": "slowly.",
+     "page": 1,
+     "key": true,
+     "start": 20.467,
+     "end": 21.06
+    }
+   ]
+  },
+  {
+   "text": "I've got a plan for Saturday.",
+   "start": 21.51,
+   "end": 23.265,
+   "words": [
+    {
+     "w": "I've",
+     "word": "I've",
+     "page": 0,
+     "key": false,
+     "start": 21.51,
+     "end": 21.647
+    },
+    {
+     "w": "got",
+     "word": "got",
+     "page": 0,
+     "key": false,
+     "start": 21.647,
+     "end": 21.809
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 21.809,
+     "end": 21.909
+    },
+    {
+     "w": "plan",
+     "word": "plan",
+     "page": 1,
+     "key": true,
+     "start": 21.909,
+     "end": 22.372
+    },
+    {
+     "w": "for",
+     "word": "for",
+     "page": 2,
+     "key": false,
+     "start": 22.372,
+     "end": 22.534
+    },
+    {
+     "w": "Saturday.",
+     "word": "Saturday.",
+     "page": 2,
+     "key": false,
+     "start": 22.534,
+     "end": 23.265
+    }
+   ]
+  },
+  {
+   "text": "You're in it.",
+   "start": 24.065,
+   "end": 24.901,
+   "words": [
+    {
+     "w": "You're",
+     "word": "You're",
+     "page": 0,
+     "key": false,
+     "start": 24.126,
+     "end": 24.364
+    },
+    {
+     "w": "in",
+     "word": "in",
+     "page": 1,
+     "key": true,
+     "start": 24.364,
+     "end": 24.564
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 1,
+     "key": false,
+     "start": 24.564,
+     "end": 24.901
+    }
+   ]
+  },
+  {
+   "text": "She leans in.",
+   "start": 25.451,
+   "end": 26.434,
+   "words": [
+    {
+     "w": "She",
+     "word": "She",
+     "page": 0,
+     "key": false,
+     "start": 25.514,
+     "end": 25.664
+    },
+    {
+     "w": "leans",
+     "word": "leans",
+     "page": 0,
+     "key": true,
+     "start": 25.664,
+     "end": 26.039
+    },
+    {
+     "w": "in.",
+     "word": "in.",
+     "page": 0,
+     "key": false,
+     "start": 26.039,
+     "end": 26.434
+    }
+   ]
+  },
+  {
+   "text": "Saturday? I'm in.",
+   "start": 26.734,
+   "end": 27.906,
+   "words": [
+    {
+     "w": "Saturday?",
+     "word": "Saturday?",
+     "page": 0,
+     "key": false,
+     "start": 26.815,
+     "end": 27.265
+    },
+    {
+     "w": "I'm",
+     "word": "I'm",
+     "page": 1,
+     "key": false,
+     "start": 27.315,
+     "end": 27.54
+    },
+    {
+     "w": "in.",
+     "word": "in.",
+     "page": 1,
+     "key": true,
+     "start": 27.54,
+     "end": 27.906
+    }
+   ]
+  },
+  {
+   "text": "Same plan. This time she heard it.",
+   "start": 28.406,
+   "end": 30.638,
+   "words": [
+    {
+     "w": "Same",
+     "word": "Same",
+     "page": 0,
+     "key": false,
+     "start": 28.475,
+     "end": 28.762
+    },
+    {
+     "w": "plan.",
+     "word": "plan.",
+     "page": 0,
+     "key": true,
+     "start": 28.762,
+     "end": 29.4
+    },
+    {
+     "w": "This",
+     "word": "This",
+     "page": 1,
+     "key": false,
+     "start": 29.525,
+     "end": 29.725
+    },
+    {
+     "w": "time",
+     "word": "time",
+     "page": 1,
+     "key": false,
+     "start": 29.725,
+     "end": 30.05
+    },
+    {
+     "w": "she",
+     "word": "she",
+     "page": 2,
+     "key": false,
+     "start": 30.05,
+     "end": 30.2
+    },
+    {
+     "w": "heard",
+     "word": "heard",
+     "page": 2,
+     "key": true,
+     "start": 30.2,
+     "end": 30.45
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 2,
+     "key": false,
+     "start": 30.45,
+     "end": 30.638
+    }
+   ]
+  },
+  {
+   "text": "Rushed sounds nervous.",
+   "start": 31.238,
+   "end": 32.591,
+   "words": [
+    {
+     "w": "Rushed",
+     "word": "Rushed",
+     "page": 0,
+     "key": true,
+     "start": 31.287,
+     "end": 31.575
+    },
+    {
+     "w": "sounds",
+     "word": "sounds",
+     "page": 1,
+     "key": false,
+     "start": 31.575,
+     "end": 31.987
+    },
+    {
+     "w": "nervous.",
+     "word": "nervous.",
+     "page": 1,
+     "key": false,
+     "start": 31.987,
+     "end": 32.591
+    }
+   ]
+  },
+  {
+   "text": "Slow sounds sure.",
+   "start": 32.941,
+   "end": 34.061,
+   "words": [
+    {
+     "w": "Slow",
+     "word": "Slow",
+     "page": 0,
+     "key": true,
+     "start": 33.005,
+     "end": 33.28
+    },
+    {
+     "w": "sounds",
+     "word": "sounds",
+     "page": 1,
+     "key": false,
+     "start": 33.28,
+     "end": 33.593
+    },
+    {
+     "w": "sure.",
+     "word": "sure.",
+     "page": 1,
+     "key": false,
+     "start": 33.593,
+     "end": 34.061
+    }
+   ]
+  },
+  {
+   "text": "Follow The Dating Lens for a new law every day.",
+   "start": 34.711,
+   "end": 37.578,
+   "words": [
+    {
+     "w": "Follow",
+     "word": "Follow",
+     "page": 0,
+     "key": false,
+     "start": 34.742,
+     "end": 35.067
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 1,
+     "key": true,
+     "start": 35.067,
+     "end": 35.204
+    },
+    {
+     "w": "Dating",
+     "word": "Dating",
+     "page": 1,
+     "key": true,
+     "start": 35.204,
+     "end": 35.68
+    },
+    {
+     "w": "Lens",
+     "word": "Lens",
+     "page": 1,
+     "key": true,
+     "start": 35.68,
+     "end": 36.092
+    },
+    {
+     "w": "for",
+     "word": "for",
+     "page": 2,
+     "key": false,
+     "start": 36.092,
+     "end": 36.204
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 36.204,
+     "end": 36.292
+    },
+    {
+     "w": "new",
+     "word": "new",
+     "page": 2,
+     "key": false,
+     "start": 36.292,
+     "end": 36.53
+    },
+    {
+     "w": "law",
+     "word": "law",
+     "page": 2,
+     "key": false,
+     "start": 36.53,
+     "end": 36.88
+    },
+    {
+     "w": "every",
+     "word": "every",
+     "page": 3,
+     "key": true,
+     "start": 36.88,
+     "end": 37.217
+    },
+    {
+     "w": "day.",
+     "word": "day.",
+     "page": 3,
+     "key": true,
+     "start": 37.217,
+     "end": 37.578
+    }
+   ]
+  }
+ ]
+}

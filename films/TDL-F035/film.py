@@ -17,9 +17,12 @@ WORDS = ["so", "and", "haha", "anyway", "wait", "ok so", "basically", "like", "r
 
 # ================================================================== props of this film
 def stool(c, x, seat, floor=900, s=1.0):
-    for q in (-1, 1): line(c, x + q * 20 * s, seat + 20, x + q * 62 * s, floor, S(G3, 10 * s))
-    line(c, x - 48 * s, seat + (floor - seat) * .62, x + 48 * s, seat + (floor - seat) * .62, S(G3, 8 * s))
-    rr(c, x - 80 * s, seat + 4, 160 * s, 28 * s, 12 * s, F(G2)); rr(c, x - 80 * s, seat + 4, 160 * s, 28 * s, 12 * s, S(G5, 4))
+    """legs only (drawn behind the sitter); stool_seat() goes on top of the hips"""
+    for q in (-1, 1): line(c, x + q * 20 * s, seat + 20, x + q * 86 * s, floor, S(G3, 10 * s))
+    line(c, x - 70 * s, seat + (floor - seat) * .7, x + 70 * s, seat + (floor - seat) * .7, S(G3, 8 * s))
+def stool_seat(c, x, seat, s=1.0):
+    rr(c, x - 90 * s, seat - 6, 180 * s, 32 * s, 14 * s, F(G2)); rr(c, x - 90 * s, seat - 6, 180 * s, 32 * s, 14 * s, S(G5, 4))
+SEAT = 900 - 212 * 1.1
 def barwall(c, y=900, warm=.2):
     wall(c, "#1C161B", BG0, y)
     for yy in (230, 420):
@@ -105,9 +108,10 @@ def bg1(c): barwall(c)
 def dr1(c, t):
     barcounter(c, 980, 1800, 540)
     drink(c, 1180, 540, .8)
-    stool(c, 1400, 900 - 212 * 1.1, 900, 1.0)
+    stool(c, 1400, SEAT, 900, 1.0)
     fast = t > T_DB
-    fig(c, "her", 1400, 900 - 212 * 1.1, 1.1, t, arm="hips", arm2=((-46, 128), (-70, 40), 1, -1), k=1, legs="sit", eyes="open" if not fast else "wide", mouth="smile" if not fast else "o", brow="up", look=(-1, -.1), headrot=-3)
+    fig(c, "her", 1400, 900, 1.1, t, arm="hips", arm2=((-46, 128), (-70, 40), 1, -1), k=1, legs="sit", eyes="open" if not fast else "wide", mouth="smile" if not fast else "o", brow="up", look=(-1, -.1), headrot=-3)
+    stool_seat(c, 1400, SEAT)
     ww = key(t, [(0, 340.0), (w(1, 0) - .1, 820.0)], lambda x: io(x))
     jit = (6 * osc(t, 17) if fast else 0)
     fig(c, "him", ww + jit, 900, 1.12, t, arm="down" if t < w(1, 0) else "shrug", arm2=((-150, 40 + 40 * osc(t, 7)), (150, 40 - 40 * osc(t, 8)), -1, 1) if fast else None, k=1 if fast else 0,
@@ -128,8 +132,9 @@ def dr2(c, t):
     barcounter(c, 1000, 1800, 540)
     blow = u(t, tj, .4)
     drink(c, 1200, 540, .8, -14 * blow + 4 * osc(t, 9) * blow, t)
-    stool(c, 1460, 900 - 212 * 1.1, 900, 1.0)
-    fig(c, "her", 1460 + 30 * blow, 900 - 212 * 1.1, 1.1, t, arm="hips", arm2=((-120, -60), (-60, -90), -1, 1), k=blow, legs="sit", rot=10 * blow, eyes="wide", mouth="o", brow="up", look=(-1, 0), headrot=8 * blow)
+    stool(c, 1460, SEAT, 900, 1.0)
+    fig(c, "her", 1460 + 30 * blow, 900, 1.1, t, arm="hips", arm2=((-120, -60), (-60, -90), -1, 1), k=blow, legs="sit", rot=10 * blow, eyes="wide", mouth="o", brow="up", look=(-1, 0), headrot=8 * blow)
+    stool_seat(c, 1460, SEAT)
     # napkins blown away
     for i in range(4):
         q = u(t, tj + .3 + i * .4, 1.2)
@@ -153,8 +158,9 @@ def bg3(c): barwall(c, warm=.12)
 def dr3(c, t):
     t0, tm, tl, ts = S3.t0, w(3, 2), w(3, 5), w(4, 2)
     barcounter(c, 1000, 1800, 540); drink(c, 1180, 540, .8)
-    stool(c, 1400, 900 - 212 * 1.1, 900, 1.0)
-    fig(c, "her", 1400, 900 - 212 * 1.1, 1.1, t, arm="hips", arm2=((-46, 128), (-40, -60), 1, 1), k=eo(u(t, tl - .2, .3)), legs="sit", eyes="open", mouth="o" if t > ts else "flat", brow="up", look=(-1, -.1), headrot=-8 * u(t, tl - .2, .3))
+    stool(c, 1400, SEAT, 900, 1.0)
+    fig(c, "her", 1400, 900, 1.1, t, arm="hips", arm2=((-46, 128), (-40, -60), 1, 1), k=eo(u(t, tl - .2, .3)), legs="sit", eyes="open", mouth="o" if t > ts else "flat", brow="up", look=(-1, -.1), headrot=-8 * u(t, tl - .2, .3))
+    stool_seat(c, 1400, SEAT)
     X = 640
     fig(c, "him", X, 900, 1.12, t, arm="hips", arm2=((-84, 158), (120, 60), 1, 1), k=1, eyes="wide" if t < ts else "closed", mouth="o", brow="sad" if t > ts else "up", look=(1, .1), rot=6, headrot=10 * osc(t, .8), talk=False)
     sweat(c, X + 60, 330, t)
@@ -165,8 +171,8 @@ def dr3(c, t):
     # one word reaches her ear
     q = u(t, tl, .8)
     if 0 < q < 1.0 or t > tl + .8: token(c, "Saturday?", lerp(X + 80, 1330, q), lerp(560, 340, q) - 80 * math.sin(math.pi * q), 36, 1)
-    bubble(c, "sorry, what?", 1470, 310, t, ts - .05, 46, tail=-40, cps=26)
-    pill(c, "SAID: 347 WORDS", 450, 280, t, tm, 44, rot=-3); pill(c, "HEARD: 1", 450, 370, t, tl, 50, hot=True, rot=2)
+    bubble(c, "sorry, what?", 1520, 420, t, ts - .05, 46, tail=-40, cps=26)
+    pill(c, "SAID: 347 WORDS", 450, 360, t, tm, 44, rot=-3); pill(c, "HEARD: 1", 450, 450, t, tl, 50, hot=True, rot=2)
 S3 = Scene(e(2) + .3, bg3, dr3, [(e(2) + .25, (880, 650, 1.08, -1.4)), (w(3, 5), (960, 640, 1.02, .8)), (w(4, 2), (1060, 630, 1.04, -.6)), (e(4) + .3, (1080, 640, 1.08, 1.0))], into="up", depth=.5, fg=lambda c, t: near_leaves(c, 1990, 1220, .9, t, 1))
 
 # ================================================================== 4. I'd slow down: the speed knob
@@ -261,9 +267,9 @@ def dr8(c, t):
     fig(c, "him", 620, 1080, 1.14, t, arm="hips", arm2=((-46, 128), (150, 60), 1, 1), k=eo(u(t, tin - .1, .4)), eyes="smug", mouth="smirk" if t < tin else "grin", brow="cocky", look=(1, -.1), talk=w(10, 0) < t < e(10) or w(11, 0) < t < e(11))
     got = t > tin + .05
     fig(c, "her", 1320, 1080, 1.14, t, arm="hips", arm2=((-46, 128), (-20, 60), 1, -1), k=eo(u(t, tin, .3)), eyes="open" if t < tp else "wide" if not got else "happy", mouth="smile" if t < tp else "o" if not got else "grin", brow="up", look=(-1, -.1), headrot=-4 + 5 * osc(t, 2) * got)
-    bubble(c, "I've got a plan\nfor Saturday.", 620, 360, t, w(10, 0), 44, tail=80, cps=16)
-    dots(c, 930, 560, t, e(10) + .05, tin - .05)
-    bubble(c, "You're in it.", 930, 570, t, tin - .05, 52, hot=True, tail=-60, cps=22)
+    bubble(c, "I've got a plan\nfor Saturday.", 620, 360, t, w(10, 0) - .05, 44, tail=80, cps=30)
+    dots(c, 930, 560, t, e(10) + .05, w(11, 0) - .05)
+    bubble(c, "You're in it.", 930, 570, t, w(11, 0) - .05, 52, hot=True, tail=-60, cps=28)
     for i in range(6):
         k_ = u(t, tin + .2 + i * .12, 1.1)
         if 0 < k_ < 1:
@@ -279,10 +285,12 @@ def bg9(c):
 def dr9(c, t):
     t0, tl, tin = S9.t0, w(12, 1), w(13, 2)
     lean = eo(u(t, tl - .1, .5))
-    stool(c, 760, 900 - 212 * 1.1, 900); stool(c, 1240, 900 - 212 * 1.1, 900)
-    fig(c, "him", 760, 900 - 212 * 1.1, 1.1, t, arm="hips", legs="sit", eyes="happy", mouth="smile" if t < tin else "grin", brow="up", look=(1, -.1), talk=False)
-    fig(c, "her", 1240 - 40 * lean, 900 - 212 * 1.1, 1.1, t, arm="hips", arm2=((-46, 128), (-80, 20), 1, -1), k=lean, legs="sit", rot=-14 * lean, eyes="happy", mouth="grin", brow="up", look=(-1, .1), headrot=-6 * lean)
-    bubble(c, "Saturday? I'm in.", 1260, 280, t, w(13, 0) - .05, 50, hot=True, tail=-40, cps=24)
+    stool(c, 760, SEAT, 900); stool(c, 1240, SEAT, 900)
+    fig(c, "him", 760, 900, 1.1, t, arm="hips", legs="sit", eyes="happy", mouth="smile" if t < tin else "grin", brow="up", look=(1, -.1), talk=False)
+    stool_seat(c, 760, SEAT)
+    fig(c, "her", 1240 - 30 * lean, 900, 1.1, t, arm="hips", arm2=((-46, 128), (-80, 20), 1, -1), k=lean, legs="sit", rot=-7 * lean, eyes="happy", mouth="grin", brow="up", look=(-1, .1), headrot=-10 * lean)
+    stool_seat(c, 1240, SEAT)
+    bubble(c, "Saturday? I'm in.", 1260, 300, t, w(13, 0) - .1, 50, hot=True, tail=-40, cps=30)
     for i in range(8):
         k_ = u(t, tin + .1 + i * .1, 1.2)
         if 0 < k_ < 1:
@@ -306,7 +314,7 @@ def dr10(c, t):
     def right():
         fig(c, "him", 1200, 900, .9, t, arm="hips", eyes="smug", mouth="smirk", brow="cocky", look=(1, 0))
         fig(c, "her", 1700, 900, .9, t, arm="hips", arm2=((-46, 128), (-10, 70), 1, -1), k=eo(u(t, th, .3)), eyes="open" if t < th else "happy", mouth="smile" if t < th else "grin", brow="up", look=(-1, 0))
-        bubble(c, "Saturday. I'm in.", 1640, 340, t, th - .05, 40, hot=True, tail=-30, cps=30)
+        bubble(c, "Saturday. I'm in.", 1640, 340, t, w(14, 2) - .05, 40, hot=True, tail=-30, cps=30)
     split(c, 962, 2700, -500, 1700, right)
     line(c, 960, -500, 960, 1700, S(IVORY, 6))
     ffwd(c, 300, 150, .7, 1, 2, "2x", False); ffwd(c, 1240, 150, .7, 1, 1, "1x", True)
@@ -326,7 +334,7 @@ def dr11(c, t):
     fig(c, "him", 620 + (8 * osc(t, 17) if nerv else 0), 900, 1.16, t, arm="shrug" if nerv else "fold", eyes="wide" if nerv else "smug", mouth="grin" if nerv else "smirk", brow="up" if nerv else "cocky", look=(1, -.2), talk=t0 < t < e(16))
     if nerv and t > tr: sweat(c, 660, 320, t)
     pill(c, "NERVOUS", 470, 220, t, tr, 50, rot=-3, out=ts)
-    cross(c, 470, 220, 120, t, ts - .25, 18)
+    if t < ts: cross(c, 470, 220, 120, t, ts - .3, 18)
     pill(c, "SURE", 470, 220, t, ts + .05, 64, hot=True, rot=3)
     burst(c, 1320, 520, t, ts + .1, 16, 320, .5, seed=11)
 S11 = Scene(e(14) + .35, bg11, dr11, [(e(14) + .3, (900, 580, .96, -1.8)), (w(15, 0), (960, 540, 1.02, .8)), (w(16, 0), (1000, 520, 1.06, -.6)), (e(16) + .3, (1040, 520, 1.12, .8))], into="lens", depth=.3)

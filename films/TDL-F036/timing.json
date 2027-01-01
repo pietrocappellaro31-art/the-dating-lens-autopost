@@ -1,0 +1,887 @@
+{
+ "voice": "am_michael",
+ "speed": 0.96,
+ "duration": 39.048,
+ "lines": [
+  {
+   "text": "If I wanted a first date she'd remember,",
+   "start": 0.12,
+   "end": 2.509,
+   "words": [
+    {
+     "w": "If",
+     "word": "If",
+     "page": 0,
+     "key": false,
+     "start": 0.12,
+     "end": 0.231
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 0.231,
+     "end": 0.381
+    },
+    {
+     "w": "wanted",
+     "word": "wanted",
+     "page": 0,
+     "key": false,
+     "start": 0.381,
+     "end": 0.794
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 0.794,
+     "end": 0.919
+    },
+    {
+     "w": "first",
+     "word": "first",
+     "page": 1,
+     "key": false,
+     "start": 0.919,
+     "end": 1.306
+    },
+    {
+     "w": "date",
+     "word": "date",
+     "page": 1,
+     "key": false,
+     "start": 1.306,
+     "end": 1.631
+    },
+    {
+     "w": "she'd",
+     "word": "she'd",
+     "page": 2,
+     "key": false,
+     "start": 1.631,
+     "end": 1.844
+    },
+    {
+     "w": "remember,",
+     "word": "remember,",
+     "page": 2,
+     "key": true,
+     "start": 1.844,
+     "end": 2.509
+    }
+   ]
+  },
+  {
+   "text": "I wouldn't book a four-hour dinner.",
+   "start": 2.609,
+   "end": 4.451,
+   "words": [
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 2.609,
+     "end": 2.733
+    },
+    {
+     "w": "wouldn't",
+     "word": "wouldn't",
+     "page": 0,
+     "key": false,
+     "start": 2.733,
+     "end": 2.983
+    },
+    {
+     "w": "book",
+     "word": "book",
+     "page": 1,
+     "key": false,
+     "start": 2.983,
+     "end": 3.208
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 3.208,
+     "end": 3.345
+    },
+    {
+     "w": "four-hour",
+     "word": "four-hour",
+     "page": 1,
+     "key": true,
+     "start": 3.345,
+     "end": 3.995
+    },
+    {
+     "w": "dinner.",
+     "word": "dinner.",
+     "page": 2,
+     "key": false,
+     "start": 3.995,
+     "end": 4.451
+    }
+   ]
+  },
+  {
+   "text": "Three courses. Two silences. One bill.",
+   "start": 4.951,
+   "end": 7.536,
+   "words": [
+    {
+     "w": "Three",
+     "word": "Three",
+     "page": 0,
+     "key": false,
+     "start": 4.968,
+     "end": 5.193
+    },
+    {
+     "w": "courses.",
+     "word": "courses.",
+     "page": 0,
+     "key": false,
+     "start": 5.193,
+     "end": 5.718
+    },
+    {
+     "w": "Two",
+     "word": "Two",
+     "page": 1,
+     "key": false,
+     "start": 5.805,
+     "end": 6.03
+    },
+    {
+     "w": "silences.",
+     "word": "silences.",
+     "page": 1,
+     "key": true,
+     "start": 6.03,
+     "end": 6.718
+    },
+    {
+     "w": "One",
+     "word": "One",
+     "page": 2,
+     "key": false,
+     "start": 6.78,
+     "end": 7.105
+    },
+    {
+     "w": "bill.",
+     "word": "bill.",
+     "page": 2,
+     "key": true,
+     "start": 7.105,
+     "end": 7.536
+    }
+   ]
+  },
+  {
+   "text": "By dessert, I had a beard.",
+   "start": 8.036,
+   "end": 9.756,
+   "words": [
+    {
+     "w": "By",
+     "word": "By",
+     "page": 0,
+     "key": false,
+     "start": 8.043,
+     "end": 8.218
+    },
+    {
+     "w": "dessert,",
+     "word": "dessert,",
+     "page": 0,
+     "key": false,
+     "start": 8.218,
+     "end": 8.718
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 1,
+     "key": false,
+     "start": 8.793,
+     "end": 8.918
+    },
+    {
+     "w": "had",
+     "word": "had",
+     "page": 1,
+     "key": false,
+     "start": 8.918,
+     "end": 9.056
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 9.056,
+     "end": 9.156
+    },
+    {
+     "w": "beard.",
+     "word": "beard.",
+     "page": 2,
+     "key": true,
+     "start": 9.156,
+     "end": 9.756
+    }
+   ]
+  },
+  {
+   "text": "I'd plan two stops.",
+   "start": 10.356,
+   "end": 11.724,
+   "words": [
+    {
+     "w": "I'd",
+     "word": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 10.356,
+     "end": 10.551
+    },
+    {
+     "w": "plan",
+     "word": "plan",
+     "page": 0,
+     "key": false,
+     "start": 10.551,
+     "end": 10.888
+    },
+    {
+     "w": "two",
+     "word": "two",
+     "page": 1,
+     "key": true,
+     "start": 10.888,
+     "end": 11.113
+    },
+    {
+     "w": "stops.",
+     "word": "stops.",
+     "page": 1,
+     "key": false,
+     "start": 11.113,
+     "end": 11.724
+    }
+   ]
+  },
+  {
+   "text": "Stop one: a drink. Forty minutes.",
+   "start": 12.174,
+   "end": 14.358,
+   "words": [
+    {
+     "w": "Stop",
+     "word": "Stop",
+     "page": 0,
+     "key": false,
+     "start": 12.22,
+     "end": 12.52
+    },
+    {
+     "w": "one:",
+     "word": "one:",
+     "page": 0,
+     "key": false,
+     "start": 12.52,
+     "end": 12.77
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 12.82,
+     "end": 12.92
+    },
+    {
+     "w": "drink.",
+     "word": "drink.",
+     "page": 1,
+     "key": true,
+     "start": 12.92,
+     "end": 13.295
+    },
+    {
+     "w": "Forty",
+     "word": "Forty",
+     "page": 2,
+     "key": false,
+     "start": 13.42,
+     "end": 13.795
+    },
+    {
+     "w": "minutes.",
+     "word": "minutes.",
+     "page": 2,
+     "key": false,
+     "start": 13.795,
+     "end": 14.358
+    }
+   ]
+  },
+  {
+   "text": "Then: let's walk. I know a place.",
+   "start": 14.758,
+   "end": 16.698,
+   "words": [
+    {
+     "w": "Then:",
+     "word": "Then:",
+     "page": 0,
+     "key": false,
+     "start": 14.784,
+     "end": 15.034
+    },
+    {
+     "w": "let's",
+     "word": "let's",
+     "page": 1,
+     "key": true,
+     "start": 15.084,
+     "end": 15.359
+    },
+    {
+     "w": "walk.",
+     "word": "walk.",
+     "page": 1,
+     "key": true,
+     "start": 15.359,
+     "end": 15.659
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 2,
+     "key": false,
+     "start": 15.709,
+     "end": 15.834
+    },
+    {
+     "w": "know",
+     "word": "know",
+     "page": 2,
+     "key": false,
+     "start": 15.834,
+     "end": 15.996
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 15.996,
+     "end": 16.084
+    },
+    {
+     "w": "place.",
+     "word": "place.",
+     "page": 2,
+     "key": false,
+     "start": 16.084,
+     "end": 16.698
+    }
+   ]
+  },
+  {
+   "text": "Stop two: mini golf, two streets away.",
+   "start": 17.098,
+   "end": 19.532,
+   "words": [
+    {
+     "w": "Stop",
+     "word": "Stop",
+     "page": 0,
+     "key": false,
+     "start": 17.136,
+     "end": 17.449
+    },
+    {
+     "w": "two:",
+     "word": "two:",
+     "page": 0,
+     "key": false,
+     "start": 17.449,
+     "end": 17.811
+    },
+    {
+     "w": "mini",
+     "word": "mini",
+     "page": 1,
+     "key": true,
+     "start": 17.886,
+     "end": 18.111
+    },
+    {
+     "w": "golf,",
+     "word": "golf,",
+     "page": 1,
+     "key": true,
+     "start": 18.111,
+     "end": 18.411
+    },
+    {
+     "w": "two",
+     "word": "two",
+     "page": 2,
+     "key": false,
+     "start": 18.461,
+     "end": 18.661
+    },
+    {
+     "w": "streets",
+     "word": "streets",
+     "page": 2,
+     "key": false,
+     "start": 18.661,
+     "end": 19.036
+    },
+    {
+     "w": "away.",
+     "word": "away.",
+     "page": 2,
+     "key": false,
+     "start": 19.036,
+     "end": 19.532
+    }
+   ]
+  },
+  {
+   "text": "I lose. Badly.",
+   "start": 19.932,
+   "end": 21.144,
+   "words": [
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 19.932,
+     "end": 20.086
+    },
+    {
+     "w": "lose.",
+     "word": "lose.",
+     "page": 0,
+     "key": true,
+     "start": 20.086,
+     "end": 20.474
+    },
+    {
+     "w": "Badly.",
+     "word": "Badly.",
+     "page": 1,
+     "key": false,
+     "start": 20.524,
+     "end": 21.144
+    }
+   ]
+  },
+  {
+   "text": "Now we have inside jokes.",
+   "start": 21.644,
+   "end": 23.22,
+   "words": [
+    {
+     "w": "Now",
+     "word": "Now",
+     "page": 0,
+     "key": false,
+     "start": 21.686,
+     "end": 21.886
+    },
+    {
+     "w": "we",
+     "word": "we",
+     "page": 0,
+     "key": false,
+     "start": 21.886,
+     "end": 21.998
+    },
+    {
+     "w": "have",
+     "word": "have",
+     "page": 0,
+     "key": false,
+     "start": 21.998,
+     "end": 22.148
+    },
+    {
+     "w": "inside",
+     "word": "inside",
+     "page": 1,
+     "key": true,
+     "start": 22.148,
+     "end": 22.648
+    },
+    {
+     "w": "jokes.",
+     "word": "jokes.",
+     "page": 1,
+     "key": false,
+     "start": 22.648,
+     "end": 23.22
+    }
+   ]
+  },
+  {
+   "text": "One night feels like three dates.",
+   "start": 23.72,
+   "end": 25.691,
+   "words": [
+    {
+     "w": "One",
+     "word": "One",
+     "page": 0,
+     "key": false,
+     "start": 23.758,
+     "end": 23.984
+    },
+    {
+     "w": "night",
+     "word": "night",
+     "page": 0,
+     "key": false,
+     "start": 23.984,
+     "end": 24.271
+    },
+    {
+     "w": "feels",
+     "word": "feels",
+     "page": 1,
+     "key": false,
+     "start": 24.271,
+     "end": 24.646
+    },
+    {
+     "w": "like",
+     "word": "like",
+     "page": 1,
+     "key": false,
+     "start": 24.646,
+     "end": 24.871
+    },
+    {
+     "w": "three",
+     "word": "three",
+     "page": 2,
+     "key": true,
+     "start": 24.871,
+     "end": 25.133
+    },
+    {
+     "w": "dates.",
+     "word": "dates.",
+     "page": 2,
+     "key": false,
+     "start": 25.133,
+     "end": 25.691
+    }
+   ]
+  },
+  {
+   "text": "Next morning, her text: rematch?",
+   "start": 26.191,
+   "end": 28.42,
+   "words": [
+    {
+     "w": "Next",
+     "word": "Next",
+     "page": 0,
+     "key": false,
+     "start": 26.216,
+     "end": 26.491
+    },
+    {
+     "w": "morning,",
+     "word": "morning,",
+     "page": 0,
+     "key": false,
+     "start": 26.491,
+     "end": 26.791
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 26.828,
+     "end": 26.978
+    },
+    {
+     "w": "text:",
+     "word": "text:",
+     "page": 1,
+     "key": false,
+     "start": 26.978,
+     "end": 27.541
+    },
+    {
+     "w": "rematch?",
+     "word": "rematch?",
+     "page": 2,
+     "key": true,
+     "start": 27.678,
+     "end": 28.42
+    }
+   ]
+  },
+  {
+   "text": "New things, done together, bond people.",
+   "start": 28.97,
+   "end": 31.285,
+   "words": [
+    {
+     "w": "New",
+     "word": "New",
+     "page": 0,
+     "key": false,
+     "start": 28.992,
+     "end": 29.18
+    },
+    {
+     "w": "things,",
+     "word": "things,",
+     "page": 0,
+     "key": false,
+     "start": 29.18,
+     "end": 29.592
+    },
+    {
+     "w": "done",
+     "word": "done",
+     "page": 1,
+     "key": false,
+     "start": 29.642,
+     "end": 29.892
+    },
+    {
+     "w": "together,",
+     "word": "together,",
+     "page": 1,
+     "key": false,
+     "start": 29.892,
+     "end": 30.342
+    },
+    {
+     "w": "bond",
+     "word": "bond",
+     "page": 2,
+     "key": true,
+     "start": 30.43,
+     "end": 30.792
+    },
+    {
+     "w": "people.",
+     "word": "people.",
+     "page": 2,
+     "key": false,
+     "start": 30.792,
+     "end": 31.285
+    }
+   ]
+  },
+  {
+   "text": "One long sit is an interview.",
+   "start": 31.835,
+   "end": 33.756,
+   "words": [
+    {
+     "w": "One",
+     "word": "One",
+     "page": 0,
+     "key": false,
+     "start": 31.871,
+     "end": 32.096
+    },
+    {
+     "w": "long",
+     "word": "long",
+     "page": 0,
+     "key": false,
+     "start": 32.096,
+     "end": 32.471
+    },
+    {
+     "w": "sit",
+     "word": "sit",
+     "page": 0,
+     "key": false,
+     "start": 32.471,
+     "end": 32.858
+    },
+    {
+     "w": "is",
+     "word": "is",
+     "page": 1,
+     "key": false,
+     "start": 32.858,
+     "end": 32.983
+    },
+    {
+     "w": "an",
+     "word": "an",
+     "page": 1,
+     "key": false,
+     "start": 32.983,
+     "end": 33.096
+    },
+    {
+     "w": "interview.",
+     "word": "interview.",
+     "page": 1,
+     "key": true,
+     "start": 33.096,
+     "end": 33.756
+    }
+   ]
+  },
+  {
+   "text": "Two stops are a story.",
+   "start": 34.106,
+   "end": 35.542,
+   "words": [
+    {
+     "w": "Two",
+     "word": "Two",
+     "page": 0,
+     "key": false,
+     "start": 34.106,
+     "end": 34.273
+    },
+    {
+     "w": "stops",
+     "word": "stops",
+     "page": 0,
+     "key": false,
+     "start": 34.273,
+     "end": 34.698
+    },
+    {
+     "w": "are",
+     "word": "are",
+     "page": 1,
+     "key": false,
+     "start": 34.698,
+     "end": 34.811
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 34.811,
+     "end": 34.886
+    },
+    {
+     "w": "story.",
+     "word": "story.",
+     "page": 1,
+     "key": true,
+     "start": 34.886,
+     "end": 35.542
+    }
+   ]
+  },
+  {
+   "text": "Follow The Dating Lens for a new law every day.",
+   "start": 36.192,
+   "end": 39.048,
+   "words": [
+    {
+     "w": "Follow",
+     "word": "Follow",
+     "page": 0,
+     "key": false,
+     "start": 36.22,
+     "end": 36.545
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 1,
+     "key": true,
+     "start": 36.545,
+     "end": 36.683
+    },
+    {
+     "w": "Dating",
+     "word": "Dating",
+     "page": 1,
+     "key": true,
+     "start": 36.683,
+     "end": 37.158
+    },
+    {
+     "w": "Lens",
+     "word": "Lens",
+     "page": 1,
+     "key": true,
+     "start": 37.158,
+     "end": 37.57
+    },
+    {
+     "w": "for",
+     "word": "for",
+     "page": 2,
+     "key": false,
+     "start": 37.57,
+     "end": 37.683
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 37.683,
+     "end": 37.77
+    },
+    {
+     "w": "new",
+     "word": "new",
+     "page": 2,
+     "key": false,
+     "start": 37.77,
+     "end": 38.008
+    },
+    {
+     "w": "law",
+     "word": "law",
+     "page": 2,
+     "key": false,
+     "start": 38.008,
+     "end": 38.358
+    },
+    {
+     "w": "every",
+     "word": "every",
+     "page": 3,
+     "key": true,
+     "start": 38.358,
+     "end": 38.695
+    },
+    {
+     "w": "day.",
+     "word": "day.",
+     "page": 3,
+     "key": true,
+     "start": 38.695,
+     "end": 39.048
+    }
+   ]
+  }
+ ]
+}
