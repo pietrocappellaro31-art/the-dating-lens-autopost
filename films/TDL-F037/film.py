@@ -136,14 +136,14 @@ def bg1(c): cafe(c)
 def dr1(c, t):
     # she, at her table, already grinning at what's coming down the street
     chair(c, 1560, 690, -1); cafe_table(c, 1340, 700, True, t)
-    tease = t > T_NB - .3
-    fig(c, "her", 1560, 900, 1.05, t, legs="sit", arm="hips", arm2=((-46, 128), (-130, -60), 1, 1), k=eo(u(t, T_NB - .3, .35)), eyes="smug" if tease else "open", mouth="smirk" if tease else "smile", brow="cocky" if tease else "up", look=(-1, -.1), talk=False)
+    tease = t > w(0, 0) + .1
+    fig(c, "her", 1560, 900, 1.05, t, legs="sit", arm="hips", arm2=((-46, 128), (-130, -60), 1, 1), k=eo(u(t, w(0, 0) + .1, .35)), eyes="smug" if tease else "open", mouth="smirk" if tease else "smile", brow="cocky" if tease else "up", look=(-1, -.1), talk=False)
     # me, riding in high on the penny-farthing
-    x = key(t, [(0, 260.0), (T_NB - .2, 700.0)], lambda q: eo(q)); wob = 4 * osc(t, 1.6) * (t > T_GR) + 2 * osc(t, .8)
+    x = key(t, [(0, 430.0), (T_NB - .2, 720.0)], lambda q: eo(q)); wob = 4 * osc(t, 1.6) * (t > T_GR) + 2 * osc(t, .8)
     bike(c, x, 900, .7, x / (R_BIG * .7), t, rot=wob)
     shock = t > T_GR
     with at(c, x, 900, 1, wob): rider_fig(c, 0, 0, .7, t, eyes="wide" if shock else "happy", mouth="o" if shock else "grin", brow="up", look=(1, -.1) if not shock else (1, .2), talk=False)
-    bubble(c, "Nice bike,\ngrandpa.", 1520, 420, t, T_NB - .1, 52, tail=-120, cps=22)
+    bubble(c, "Nice bike,\ngrandpa.", 1520, 420, t, w(0, 0) + .05, 52, tail=-120, cps=16)
     pill(c, "TEASED", 700, 200, t, T_GR + .12, 60, hot=True, rot=-3)
     burst(c, 760, 330, t, T_GR + .05, 14, 220, .5, seed=3)
 S1 = Scene(0, bg1, dr1, [(0, (900, 540, 1.1, -1.2)), (T_NB, (1060, 520, 1.02, .6)), (T_GR, (900, 500, 1.08, 1.2)), (e(0) + .3, (900, 520, 1.12, -.6))], depth=.45, fg=lambda c, t: near_leaves(c, -40, 1200, 1.0, t))
@@ -181,23 +181,23 @@ def dr3(c, t):
     chair(c, 1560, 690, -1); cafe_table(c, 1340, 700, True, t)
     fig(c, "her", 1560, 900, 1.05, t, legs="sit", arm="hips", arm2="fold", k=eo(bored), eyes="open" if bored < .5 else "flat", mouth="smile" if bored < .3 else "flat", brow="up" if bored < .5 else "flat", look=(-1, 0) if bored < .6 else (-.2, -.8))
     pill(c, "VINTAGE", 1460, 200, t, tv, 50, rot=-3); pill(c, "A GIFT", 1520, 320, t, tg, 50, rot=3); pill(c, "MY KNEES", 1400, 440, t, tk, 54, hot=True, rot=-2)
-    counter(c, "ARGUMENTS", str(page), 340, 250, t, tv - .05, 100, bump=[tv, tg, tk][page - 1])
+    counter(c, "ARGUMENTS", str(page), 230, 160, t, tv - .05, 100, bump=[tv, tg, tk][page - 1])
 S3 = Scene(e(1) + .3, bg3, dr3, [(e(1) + .25, (860, 560, 1.12, -1.4)), (w(2, 1), (900, 520, 1.02, .8)), (w(2, 10), (1040, 520, 1.04, -.6)), (e(2) + .3, (1060, 530, 1.1, 1.0))], into="up", depth=.5)
 
 # ================================================================== 4. by slide four, she's asleep
 def bg4(c):
-    c.clear(col("#0B090D")); rr(c, 180, 120, 980, 600, 8, F(PAPER)); rr(c, 180, 120, 980, 600, 8, S(G5, 5)); line(c, 670, 60, 670, 120, S(G4, 6))
+    c.clear(col("#0B090D")); rr(c, 180, 180, 980, 540, 8, F(PAPER)); rr(c, 180, 180, 980, 540, 8, S(G5, 5)); line(c, 670, 120, 670, 180, S(G4, 6))
     c.drawRect(skia.Rect.MakeLTRB(-700, 900, 2700, 1700), F("#121015")); line(c, -700, 900, 2700, 900, S(G3, 5))
 def dr4(c, t):
     t0, tf, ta = S4.t0, w(3, 2), w(3, 4)
     n = 1 + min(3, int(3 * u(t, t0, tf - t0)))
-    text(c, f"SLIDE {n} / 37", 670, 200, 50, INK)
-    text(c, ["HISTORY", "THE GIFT", "THE SALE", "KNEE HEALTH"][n - 1], 670, 270, 40, WINE)
+    text(c, f"SLIDE {n} / 37", 670, 250, 50, INK)
+    text(c, ["HISTORY", "THE GIFT", "THE SALE", "KNEE HEALTH"][n - 1], 670, 312, 40, WINE)
     for i in range(5):
         h = [120, 190, 150, 260, 330][i] * (n / 4); rr(c, 330 + 150 * i, 640 - h, 90, h, 6, F(G3 if i < 4 else WINE))
     line(c, 300, 640, 1040, 640, S(INK, 5))
     # the projector on the table, its beam on the screen
-    c.drawPath(path([(1440, 640), (1170, 160), (1170, 700)]), F(IVORY, .06))
+    c.drawPath(path([(1440, 640), (1170, 200), (1170, 700)]), F(IVORY, .06))
     cafe_table(c, 1500, 720, False); rr(c, 1420, 620, 150, 90, 14, F(G3)); rr(c, 1420, 620, 150, 90, 14, S(IVORY, 4)); c.drawCircle(1430, 665, 30, F(GOLDHI))
     fig(c, "him", 470, 900, 1.0, t, arm="hips", arm2=((-46, 128), (120, -90), 1, 1), k=1, eyes="happy", mouth="grin", brow="up", look=(1, -.3), talk=t0 < t < e(3), hold=lambda c, q, x, y: pointer(c, q, x, y, -50) if q > 0 else None)
     # she sleeps on the table; the bike gives up too
@@ -256,7 +256,7 @@ def dr7(c, t):
     # she, small at the left edge of the frame, starting to crack up
     laugh = t > tw_ + .2
     fig(c, "her", 280, 900, .9, t, arm="hips", arm2=((-46, 128), (40, -60), 1, -1), k=eo(u(t, tw_ + .2, .3)), eyes="happy" if laugh else "open", mouth="grin" if laugh else "smile", brow="up", look=(1, -.1), headrot=6 * osc(t, 2.6) * laugh)
-    bubble(c, "This bike has\nseen two wars.", 1380, 340, t, tb - .08, 52, hot=True, tail=-140, cps=24)
+    bubble(c, "This bike has\nseen two wars.", 1380, 370, t, tb - .08, 46, hot=True, tail=-140, cps=24)
     pill(c, "STEP 2", 300, 200, t, t0 + .1, 56, hot=True, rot=-3)
     counter(c, "WARS", "2", 760, 240, t, tw_, 100, bump=tw_ + .05)
 S7 = Scene(e(5) + .3, bg7, dr7, [(e(5) + .25, (900, 540, 1.12, 1.4)), (w(6, 2), (1000, 520, 1.02, -.6)), (w(6, 6), (900, 520, 1.04, .8)), (e(6) + .3, (900, 530, 1.1, -.8))], into="up", depth=.5)
@@ -275,12 +275,12 @@ def dr8(c, t):
     look = (1, -.1); lk = dict(look=look, seed=0, talk=t0 < t < e(8))
     fig(c, "him", 760, 900, 1.08, t, arm="hips", arm2=((-46, 128), (140, -110), 1, 1), k=toss, eyes="smug", mouth="smirk" if t < tn else "grin", brow="cocky", hold=(lambda c, q_, x, y: ball(c, x + 10, y - 20) if q_ > 0 and t < tb - .1 else None), **lk)
     with head(c, 760, 900, 1.08, t, **lk): helmet(c, back(u(t, th - .05, .4)))
-    bubble(c, "Be nice, or I bring\nthe matching helmet.", 820, 330, t, tn - .08, 48, hot=True, tail=-40, cps=26)
-    pill(c, "STEP 3", 420, 200, t, t0 + .1, 56, hot=True, rot=-3)
+    bubble(c, "Be nice, or I bring\nthe matching helmet.", 800, 370, t, tn - .08, 44, hot=True, tail=170, cps=26)
+    pill(c, "STEP 3", 420, 200, t, t0 + .1, 56, hot=True, rot=-3, out=tn - .3)
     pill(c, "TOSS IT BACK", 1500, 220, t, tb, 48, rot=3, out=tn)
     burst(c, 760, 380, t, th + .05, 14, 220, .5, seed=8)
 S8 = Scene(e(6) + .3, bg1, dr8, [(e(6) + .25, (1060, 540, 1.1, -1.4)), (w(7, 4), (1100, 520, 1.0, .6)), (e(7) + .3, (1120, 520, 1.04, -.6))], into="whip", depth=.45)
-S8b = Scene(e(7) + .25, bg1, dr8, [(e(7) + .2, (900, 470, 1.32, 1.2)), (w(8, 7), (860, 440, 1.42, -.6)), (e(8) + .3, (860, 450, 1.48, .6))], into="up", depth=.45)
+S8b = Scene(e(7) + .25, bg1, dr8, [(e(7) + .2, (900, 500, 1.24, 1.2)), (w(8, 7), (860, 480, 1.3, -.6)), (e(8) + .3, (860, 490, 1.34, .6))], into="up", depth=.45)
 
 # ================================================================== 9. she laughs. then she adds to it: "with a monocle?"
 def bg9(c):
@@ -293,11 +293,11 @@ def dr9(c, t):
     with head(c, 640, 900, 1.15, t, **lk):
         helmet(c, 1); monocle(c, u(t, tm, .35) * 1.0, (1, -.1))
     fig(c, "her", 1260, 900, 1.15, t, arm="hips", arm2=((-46, 128), (-120, -70), 1, 1), k=eo(u(t, ta, .3)), eyes="happy", mouth="grin", brow="up", look=(-1, -.2), headrot=-6 * osc(t, 2.8) * (t < ta + .3) + 0, rot=-3 * osc(t, 2.8) * (t < ta))
-    bubble(c, "With a monocle?", 1240, 320, t, w(10, 0) - .08, 54, tail=-90, cps=22)
+    bubble(c, "With a monocle?", 1240, 335, t, w(10, 0) - .08, 54, tail=-90, cps=22)
     pill(c, "SHE PLAYS", 300, 220, t, ta, 56, hot=True, rot=-3)
     hearts(c, 960, 520, t, tl + .1)
     burst(c, 700, 380, t, tm + .05, 12, 180, .5, seed=9)
-S9 = Scene(e(8) + .35, bg9, dr9, [(e(8) + .3, (960, 560, 1.12, 1.6)), (w(9, 1), (1060, 520, 1.02, -.6)), (w(10, 2), (760, 500, 1.08, .8)), (e(10) + .3, (800, 510, 1.14, -.6))], into="lens", depth=.35)
+S9 = Scene(e(8) + .35, bg9, dr9, [(e(8) + .3, (960, 560, 1.06, 1.6)), (w(9, 1), (1060, 520, 1.02, -.6)), (w(10, 2), (760, 500, 1.08, .8)), (e(10) + .3, (800, 510, 1.14, -.6))], into="lens", depth=.35)
 
 # ================================================================== 10. now it's our joke
 def bg10(c):
@@ -339,7 +339,7 @@ def dr11(c, t):
     fig(c, "him", 1310, 900, 1.0, t, arm="fold", arm2="hips", k=0, eyes="happy" if fine else "open", mouth="grin" if fine else "smile", brow="up", look=(-.3, -.1), rot=-4, talk=e(12) < t < e(13))
     pill(c, "I'M FINE", 1440, 230, t, tf, 58, hot=True, rot=3)
     burst(c, 1310, 400, t, tf + .05, 14, 200, .5, seed=11)
-    line(c, 960, -500, 960, 1700, S(IVORY, 5))
+    line(c, 960, 150, 960, 1700, S(IVORY, 5))
 S11 = Scene(e(11) + .3, bg11, dr11, [(e(11) + .25, (700, 540, 1.1, 1.6)), (w(12, 3), (760, 520, 1.04, -.6)), (w(13, 0), (1200, 520, 1.04, .6)), (e(13) + .3, (1160, 520, 1.1, -.8))], into="whip", d=-1, depth=.4)
 
 # ================================================================== 12. don't defend the tease. agree, and make it bigger.
