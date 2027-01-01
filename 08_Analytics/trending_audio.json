@@ -2,7 +2,7 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2027-01-01T13:02:01+00:00",
+   "fetched_utc": "2027-01-01T17:01:41+00:00",
    "tracks": [
     {
      "audio_id": "1823943161243641",
@@ -405,101 +405,101 @@
      "source": "trending"
     },
     {
-     "audio_id": "24240820445613182",
-     "title": "Want Me Too",
-     "artist": "Julia Gartha",
+     "audio_id": "858009425724088",
+     "title": "Biswas",
+     "artist": "Somchanda Bhattacharya",
      "audio_type": "music",
-     "duration": 166.4,
+     "duration": 196.4,
      "is_ads_eligible": null,
      "rank": 41,
      "source": "trending"
     },
     {
-     "audio_id": "1585019126501747",
-     "title": "Dusty Record",
-     "artist": "Danny Peter Wolf",
+     "audio_id": "1368317635366404",
+     "title": "Mystery Machina",
+     "artist": "Auralux",
      "audio_type": "music",
-     "duration": 61.7,
+     "duration": 64.1,
      "is_ads_eligible": null,
      "rank": 42,
      "source": "trending"
     },
     {
-     "audio_id": "2910436472462822",
-     "title": "Mama's Meatballs",
-     "artist": "Giulio Cercato",
+     "audio_id": "890304085594053",
+     "title": "Ser Yo América Latina (Being Me Latin America) (feat. Ripoll Bro)",
+     "artist": "Last Jerónimo",
      "audio_type": "music",
-     "duration": 125.7,
+     "duration": 216.5,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "1357933949777776",
-     "title": "Dungeons And Dragons",
-     "artist": "Summer Islands",
+     "audio_id": "1904427700970831",
+     "title": "Haha (feat. Nikal Fieldz) (Instrumental)",
+     "artist": "ill Think in ink",
      "audio_type": "music",
-     "duration": 69.7,
+     "duration": 144.7,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "976388320867538",
-     "title": "I Love You But (بحبِك، بس)",
-     "artist": "Futch",
+     "audio_id": "905767703865645",
+     "title": "Workday 10s",
+     "artist": "Scott Dugdale",
      "audio_type": "music",
-     "duration": 213.0,
+     "duration": 10.1,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "840121230560886",
-     "title": "Scirocco",
-     "artist": "Global Genius",
+     "audio_id": "1262167058628047",
+     "title": "Titan",
+     "artist": "Chela Rivas",
      "audio_type": "music",
-     "duration": 168.2,
+     "duration": 145.2,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "2634273647006506",
-     "title": "Turn Back Time",
-     "artist": "Danny Peter Wolf",
+     "audio_id": "2008625336357636",
+     "title": "Sodalicious Remix (Melody The Superstar) (Instrumental)",
+     "artist": "Sleeping Lion",
      "audio_type": "music",
-     "duration": 63.3,
+     "duration": 174.9,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "7935044723212099",
-     "title": "Can't Forget Me (feat. Danelle Sandoval)",
-     "artist": "Giulio Cercato",
+     "audio_id": "1177540581037461",
+     "title": "Breathe In, Breathe Out",
+     "artist": "Julia Gartha",
      "audio_type": "music",
-     "duration": 167.8,
+     "duration": 143.0,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "8344195318938437",
-     "title": "Good Day",
-     "artist": "Alex Blue",
+     "audio_id": "923515477131739",
+     "title": "It's A Trap",
+     "artist": "Lightbox Music",
      "audio_type": "music",
-     "duration": 160.1,
+     "duration": 64.1,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "492594529822059",
-     "title": "Woke Up Like This (Reels Sound - Reactions)",
-     "artist": "Sugartapes",
+     "audio_id": "1358926618589772",
+     "title": "Reckoning",
+     "artist": "Cameron Rasmussen",
      "audio_type": "music",
-     "duration": 22.0,
+     "duration": 155.9,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -1077,6 +1077,30 @@
    "genres": []
   },
   "sugartapes": {
+   "known": 0,
+   "genres": []
+  },
+  "somchanda bhattacharya": {
+   "known": 0,
+   "genres": []
+  },
+  "last jerónimo": {
+   "known": 0,
+   "genres": []
+  },
+  "ill think in ink": {
+   "known": 0,
+   "genres": []
+  },
+  "scott dugdale": {
+   "known": 0,
+   "genres": []
+  },
+  "lightbox music": {
+   "known": 0,
+   "genres": []
+  },
+  "cameron rasmussen": {
    "known": 0,
    "genres": []
   }

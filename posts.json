@@ -2733,7 +2733,7 @@
       ],
       "cover": "films/TDL-F029/TDL-F029_cover.jpg",
       "caption_file": "build/captions/TDL-F029.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-30-TDL-F029",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2744,7 +2744,39 @@
         "caption": "c5e3a41049ba8e4810b43de1d0f86d9b74617b693eaa3d4543d5201d57521f27",
         "films/TDL-F029/TDL-F029_nobed.mp4": "c9b965d12cf11ccf3c8452e4227849b19b911785dd82bde00c883cdbd7758fcf"
       },
-      "nobed": "films/TDL-F029/TDL-F029_nobed.mp4"
+      "nobed": "films/TDL-F029/TDL-F029_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-01T17:01:41+00:00",
+      "container_id": "18131235463755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "1429941891605044",
+        "title": "I Lived",
+        "artist": "OneRepublic",
+        "audio_type": "music",
+        "duration": 234.9,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 8,
+        "genres": [
+          "alternative rock",
+          "cello rock",
+          "pop rock"
+        ],
+        "known": 64,
+        "tier": "trending",
+        "score": 0.8569,
+        "parts": {
+          "trend": 0.93,
+          "relevance": 0.68,
+          "emotion": 1.0,
+          "variety": 0.833
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-P002-v1-story",
