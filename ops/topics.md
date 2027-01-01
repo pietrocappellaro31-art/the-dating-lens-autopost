@@ -40,13 +40,15 @@ how to make her fall for you. Since 2026-12-30 each film is one law told in the 
 | 31 | TDL-F032 Law 31: Have a life she wants to join | Skip the tower of "hey" and "what are you doing"; build a week she'd want to join, send one photo and one line ("The wall won. Rematch, Saturday."), go anyway if she's busy | first LENS film, 2026-12-30 |
 | 32 | TDL-F033 Law 32: After the date, send one line | After the first date: skip the midnight essay (nine paragraphs, two apologies, one poem); send one moment you both laughed at ("Home safe? Still laughing about that waiter."), then one plan ("Round two, Thursday?") | approved 2026-12-31 |
 | 33 | TDL-F034 Law 33: Small things, often | To make her fall for you: skip the giant gesture (a band, a banner, ninety-nine roses on date two); remember her coffee ("Oat flat white, extra hot. Right?"), text before her big meeting ("Go get them. Tell me how it goes."), ask that night ("So? Did they clap?") | approved 2026-12-31 |
+| 34 | TDL-F035 Law 34: Say it slower | What to say in person: skip the double-speed ramble (nine jokes, two stories, zero breaths); half the speed, one idea, a pause before the point, eyes on hers, then the line slowly ("I've got a plan for Saturday. ... You're in it.") | approved 2027-01-01 |
+| 35 | TDL-F036 Law 35: Plan two stops | First date: skip the four-hour dinner; a drink for forty minutes, then "Let's walk. I know a place." and something to do two streets away (mini golf); new things done together bond people (Aron et al., 2000, couples, not first dates) | approved 2027-01-01 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
 - Moving from the app to a date: suggest one specific plan within a few days of good chat, and make it easy to say no.
 
 What to say, in person
-- Slow down your words: calm voice, pauses, eye contact read as confidence (partly used by Law 23, silence).
+- (Slow down your words: used by Law 34, 2027-01-01.)
 
 Building attraction ("how to make her fall for you")
 - Light physical intent shown respectfully, and always with her clear yes.

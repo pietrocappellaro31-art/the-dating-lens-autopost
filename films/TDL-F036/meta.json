@@ -102,7 +102,7 @@
     "#datingadvice",
     "#dateideas"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2027-01-01",
@@ -115,6 +115,11 @@
     {
       "date": "2027-01-01",
       "note": "round 2: the BAR sign moves in from the left edge (it was cut off on the cut into 'let's walk'). Round 1 render checked: 8.6 dB, new outdoor scene, card stretch on 'four-hour', cuts clean (four lens cuts)."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "approved after 2 review rounds of the GitHub render (real voice, 40.5 s, QC pass, nobed pass, voice 8.6 dB over the bed in the speech band). 14 scenes, four lens cuts, the jokes on me (the beard by dessert, the golf ball off the windmill onto my head). Study on screen with its caveat: Aron et al., 2000 (PubMed 10707334), couples in a lab, not first dates. Cover: minimal two pins, key word 'two'. src 707b810050f2"
     }
-  ]
+  ],
+  "approved_src_sha": "707b810050f2e1d629aaaf2fec906b6baedc46a17b85086da5cfc63bdc99290d"
 }

@@ -102,7 +102,7 @@
     "#datingadvice",
     "#flirtingtips"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2027-01-01",
@@ -115,6 +115,11 @@
     {
       "date": "2027-01-01",
       "note": "round 2: the 'Saturday?' word now stops by her ear, clear of the 'sorry, what?' bubble. Round 1 render checked: 9.2 dB, seating, bubbles and SURE fixed, cuts clean (three lens cuts)."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "approved after 2 review rounds of the GitHub render (real voice, 39.1 s, QC pass, nobed pass, voice 9.2 dB over the bed in the speech band). 12 scenes, three lens cuts, the jokes on me (the word storm, the pile of words to my knees, out of breath); the exact line shown and spoken slowly. No study cited. Cover: minimal snail, key word 'slower'. src 8e8c49a6a680"
     }
-  ]
+  ],
+  "approved_src_sha": "8e8c49a6a680992afe8568d2e4286127a7b9624a7a002a0cc312beb8685a191e"
 }
