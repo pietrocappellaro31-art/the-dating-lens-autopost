@@ -2699,7 +2699,7 @@
         "promos/TDL-P002/TDL-P002_6.jpg"
       ],
       "caption_file": "build/captions/TDL-P002.txt",
-      "status": "publish_pending",
+      "status": "published",
       "approval_id": "promo-gate-2026-12-31-TDL-P002",
       "ai_generated": true,
       "src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b",
@@ -2714,7 +2714,10 @@
       },
       "attempts": 1,
       "last_attempt_utc": "2027-01-01T15:01:40+00:00",
-      "container_id": "18131201947755953"
+      "container_id": "18131201947755953",
+      "published_id": "17948631603206119",
+      "published_at_utc": "2027-01-01T15:02:10+00:00",
+      "last_error": null
     },
     {
       "id": "TDL-F029-v1",
