@@ -2627,7 +2627,7 @@
       ],
       "cover": "films/TDL-F028/TDL-F028_cover.jpg",
       "caption_file": "build/captions/TDL-F028.txt",
-      "status": "publish_pending",
+      "status": "published",
       "approval_id": "claude-film-gate-2026-12-29-TDL-F028",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2676,7 +2676,10 @@
         },
         "audio_volume": 15,
         "video_volume": 100
-      }
+      },
+      "published_id": "17983551147173383",
+      "published_at_utc": "2027-01-01T13:03:17+00:00",
+      "last_error": null
     },
     {
       "id": "TDL-P002-v1-carousel",
