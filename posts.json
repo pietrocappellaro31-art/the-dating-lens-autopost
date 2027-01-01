@@ -2566,7 +2566,7 @@
       ],
       "cover": "films/TDL-F027/TDL-F027_cover.jpg",
       "caption_file": "build/captions/TDL-F027.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-29-TDL-F027",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2577,7 +2577,38 @@
         "caption": "216ff7ff2eeb8654c3dad6931e2afae28e891664d33b4f4c79f7665481af638b",
         "films/TDL-F027/TDL-F027_nobed.mp4": "776acf1aa612e15b5b27e47cc6cad843583610f885ad62fc5012bab711e5b994"
       },
-      "nobed": "films/TDL-F027/TDL-F027_nobed.mp4"
+      "nobed": "films/TDL-F027/TDL-F027_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-01T00:01:59+00:00",
+      "container_id": "18130983580755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "834026479668975",
+        "title": "Unstoppable",
+        "artist": "Sia",
+        "audio_type": "music",
+        "duration": 217.7,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 12,
+        "genres": [
+          "electropop",
+          "indie pop"
+        ],
+        "known": 82,
+        "tier": "trending",
+        "score": 0.8353,
+        "parts": {
+          "trend": 0.89,
+          "relevance": 0.807,
+          "emotion": 0.74,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F028-v1",
