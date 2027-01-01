@@ -2794,14 +2794,17 @@
         "promos/TDL-P002/TDL-P002_story.jpg"
       ],
       "caption_file": "build/captions/TDL-P002.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "promo-gate-2026-12-31-TDL-P002",
       "ai_generated": true,
       "src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b",
       "asset_hashes": {
         "promos/TDL-P002/TDL-P002_story.jpg": "c586d08ddc11fdf974a3c691991e197abbe7e8422e3c5f803225ceb76058703f",
         "caption": "be066e10bfcbfd7317ee47377cb8290a5e023207428c5f48473275500004a368"
-      }
+      },
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-01T22:02:01+00:00",
+      "container_id": "18131295184755953"
     },
     {
       "id": "TDL-F030-v1",
