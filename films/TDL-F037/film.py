@@ -181,7 +181,7 @@ def dr3(c, t):
     chair(c, 1560, 690, -1); cafe_table(c, 1340, 700, True, t)
     fig(c, "her", 1560, 900, 1.05, t, legs="sit", arm="hips", arm2="fold", k=eo(bored), eyes="open" if bored < .5 else "flat", mouth="smile" if bored < .3 else "flat", brow="up" if bored < .5 else "flat", look=(-1, 0) if bored < .6 else (-.2, -.8))
     pill(c, "VINTAGE", 1460, 200, t, tv, 50, rot=-3); pill(c, "A GIFT", 1520, 320, t, tg, 50, rot=3); pill(c, "MY KNEES", 1400, 440, t, tk, 54, hot=True, rot=-2)
-    counter(c, "ARGUMENTS", str(page), 230, 160, t, tv - .05, 100, bump=[tv, tg, tk][page - 1])
+    counter(c, "ARGUMENTS", str(page), 430, 150, t, tv - .05, 100, bump=[tv, tg, tk][page - 1])
 S3 = Scene(e(1) + .3, bg3, dr3, [(e(1) + .25, (860, 560, 1.12, -1.4)), (w(2, 1), (900, 520, 1.02, .8)), (w(2, 10), (1040, 520, 1.04, -.6)), (e(2) + .3, (1060, 530, 1.1, 1.0))], into="up", depth=.5)
 
 # ================================================================== 4. by slide four, she's asleep

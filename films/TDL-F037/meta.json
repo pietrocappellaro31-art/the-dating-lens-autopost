@@ -104,6 +104,10 @@
     {
       "date": "2027-01-01",
       "note": "round 1 review of the GitHub render (41.0 s, QC pass, nobed pass, voice 7.8 dB over the bed): the STEP 3 pill covered the helmet line's bubble (pill leaves, bubble moves right); her tease bubble now opens on 'She says' and I start fully in frame (a stronger first second); the ARGUMENTS counter moves off the flipchart. Also: bubbles in scenes 7, 8b and 9 sit lower so they never reach the meter, the projector screen and the split-screen line stay out from under it. timing.json copied from the media branch."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "round 2 review of the GitHub render (40.96 s, QC pass, nobed pass, 7.8 dB): open, helmet bubble and meter zone all clean now; the ARGUMENTS counter was cut off at the left edge when the camera leans in on 'knees', so it moves above the flipchart. New timing.json copied."
     }
   ]
 }

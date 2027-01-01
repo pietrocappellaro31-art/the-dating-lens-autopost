@@ -1,933 +1,933 @@
 {
  "voice": "am_michael",
  "speed": 0.96,
- "duration": 39.486,
+ "duration": 39.462,
  "lines": [
   {
    "text": "She says: nice bike, grandpa.",
    "start": 0.12,
-   "end": 2.19,
+   "end": 2.189,
    "words": [
     {
      "w": "She",
      "word": "She",
      "page": 0,
      "key": false,
-     "start": 0.154,
-     "end": 0.316
+     "start": 0.153,
+     "end": 0.315
     },
     {
      "w": "says:",
      "word": "says:",
      "page": 0,
      "key": false,
-     "start": 0.316,
-     "end": 0.729
+     "start": 0.315,
+     "end": 0.728
     },
     {
      "w": "nice",
      "word": "nice",
      "page": 1,
      "key": true,
-     "start": 0.779,
-     "end": 1.104
+     "start": 0.778,
+     "end": 1.103
     },
     {
      "w": "bike,",
      "word": "bike,",
      "page": 1,
      "key": true,
-     "start": 1.104,
-     "end": 1.379
+     "start": 1.103,
+     "end": 1.378
     },
     {
      "w": "grandpa.",
      "word": "grandpa.",
      "page": 2,
      "key": false,
-     "start": 1.429,
-     "end": 2.19
+     "start": 1.428,
+     "end": 2.189
     }
    ]
   },
   {
    "text": "If I wanted her laughing, I wouldn't defend it.",
-   "start": 2.74,
-   "end": 5.337,
+   "start": 2.739,
+   "end": 5.324,
    "words": [
     {
      "w": "If",
      "word": "If",
      "page": 0,
      "key": false,
-     "start": 2.74,
-     "end": 2.901
+     "start": 2.739,
+     "end": 2.888
     },
     {
      "w": "I",
      "word": "I",
      "page": 0,
      "key": false,
-     "start": 2.901,
-     "end": 3.051
+     "start": 2.888,
+     "end": 3.038
     },
     {
      "w": "wanted",
      "word": "wanted",
      "page": 0,
      "key": false,
-     "start": 3.051,
-     "end": 3.364
+     "start": 3.038,
+     "end": 3.351
     },
     {
      "w": "her",
      "word": "her",
      "page": 1,
      "key": false,
-     "start": 3.364,
-     "end": 3.501
+     "start": 3.351,
+     "end": 3.488
     },
     {
      "w": "laughing,",
      "word": "laughing,",
      "page": 1,
      "key": true,
-     "start": 3.501,
-     "end": 4.176
+     "start": 3.488,
+     "end": 4.163
     },
     {
      "w": "I",
      "word": "I",
      "page": 2,
      "key": false,
-     "start": 4.301,
-     "end": 4.451
+     "start": 4.288,
+     "end": 4.438
     },
     {
      "w": "wouldn't",
      "word": "wouldn't",
      "page": 2,
      "key": false,
-     "start": 4.451,
-     "end": 4.701
+     "start": 4.438,
+     "end": 4.688
     },
     {
      "w": "defend",
      "word": "defend",
      "page": 3,
      "key": true,
-     "start": 4.701,
-     "end": 5.151
+     "start": 4.688,
+     "end": 5.138
     },
     {
      "w": "it.",
      "word": "it.",
      "page": 3,
      "key": false,
-     "start": 5.151,
-     "end": 5.337
+     "start": 5.138,
+     "end": 5.324
     }
    ]
   },
   {
    "text": "It's vintage. It was a gift. It's good for my knees.",
-   "start": 5.837,
-   "end": 9.204,
+   "start": 5.824,
+   "end": 9.191,
    "words": [
     {
      "w": "It's",
      "word": "It's",
      "page": 0,
      "key": false,
-     "start": 5.837,
-     "end": 6.046
+     "start": 5.824,
+     "end": 6.033
     },
     {
      "w": "vintage.",
      "word": "vintage.",
      "page": 0,
      "key": true,
-     "start": 6.046,
-     "end": 6.608
+     "start": 6.033,
+     "end": 6.596
     },
     {
      "w": "It",
      "word": "It",
      "page": 1,
      "key": false,
-     "start": 6.684,
-     "end": 6.821
+     "start": 6.671,
+     "end": 6.808
     },
     {
      "w": "was",
      "word": "was",
      "page": 1,
      "key": false,
-     "start": 6.821,
-     "end": 6.946
+     "start": 6.808,
+     "end": 6.933
     },
     {
      "w": "a",
      "word": "a",
      "page": 1,
      "key": false,
-     "start": 6.946,
-     "end": 7.058
+     "start": 6.933,
+     "end": 7.046
     },
     {
      "w": "gift.",
      "word": "gift.",
      "page": 1,
      "key": true,
-     "start": 7.058,
-     "end": 7.684
+     "start": 7.046,
+     "end": 7.671
     },
     {
      "w": "It's",
      "word": "It's",
      "page": 2,
      "key": false,
-     "start": 7.808,
-     "end": 8.034
+     "start": 7.796,
+     "end": 8.021
     },
     {
      "w": "good",
      "word": "good",
      "page": 2,
      "key": false,
-     "start": 8.034,
-     "end": 8.258
+     "start": 8.021,
+     "end": 8.246
     },
     {
      "w": "for",
      "word": "for",
      "page": 3,
      "key": false,
-     "start": 8.258,
-     "end": 8.384
+     "start": 8.246,
+     "end": 8.371
     },
     {
      "w": "my",
      "word": "my",
      "page": 3,
      "key": false,
-     "start": 8.384,
-     "end": 8.584
+     "start": 8.371,
+     "end": 8.571
     },
     {
      "w": "knees.",
      "word": "knees.",
      "page": 3,
      "key": true,
-     "start": 8.584,
-     "end": 9.204
+     "start": 8.571,
+     "end": 9.191
     }
    ]
   },
   {
    "text": "By slide four, she's asleep.",
-   "start": 9.704,
-   "end": 11.45,
+   "start": 9.691,
+   "end": 11.428,
    "words": [
     {
      "w": "By",
      "word": "By",
      "page": 0,
      "key": false,
-     "start": 9.709,
-     "end": 9.896
+     "start": 9.691,
+     "end": 9.874
     },
     {
      "w": "slide",
      "word": "slide",
      "page": 0,
      "key": false,
-     "start": 9.896,
-     "end": 10.296
+     "start": 9.874,
+     "end": 10.274
     },
     {
      "w": "four,",
      "word": "four,",
      "page": 0,
      "key": true,
-     "start": 10.296,
-     "end": 10.609
+     "start": 10.274,
+     "end": 10.587
     },
     {
      "w": "she's",
      "word": "she's",
      "page": 1,
      "key": false,
-     "start": 10.659,
-     "end": 10.859
+     "start": 10.637,
+     "end": 10.837
     },
     {
      "w": "asleep.",
      "word": "asleep.",
      "page": 1,
      "key": true,
-     "start": 10.859,
-     "end": 11.45
+     "start": 10.837,
+     "end": 11.428
     }
    ]
   },
   {
    "text": "I'd agree, and make it bigger.",
-   "start": 12.05,
-   "end": 13.833,
+   "start": 12.028,
+   "end": 13.808,
    "words": [
     {
      "w": "I'd",
      "word": "I'd",
      "page": 0,
      "key": false,
-     "start": 12.05,
-     "end": 12.223
+     "start": 12.028,
+     "end": 12.2
     },
     {
      "w": "agree,",
      "word": "agree,",
      "page": 0,
      "key": true,
-     "start": 12.223,
-     "end": 12.748
+     "start": 12.2,
+     "end": 12.725
     },
     {
      "w": "and",
      "word": "and",
      "page": 1,
      "key": false,
-     "start": 12.823,
-     "end": 12.948
+     "start": 12.8,
+     "end": 12.925
     },
     {
      "w": "make",
      "word": "make",
      "page": 1,
      "key": false,
-     "start": 12.948,
-     "end": 13.16
+     "start": 12.925,
+     "end": 13.137
     },
     {
      "w": "it",
      "word": "it",
      "page": 1,
      "key": false,
-     "start": 13.16,
-     "end": 13.31
+     "start": 13.137,
+     "end": 13.287
     },
     {
      "w": "bigger.",
      "word": "bigger.",
      "page": 2,
      "key": true,
-     "start": 13.31,
-     "end": 13.833
+     "start": 13.287,
+     "end": 13.808
     }
    ]
   },
   {
    "text": "Step one: you're right.",
-   "start": 14.283,
-   "end": 15.623,
+   "start": 14.258,
+   "end": 15.597,
    "words": [
     {
      "w": "Step",
      "word": "Step",
      "page": 0,
      "key": false,
-     "start": 14.345,
-     "end": 14.62
+     "start": 14.319,
+     "end": 14.594
     },
     {
      "w": "one:",
      "word": "one:",
      "page": 0,
      "key": false,
-     "start": 14.62,
-     "end": 14.92
+     "start": 14.594,
+     "end": 14.894
     },
     {
      "w": "you're",
      "word": "you're",
      "page": 1,
      "key": true,
-     "start": 14.97,
-     "end": 15.17
+     "start": 14.944,
+     "end": 15.144
     },
     {
      "w": "right.",
      "word": "right.",
      "page": 1,
      "key": true,
-     "start": 15.17,
-     "end": 15.623
+     "start": 15.144,
+     "end": 15.597
     }
    ]
   },
   {
    "text": "Step two: this bike has seen two wars.",
-   "start": 16.023,
-   "end": 18.429,
+   "start": 15.997,
+   "end": 18.403,
    "words": [
     {
      "w": "Step",
      "word": "Step",
      "page": 0,
      "key": false,
-     "start": 16.051,
-     "end": 16.339
+     "start": 16.025,
+     "end": 16.313
     },
     {
      "w": "two:",
      "word": "two:",
      "page": 0,
      "key": false,
-     "start": 16.339,
-     "end": 16.651
+     "start": 16.313,
+     "end": 16.625
     },
     {
      "w": "this",
      "word": "this",
      "page": 1,
      "key": true,
-     "start": 16.726,
-     "end": 16.926
+     "start": 16.7,
+     "end": 16.9
     },
     {
      "w": "bike",
      "word": "bike",
      "page": 1,
      "key": true,
-     "start": 16.926,
-     "end": 17.164
+     "start": 16.9,
+     "end": 17.138
     },
     {
      "w": "has",
      "word": "has",
      "page": 2,
      "key": false,
-     "start": 17.164,
-     "end": 17.276
+     "start": 17.138,
+     "end": 17.25
     },
     {
      "w": "seen",
      "word": "seen",
      "page": 2,
      "key": false,
-     "start": 17.276,
-     "end": 17.539
+     "start": 17.25,
+     "end": 17.513
     },
     {
      "w": "two",
      "word": "two",
      "page": 3,
      "key": true,
-     "start": 17.539,
-     "end": 17.789
+     "start": 17.513,
+     "end": 17.763
     },
     {
      "w": "wars.",
      "word": "wars.",
      "page": 3,
      "key": true,
-     "start": 17.789,
-     "end": 18.429
+     "start": 17.763,
+     "end": 18.403
     }
    ]
   },
   {
    "text": "Step three: toss it back.",
-   "start": 18.879,
-   "end": 20.454,
+   "start": 18.853,
+   "end": 20.428,
    "words": [
     {
      "w": "Step",
      "word": "Step",
      "page": 0,
      "key": false,
-     "start": 18.916,
-     "end": 19.203
+     "start": 18.89,
+     "end": 19.177
     },
     {
      "w": "three:",
      "word": "three:",
      "page": 0,
      "key": false,
-     "start": 19.203,
-     "end": 19.516
+     "start": 19.177,
+     "end": 19.49
     },
     {
      "w": "toss",
      "word": "toss",
      "page": 1,
      "key": false,
-     "start": 19.566,
-     "end": 19.841
+     "start": 19.54,
+     "end": 19.815
     },
     {
      "w": "it",
      "word": "it",
      "page": 1,
      "key": false,
-     "start": 19.841,
-     "end": 19.966
+     "start": 19.815,
+     "end": 19.94
     },
     {
      "w": "back.",
      "word": "back.",
      "page": 1,
      "key": true,
-     "start": 19.966,
-     "end": 20.454
+     "start": 19.94,
+     "end": 20.428
     }
    ]
   },
   {
    "text": "Be nice, or I bring the matching helmet.",
-   "start": 20.754,
-   "end": 23.044,
+   "start": 20.728,
+   "end": 23.025,
    "words": [
     {
      "w": "Be",
      "word": "Be",
      "page": 0,
      "key": true,
-     "start": 20.754,
-     "end": 20.915
+     "start": 20.728,
+     "end": 20.889
     },
     {
      "w": "nice,",
      "word": "nice,",
      "page": 0,
      "key": true,
-     "start": 20.915,
-     "end": 21.44
+     "start": 20.889,
+     "end": 21.414
     },
     {
      "w": "or",
      "word": "or",
      "page": 1,
      "key": false,
-     "start": 21.515,
-     "end": 21.69
+     "start": 21.489,
+     "end": 21.664
     },
     {
      "w": "I",
      "word": "I",
      "page": 1,
      "key": false,
-     "start": 21.69,
-     "end": 21.84
+     "start": 21.664,
+     "end": 21.814
     },
     {
      "w": "bring",
      "word": "bring",
      "page": 1,
      "key": false,
-     "start": 21.84,
-     "end": 22.053
+     "start": 21.814,
+     "end": 22.027
     },
     {
      "w": "the",
      "word": "the",
      "page": 2,
      "key": false,
-     "start": 22.053,
-     "end": 22.14
+     "start": 22.027,
+     "end": 22.114
     },
     {
      "w": "matching",
      "word": "matching",
      "page": 2,
      "key": false,
-     "start": 22.14,
-     "end": 22.565
+     "start": 22.114,
+     "end": 22.539
     },
     {
      "w": "helmet.",
      "word": "helmet.",
      "page": 3,
      "key": true,
-     "start": 22.565,
-     "end": 23.044
+     "start": 22.539,
+     "end": 23.025
     }
    ]
   },
   {
    "text": "She laughs. Then she adds to it.",
-   "start": 23.594,
-   "end": 25.404,
+   "start": 23.575,
+   "end": 25.385,
    "words": [
     {
      "w": "She",
      "word": "She",
      "page": 0,
      "key": false,
-     "start": 23.635,
-     "end": 23.785
+     "start": 23.616,
+     "end": 23.766
     },
     {
      "w": "laughs.",
      "word": "laughs.",
      "page": 0,
      "key": true,
-     "start": 23.785,
-     "end": 24.26
+     "start": 23.766,
+     "end": 24.24
     },
     {
      "w": "Then",
      "word": "Then",
      "page": 1,
      "key": false,
-     "start": 24.297,
-     "end": 24.46
+     "start": 24.278,
+     "end": 24.44
     },
     {
      "w": "she",
      "word": "she",
      "page": 1,
      "key": false,
-     "start": 24.46,
-     "end": 24.635
+     "start": 24.44,
+     "end": 24.616
     },
     {
      "w": "adds",
      "word": "adds",
      "page": 2,
      "key": true,
-     "start": 24.635,
-     "end": 25.022
+     "start": 24.616,
+     "end": 25.003
     },
     {
      "w": "to",
      "word": "to",
      "page": 2,
      "key": false,
-     "start": 25.022,
-     "end": 25.21
+     "start": 25.003,
+     "end": 25.19
     },
     {
      "w": "it.",
      "word": "it.",
      "page": 2,
      "key": false,
-     "start": 25.21,
-     "end": 25.404
+     "start": 25.19,
+     "end": 25.385
     }
    ]
   },
   {
    "text": "With a monocle?",
-   "start": 25.754,
-   "end": 26.79,
+   "start": 25.735,
+   "end": 26.769,
    "words": [
     {
      "w": "With",
      "word": "With",
      "page": 0,
      "key": true,
-     "start": 25.77,
-     "end": 25.945
+     "start": 25.749,
+     "end": 25.924
     },
     {
      "w": "a",
      "word": "a",
      "page": 0,
      "key": true,
-     "start": 25.945,
-     "end": 26.057
+     "start": 25.924,
+     "end": 26.036
     },
     {
      "w": "monocle?",
      "word": "monocle?",
      "page": 0,
      "key": true,
-     "start": 26.057,
-     "end": 26.79
+     "start": 26.036,
+     "end": 26.769
     }
    ]
   },
   {
    "text": "Now it's our joke.",
-   "start": 27.29,
-   "end": 28.451,
+   "start": 27.269,
+   "end": 28.43,
    "words": [
     {
      "w": "Now",
      "word": "Now",
      "page": 0,
      "key": false,
-     "start": 27.357,
-     "end": 27.607
+     "start": 27.336,
+     "end": 27.586
     },
     {
      "w": "it's",
      "word": "it's",
      "page": 0,
      "key": false,
-     "start": 27.607,
-     "end": 27.769
+     "start": 27.586,
+     "end": 27.748
     },
     {
      "w": "our",
      "word": "our",
      "page": 1,
      "key": true,
-     "start": 27.769,
-     "end": 27.919
+     "start": 27.748,
+     "end": 27.898
     },
     {
      "w": "joke.",
      "word": "joke.",
      "page": 1,
      "key": false,
-     "start": 27.919,
-     "end": 28.451
+     "start": 27.898,
+     "end": 28.43
     }
    ]
   },
   {
    "text": "Defending says it hurt.",
-   "start": 29.001,
-   "end": 30.412,
+   "start": 28.98,
+   "end": 30.391,
    "words": [
     {
      "w": "Defending",
      "word": "Defending",
      "page": 0,
      "key": false,
-     "start": 29.01,
-     "end": 29.573
+     "start": 28.989,
+     "end": 29.552
     },
     {
      "w": "says",
      "word": "says",
      "page": 1,
      "key": false,
-     "start": 29.573,
-     "end": 29.835
+     "start": 29.552,
+     "end": 29.814
     },
     {
      "w": "it",
      "word": "it",
      "page": 1,
      "key": false,
-     "start": 29.835,
-     "end": 29.96
+     "start": 29.814,
+     "end": 29.939
     },
     {
      "w": "hurt.",
      "word": "hurt.",
      "page": 1,
      "key": true,
-     "start": 29.96,
-     "end": 30.412
+     "start": 29.939,
+     "end": 30.391
     }
    ]
   },
   {
    "text": "Agreeing says I'm fine.",
-   "start": 30.762,
-   "end": 32.246,
+   "start": 30.741,
+   "end": 32.225,
    "words": [
     {
      "w": "Agreeing",
      "word": "Agreeing",
      "page": 0,
      "key": false,
-     "start": 30.774,
-     "end": 31.274
+     "start": 30.754,
+     "end": 31.254
     },
     {
      "w": "says",
      "word": "says",
      "page": 1,
      "key": false,
-     "start": 31.274,
-     "end": 31.512
+     "start": 31.254,
+     "end": 31.491
     },
     {
      "w": "I'm",
      "word": "I'm",
      "page": 1,
      "key": false,
-     "start": 31.512,
-     "end": 31.724
+     "start": 31.491,
+     "end": 31.704
     },
     {
      "w": "fine.",
      "word": "fine.",
      "page": 1,
      "key": true,
-     "start": 31.724,
-     "end": 32.246
+     "start": 31.704,
+     "end": 32.225
     }
    ]
   },
   {
    "text": "Don't defend the tease. Agree, and make it bigger.",
-   "start": 32.796,
-   "end": 35.977,
+   "start": 32.775,
+   "end": 35.957,
    "words": [
     {
      "w": "Don't",
      "word": "Don't",
      "page": 0,
      "key": false,
-     "start": 32.809,
-     "end": 33.034
+     "start": 32.789,
+     "end": 33.014
     },
     {
      "w": "defend",
      "word": "defend",
      "page": 0,
      "key": false,
-     "start": 33.034,
-     "end": 33.397
+     "start": 33.014,
+     "end": 33.376
     },
     {
      "w": "the",
      "word": "the",
      "page": 1,
      "key": false,
-     "start": 33.397,
-     "end": 33.497
+     "start": 33.376,
+     "end": 33.476
     },
     {
      "w": "tease.",
      "word": "tease.",
      "page": 1,
      "key": true,
-     "start": 33.497,
-     "end": 34.259
+     "start": 33.476,
+     "end": 34.239
     },
     {
      "w": "Agree,",
      "word": "Agree,",
      "page": 2,
      "key": true,
-     "start": 34.397,
-     "end": 34.909
+     "start": 34.376,
+     "end": 34.889
     },
     {
      "w": "and",
      "word": "and",
      "page": 3,
      "key": false,
-     "start": 34.984,
-     "end": 35.109
+     "start": 34.964,
+     "end": 35.089
     },
     {
      "w": "make",
      "word": "make",
      "page": 3,
      "key": false,
-     "start": 35.109,
-     "end": 35.322
+     "start": 35.089,
+     "end": 35.301
     },
     {
      "w": "it",
      "word": "it",
      "page": 3,
      "key": false,
-     "start": 35.322,
-     "end": 35.472
+     "start": 35.301,
+     "end": 35.451
     },
     {
      "w": "bigger.",
      "word": "bigger.",
      "page": 3,
      "key": false,
-     "start": 35.472,
-     "end": 35.977
+     "start": 35.451,
+     "end": 35.957
     }
    ]
   },
   {
    "text": "Follow The Dating Lens for a new law every day.",
-   "start": 36.627,
-   "end": 39.486,
+   "start": 36.607,
+   "end": 39.462,
    "words": [
     {
      "w": "Follow",
      "word": "Follow",
      "page": 0,
      "key": false,
-     "start": 36.658,
-     "end": 36.984
+     "start": 36.635,
+     "end": 36.96
     },
     {
      "w": "The",
      "word": "The",
      "page": 1,
      "key": true,
-     "start": 36.984,
-     "end": 37.121
+     "start": 36.96,
+     "end": 37.097
     },
     {
      "w": "Dating",
      "word": "Dating",
      "page": 1,
      "key": true,
-     "start": 37.121,
-     "end": 37.596
+     "start": 37.097,
+     "end": 37.572
     },
     {
      "w": "Lens",
      "word": "Lens",
      "page": 1,
      "key": true,
-     "start": 37.596,
-     "end": 38.008
+     "start": 37.572,
+     "end": 37.985
     },
     {
      "w": "for",
      "word": "for",
      "page": 2,
      "key": false,
-     "start": 38.008,
-     "end": 38.121
+     "start": 37.985,
+     "end": 38.097
     },
     {
      "w": "a",
      "word": "a",
      "page": 2,
      "key": false,
-     "start": 38.121,
-     "end": 38.208
+     "start": 38.097,
+     "end": 38.185
     },
     {
      "w": "new",
      "word": "new",
      "page": 2,
      "key": false,
-     "start": 38.208,
-     "end": 38.446
+     "start": 38.185,
+     "end": 38.422
     },
     {
      "w": "law",
      "word": "law",
      "page": 2,
      "key": false,
-     "start": 38.446,
-     "end": 38.796
+     "start": 38.422,
+     "end": 38.772
     },
     {
      "w": "every",
      "word": "every",
      "page": 3,
      "key": true,
-     "start": 38.796,
-     "end": 39.134
+     "start": 38.772,
+     "end": 39.11
     },
     {
      "w": "day.",
      "word": "day.",
      "page": 3,
      "key": true,
-     "start": 39.134,
-     "end": 39.486
+     "start": 39.11,
+     "end": 39.462
     }
    ]
   }
