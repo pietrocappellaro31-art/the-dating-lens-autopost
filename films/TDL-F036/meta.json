@@ -1,0 +1,112 @@
+{
+  "id": "TDL-F036",
+  "version": 1,
+  "style": "lens",
+  "title": "Law 35: Plan two stops",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 35,
+  "logline": "If I wanted a first date she'd remember, I wouldn't book a four-hour dinner: three courses, two silences, one bill, and by dessert I have a beard. I'd plan two stops: a drink for forty minutes, then \"Let's walk. I know a place.\", mini golf two streets away, where I lose badly. Now we have inside jokes, one night feels like three dates, and the next morning she texts \"rematch?\". New things done together bond people (Aron et al., 2000, in couples, not first dates). SHE'LL REMEMBER IT falls with every course and climbs with every stop.",
+  "cover_title": "Law 35: Plan *two* stops",
+  "voice": "am_michael",
+  "voice_speed": 0.96,
+  "music_style": "dark_slowed",
+  "voiceover": [
+    {
+      "text": "If I wanted | a first date | she'd *remember,*",
+      "pause": 0.1
+    },
+    {
+      "text": "I wouldn't | book a *four-hour* | dinner.",
+      "pause": 0.5
+    },
+    {
+      "text": "Three courses. | Two *silences.* | One *bill.*",
+      "pause": 0.5
+    },
+    {
+      "text": "By dessert, | I had | a *beard.*",
+      "pause": 0.6
+    },
+    {
+      "text": "I'd plan | *two* stops.",
+      "pause": 0.45
+    },
+    {
+      "text": "Stop one: | a *drink.* | Forty minutes.",
+      "pause": 0.4
+    },
+    {
+      "text": "Then: | *let's walk.* | I know a place.",
+      "pause": 0.4
+    },
+    {
+      "text": "Stop two: | *mini golf,* | two streets away.",
+      "pause": 0.4
+    },
+    {
+      "text": "I *lose.* | Badly.",
+      "pause": 0.5
+    },
+    {
+      "text": "Now we have | *inside* jokes.",
+      "pause": 0.5
+    },
+    {
+      "text": "One night | feels like | *three* dates.",
+      "pause": 0.5
+    },
+    {
+      "text": "Next morning, | her text: | *rematch?*",
+      "pause": 0.55
+    },
+    {
+      "text": "New things, | done together, | *bond* people.",
+      "pause": 0.55
+    },
+    {
+      "text": "One long sit | is an *interview.*",
+      "pause": 0.35
+    },
+    {
+      "text": "Two stops | are a *story.*",
+      "pause": 0.65
+    },
+    {
+      "text": "Follow | *The Dating Lens* | for a new law | *every day.*",
+      "pause": 0.0
+    }
+  ],
+  "research": [
+    {
+      "cite": "Aron, A., Norman, C. C., Aron, E. N., McKenna, C., & Heyman, R. E. (2000). Couples' shared participation in novel and arousing activities and experienced relationship quality. Journal of Personality and Social Psychology, 78(2), 273-284.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10707334/",
+      "found": "Couples who did a novel, mildly arousing task together in the lab reported higher relationship quality afterwards than couples who did a mundane task.",
+      "caveat": "Studied existing couples in a lab, not first dates; on screen as 'Aron et al., 2000 · couples in a lab, not first dates'."
+    }
+  ],
+  "hook": "First date ideas: skip the four-hour dinner and plan two stops. A drink, then \"Let's walk. I know a place.\"",
+  "body": [
+    "One long dinner turns a first date into an interview. Start with a drink for forty minutes, then walk somewhere with something to do: mini golf, a market, a gallery.",
+    "Doing something new together gives you inside jokes, and one night feels like three dates. How to ask her out: name the first stop, and keep the second as a small surprise."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "first date ideas",
+    "how to ask her out",
+    "first date"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#firstdate",
+    "#datingadvice",
+    "#dateideas"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "note": "draft, LENS standard (from TDL-F032). Study verified by web search (PubMed 10707334): Aron et al., 2000, shown with its caveat (couples in a lab, not first dates)."
+    }
+  ]
+}
