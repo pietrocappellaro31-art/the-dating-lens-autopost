@@ -2963,6 +2963,60 @@
         "promos/TDL-P004/TDL-P004_story.jpg": "edd13a9988cd790e696980ade1bf6aa4b148e56563fb5563b630d0464ae7e145",
         "caption": "842f7195ece203e16b81fdd1b41fff47a9c3dccf347254b20e64c6c86f4aeddf"
       }
+    },
+    {
+      "id": "TDL-P005-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P005",
+      "title": "Four questions about your last dates",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-04T15:00:00Z",
+      "media": [
+        "promos/TDL-P005/TDL-P005_1.jpg",
+        "promos/TDL-P005/TDL-P005_2.jpg",
+        "promos/TDL-P005/TDL-P005_3.jpg",
+        "promos/TDL-P005/TDL-P005_4.jpg",
+        "promos/TDL-P005/TDL-P005_5.jpg",
+        "promos/TDL-P005/TDL-P005_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P005.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2027-01-01-TDL-P005",
+      "ai_generated": true,
+      "src_sha": "c50f9238801f658deb0bab8d4e6e7af928eb7211650cac07b2306d192999aa8c",
+      "asset_hashes": {
+        "promos/TDL-P005/TDL-P005_1.jpg": "e5a512d39e262e553eb7672b73d8a5de7938c00067ba1db728cccd09f2d341f4",
+        "promos/TDL-P005/TDL-P005_2.jpg": "b63098b1084f332ec419b8d11e99f04f75747a184c6a0f1972d9abb40812391d",
+        "promos/TDL-P005/TDL-P005_3.jpg": "57c92fba68b19fabf621eda4daa6d554d2b13a654bb867f00caa28f359d1dcaa",
+        "promos/TDL-P005/TDL-P005_4.jpg": "293f5a729717fb98d3001958f12017a7f8918572b1538291d6476e9ce829b59d",
+        "promos/TDL-P005/TDL-P005_5.jpg": "290cc4d893439d2ff5e521c0fb46bfc1be22729995d2b6d155b2672640988317",
+        "promos/TDL-P005/TDL-P005_6.jpg": "f46ef0b217e8247ddf4337b84a57912b409530cc859f9e92433fad797d8db1f4",
+        "caption": "f43de3d3ca65d979d9e5c77c7bcbfa6a1f0e9724f8628e8391218dc43e6d977e"
+      }
+    },
+    {
+      "id": "TDL-P005-v1-story",
+      "type": "story",
+      "content_id": "TDL-P005",
+      "title": "Four questions about your last dates",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-04T22:00:00Z",
+      "media": [
+        "promos/TDL-P005/TDL-P005_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P005.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2027-01-01-TDL-P005",
+      "ai_generated": true,
+      "src_sha": "c50f9238801f658deb0bab8d4e6e7af928eb7211650cac07b2306d192999aa8c",
+      "asset_hashes": {
+        "promos/TDL-P005/TDL-P005_story.jpg": "398c5830ac1027567bc970400a2855eda64749f3606a6a5d3975aac0e38d9fe1",
+        "caption": "f43de3d3ca65d979d9e5c77c7bcbfa6a1f0e9724f8628e8391218dc43e6d977e"
+      }
     }
   ]
 }
