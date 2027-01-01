@@ -170,7 +170,7 @@ def dr3(c, t):
         yy = 900 - dy * hgt * (1 - abs(dx) / 420); token(c, lab, X + 60 + dx, yy, 34, 1, r)
     # one word reaches her ear
     q = u(t, tl, .8)
-    if 0 < q < 1.0 or t > tl + .8: token(c, "Saturday?", lerp(X + 80, 1330, q), lerp(560, 340, q) - 80 * math.sin(math.pi * q), 36, 1)
+    if 0 < q < 1.0 or t > tl + .8: token(c, "Saturday?", lerp(X + 80, 1270, q), lerp(560, 470, q) - 80 * math.sin(math.pi * q), 36, 1)
     bubble(c, "sorry, what?", 1520, 420, t, ts - .05, 46, tail=-40, cps=26)
     pill(c, "SAID: 347 WORDS", 450, 360, t, tm, 44, rot=-3); pill(c, "HEARD: 1", 450, 450, t, tl, 50, hot=True, rot=2)
 S3 = Scene(e(2) + .3, bg3, dr3, [(e(2) + .25, (880, 650, 1.08, -1.4)), (w(3, 5), (960, 640, 1.02, .8)), (w(4, 2), (1060, 630, 1.04, -.6)), (e(4) + .3, (1080, 640, 1.08, 1.0))], into="up", depth=.5, fg=lambda c, t: near_leaves(c, 1990, 1220, .9, t, 1))

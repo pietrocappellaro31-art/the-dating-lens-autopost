@@ -111,6 +111,10 @@
     {
       "date": "2027-01-01",
       "note": "round 1 review of the GitHub render (39.1 s, QC pass, voice 7.3 dB over the bed): sitters sat ON the stools, so the stool seat now covers the hips with feet on the floor; the typed bubbles now keep pace with the voice; the NERVOUS cross no longer stays on SURE; scene 3's labels and bubble clear of the top edge; bed moved to key -3 for more room under the voice (MUSIC stays 1.10). timing.json copied from the media branch."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "round 2: the 'Saturday?' word now stops by her ear, clear of the 'sorry, what?' bubble. Round 1 render checked: 9.2 dB, seating, bubbles and SURE fixed, cuts clean (three lens cuts)."
     }
   ]
 }

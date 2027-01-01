@@ -1,12 +1,12 @@
 {
  "voice": "am_michael",
  "speed": 0.96,
- "duration": 37.578,
+ "duration": 37.581,
  "lines": [
   {
    "text": "If I wanted her to hang on my words,",
    "start": 0.12,
-   "end": 2.327,
+   "end": 2.328,
    "words": [
     {
      "w": "If",
@@ -78,13 +78,13 @@
      "page": 2,
      "key": false,
      "start": 1.674,
-     "end": 2.327
+     "end": 2.328
     }
    ]
   },
   {
    "text": "I wouldn't say them at double speed.",
-   "start": 2.427,
+   "start": 2.428,
    "end": 4.434,
    "words": [
     {
@@ -92,7 +92,7 @@
      "word": "I",
      "page": 0,
      "key": false,
-     "start": 2.427,
+     "start": 2.428,
      "end": 2.539
     },
     {
@@ -125,22 +125,22 @@
      "page": 2,
      "key": false,
      "start": 3.314,
-     "end": 3.476
+     "end": 3.477
     },
     {
      "w": "double",
      "word": "double",
      "page": 2,
      "key": true,
-     "start": 3.476,
-     "end": 3.851
+     "start": 3.477,
+     "end": 3.852
     },
     {
      "w": "speed.",
      "word": "speed.",
      "page": 2,
      "key": false,
-     "start": 3.851,
+     "start": 3.852,
      "end": 4.434
     }
    ]
@@ -148,7 +148,7 @@
   {
    "text": "Nine jokes, two stories, zero breaths.",
    "start": 4.934,
-   "end": 7.279,
+   "end": 7.28,
    "words": [
     {
      "w": "Nine",
@@ -196,13 +196,13 @@
      "page": 2,
      "key": false,
      "start": 6.693,
-     "end": 7.279
+     "end": 7.28
     }
    ]
   },
   {
    "text": "I said more. She heard less.",
-   "start": 7.779,
+   "start": 7.78,
    "end": 9.432,
    "words": [
     {
@@ -210,7 +210,7 @@
      "word": "I",
      "page": 0,
      "key": false,
-     "start": 7.779,
+     "start": 7.78,
      "end": 7.907
     },
     {
@@ -297,7 +297,7 @@
   {
    "text": "I'd slow down.",
    "start": 11.945,
-   "end": 13.026,
+   "end": 13.029,
    "words": [
     {
      "w": "I'd",
@@ -313,563 +313,563 @@
      "page": 0,
      "key": false,
      "start": 12.153,
-     "end": 12.49
+     "end": 12.491
     },
     {
      "w": "down.",
      "word": "down.",
      "page": 1,
      "key": true,
-     "start": 12.49,
-     "end": 13.026
+     "start": 12.491,
+     "end": 13.029
     }
    ]
   },
   {
    "text": "Half the speed. One idea.",
-   "start": 13.476,
-   "end": 15.331,
+   "start": 13.479,
+   "end": 15.338,
    "words": [
     {
      "w": "Half",
      "word": "Half",
      "page": 0,
      "key": false,
-     "start": 13.487,
-     "end": 13.737
+     "start": 13.494,
+     "end": 13.744
     },
     {
      "w": "the",
      "word": "the",
      "page": 0,
      "key": false,
-     "start": 13.737,
-     "end": 13.837
+     "start": 13.744,
+     "end": 13.844
     },
     {
      "w": "speed.",
      "word": "speed.",
      "page": 0,
      "key": false,
-     "start": 13.837,
-     "end": 14.362
+     "start": 13.844,
+     "end": 14.369
     },
     {
      "w": "One",
      "word": "One",
      "page": 1,
      "key": true,
-     "start": 14.475,
-     "end": 14.75
+     "start": 14.482,
+     "end": 14.757
     },
     {
      "w": "idea.",
      "word": "idea.",
      "page": 1,
      "key": false,
-     "start": 14.75,
-     "end": 15.331
+     "start": 14.757,
+     "end": 15.338
     }
    ]
   },
   {
    "text": "A pause before the point.",
-   "start": 15.681,
-   "end": 17.228,
+   "start": 15.688,
+   "end": 17.235,
    "words": [
     {
      "w": "A",
      "word": "A",
      "page": 0,
      "key": false,
-     "start": 15.697,
-     "end": 15.784
+     "start": 15.704,
+     "end": 15.792
     },
     {
      "w": "pause",
      "word": "pause",
      "page": 0,
      "key": true,
-     "start": 15.784,
-     "end": 16.247
+     "start": 15.792,
+     "end": 16.254
     },
     {
      "w": "before",
      "word": "before",
      "page": 1,
      "key": false,
-     "start": 16.247,
-     "end": 16.584
+     "start": 16.254,
+     "end": 16.592
     },
     {
      "w": "the",
      "word": "the",
      "page": 2,
      "key": false,
-     "start": 16.584,
-     "end": 16.697
+     "start": 16.592,
+     "end": 16.704
     },
     {
      "w": "point.",
      "word": "point.",
      "page": 2,
      "key": false,
-     "start": 16.697,
-     "end": 17.228
+     "start": 16.704,
+     "end": 17.235
     }
    ]
   },
   {
    "text": "Eyes on hers when it lands.",
-   "start": 17.578,
-   "end": 19.337,
+   "start": 17.585,
+   "end": 19.343,
    "words": [
     {
      "w": "Eyes",
      "word": "Eyes",
      "page": 0,
      "key": true,
-     "start": 17.592,
-     "end": 17.892
+     "start": 17.599,
+     "end": 17.899
     },
     {
      "w": "on",
      "word": "on",
      "page": 0,
      "key": false,
-     "start": 17.892,
-     "end": 18.117
+     "start": 17.899,
+     "end": 18.124
     },
     {
      "w": "hers",
      "word": "hers",
      "page": 0,
      "key": false,
-     "start": 18.117,
-     "end": 18.404
+     "start": 18.124,
+     "end": 18.412
     },
     {
      "w": "when",
      "word": "when",
      "page": 1,
      "key": false,
-     "start": 18.404,
-     "end": 18.529
+     "start": 18.412,
+     "end": 18.537
     },
     {
      "w": "it",
      "word": "it",
      "page": 1,
      "key": false,
-     "start": 18.529,
-     "end": 18.667
+     "start": 18.537,
+     "end": 18.674
     },
     {
      "w": "lands.",
      "word": "lands.",
      "page": 1,
      "key": false,
-     "start": 18.667,
-     "end": 19.337
+     "start": 18.674,
+     "end": 19.343
     }
    ]
   },
   {
    "text": "Then the line, slowly.",
-   "start": 19.737,
-   "end": 21.06,
+   "start": 19.743,
+   "end": 21.067,
    "words": [
     {
      "w": "Then",
      "word": "Then",
      "page": 0,
      "key": false,
-     "start": 19.755,
-     "end": 19.917
+     "start": 19.761,
+     "end": 19.924
     },
     {
      "w": "the",
      "word": "the",
      "page": 0,
      "key": false,
-     "start": 19.917,
-     "end": 20.03
+     "start": 19.924,
+     "end": 20.036
     },
     {
      "w": "line,",
      "word": "line,",
      "page": 0,
      "key": false,
-     "start": 20.03,
-     "end": 20.405
+     "start": 20.036,
+     "end": 20.411
     },
     {
      "w": "slowly.",
      "word": "slowly.",
      "page": 1,
      "key": true,
-     "start": 20.467,
-     "end": 21.06
+     "start": 20.474,
+     "end": 21.067
     }
    ]
   },
   {
    "text": "I've got a plan for Saturday.",
-   "start": 21.51,
-   "end": 23.265,
+   "start": 21.517,
+   "end": 23.271,
    "words": [
     {
      "w": "I've",
      "word": "I've",
      "page": 0,
      "key": false,
-     "start": 21.51,
-     "end": 21.647
+     "start": 21.517,
+     "end": 21.653
     },
     {
      "w": "got",
      "word": "got",
      "page": 0,
      "key": false,
-     "start": 21.647,
-     "end": 21.809
+     "start": 21.653,
+     "end": 21.816
     },
     {
      "w": "a",
      "word": "a",
      "page": 1,
      "key": false,
-     "start": 21.809,
-     "end": 21.909
+     "start": 21.816,
+     "end": 21.916
     },
     {
      "w": "plan",
      "word": "plan",
      "page": 1,
      "key": true,
-     "start": 21.909,
-     "end": 22.372
+     "start": 21.916,
+     "end": 22.378
     },
     {
      "w": "for",
      "word": "for",
      "page": 2,
      "key": false,
-     "start": 22.372,
-     "end": 22.534
+     "start": 22.378,
+     "end": 22.541
     },
     {
      "w": "Saturday.",
      "word": "Saturday.",
      "page": 2,
      "key": false,
-     "start": 22.534,
-     "end": 23.265
+     "start": 22.541,
+     "end": 23.271
     }
    ]
   },
   {
    "text": "You're in it.",
-   "start": 24.065,
-   "end": 24.901,
+   "start": 24.071,
+   "end": 24.907,
    "words": [
     {
      "w": "You're",
      "word": "You're",
      "page": 0,
      "key": false,
-     "start": 24.126,
-     "end": 24.364
+     "start": 24.133,
+     "end": 24.371
     },
     {
      "w": "in",
      "word": "in",
      "page": 1,
      "key": true,
-     "start": 24.364,
-     "end": 24.564
+     "start": 24.371,
+     "end": 24.571
     },
     {
      "w": "it.",
      "word": "it.",
      "page": 1,
      "key": false,
-     "start": 24.564,
-     "end": 24.901
+     "start": 24.571,
+     "end": 24.907
     }
    ]
   },
   {
    "text": "She leans in.",
-   "start": 25.451,
-   "end": 26.434,
+   "start": 25.457,
+   "end": 26.442,
    "words": [
     {
      "w": "She",
      "word": "She",
      "page": 0,
      "key": false,
-     "start": 25.514,
-     "end": 25.664
+     "start": 25.521,
+     "end": 25.671
     },
     {
      "w": "leans",
      "word": "leans",
      "page": 0,
      "key": true,
-     "start": 25.664,
-     "end": 26.039
+     "start": 25.671,
+     "end": 26.046
     },
     {
      "w": "in.",
      "word": "in.",
      "page": 0,
      "key": false,
-     "start": 26.039,
-     "end": 26.434
+     "start": 26.046,
+     "end": 26.442
     }
    ]
   },
   {
    "text": "Saturday? I'm in.",
-   "start": 26.734,
-   "end": 27.906,
+   "start": 26.742,
+   "end": 27.911,
    "words": [
     {
      "w": "Saturday?",
      "word": "Saturday?",
      "page": 0,
      "key": false,
-     "start": 26.815,
-     "end": 27.265
+     "start": 26.82,
+     "end": 27.27
     },
     {
      "w": "I'm",
      "word": "I'm",
      "page": 1,
      "key": false,
-     "start": 27.315,
-     "end": 27.54
+     "start": 27.32,
+     "end": 27.545
     },
     {
      "w": "in.",
      "word": "in.",
      "page": 1,
      "key": true,
-     "start": 27.54,
-     "end": 27.906
+     "start": 27.545,
+     "end": 27.911
     }
    ]
   },
   {
    "text": "Same plan. This time she heard it.",
-   "start": 28.406,
-   "end": 30.638,
+   "start": 28.411,
+   "end": 30.643,
    "words": [
     {
      "w": "Same",
      "word": "Same",
      "page": 0,
      "key": false,
-     "start": 28.475,
-     "end": 28.762
+     "start": 28.48,
+     "end": 28.767
     },
     {
      "w": "plan.",
      "word": "plan.",
      "page": 0,
      "key": true,
-     "start": 28.762,
-     "end": 29.4
+     "start": 28.767,
+     "end": 29.405
     },
     {
      "w": "This",
      "word": "This",
      "page": 1,
      "key": false,
-     "start": 29.525,
-     "end": 29.725
+     "start": 29.53,
+     "end": 29.73
     },
     {
      "w": "time",
      "word": "time",
      "page": 1,
      "key": false,
-     "start": 29.725,
-     "end": 30.05
+     "start": 29.73,
+     "end": 30.055
     },
     {
      "w": "she",
      "word": "she",
      "page": 2,
      "key": false,
-     "start": 30.05,
-     "end": 30.2
+     "start": 30.055,
+     "end": 30.205
     },
     {
      "w": "heard",
      "word": "heard",
      "page": 2,
      "key": true,
-     "start": 30.2,
-     "end": 30.45
+     "start": 30.205,
+     "end": 30.455
     },
     {
      "w": "it.",
      "word": "it.",
      "page": 2,
      "key": false,
-     "start": 30.45,
-     "end": 30.638
+     "start": 30.455,
+     "end": 30.643
     }
    ]
   },
   {
    "text": "Rushed sounds nervous.",
-   "start": 31.238,
-   "end": 32.591,
+   "start": 31.243,
+   "end": 32.596,
    "words": [
     {
      "w": "Rushed",
      "word": "Rushed",
      "page": 0,
      "key": true,
-     "start": 31.287,
-     "end": 31.575
+     "start": 31.293,
+     "end": 31.58
     },
     {
      "w": "sounds",
      "word": "sounds",
      "page": 1,
      "key": false,
-     "start": 31.575,
-     "end": 31.987
+     "start": 31.58,
+     "end": 31.993
     },
     {
      "w": "nervous.",
      "word": "nervous.",
      "page": 1,
      "key": false,
-     "start": 31.987,
-     "end": 32.591
+     "start": 31.993,
+     "end": 32.596
     }
    ]
   },
   {
    "text": "Slow sounds sure.",
-   "start": 32.941,
-   "end": 34.061,
+   "start": 32.946,
+   "end": 34.067,
    "words": [
     {
      "w": "Slow",
      "word": "Slow",
      "page": 0,
      "key": true,
-     "start": 33.005,
-     "end": 33.28
+     "start": 33.01,
+     "end": 33.285
     },
     {
      "w": "sounds",
      "word": "sounds",
      "page": 1,
      "key": false,
-     "start": 33.28,
-     "end": 33.593
+     "start": 33.285,
+     "end": 33.597
     },
     {
      "w": "sure.",
      "word": "sure.",
      "page": 1,
      "key": false,
-     "start": 33.593,
-     "end": 34.061
+     "start": 33.597,
+     "end": 34.067
     }
    ]
   },
   {
    "text": "Follow The Dating Lens for a new law every day.",
-   "start": 34.711,
-   "end": 37.578,
+   "start": 34.717,
+   "end": 37.581,
    "words": [
     {
      "w": "Follow",
      "word": "Follow",
      "page": 0,
      "key": false,
-     "start": 34.742,
-     "end": 35.067
+     "start": 34.745,
+     "end": 35.07
     },
     {
      "w": "The",
      "word": "The",
      "page": 1,
      "key": true,
-     "start": 35.067,
-     "end": 35.204
+     "start": 35.07,
+     "end": 35.208
     },
     {
      "w": "Dating",
      "word": "Dating",
      "page": 1,
      "key": true,
-     "start": 35.204,
-     "end": 35.68
+     "start": 35.208,
+     "end": 35.683
     },
     {
      "w": "Lens",
      "word": "Lens",
      "page": 1,
      "key": true,
-     "start": 35.68,
-     "end": 36.092
+     "start": 35.683,
+     "end": 36.095
     },
     {
      "w": "for",
      "word": "for",
      "page": 2,
      "key": false,
-     "start": 36.092,
-     "end": 36.204
+     "start": 36.095,
+     "end": 36.208
     },
     {
      "w": "a",
      "word": "a",
      "page": 2,
      "key": false,
-     "start": 36.204,
-     "end": 36.292
+     "start": 36.208,
+     "end": 36.295
     },
     {
      "w": "new",
      "word": "new",
      "page": 2,
      "key": false,
-     "start": 36.292,
-     "end": 36.53
+     "start": 36.295,
+     "end": 36.533
     },
     {
      "w": "law",
      "word": "law",
      "page": 2,
      "key": false,
-     "start": 36.53,
-     "end": 36.88
+     "start": 36.533,
+     "end": 36.883
     },
     {
      "w": "every",
      "word": "every",
      "page": 3,
      "key": true,
-     "start": 36.88,
-     "end": 37.217
+     "start": 36.883,
+     "end": 37.22
     },
     {
      "w": "day.",
      "word": "day.",
      "page": 3,
      "key": true,
-     "start": 37.217,
-     "end": 37.578
+     "start": 37.22,
+     "end": 37.581
     }
    ]
   }

@@ -111,6 +111,10 @@
     {
       "date": "2027-01-01",
       "note": "round 1 review of the GitHub render (40.5 s, QC pass, voice 8.6 dB over the bed): 'let's walk' moves outside under the bar's awning (it looked like the same bar as stop one); the booking card is on screen from the first frame and stretches to 11 PM on 'four-hour' (a stronger first two seconds); the 4 HOURS and FIRST DATE labels move off my head. timing.json copied from the media branch."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "round 2: the BAR sign moves in from the left edge (it was cut off on the cut into 'let's walk'). Round 1 render checked: 8.6 dB, new outdoor scene, card stretch on 'four-hour', cuts clean (four lens cuts)."
     }
   ]
 }
