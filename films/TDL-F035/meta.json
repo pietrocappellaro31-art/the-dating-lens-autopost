@@ -1,0 +1,112 @@
+{
+  "id": "TDL-F035",
+  "version": 1,
+  "style": "lens",
+  "title": "Law 34: Say it slower",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 34,
+  "logline": "If I wanted her to hang on my words, I wouldn't say them at double speed: nine jokes, two stories, zero breaths, and the words pile up to my knees while she asks \"sorry, what?\". I'd slow down: half the speed, one idea, a pause before the point, eyes on hers when it lands (\"I've got a plan for Saturday. ... You're in it.\"). She leans in: \"Saturday? I'm in.\" HER ATTENTION falls with every rushed word and climbs with every slow one.",
+  "cover_title": "Law 34: Say it *slower*",
+  "voice": "am_michael",
+  "voice_speed": 0.96,
+  "music_style": "dark_slowed",
+  "voiceover": [
+    {
+      "text": "If I wanted her | to *hang* | on my words,",
+      "pause": 0.1
+    },
+    {
+      "text": "I wouldn't | say them | at *double* speed.",
+      "pause": 0.5
+    },
+    {
+      "text": "*Nine* jokes, | two stories, | *zero* breaths.",
+      "pause": 0.5
+    },
+    {
+      "text": "I said *more.* | She heard | *less.*",
+      "pause": 0.45
+    },
+    {
+      "text": "Her answer? | *Sorry,* what?",
+      "pause": 0.6
+    },
+    {
+      "text": "I'd slow | *down.*",
+      "pause": 0.45
+    },
+    {
+      "text": "Half the speed. | *One* idea.",
+      "pause": 0.35
+    },
+    {
+      "text": "A *pause* | before | the point.",
+      "pause": 0.35
+    },
+    {
+      "text": "*Eyes* on hers | when it lands.",
+      "pause": 0.4
+    },
+    {
+      "text": "Then the line, | *slowly.*",
+      "pause": 0.45
+    },
+    {
+      "text": "I've got | a *plan* | for Saturday.",
+      "pause": 0.8
+    },
+    {
+      "text": "You're | *in* it.",
+      "pause": 0.55
+    },
+    {
+      "text": "She *leans* in.",
+      "pause": 0.3
+    },
+    {
+      "text": "Saturday? | I'm *in.*",
+      "pause": 0.5
+    },
+    {
+      "text": "Same *plan.* | This time | she *heard* it.",
+      "pause": 0.6
+    },
+    {
+      "text": "*Rushed* | sounds nervous.",
+      "pause": 0.35
+    },
+    {
+      "text": "*Slow* | sounds sure.",
+      "pause": 0.65
+    },
+    {
+      "text": "Follow | *The Dating Lens* | for a new law | *every day.*",
+      "pause": 0.0
+    }
+  ],
+  "hook": "What to say to sound confident with her: say it slower. Half the speed, one idea, a pause before the point.",
+  "body": [
+    "Nerves make us talk fast: nine jokes, two stories, zero breaths, and she catches none of it. Slow down, pick one idea, and pause before the point.",
+    "Look at her when it lands: \"I've got a plan for Saturday. ... You're in it.\" A calm voice reads as confidence, and that is how you build attraction."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to say",
+    "sound confident",
+    "build attraction"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#confidence",
+    "#datingadvice",
+    "#flirtingtips"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "note": "draft, LENS standard (from TDL-F032). No study cited: practical advice (speech-rate studies are mixed, so none is claimed)."
+    }
+  ]
+}
