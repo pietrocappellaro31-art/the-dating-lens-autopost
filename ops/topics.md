@@ -42,6 +42,7 @@ how to make her fall for you. Since 2026-12-30 each film is one law told in the 
 | 33 | TDL-F034 Law 33: Small things, often | To make her fall for you: skip the giant gesture (a band, a banner, ninety-nine roses on date two); remember her coffee ("Oat flat white, extra hot. Right?"), text before her big meeting ("Go get them. Tell me how it goes."), ask that night ("So? Did they clap?") | approved 2026-12-31 |
 | 34 | TDL-F035 Law 34: Say it slower | What to say in person: skip the double-speed ramble (nine jokes, two stories, zero breaths); half the speed, one idea, a pause before the point, eyes on hers, then the line slowly ("I've got a plan for Saturday. ... You're in it.") | approved 2027-01-01 |
 | 35 | TDL-F036 Law 35: Plan two stops | First date: skip the four-hour dinner; a drink for forty minutes, then "Let's walk. I know a place." and something to do two streets away (mini golf); new things done together bond people (Aron et al., 2000, couples, not first dates) | approved 2027-01-01 |
+| 36 | TDL-F037 Law 36: Agree and exaggerate | She teases you ("Nice bike, grandpa."): skip the defence (vintage, a gift, good for my knees); agree ("You're right."), make it bigger ("This bike has seen two wars."), toss it back ("Be nice, or I bring the matching helmet.") | approved 2027-01-01 |
 
 ## Bank (pick, then move to Used)
 Texting and replies

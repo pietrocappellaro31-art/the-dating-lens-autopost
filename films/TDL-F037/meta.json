@@ -95,7 +95,7 @@
     "#datingadvice",
     "#flirtingtips"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2027-01-01",
@@ -108,6 +108,11 @@
     {
       "date": "2027-01-01",
       "note": "round 2 review of the GitHub render (40.96 s, QC pass, nobed pass, 7.8 dB): open, helmet bubble and meter zone all clean now; the ARGUMENTS counter was cut off at the left edge when the camera leans in on 'knees', so it moves above the flipchart. New timing.json copied."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "approved after 3 review rounds of the GitHub render (real voice, 40.99 s, QC pass, nobed pass, voice 7.8 dB over the bed in the speech band). 14 scenes, three lens cuts plus whip, up and zoom; the jokes are on me (the slideshow for my penny-farthing, she falls asleep, the bike slumps too; then the helmet and the monocle). Meter HER SMILE falls with each argument and climbs with each step. Captions and meter never covered. Cover: minimal megaphone, key word 'exaggerate'. src fbe8780a9c2e"
     }
-  ]
+  ],
+  "approved_src_sha": "fbe8780a9c2e89e85dd619e358cdd467ed8064a5ad3a52430d967a53b6dc347f"
 }
