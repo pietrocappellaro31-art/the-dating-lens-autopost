@@ -101,9 +101,18 @@ def two_pins(c, g, k):
     pin_(-170, 280, 1.15, k); pin_(170, -60, 1.15, GOLD)
 
 
+def megaphone(c, g, k):
+    """a megaphone and its sound getting bigger: agree and exaggerate"""
+    with at(c, -40, 20, 1, -10):
+        c.drawPath(path([(-150, -70), (130, -230), (130, 230), (-150, 70)]), F(GOLD)); c.drawOval(R(95, -232, 165, 232), F(L.mix(GOLD, "#000000", .35)))
+        rr(c, -250, -80, 110, 160, 26, F(k)); rr(c, -215, 50, 58, 150, 18, F(k))
+        for i, r in enumerate((90, 150, 210)):
+            c.drawArc(R(150 + r - 80 - r, -r, 150 + r + r - 80, r), -40, 80, False, S(k if i % 2 else GOLD, 22))
+
+
 OBJECTS = {25: (photo, "detail"), 26: (spool, "thread"), 27: (rosette, "compliment"), 28: (wet_floor, "slip"), 29: (wink, "wink"),
            30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one"),
-           33: (coffee, "small"), 34: (snail, "slower"), 35: (two_pins, "two")}               # law: (drawing, the word in colour)
+           33: (coffee, "small"), 34: (snail, "slower"), 35: (two_pins, "two"), 36: (megaphone, "exaggerate")}               # law: (drawing, the word in colour)
 
 
 def rows(ws, z, maxw):
