@@ -82,9 +82,28 @@ def coffee(c, g, k):
             p = skia.Path(); x0 = q * 52; p.moveTo(x0, -300); p.cubicTo(x0 - 50, -350, x0 + 50, -400, x0, -450); c.drawPath(p, S(GOLD, 22))
 
 
+def snail(c, g, k):
+    """a snail: say it slower"""
+    with at(c, 0, 60):
+        p = skia.Path(); p.moveTo(-290, 200); p.lineTo(210, 200); p.cubicTo(270, 200, 300, 150, 290, 60); p.lineTo(250, -70); p.cubicTo(240, -110, 200, -110, 196, -70); p.lineTo(200, 60); p.cubicTo(200, 110, 160, 130, 120, 130); p.lineTo(-250, 130); p.cubicTo(-290, 130, -310, 200, -290, 200); p.close(); c.drawPath(p, F(k))
+        for x0, y0 in ((218, -150), (262, -120)): line(c, x0 - 4, y0 + 60, x0, y0, S(k, 14)); c.drawCircle(x0, y0, 18, F(k))
+        c.drawCircle(-20, -40, 190, F(GOLD)); p = skia.Path(); p.moveTo(-20, -40)
+        for i in range(60): a = i * .22; r = 6 + i * 2.7; p.lineTo(-20 + r * math.cos(a), -40 + r * math.sin(a))
+        c.drawPath(p, S(L.mix(GOLD, "#000000", .35), 16))
+
+
+def two_pins(c, g, k):
+    """two map pins and the dotted way between them: plan two stops"""
+    def pin_(x, y, s, col):
+        with at(c, x, y, s):
+            p = skia.Path(); p.moveTo(0, 0); p.cubicTo(-40, -70, -80, -100, -80, -150); p.cubicTo(-80, -200, -44, -230, 0, -230); p.cubicTo(44, -230, 80, -200, 80, -150); p.cubicTo(80, -100, 40, -70, 0, 0); p.close(); c.drawPath(p, F(col)); c.drawCircle(0, -150, 32, F(g))
+    for i in range(9): q = i / 8; c.drawCircle(-170 + 340 * q, 230 - 330 * q - 110 * math.sin(math.pi * q), 14, F(k))
+    pin_(-170, 280, 1.15, k); pin_(170, -60, 1.15, GOLD)
+
+
 OBJECTS = {25: (photo, "detail"), 26: (spool, "thread"), 27: (rosette, "compliment"), 28: (wet_floor, "slip"), 29: (wink, "wink"),
            30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one"),
-           33: (coffee, "small")}               # law: (drawing, the word in colour)
+           33: (coffee, "small"), 34: (snail, "slower"), 35: (two_pins, "two")}               # law: (drawing, the word in colour)
 
 
 def rows(ws, z, maxw):
