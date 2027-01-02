@@ -1,0 +1,97 @@
+{
+  "id": "TDL-F039",
+  "version": 1,
+  "style": "lens",
+  "title": "Law 38: Cut the haha",
+  "series": "Premium Film",
+  "kind": "practical_guidance",
+  "law": 38,
+  "logline": "What to text when you ask her out. If I wanted a yes, I wouldn't hedge it: \"Drinks sometime? haha no pressure lol\", then three more hahas to be safe; I'm asking her out in bubble wrap. I'd mean it and say it plainly: one plan (ramen on Fifth), one time (Thursday, eight), no haha, a full stop. \"Ramen on Fifth, Thursday at eight? I'd love to see you.\" She answers in a minute: yes. HER INTEREST falls with every hedge and climbs with every plain step.",
+  "cover_title": "Law 38: Cut the *haha*",
+  "voice": "am_michael",
+  "voice_speed": 0.96,
+  "music_style": "dark_slowed",
+  "voiceover": [
+    {
+      "text": "What to text | when you | *ask her out.*",
+      "pause": 0.5
+    },
+    {
+      "text": "If I wanted | a *yes,* | I wouldn't | *hedge* it.",
+      "pause": 0.5
+    },
+    {
+      "text": "Drinks sometime? | *haha* | no *pressure* | *lol.*",
+      "pause": 0.5
+    },
+    {
+      "text": "Then *three* | more hahas, | to be *safe.*",
+      "pause": 0.5
+    },
+    {
+      "text": "I'm asking her out | in *bubble wrap.*",
+      "pause": 0.6
+    },
+    {
+      "text": "I'd *mean* it, | and say it | *plainly.*",
+      "pause": 0.45
+    },
+    {
+      "text": "Step one: | *one* plan. | *Ramen* | on Fifth.",
+      "pause": 0.4
+    },
+    {
+      "text": "Step two: | *one* time. | *Thursday,* | *eight.*",
+      "pause": 0.4
+    },
+    {
+      "text": "Step three: | no haha. | A *full stop.*",
+      "pause": 0.45
+    },
+    {
+      "text": "*Ramen* on Fifth, | Thursday at *eight?* | I'd love | to *see* you.",
+      "pause": 0.55
+    },
+    {
+      "text": "She answers | in a *minute.* | *Yes!* | I'm *starving.*",
+      "pause": 0.55
+    },
+    {
+      "text": "A plain ask | sounds *sure.* | A *haha* | sounds *scared.*",
+      "pause": 0.55
+    },
+    {
+      "text": "Cut the *haha.* | Ask like | you *mean* it.",
+      "pause": 0.65
+    },
+    {
+      "text": "Follow | *The Dating Lens* | for a new law | *every day.*",
+      "pause": 0.0
+    }
+  ],
+  "research": [],
+  "hook": "What to text when you ask her out: cut the \"haha no pressure lol\". One plan, one time, a full stop.",
+  "body": [
+    "Asking her out over text? Every haha and \"no pressure\" makes it sound like you expect a no.",
+    "Say it plainly: \"Ramen on Fifth, Thursday at eight? I'd love to see you.\" A plain ask sounds sure, and it's easy for her to answer."
+  ],
+  "cta": "Follow @thedatinglens_ for a new law of attraction every day.",
+  "keywords": [
+    "what to text",
+    "ask her out",
+    "asking her out"
+  ],
+  "hashtags": [
+    "#thedatinglens",
+    "#textingtips",
+    "#datingadvice",
+    "#askingherout"
+  ],
+  "status": "draft",
+  "history": [
+    {
+      "date": "2027-01-02",
+      "note": "draft, LENS standard (from TDL-F032). New law: ask her out plainly, without the nervous haha/no pressure/lol hedges. Distinct from Law 9 (turn the chat into a plan) and Law 14 (name a time): the point is the hedging. No study: none fits closely enough to cite."
+    }
+  ]
+}

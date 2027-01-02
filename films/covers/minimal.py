@@ -110,9 +110,28 @@ def megaphone(c, g, k):
             c.drawArc(R(150 + r - 80 - r, -r, 150 + r + r - 80, r), -40, 80, False, S(k if i % 2 else GOLD, 22))
 
 
+def hand(c, g, k):
+    """an open hand, offered: offer your hand"""
+    with at(c, 0, 40, 1, -14):
+        for i, (x, h) in enumerate(((-120, 250), (-42, 300), (38, 290), (114, 230))): rr(c, x - 34, -h, 68, h + 60, 34, F(GOLD))
+        rr(c, -160, -40, 310, 300, 110, F(GOLD))
+        with at(c, 150, 80, 1, 40): rr(c, -34, -200, 68, 240, 34, F(GOLD))
+        for x in (-42, 38, 114): line(c, x - 40, -60, x - 40, 40, S(L.mix(GOLD, "#000000", .3), 8))
+        rr(c, -150, 250, 290, 90, 30, F(k))
+
+
+def scissors(c, g, k):
+    """a pair of scissors, open: cut the haha"""
+    with at(c, 20, 0, 1.3, -35):
+        for q in (-1, 1):
+            with at(c, 0, 0, 1, q * 13): c.drawPath(path([(0, -14 * q), (330, -6 * q), (330, 6 * q), (0, 30 * q)]), F(GOLD))
+        for q in (-1, 1): c.drawOval(R(-250, -60 + q * 80, -60, 60 + q * 80), S(k, 34))
+        line(c, -70, -30, -10, -8, S(k, 30)); line(c, -70, 30, -10, 8, S(k, 30)); c.drawCircle(0, 0, 20, F(k))
+
+
 OBJECTS = {25: (photo, "detail"), 26: (spool, "thread"), 27: (rosette, "compliment"), 28: (wet_floor, "slip"), 29: (wink, "wink"),
            30: (pizza, "opinion"), 31: (door, "join"), 32: (one_line, "one"),
-           33: (coffee, "small"), 34: (snail, "slower"), 35: (two_pins, "two"), 36: (megaphone, "exaggerate")}               # law: (drawing, the word in colour)
+           33: (coffee, "small"), 34: (snail, "slower"), 35: (two_pins, "two"), 36: (megaphone, "exaggerate"), 37: (hand, "offer"), 38: (scissors, "haha")}               # law: (drawing, the word in colour)
 
 
 def rows(ws, z, maxw):
