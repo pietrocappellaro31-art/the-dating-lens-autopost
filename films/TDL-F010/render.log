@@ -1,0 +1,88 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 145.8 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F010",
+  "src_sha": "d339dc6d1070f1e4f29b091e66844d9c5f4f309e132eb28dd9205793b604d2e4",
+  "duration": 14.6,
+  "lufs": -15.09,
+  "true_peak": -2.93,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.538,
+      "text": "You've been texting for days."
+    },
+    {
+      "t": 2.0,
+      "start": 2.0,
+      "end": 2.903,
+      "text": "Still no date."
+    },
+    {
+      "t": 4.6,
+      "start": 4.6,
+      "end": 6.027,
+      "text": "Turn the chat into a plan."
+    },
+    {
+      "t": 6.3,
+      "start": 6.3,
+      "end": 8.835,
+      "text": "Let's continue this over a drink. Thursday?"
+    },
+    {
+      "t": 9.6,
+      "start": 9.6,
+      "end": 10.841,
+      "text": "Texting is the bridge,"
+    },
+    {
+      "t": 10.95,
+      "start": 10.961,
+      "end": 11.773,
+      "text": "not the date."
+    },
+    {
+      "t": 12.3,
+      "start": 12.3,
+      "end": 14.02,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "ef00e8278e5caa53a51321a01a5c622d4828073c0b7d59edfe8cf8e6c8fce2b3",
+  "cover_sha": "fb28e96c29df03d3b47183b216b7f406a8b849110284b782b6f721af136fb875"
+}

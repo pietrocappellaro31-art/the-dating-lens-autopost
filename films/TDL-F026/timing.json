@@ -1,0 +1,384 @@
+{
+ "duration": 21.56,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "text": "She sends a photo: look where I am.",
+   "cue": null,
+   "start": 0.1,
+   "end": 2.174,
+   "words": [
+    {
+     "word": "She",
+     "start": 0.14,
+     "end": 0.265
+    },
+    {
+     "word": "sends",
+     "start": 0.265,
+     "end": 0.503
+    },
+    {
+     "word": "a",
+     "start": 0.503,
+     "end": 0.565
+    },
+    {
+     "word": "photo:",
+     "start": 0.565,
+     "end": 1.09
+    },
+    {
+     "word": "look",
+     "start": 1.228,
+     "end": 1.44
+    },
+    {
+     "word": "where",
+     "start": 1.44,
+     "end": 1.64
+    },
+    {
+     "word": "I",
+     "start": 1.64,
+     "end": 1.828
+    },
+    {
+     "word": "am.",
+     "start": 1.828,
+     "end": 2.29
+    }
+   ]
+  },
+  {
+   "text": "Most men reply: nice pic.",
+   "cue": null,
+   "start": 2.524,
+   "end": 4.367,
+   "words": [
+    {
+     "word": "Most",
+     "start": 2.541,
+     "end": 2.779
+    },
+    {
+     "word": "men",
+     "start": 2.779,
+     "end": 2.954
+    },
+    {
+     "word": "reply:",
+     "start": 2.954,
+     "end": 3.466
+    },
+    {
+     "word": "nice",
+     "start": 3.604,
+     "end": 3.916
+    },
+    {
+     "word": "pic.",
+     "start": 3.916,
+     "end": 4.466
+    }
+   ]
+  },
+  {
+   "text": "Nothing to answer. The chat dies.",
+   "cue": null,
+   "start": 4.667,
+   "end": 6.716,
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 4.704,
+     "end": 5.054
+    },
+    {
+     "word": "to",
+     "start": 5.054,
+     "end": 5.179
+    },
+    {
+     "word": "answer.",
+     "start": 5.179,
+     "end": 5.704
+    },
+    {
+     "word": "The",
+     "start": 5.804,
+     "end": 5.904
+    },
+    {
+     "word": "chat",
+     "start": 5.904,
+     "end": 6.154
+    },
+    {
+     "word": "dies.",
+     "start": 6.154,
+     "end": 6.804
+    }
+   ]
+  },
+  {
+   "text": "Reply to one detail.",
+   "cue": null,
+   "start": 7.166,
+   "end": 8.452,
+   "words": [
+    {
+     "word": "Reply",
+     "start": 7.156,
+     "end": 7.531
+    },
+    {
+     "word": "to",
+     "start": 7.531,
+     "end": 7.631
+    },
+    {
+     "word": "one",
+     "start": 7.631,
+     "end": 7.831
+    },
+    {
+     "word": "detail.",
+     "start": 7.831,
+     "end": 8.556
+    }
+   ]
+  },
+  {
+   "text": "Okay. Whose boat are you stealing?",
+   "cue": null,
+   "start": 9.452,
+   "end": 11.134,
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 9.441,
+     "end": 9.916
+    },
+    {
+     "word": "Whose",
+     "start": 9.991,
+     "end": 10.191
+    },
+    {
+     "word": "boat",
+     "start": 10.191,
+     "end": 10.379
+    },
+    {
+     "word": "are",
+     "start": 10.379,
+     "end": 10.454
+    },
+    {
+     "word": "you",
+     "start": 10.454,
+     "end": 10.541
+    },
+    {
+     "word": "stealing?",
+     "start": 10.541,
+     "end": 11.266
+    }
+   ]
+  },
+  {
+   "text": "Now she has a story to tell you.",
+   "cue": null,
+   "start": 11.534,
+   "end": 13.147,
+   "words": [
+    {
+     "word": "Now",
+     "start": 11.562,
+     "end": 11.787
+    },
+    {
+     "word": "she",
+     "start": 11.787,
+     "end": 11.912
+    },
+    {
+     "word": "has",
+     "start": 11.912,
+     "end": 12.074
+    },
+    {
+     "word": "a",
+     "start": 12.074,
+     "end": 12.137
+    },
+    {
+     "word": "story",
+     "start": 12.137,
+     "end": 12.487
+    },
+    {
+     "word": "to",
+     "start": 12.487,
+     "end": 12.587
+    },
+    {
+     "word": "tell",
+     "start": 12.587,
+     "end": 12.837
+    },
+    {
+     "word": "you.",
+     "start": 12.837,
+     "end": 13.262
+    }
+   ]
+  },
+  {
+   "text": "A detail shows you looked. A question lets her answer.",
+   "cue": null,
+   "start": 13.547,
+   "end": 16.591,
+   "words": [
+    {
+     "word": "A",
+     "start": 13.544,
+     "end": 13.619
+    },
+    {
+     "word": "detail",
+     "start": 13.619,
+     "end": 14.106
+    },
+    {
+     "word": "shows",
+     "start": 14.106,
+     "end": 14.394
+    },
+    {
+     "word": "you",
+     "start": 14.394,
+     "end": 14.519
+    },
+    {
+     "word": "looked.",
+     "start": 14.519,
+     "end": 15.019
+    },
+    {
+     "word": "A",
+     "start": 15.144,
+     "end": 15.244
+    },
+    {
+     "word": "question",
+     "start": 15.244,
+     "end": 15.719
+    },
+    {
+     "word": "lets",
+     "start": 15.719,
+     "end": 15.906
+    },
+    {
+     "word": "her",
+     "start": 15.906,
+     "end": 16.019
+    },
+    {
+     "word": "answer.",
+     "start": 16.019,
+     "end": 16.719
+    }
+   ]
+  },
+  {
+   "text": "Skip the compliment. Ask about the detail.",
+   "cue": null,
+   "start": 17.041,
+   "end": 19.494,
+   "words": [
+    {
+     "word": "Skip",
+     "start": 17.097,
+     "end": 17.372
+    },
+    {
+     "word": "the",
+     "start": 17.372,
+     "end": 17.472
+    },
+    {
+     "word": "compliment.",
+     "start": 17.472,
+     "end": 18.172
+    },
+    {
+     "word": "Ask",
+     "start": 18.284,
+     "end": 18.534
+    },
+    {
+     "word": "about",
+     "start": 18.534,
+     "end": 18.734
+    },
+    {
+     "word": "the",
+     "start": 18.734,
+     "end": 18.822
+    },
+    {
+     "word": "detail.",
+     "start": 18.822,
+     "end": 19.622
+    }
+   ]
+  },
+  {
+   "text": "Follow for a new law every day.",
+   "cue": null,
+   "start": 19.844,
+   "end": 21.56,
+   "words": [
+    {
+     "word": "Follow",
+     "start": 19.876,
+     "end": 20.176
+    },
+    {
+     "word": "for",
+     "start": 20.176,
+     "end": 20.289
+    },
+    {
+     "word": "a",
+     "start": 20.289,
+     "end": 20.351
+    },
+    {
+     "word": "new",
+     "start": 20.351,
+     "end": 20.551
+    },
+    {
+     "word": "law",
+     "start": 20.551,
+     "end": 20.839
+    },
+    {
+     "word": "every",
+     "start": 20.839,
+     "end": 21.151
+    },
+    {
+     "word": "day.",
+     "start": 21.151,
+     "end": 21.676
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 187.2 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F009",
+  "src_sha": "63bc7315f733798fd609745a96d7261828f53881df18386ef7f13e499f98b15c",
+  "duration": 14.6,
+  "lufs": -15.24,
+  "true_peak": -2.79,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.405,
+      "text": "You want to compliment her."
+    },
+    {
+      "t": 1.45,
+      "start": 1.525,
+      "end": 2.448,
+      "text": "You're really hot."
+    },
+    {
+      "t": 3.0,
+      "start": 3.0,
+      "end": 4.543,
+      "text": "She's heard it a hundred times."
+    },
+    {
+      "t": 5.1,
+      "start": 5.1,
+      "end": 6.752,
+      "text": "Compliment her choices instead."
+    },
+    {
+      "t": 6.95,
+      "start": 6.95,
+      "end": 8.772,
+      "text": "You picked the best song in this whole bar."
+    },
+    {
+      "t": 9.2,
+      "start": 9.2,
+      "end": 10.724,
+      "text": "Anyone can notice her looks."
+    },
+    {
+      "t": 10.85,
+      "start": 10.85,
+      "end": 12.172,
+      "text": "Her taste is all hers."
+    },
+    {
+      "t": 12.3,
+      "start": 12.3,
+      "end": 14.02,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "3e6cb8da20e0c84a8c5f01d0d45db66fe668e7f7e9739e42f9f09fc86396239f",
+  "cover_sha": "b7cc1f211cf91ef51256bcfe984be52c5dec74af1b0555ca12ec56303630f540"
+}

@@ -1,0 +1,452 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+music: library lofi-585360
+{
+  "id": "TDL-F023",
+  "src_sha": "0af3a2b902c046713352229edf725b3a93ee6b2b4cc11ec50c1497513c5b2f69",
+  "duration": 24.366016,
+  "lufs": -15.31,
+  "true_peak": -2.88,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "She asks: how was your day?",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.718,
+      "words": [
+        {
+          "word": "She",
+          "start": 0.132,
+          "end": 0.307
+        },
+        {
+          "word": "asks:",
+          "start": 0.307,
+          "end": 0.782
+        },
+        {
+          "word": "how",
+          "start": 0.857,
+          "end": 1.044
+        },
+        {
+          "word": "was",
+          "start": 1.044,
+          "end": 1.169
+        },
+        {
+          "word": "your",
+          "start": 1.169,
+          "end": 1.282
+        },
+        {
+          "word": "day?",
+          "start": 1.282,
+          "end": 1.832
+        }
+      ]
+    },
+    {
+      "text": "Most men say: good, you?",
+      "cue": null,
+      "start": 2.118,
+      "end": 3.635,
+      "words": [
+        {
+          "word": "Most",
+          "start": 2.135,
+          "end": 2.373
+        },
+        {
+          "word": "men",
+          "start": 2.373,
+          "end": 2.585
+        },
+        {
+          "word": "say:",
+          "start": 2.585,
+          "end": 2.91
+        },
+        {
+          "word": "good,",
+          "start": 3.035,
+          "end": 3.235
+        },
+        {
+          "word": "you?",
+          "start": 3.285,
+          "end": 3.71
+        }
+      ]
+    },
+    {
+      "text": "Polite. And the moment is gone.",
+      "cue": null,
+      "start": 3.985,
+      "end": 5.74,
+      "words": [
+        {
+          "word": "Polite.",
+          "start": 3.98,
+          "end": 4.48
+        },
+        {
+          "word": "And",
+          "start": 4.555,
+          "end": 4.692
+        },
+        {
+          "word": "the",
+          "start": 4.692,
+          "end": 4.78
+        },
+        {
+          "word": "moment",
+          "start": 4.78,
+          "end": 5.092
+        },
+        {
+          "word": "is",
+          "start": 5.092,
+          "end": 5.23
+        },
+        {
+          "word": "gone.",
+          "start": 5.23,
+          "end": 5.855
+        }
+      ]
+    },
+    {
+      "text": "Give her one small moment instead.",
+      "cue": null,
+      "start": 6.19,
+      "end": 7.956,
+      "words": [
+        {
+          "word": "Give",
+          "start": 6.17,
+          "end": 6.333
+        },
+        {
+          "word": "her",
+          "start": 6.333,
+          "end": 6.47
+        },
+        {
+          "word": "one",
+          "start": 6.47,
+          "end": 6.708
+        },
+        {
+          "word": "small",
+          "start": 6.708,
+          "end": 7.02
+        },
+        {
+          "word": "moment",
+          "start": 7.02,
+          "end": 7.32
+        },
+        {
+          "word": "instead.",
+          "start": 7.32,
+          "end": 8.07
+        }
+      ]
+    },
+    {
+      "text": "A pigeon stole my croissant. It was a fair fight.",
+      "cue": null,
+      "start": 8.206,
+      "end": 11.154,
+      "words": [
+        {
+          "word": "A",
+          "start": 8.206,
+          "end": 8.281
+        },
+        {
+          "word": "pigeon",
+          "start": 8.281,
+          "end": 8.606
+        },
+        {
+          "word": "stole",
+          "start": 8.606,
+          "end": 8.956
+        },
+        {
+          "word": "my",
+          "start": 8.956,
+          "end": 9.106
+        },
+        {
+          "word": "croissant.",
+          "start": 9.106,
+          "end": 9.956
+        },
+        {
+          "word": "It",
+          "start": 10.056,
+          "end": 10.194
+        },
+        {
+          "word": "was",
+          "start": 10.194,
+          "end": 10.294
+        },
+        {
+          "word": "a",
+          "start": 10.294,
+          "end": 10.394
+        },
+        {
+          "word": "fair",
+          "start": 10.394,
+          "end": 10.669
+        },
+        {
+          "word": "fight.",
+          "start": 10.669,
+          "end": 11.256
+        }
+      ]
+    },
+    {
+      "text": "Now she's laughing, and she wants the story.",
+      "cue": null,
+      "start": 11.604,
+      "end": 13.876,
+      "words": [
+        {
+          "word": "Now",
+          "start": 11.63,
+          "end": 11.83
+        },
+        {
+          "word": "she's",
+          "start": 11.83,
+          "end": 12.03
+        },
+        {
+          "word": "laughing,",
+          "start": 12.03,
+          "end": 12.655
+        },
+        {
+          "word": "and",
+          "start": 12.755,
+          "end": 12.88
+        },
+        {
+          "word": "she",
+          "start": 12.88,
+          "end": 13.03
+        },
+        {
+          "word": "wants",
+          "start": 13.03,
+          "end": 13.268
+        },
+        {
+          "word": "the",
+          "start": 13.268,
+          "end": 13.355
+        },
+        {
+          "word": "story.",
+          "start": 13.355,
+          "end": 14.03
+        }
+      ]
+    },
+    {
+      "text": "A report gives her facts. A moment lets her picture your day.",
+      "cue": null,
+      "start": 14.226,
+      "end": 17.727,
+      "words": [
+        {
+          "word": "A",
+          "start": 14.218,
+          "end": 14.293
+        },
+        {
+          "word": "report",
+          "start": 14.293,
+          "end": 14.743
+        },
+        {
+          "word": "gives",
+          "start": 14.743,
+          "end": 14.956
+        },
+        {
+          "word": "her",
+          "start": 14.956,
+          "end": 15.106
+        },
+        {
+          "word": "facts.",
+          "start": 15.106,
+          "end": 15.768
+        },
+        {
+          "word": "A",
+          "start": 15.881,
+          "end": 16.006
+        },
+        {
+          "word": "moment",
+          "start": 16.006,
+          "end": 16.418
+        },
+        {
+          "word": "lets",
+          "start": 16.418,
+          "end": 16.656
+        },
+        {
+          "word": "her",
+          "start": 16.656,
+          "end": 16.793
+        },
+        {
+          "word": "picture",
+          "start": 16.793,
+          "end": 17.156
+        },
+        {
+          "word": "your",
+          "start": 17.156,
+          "end": 17.268
+        },
+        {
+          "word": "day.",
+          "start": 17.268,
+          "end": 17.868
+        }
+      ]
+    },
+    {
+      "text": "Don't report your day.",
+      "cue": null,
+      "start": 18.177,
+      "end": 19.368,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 18.165,
+          "end": 18.39
+        },
+        {
+          "word": "report",
+          "start": 18.39,
+          "end": 18.778
+        },
+        {
+          "word": "your",
+          "start": 18.778,
+          "end": 18.89
+        },
+        {
+          "word": "day.",
+          "start": 18.89,
+          "end": 19.44
+        }
+      ]
+    },
+    {
+      "text": "Give her one moment.",
+      "cue": null,
+      "start": 19.568,
+      "end": 20.719,
+      "words": [
+        {
+          "word": "Give",
+          "start": 19.548,
+          "end": 19.736
+        },
+        {
+          "word": "her",
+          "start": 19.736,
+          "end": 19.911
+        },
+        {
+          "word": "one",
+          "start": 19.911,
+          "end": 20.173
+        },
+        {
+          "word": "moment.",
+          "start": 20.173,
+          "end": 20.798
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 21.069,
+      "end": 22.784,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 21.101,
+          "end": 21.401
+        },
+        {
+          "word": "for",
+          "start": 21.401,
+          "end": 21.513
+        },
+        {
+          "word": "a",
+          "start": 21.513,
+          "end": 21.576
+        },
+        {
+          "word": "new",
+          "start": 21.576,
+          "end": 21.776
+        },
+        {
+          "word": "law",
+          "start": 21.776,
+          "end": 22.063
+        },
+        {
+          "word": "every",
+          "start": 22.063,
+          "end": 22.376
+        },
+        {
+          "word": "day.",
+          "start": 22.376,
+          "end": 22.901
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "34ff901061d798ff8b7496ba00a33b06489b1acd84ed44a49f4a72309f5d644b",
+  "cover_sha": "3dd2f168a2ea2231268ceba25c5d048dc3cd4a4a7dbd717311d09282000e1c03"
+}

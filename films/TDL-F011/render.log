@@ -1,0 +1,100 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 25.8 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F011",
+  "src_sha": "a63548080a22edc45d517be5d35d0d4cf0616a907d56c2bf60889fd1c91cf859",
+  "duration": 14.6,
+  "lufs": -15.13,
+  "true_peak": -3.02,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.13,
+      "text": "Earlier, she said:"
+    },
+    {
+      "t": 1.25,
+      "start": 1.25,
+      "end": 2.794,
+      "text": "I kill every plant I own."
+    },
+    {
+      "t": 3.0,
+      "start": 3.0,
+      "end": 3.776,
+      "text": "Don't reply:"
+    },
+    {
+      "t": 3.85,
+      "start": 3.896,
+      "end": 5.028,
+      "text": "Haha. Anyway."
+    },
+    {
+      "t": 5.4,
+      "start": 5.4,
+      "end": 6.162,
+      "text": "Bring it back:"
+    },
+    {
+      "t": 6.3,
+      "start": 6.3,
+      "end": 7.889,
+      "text": "So, is the plant still alive?"
+    },
+    {
+      "t": 9.8,
+      "start": 9.8,
+      "end": 10.889,
+      "text": "A callback shows"
+    },
+    {
+      "t": 10.75,
+      "start": 11.009,
+      "end": 11.915,
+      "text": "you were listening."
+    },
+    {
+      "t": 12.3,
+      "start": 12.3,
+      "end": 14.02,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "7b8b7bb3f56d25990919783678c3a096119fb8b8bb24c0b7e2aeb7bbd9006ed0",
+  "cover_sha": "a95b09c6e105547afa346295f07e48072b2005400efd064c3f0814d15fc7dcdc"
+}

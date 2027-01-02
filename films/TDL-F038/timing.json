@@ -1,0 +1,1001 @@
+{
+ "voice": "am_michael",
+ "speed": 0.96,
+ "duration": 40.632,
+ "lines": [
+  {
+   "text": "How to hold her hand on a first date.",
+   "start": 0.12,
+   "end": 2.057,
+   "words": [
+    {
+     "w": "How",
+     "word": "How",
+     "page": 0,
+     "key": false,
+     "start": 0.12,
+     "end": 0.231
+    },
+    {
+     "w": "to",
+     "word": "to",
+     "page": 0,
+     "key": false,
+     "start": 0.231,
+     "end": 0.319
+    },
+    {
+     "w": "hold",
+     "word": "hold",
+     "page": 1,
+     "key": false,
+     "start": 0.319,
+     "end": 0.556
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 0.556,
+     "end": 0.706
+    },
+    {
+     "w": "hand",
+     "word": "hand",
+     "page": 1,
+     "key": true,
+     "start": 0.706,
+     "end": 1.144
+    },
+    {
+     "w": "on",
+     "word": "on",
+     "page": 2,
+     "key": false,
+     "start": 1.144,
+     "end": 1.281
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 1.281,
+     "end": 1.356
+    },
+    {
+     "w": "first",
+     "word": "first",
+     "page": 2,
+     "key": true,
+     "start": 1.356,
+     "end": 1.719
+    },
+    {
+     "w": "date.",
+     "word": "date.",
+     "page": 2,
+     "key": true,
+     "start": 1.719,
+     "end": 2.057
+    }
+   ]
+  },
+  {
+   "text": "If I wanted her hand, I wouldn't sneak it.",
+   "start": 2.557,
+   "end": 5.008,
+   "words": [
+    {
+     "w": "If",
+     "word": "If",
+     "page": 0,
+     "key": false,
+     "start": 2.557,
+     "end": 2.682
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 2.682,
+     "end": 2.82
+    },
+    {
+     "w": "wanted",
+     "word": "wanted",
+     "page": 0,
+     "key": false,
+     "start": 2.82,
+     "end": 3.157
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 3.157,
+     "end": 3.307
+    },
+    {
+     "w": "hand,",
+     "word": "hand,",
+     "page": 1,
+     "key": true,
+     "start": 3.307,
+     "end": 3.92
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 2,
+     "key": false,
+     "start": 4.045,
+     "end": 4.195
+    },
+    {
+     "w": "wouldn't",
+     "word": "wouldn't",
+     "page": 2,
+     "key": false,
+     "start": 4.195,
+     "end": 4.457
+    },
+    {
+     "w": "sneak",
+     "word": "sneak",
+     "page": 3,
+     "key": true,
+     "start": 4.457,
+     "end": 4.82
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 3,
+     "key": false,
+     "start": 4.82,
+     "end": 5.008
+    }
+   ]
+  },
+  {
+   "text": "The slow creep. The fake yawn. The accidental brush.",
+   "start": 5.508,
+   "end": 8.969,
+   "words": [
+    {
+     "w": "The",
+     "word": "The",
+     "page": 0,
+     "key": false,
+     "start": 5.508,
+     "end": 5.613
+    },
+    {
+     "w": "slow",
+     "word": "slow",
+     "page": 0,
+     "key": false,
+     "start": 5.613,
+     "end": 5.963
+    },
+    {
+     "w": "creep.",
+     "word": "creep.",
+     "page": 0,
+     "key": true,
+     "start": 5.963,
+     "end": 6.475
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 1,
+     "key": false,
+     "start": 6.575,
+     "end": 6.713
+    },
+    {
+     "w": "fake",
+     "word": "fake",
+     "page": 1,
+     "key": false,
+     "start": 6.713,
+     "end": 7.013
+    },
+    {
+     "w": "yawn.",
+     "word": "yawn.",
+     "page": 1,
+     "key": true,
+     "start": 7.013,
+     "end": 7.45
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 2,
+     "key": false,
+     "start": 7.5,
+     "end": 7.663
+    },
+    {
+     "w": "accidental",
+     "word": "accidental",
+     "page": 2,
+     "key": true,
+     "start": 7.663,
+     "end": 8.388
+    },
+    {
+     "w": "brush.",
+     "word": "brush.",
+     "page": 3,
+     "key": false,
+     "start": 8.388,
+     "end": 8.969
+    }
+   ]
+  },
+  {
+   "text": "Forty minutes of pinkie espionage.",
+   "start": 9.469,
+   "end": 11.696,
+   "words": [
+    {
+     "w": "Forty",
+     "word": "Forty",
+     "page": 0,
+     "key": true,
+     "start": 9.492,
+     "end": 9.817
+    },
+    {
+     "w": "minutes",
+     "word": "minutes",
+     "page": 0,
+     "key": true,
+     "start": 9.817,
+     "end": 10.142
+    },
+    {
+     "w": "of",
+     "word": "of",
+     "page": 1,
+     "key": false,
+     "start": 10.142,
+     "end": 10.304
+    },
+    {
+     "w": "pinkie",
+     "word": "pinkie",
+     "page": 1,
+     "key": false,
+     "start": 10.304,
+     "end": 10.729
+    },
+    {
+     "w": "espionage.",
+     "word": "espionage.",
+     "page": 2,
+     "key": true,
+     "start": 10.729,
+     "end": 11.696
+    }
+   ]
+  },
+  {
+   "text": "She thinks it's a spider.",
+   "start": 12.246,
+   "end": 13.676,
+   "words": [
+    {
+     "w": "She",
+     "word": "She",
+     "page": 0,
+     "key": false,
+     "start": 12.282,
+     "end": 12.445
+    },
+    {
+     "w": "thinks",
+     "word": "thinks",
+     "page": 0,
+     "key": false,
+     "start": 12.445,
+     "end": 12.72
+    },
+    {
+     "w": "it's",
+     "word": "it's",
+     "page": 1,
+     "key": false,
+     "start": 12.72,
+     "end": 12.87
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 12.87,
+     "end": 12.97
+    },
+    {
+     "w": "spider.",
+     "word": "spider.",
+     "page": 1,
+     "key": true,
+     "start": 12.97,
+     "end": 13.676
+    }
+   ]
+  },
+  {
+   "text": "I'd offer it. Out in the open.",
+   "start": 14.276,
+   "end": 16.058,
+   "words": [
+    {
+     "w": "I'd",
+     "word": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 14.276,
+     "end": 14.484
+    },
+    {
+     "w": "offer",
+     "word": "offer",
+     "page": 0,
+     "key": true,
+     "start": 14.484,
+     "end": 14.872
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 0,
+     "key": false,
+     "start": 14.872,
+     "end": 15.022
+    },
+    {
+     "w": "Out",
+     "word": "Out",
+     "page": 1,
+     "key": false,
+     "start": 15.11,
+     "end": 15.334
+    },
+    {
+     "w": "in",
+     "word": "in",
+     "page": 1,
+     "key": false,
+     "start": 15.334,
+     "end": 15.41
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 2,
+     "key": false,
+     "start": 15.41,
+     "end": 15.547
+    },
+    {
+     "w": "open.",
+     "word": "open.",
+     "page": 2,
+     "key": true,
+     "start": 15.547,
+     "end": 16.058
+    }
+   ]
+  },
+  {
+   "text": "Step one: pick a moment. A curb. A crowd.",
+   "start": 16.508,
+   "end": 19.41,
+   "words": [
+    {
+     "w": "Step",
+     "word": "Step",
+     "page": 0,
+     "key": false,
+     "start": 16.553,
+     "end": 16.828
+    },
+    {
+     "w": "one:",
+     "word": "one:",
+     "page": 0,
+     "key": false,
+     "start": 16.828,
+     "end": 17.053
+    },
+    {
+     "w": "pick",
+     "word": "pick",
+     "page": 1,
+     "key": false,
+     "start": 17.103,
+     "end": 17.266
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 17.266,
+     "end": 17.328
+    },
+    {
+     "w": "moment.",
+     "word": "moment.",
+     "page": 1,
+     "key": true,
+     "start": 17.328,
+     "end": 17.903
+    },
+    {
+     "w": "A",
+     "word": "A",
+     "page": 2,
+     "key": false,
+     "start": 18.041,
+     "end": 18.166
+    },
+    {
+     "w": "curb.",
+     "word": "curb.",
+     "page": 2,
+     "key": true,
+     "start": 18.166,
+     "end": 18.603
+    },
+    {
+     "w": "A",
+     "word": "A",
+     "page": 3,
+     "key": false,
+     "start": 18.653,
+     "end": 18.766
+    },
+    {
+     "w": "crowd.",
+     "word": "crowd.",
+     "page": 3,
+     "key": true,
+     "start": 18.766,
+     "end": 19.41
+    }
+   ]
+  },
+  {
+   "text": "Step two: palm up. Come on. This way.",
+   "start": 19.81,
+   "end": 22.335,
+   "words": [
+    {
+     "w": "Step",
+     "word": "Step",
+     "page": 0,
+     "key": false,
+     "start": 19.849,
+     "end": 20.124
+    },
+    {
+     "w": "two:",
+     "word": "two:",
+     "page": 0,
+     "key": false,
+     "start": 20.124,
+     "end": 20.324
+    },
+    {
+     "w": "palm",
+     "word": "palm",
+     "page": 1,
+     "key": false,
+     "start": 20.374,
+     "end": 20.711
+    },
+    {
+     "w": "up.",
+     "word": "up.",
+     "page": 1,
+     "key": true,
+     "start": 20.711,
+     "end": 21.024
+    },
+    {
+     "w": "Come",
+     "word": "Come",
+     "page": 2,
+     "key": true,
+     "start": 21.149,
+     "end": 21.399
+    },
+    {
+     "w": "on.",
+     "word": "on.",
+     "page": 2,
+     "key": true,
+     "start": 21.399,
+     "end": 21.624
+    },
+    {
+     "w": "This",
+     "word": "This",
+     "page": 3,
+     "key": true,
+     "start": 21.661,
+     "end": 21.874
+    },
+    {
+     "w": "way.",
+     "word": "way.",
+     "page": 3,
+     "key": true,
+     "start": 21.874,
+     "end": 22.335
+    }
+   ]
+  },
+  {
+   "text": "Step three: let her choose.",
+   "start": 22.785,
+   "end": 24.385,
+   "words": [
+    {
+     "w": "Step",
+     "word": "Step",
+     "page": 0,
+     "key": false,
+     "start": 22.815,
+     "end": 23.103
+    },
+    {
+     "w": "three:",
+     "word": "three:",
+     "page": 0,
+     "key": false,
+     "start": 23.103,
+     "end": 23.39
+    },
+    {
+     "w": "let",
+     "word": "let",
+     "page": 1,
+     "key": false,
+     "start": 23.44,
+     "end": 23.578
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 23.578,
+     "end": 23.74
+    },
+    {
+     "w": "choose.",
+     "word": "choose.",
+     "page": 1,
+     "key": true,
+     "start": 23.74,
+     "end": 24.385
+    }
+   ]
+  },
+  {
+   "text": "If she takes it, great. If not, I keep walking. No fuss.",
+   "start": 24.735,
+   "end": 28.254,
+   "words": [
+    {
+     "w": "If",
+     "word": "If",
+     "page": 0,
+     "key": false,
+     "start": 24.735,
+     "end": 24.857
+    },
+    {
+     "w": "she",
+     "word": "she",
+     "page": 0,
+     "key": false,
+     "start": 24.857,
+     "end": 25.007
+    },
+    {
+     "w": "takes",
+     "word": "takes",
+     "page": 0,
+     "key": false,
+     "start": 25.007,
+     "end": 25.307
+    },
+    {
+     "w": "it,",
+     "word": "it,",
+     "page": 0,
+     "key": false,
+     "start": 25.307,
+     "end": 25.382
+    },
+    {
+     "w": "great.",
+     "word": "great.",
+     "page": 1,
+     "key": true,
+     "start": 25.432,
+     "end": 25.782
+    },
+    {
+     "w": "If",
+     "word": "If",
+     "page": 2,
+     "key": false,
+     "start": 25.857,
+     "end": 26.032
+    },
+    {
+     "w": "not,",
+     "word": "not,",
+     "page": 2,
+     "key": false,
+     "start": 26.032,
+     "end": 26.207
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 3,
+     "key": false,
+     "start": 26.244,
+     "end": 26.382
+    },
+    {
+     "w": "keep",
+     "word": "keep",
+     "page": 3,
+     "key": false,
+     "start": 26.382,
+     "end": 26.632
+    },
+    {
+     "w": "walking.",
+     "word": "walking.",
+     "page": 3,
+     "key": true,
+     "start": 26.632,
+     "end": 27.257
+    },
+    {
+     "w": "No",
+     "word": "No",
+     "page": 4,
+     "key": false,
+     "start": 27.369,
+     "end": 27.657
+    },
+    {
+     "w": "fuss.",
+     "word": "fuss.",
+     "page": 4,
+     "key": true,
+     "start": 27.657,
+     "end": 28.254
+    }
+   ]
+  },
+  {
+   "text": "She takes it.",
+   "start": 28.804,
+   "end": 29.766,
+   "words": [
+    {
+     "w": "She",
+     "word": "She",
+     "page": 0,
+     "key": false,
+     "start": 28.873,
+     "end": 29.06
+    },
+    {
+     "w": "takes",
+     "word": "takes",
+     "page": 0,
+     "key": true,
+     "start": 29.06,
+     "end": 29.448
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 0,
+     "key": false,
+     "start": 29.448,
+     "end": 29.766
+    }
+   ]
+  },
+  {
+   "text": "An open hand is a question. A sneaky one is a guess.",
+   "start": 30.316,
+   "end": 33.958,
+   "words": [
+    {
+     "w": "An",
+     "word": "An",
+     "page": 0,
+     "key": false,
+     "start": 30.32,
+     "end": 30.457
+    },
+    {
+     "w": "open",
+     "word": "open",
+     "page": 0,
+     "key": false,
+     "start": 30.457,
+     "end": 30.832
+    },
+    {
+     "w": "hand",
+     "word": "hand",
+     "page": 0,
+     "key": false,
+     "start": 30.832,
+     "end": 31.245
+    },
+    {
+     "w": "is",
+     "word": "is",
+     "page": 1,
+     "key": false,
+     "start": 31.245,
+     "end": 31.357
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 31.357,
+     "end": 31.42
+    },
+    {
+     "w": "question.",
+     "word": "question.",
+     "page": 1,
+     "key": true,
+     "start": 31.42,
+     "end": 32.195
+    },
+    {
+     "w": "A",
+     "word": "A",
+     "page": 2,
+     "key": false,
+     "start": 32.332,
+     "end": 32.47
+    },
+    {
+     "w": "sneaky",
+     "word": "sneaky",
+     "page": 2,
+     "key": false,
+     "start": 32.47,
+     "end": 32.945
+    },
+    {
+     "w": "one",
+     "word": "one",
+     "page": 2,
+     "key": false,
+     "start": 32.945,
+     "end": 33.17
+    },
+    {
+     "w": "is",
+     "word": "is",
+     "page": 3,
+     "key": false,
+     "start": 33.17,
+     "end": 33.282
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 3,
+     "key": false,
+     "start": 33.282,
+     "end": 33.382
+    },
+    {
+     "w": "guess.",
+     "word": "guess.",
+     "page": 3,
+     "key": true,
+     "start": 33.382,
+     "end": 33.958
+    }
+   ]
+  },
+  {
+   "text": "Don't sneak it. Offer it, and let her choose.",
+   "start": 34.508,
+   "end": 37.115,
+   "words": [
+    {
+     "w": "Don't",
+     "word": "Don't",
+     "page": 0,
+     "key": false,
+     "start": 34.517,
+     "end": 34.805
+    },
+    {
+     "w": "sneak",
+     "word": "sneak",
+     "page": 0,
+     "key": true,
+     "start": 34.805,
+     "end": 35.167
+    },
+    {
+     "w": "it.",
+     "word": "it.",
+     "page": 0,
+     "key": false,
+     "start": 35.167,
+     "end": 35.417
+    },
+    {
+     "w": "Offer",
+     "word": "Offer",
+     "page": 1,
+     "key": true,
+     "start": 35.542,
+     "end": 35.917
+    },
+    {
+     "w": "it,",
+     "word": "it,",
+     "page": 1,
+     "key": false,
+     "start": 35.917,
+     "end": 36.017
+    },
+    {
+     "w": "and",
+     "word": "and",
+     "page": 2,
+     "key": false,
+     "start": 36.055,
+     "end": 36.167
+    },
+    {
+     "w": "let",
+     "word": "let",
+     "page": 2,
+     "key": false,
+     "start": 36.167,
+     "end": 36.305
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 2,
+     "key": false,
+     "start": 36.305,
+     "end": 36.467
+    },
+    {
+     "w": "choose.",
+     "word": "choose.",
+     "page": 3,
+     "key": true,
+     "start": 36.467,
+     "end": 37.115
+    }
+   ]
+  },
+  {
+   "text": "Follow The Dating Lens for a new law every day.",
+   "start": 37.765,
+   "end": 40.632,
+   "words": [
+    {
+     "w": "Follow",
+     "word": "Follow",
+     "page": 0,
+     "key": false,
+     "start": 37.796,
+     "end": 38.121
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 1,
+     "key": true,
+     "start": 38.121,
+     "end": 38.259
+    },
+    {
+     "w": "Dating",
+     "word": "Dating",
+     "page": 1,
+     "key": true,
+     "start": 38.259,
+     "end": 38.734
+    },
+    {
+     "w": "Lens",
+     "word": "Lens",
+     "page": 1,
+     "key": true,
+     "start": 38.734,
+     "end": 39.146
+    },
+    {
+     "w": "for",
+     "word": "for",
+     "page": 2,
+     "key": false,
+     "start": 39.146,
+     "end": 39.259
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 39.259,
+     "end": 39.346
+    },
+    {
+     "w": "new",
+     "word": "new",
+     "page": 2,
+     "key": false,
+     "start": 39.346,
+     "end": 39.584
+    },
+    {
+     "w": "law",
+     "word": "law",
+     "page": 2,
+     "key": false,
+     "start": 39.584,
+     "end": 39.934
+    },
+    {
+     "w": "every",
+     "word": "every",
+     "page": 3,
+     "key": true,
+     "start": 39.934,
+     "end": 40.271
+    },
+    {
+     "w": "day.",
+     "word": "day.",
+     "page": 3,
+     "key": true,
+     "start": 40.271,
+     "end": 40.632
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1002 @@
+{
+  "id": "TDL-F039",
+  "src_sha": "c9683a2be3f730a766715b3a9dac961fdef0c0aaa95de115b790500a302d081f",
+  "duration": 42.63,
+  "lufs": -15.0,
+  "true_peak": -2.97,
+  "checks": {
+    "1920x1080": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "word times in order": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "What to text when you ask her out.",
+      "start": 0.12,
+      "end": 1.945,
+      "words": [
+        {
+          "w": "What",
+          "word": "What",
+          "page": 0,
+          "key": false,
+          "start": 0.14,
+          "end": 0.278
+        },
+        {
+          "w": "to",
+          "word": "to",
+          "page": 0,
+          "key": false,
+          "start": 0.278,
+          "end": 0.403
+        },
+        {
+          "w": "text",
+          "word": "text",
+          "page": 0,
+          "key": false,
+          "start": 0.403,
+          "end": 0.778
+        },
+        {
+          "w": "when",
+          "word": "when",
+          "page": 1,
+          "key": false,
+          "start": 0.778,
+          "end": 0.915
+        },
+        {
+          "w": "you",
+          "word": "you",
+          "page": 1,
+          "key": false,
+          "start": 0.915,
+          "end": 1.078
+        },
+        {
+          "w": "ask",
+          "word": "ask",
+          "page": 2,
+          "key": true,
+          "start": 1.078,
+          "end": 1.353
+        },
+        {
+          "w": "her",
+          "word": "her",
+          "page": 2,
+          "key": true,
+          "start": 1.353,
+          "end": 1.503
+        },
+        {
+          "w": "out.",
+          "word": "out.",
+          "page": 2,
+          "key": true,
+          "start": 1.503,
+          "end": 1.945
+        }
+      ]
+    },
+    {
+      "text": "If I wanted a yes, I wouldn't hedge it.",
+      "start": 2.445,
+      "end": 4.607,
+      "words": [
+        {
+          "w": "If",
+          "word": "If",
+          "page": 0,
+          "key": false,
+          "start": 2.445,
+          "end": 2.556
+        },
+        {
+          "w": "I",
+          "word": "I",
+          "page": 0,
+          "key": false,
+          "start": 2.556,
+          "end": 2.693
+        },
+        {
+          "w": "wanted",
+          "word": "wanted",
+          "page": 0,
+          "key": false,
+          "start": 2.693,
+          "end": 3.006
+        },
+        {
+          "w": "a",
+          "word": "a",
+          "page": 1,
+          "key": false,
+          "start": 3.006,
+          "end": 3.106
+        },
+        {
+          "w": "yes,",
+          "word": "yes,",
+          "page": 1,
+          "key": true,
+          "start": 3.106,
+          "end": 3.618
+        },
+        {
+          "w": "I",
+          "word": "I",
+          "page": 2,
+          "key": false,
+          "start": 3.718,
+          "end": 3.868
+        },
+        {
+          "w": "wouldn't",
+          "word": "wouldn't",
+          "page": 2,
+          "key": false,
+          "start": 3.868,
+          "end": 4.093
+        },
+        {
+          "w": "hedge",
+          "word": "hedge",
+          "page": 3,
+          "key": true,
+          "start": 4.093,
+          "end": 4.418
+        },
+        {
+          "w": "it.",
+          "word": "it.",
+          "page": 3,
+          "key": false,
+          "start": 4.418,
+          "end": 4.607
+        }
+      ]
+    },
+    {
+      "text": "Drinks sometime? haha no pressure lol.",
+      "start": 5.107,
+      "end": 7.63,
+      "words": [
+        {
+          "w": "Drinks",
+          "word": "Drinks",
+          "page": 0,
+          "key": false,
+          "start": 5.141,
+          "end": 5.416
+        },
+        {
+          "w": "sometime?",
+          "word": "sometime?",
+          "page": 0,
+          "key": false,
+          "start": 5.416,
+          "end": 6.166
+        },
+        {
+          "w": "haha",
+          "word": "haha",
+          "page": 1,
+          "key": true,
+          "start": 6.278,
+          "end": 6.641
+        },
+        {
+          "w": "no",
+          "word": "no",
+          "page": 2,
+          "key": false,
+          "start": 6.641,
+          "end": 6.816
+        },
+        {
+          "w": "pressure",
+          "word": "pressure",
+          "page": 2,
+          "key": true,
+          "start": 6.816,
+          "end": 7.216
+        },
+        {
+          "w": "lol.",
+          "word": "lol.",
+          "page": 3,
+          "key": true,
+          "start": 7.216,
+          "end": 7.63
+        }
+      ]
+    },
+    {
+      "text": "Then three more hahas, to be safe.",
+      "start": 8.13,
+      "end": 10.226,
+      "words": [
+        {
+          "w": "Then",
+          "word": "Then",
+          "page": 0,
+          "key": false,
+          "start": 8.132,
+          "end": 8.32
+        },
+        {
+          "w": "three",
+          "word": "three",
+          "page": 0,
+          "key": true,
+          "start": 8.32,
+          "end": 8.582
+        },
+        {
+          "w": "more",
+          "word": "more",
+          "page": 1,
+          "key": false,
+          "start": 8.582,
+          "end": 8.782
+        },
+        {
+          "w": "hahas,",
+          "word": "hahas,",
+          "page": 1,
+          "key": false,
+          "start": 8.782,
+          "end": 9.382
+        },
+        {
+          "w": "to",
+          "word": "to",
+          "page": 2,
+          "key": false,
+          "start": 9.432,
+          "end": 9.52
+        },
+        {
+          "w": "be",
+          "word": "be",
+          "page": 2,
+          "key": false,
+          "start": 9.52,
+          "end": 9.682
+        },
+        {
+          "w": "safe.",
+          "word": "safe.",
+          "page": 2,
+          "key": true,
+          "start": 9.682,
+          "end": 10.226
+        }
+      ]
+    },
+    {
+      "text": "I'm asking her out in bubble wrap.",
+      "start": 10.726,
+      "end": 12.758,
+      "words": [
+        {
+          "w": "I'm",
+          "word": "I'm",
+          "page": 0,
+          "key": false,
+          "start": 10.726,
+          "end": 10.909
+        },
+        {
+          "w": "asking",
+          "word": "asking",
+          "page": 0,
+          "key": false,
+          "start": 10.909,
+          "end": 11.309
+        },
+        {
+          "w": "her",
+          "word": "her",
+          "page": 0,
+          "key": false,
+          "start": 11.309,
+          "end": 11.484
+        },
+        {
+          "w": "out",
+          "word": "out",
+          "page": 0,
+          "key": false,
+          "start": 11.484,
+          "end": 11.771
+        },
+        {
+          "w": "in",
+          "word": "in",
+          "page": 1,
+          "key": false,
+          "start": 11.771,
+          "end": 11.934
+        },
+        {
+          "w": "bubble",
+          "word": "bubble",
+          "page": 1,
+          "key": true,
+          "start": 11.934,
+          "end": 12.296
+        },
+        {
+          "w": "wrap.",
+          "word": "wrap.",
+          "page": 1,
+          "key": true,
+          "start": 12.296,
+          "end": 12.758
+        }
+      ]
+    },
+    {
+      "text": "I'd mean it, and say it plainly.",
+      "start": 13.358,
+      "end": 15.051,
+      "words": [
+        {
+          "w": "I'd",
+          "word": "I'd",
+          "page": 0,
+          "key": false,
+          "start": 13.358,
+          "end": 13.555
+        },
+        {
+          "w": "mean",
+          "word": "mean",
+          "page": 0,
+          "key": true,
+          "start": 13.555,
+          "end": 13.78
+        },
+        {
+          "w": "it,",
+          "word": "it,",
+          "page": 0,
+          "key": false,
+          "start": 13.78,
+          "end": 13.905
+        },
+        {
+          "w": "and",
+          "word": "and",
+          "page": 1,
+          "key": false,
+          "start": 13.955,
+          "end": 14.092
+        },
+        {
+          "w": "say",
+          "word": "say",
+          "page": 1,
+          "key": false,
+          "start": 14.092,
+          "end": 14.317
+        },
+        {
+          "w": "it",
+          "word": "it",
+          "page": 1,
+          "key": false,
+          "start": 14.317,
+          "end": 14.405
+        },
+        {
+          "w": "plainly.",
+          "word": "plainly.",
+          "page": 2,
+          "key": true,
+          "start": 14.405,
+          "end": 15.051
+        }
+      ]
+    },
+    {
+      "text": "Step one: one plan. Ramen on Fifth.",
+      "start": 15.501,
+      "end": 18.262,
+      "words": [
+        {
+          "w": "Step",
+          "word": "Step",
+          "page": 0,
+          "key": false,
+          "start": 15.55,
+          "end": 15.825
+        },
+        {
+          "w": "one:",
+          "word": "one:",
+          "page": 0,
+          "key": false,
+          "start": 15.825,
+          "end": 16.075
+        },
+        {
+          "w": "one",
+          "word": "one",
+          "page": 1,
+          "key": true,
+          "start": 16.125,
+          "end": 16.388
+        },
+        {
+          "w": "plan.",
+          "word": "plan.",
+          "page": 1,
+          "key": false,
+          "start": 16.388,
+          "end": 16.925
+        },
+        {
+          "w": "Ramen",
+          "word": "Ramen",
+          "page": 2,
+          "key": true,
+          "start": 17.088,
+          "end": 17.475
+        },
+        {
+          "w": "on",
+          "word": "on",
+          "page": 3,
+          "key": false,
+          "start": 17.475,
+          "end": 17.7
+        },
+        {
+          "w": "Fifth.",
+          "word": "Fifth.",
+          "page": 3,
+          "key": false,
+          "start": 17.7,
+          "end": 18.262
+        }
+      ]
+    },
+    {
+      "text": "Step two: one time. Thursday, eight.",
+      "start": 18.662,
+      "end": 21.084,
+      "words": [
+        {
+          "w": "Step",
+          "word": "Step",
+          "page": 0,
+          "key": false,
+          "start": 18.715,
+          "end": 19.003
+        },
+        {
+          "w": "two:",
+          "word": "two:",
+          "page": 0,
+          "key": false,
+          "start": 19.003,
+          "end": 19.215
+        },
+        {
+          "w": "one",
+          "word": "one",
+          "page": 1,
+          "key": true,
+          "start": 19.265,
+          "end": 19.515
+        },
+        {
+          "w": "time.",
+          "word": "time.",
+          "page": 1,
+          "key": false,
+          "start": 19.515,
+          "end": 20.04
+        },
+        {
+          "w": "Thursday,",
+          "word": "Thursday,",
+          "page": 2,
+          "key": true,
+          "start": 20.19,
+          "end": 20.715
+        },
+        {
+          "w": "eight.",
+          "word": "eight.",
+          "page": 3,
+          "key": true,
+          "start": 20.765,
+          "end": 21.084
+        }
+      ]
+    },
+    {
+      "text": "Step three: no haha. A full stop.",
+      "start": 21.484,
+      "end": 23.786,
+      "words": [
+        {
+          "w": "Step",
+          "word": "Step",
+          "page": 0,
+          "key": false,
+          "start": 21.518,
+          "end": 21.805
+        },
+        {
+          "w": "three:",
+          "word": "three:",
+          "page": 0,
+          "key": false,
+          "start": 21.805,
+          "end": 22.068
+        },
+        {
+          "w": "no",
+          "word": "no",
+          "page": 1,
+          "key": false,
+          "start": 22.118,
+          "end": 22.318
+        },
+        {
+          "w": "haha.",
+          "word": "haha.",
+          "page": 1,
+          "key": false,
+          "start": 22.318,
+          "end": 22.743
+        },
+        {
+          "w": "A",
+          "word": "A",
+          "page": 2,
+          "key": false,
+          "start": 22.868,
+          "end": 22.98
+        },
+        {
+          "w": "full",
+          "word": "full",
+          "page": 2,
+          "key": true,
+          "start": 22.98,
+          "end": 23.255
+        },
+        {
+          "w": "stop.",
+          "word": "stop.",
+          "page": 2,
+          "key": true,
+          "start": 23.255,
+          "end": 23.786
+        }
+      ]
+    },
+    {
+      "text": "Ramen on Fifth, Thursday at eight? I'd love to see you.",
+      "start": 24.236,
+      "end": 27.655,
+      "words": [
+        {
+          "w": "Ramen",
+          "word": "Ramen",
+          "page": 0,
+          "key": true,
+          "start": 24.269,
+          "end": 24.594
+        },
+        {
+          "w": "on",
+          "word": "on",
+          "page": 0,
+          "key": false,
+          "start": 24.594,
+          "end": 24.819
+        },
+        {
+          "w": "Fifth,",
+          "word": "Fifth,",
+          "page": 0,
+          "key": false,
+          "start": 24.819,
+          "end": 25.194
+        },
+        {
+          "w": "Thursday",
+          "word": "Thursday",
+          "page": 1,
+          "key": false,
+          "start": 25.281,
+          "end": 25.794
+        },
+        {
+          "w": "at",
+          "word": "at",
+          "page": 1,
+          "key": false,
+          "start": 25.794,
+          "end": 25.894
+        },
+        {
+          "w": "eight?",
+          "word": "eight?",
+          "page": 1,
+          "key": true,
+          "start": 25.894,
+          "end": 26.394
+        },
+        {
+          "w": "I'd",
+          "word": "I'd",
+          "page": 2,
+          "key": false,
+          "start": 26.519,
+          "end": 26.719
+        },
+        {
+          "w": "love",
+          "word": "love",
+          "page": 2,
+          "key": false,
+          "start": 26.719,
+          "end": 26.969
+        },
+        {
+          "w": "to",
+          "word": "to",
+          "page": 3,
+          "key": false,
+          "start": 26.969,
+          "end": 27.106
+        },
+        {
+          "w": "see",
+          "word": "see",
+          "page": 3,
+          "key": true,
+          "start": 27.106,
+          "end": 27.356
+        },
+        {
+          "w": "you.",
+          "word": "you.",
+          "page": 3,
+          "key": false,
+          "start": 27.356,
+          "end": 27.655
+        }
+      ]
+    },
+    {
+      "text": "She answers in a minute. Yes! I'm starving.",
+      "start": 28.205,
+      "end": 31.063,
+      "words": [
+        {
+          "w": "She",
+          "word": "She",
+          "page": 0,
+          "key": false,
+          "start": 28.241,
+          "end": 28.404
+        },
+        {
+          "w": "answers",
+          "word": "answers",
+          "page": 0,
+          "key": false,
+          "start": 28.404,
+          "end": 28.891
+        },
+        {
+          "w": "in",
+          "word": "in",
+          "page": 1,
+          "key": false,
+          "start": 28.891,
+          "end": 28.979
+        },
+        {
+          "w": "a",
+          "word": "a",
+          "page": 1,
+          "key": false,
+          "start": 28.979,
+          "end": 29.066
+        },
+        {
+          "w": "minute.",
+          "word": "minute.",
+          "page": 1,
+          "key": true,
+          "start": 29.066,
+          "end": 29.616
+        },
+        {
+          "w": "Yes!",
+          "word": "Yes!",
+          "page": 2,
+          "key": true,
+          "start": 29.766,
+          "end": 30.116
+        },
+        {
+          "w": "I'm",
+          "word": "I'm",
+          "page": 3,
+          "key": false,
+          "start": 30.166,
+          "end": 30.379
+        },
+        {
+          "w": "starving.",
+          "word": "starving.",
+          "page": 3,
+          "key": true,
+          "start": 30.379,
+          "end": 31.063
+        }
+      ]
+    },
+    {
+      "text": "A plain ask sounds sure. A haha sounds scared.",
+      "start": 31.613,
+      "end": 34.996,
+      "words": [
+        {
+          "w": "A",
+          "word": "A",
+          "page": 0,
+          "key": false,
+          "start": 31.623,
+          "end": 31.711
+        },
+        {
+          "w": "plain",
+          "word": "plain",
+          "page": 0,
+          "key": false,
+          "start": 31.711,
+          "end": 32.111
+        },
+        {
+          "w": "ask",
+          "word": "ask",
+          "page": 0,
+          "key": false,
+          "start": 32.111,
+          "end": 32.423
+        },
+        {
+          "w": "sounds",
+          "word": "sounds",
+          "page": 1,
+          "key": false,
+          "start": 32.423,
+          "end": 32.761
+        },
+        {
+          "w": "sure.",
+          "word": "sure.",
+          "page": 1,
+          "key": true,
+          "start": 32.761,
+          "end": 33.298
+        },
+        {
+          "w": "A",
+          "word": "A",
+          "page": 2,
+          "key": false,
+          "start": 33.461,
+          "end": 33.548
+        },
+        {
+          "w": "haha",
+          "word": "haha",
+          "page": 2,
+          "key": true,
+          "start": 33.548,
+          "end": 33.986
+        },
+        {
+          "w": "sounds",
+          "word": "sounds",
+          "page": 3,
+          "key": false,
+          "start": 33.986,
+          "end": 34.336
+        },
+        {
+          "w": "scared.",
+          "word": "scared.",
+          "page": 3,
+          "key": true,
+          "start": 34.336,
+          "end": 34.996
+        }
+      ]
+    },
+    {
+      "text": "Cut the haha. Ask like you mean it.",
+      "start": 35.546,
+      "end": 37.614,
+      "words": [
+        {
+          "w": "Cut",
+          "word": "Cut",
+          "page": 0,
+          "key": false,
+          "start": 35.546,
+          "end": 35.714
+        },
+        {
+          "w": "the",
+          "word": "the",
+          "page": 0,
+          "key": false,
+          "start": 35.714,
+          "end": 35.801
+        },
+        {
+          "w": "haha.",
+          "word": "haha.",
+          "page": 0,
+          "key": true,
+          "start": 35.801,
+          "end": 36.376
+        },
+        {
+          "w": "Ask",
+          "word": "Ask",
+          "page": 1,
+          "key": false,
+          "start": 36.514,
+          "end": 36.839
+        },
+        {
+          "w": "like",
+          "word": "like",
+          "page": 1,
+          "key": false,
+          "start": 36.839,
+          "end": 37.051
+        },
+        {
+          "w": "you",
+          "word": "you",
+          "page": 2,
+          "key": false,
+          "start": 37.051,
+          "end": 37.176
+        },
+        {
+          "w": "mean",
+          "word": "mean",
+          "page": 2,
+          "key": true,
+          "start": 37.176,
+          "end": 37.451
+        },
+        {
+          "w": "it.",
+          "word": "it.",
+          "page": 2,
+          "key": false,
+          "start": 37.451,
+          "end": 37.614
+        }
+      ]
+    },
+    {
+      "text": "Follow The Dating Lens for a new law every day.",
+      "start": 38.264,
+      "end": 41.131,
+      "words": [
+        {
+          "w": "Follow",
+          "word": "Follow",
+          "page": 0,
+          "key": false,
+          "start": 38.295,
+          "end": 38.62
+        },
+        {
+          "w": "The",
+          "word": "The",
+          "page": 1,
+          "key": true,
+          "start": 38.62,
+          "end": 38.758
+        },
+        {
+          "w": "Dating",
+          "word": "Dating",
+          "page": 1,
+          "key": true,
+          "start": 38.758,
+          "end": 39.233
+        },
+        {
+          "w": "Lens",
+          "word": "Lens",
+          "page": 1,
+          "key": true,
+          "start": 39.233,
+          "end": 39.645
+        },
+        {
+          "w": "for",
+          "word": "for",
+          "page": 2,
+          "key": false,
+          "start": 39.645,
+          "end": 39.758
+        },
+        {
+          "w": "a",
+          "word": "a",
+          "page": 2,
+          "key": false,
+          "start": 39.758,
+          "end": 39.845
+        },
+        {
+          "w": "new",
+          "word": "new",
+          "page": 2,
+          "key": false,
+          "start": 39.845,
+          "end": 40.083
+        },
+        {
+          "w": "law",
+          "word": "law",
+          "page": 2,
+          "key": false,
+          "start": 40.083,
+          "end": 40.433
+        },
+        {
+          "w": "every",
+          "word": "every",
+          "page": 3,
+          "key": true,
+          "start": 40.433,
+          "end": 40.77
+        },
+        {
+          "w": "day.",
+          "word": "day.",
+          "page": 3,
+          "key": true,
+          "start": 40.77,
+          "end": 41.131
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "079c388a69247c2d14df3a8e7a95b04186eae157daefd425db27749812e3f0af",
+  "cover_sha": "d831b5c834e4d89d84b18b7fedd85abb02c313623a899485aa84d04ca9db2356"
+}

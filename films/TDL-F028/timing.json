@@ -1,0 +1,394 @@
+{
+ "duration": 22.146,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "text": "She laughs: you're actually really funny.",
+   "cue": null,
+   "start": 0.1,
+   "end": 2.125,
+   "words": [
+    {
+     "word": "She",
+     "start": 0.129,
+     "end": 0.279
+    },
+    {
+     "word": "laughs:",
+     "start": 0.279,
+     "end": 0.729
+    },
+    {
+     "word": "you're",
+     "start": 0.779,
+     "end": 0.929
+    },
+    {
+     "word": "actually",
+     "start": 0.929,
+     "end": 1.354
+    },
+    {
+     "word": "really",
+     "start": 1.354,
+     "end": 1.641
+    },
+    {
+     "word": "funny.",
+     "start": 1.641,
+     "end": 2.279
+    }
+   ]
+  },
+  {
+   "text": "Most men say: haha, not really.",
+   "cue": null,
+   "start": 2.475,
+   "end": 4.491,
+   "words": [
+    {
+     "word": "Most",
+     "start": 2.487,
+     "end": 2.749
+    },
+    {
+     "word": "men",
+     "start": 2.749,
+     "end": 2.962
+    },
+    {
+     "word": "say:",
+     "start": 2.962,
+     "end": 3.337
+    },
+    {
+     "word": "haha,",
+     "start": 3.462,
+     "end": 3.787
+    },
+    {
+     "word": "not",
+     "start": 3.824,
+     "end": 4.012
+    },
+    {
+     "word": "really.",
+     "start": 4.012,
+     "end": 4.637
+    }
+   ]
+  },
+  {
+   "text": "Now her compliment has nowhere to land.",
+   "cue": null,
+   "start": 4.791,
+   "end": 6.911,
+   "words": [
+    {
+     "word": "Now",
+     "start": 4.813,
+     "end": 5.013
+    },
+    {
+     "word": "her",
+     "start": 5.013,
+     "end": 5.163
+    },
+    {
+     "word": "compliment",
+     "start": 5.163,
+     "end": 5.738
+    },
+    {
+     "word": "has",
+     "start": 5.738,
+     "end": 5.938
+    },
+    {
+     "word": "nowhere",
+     "start": 5.938,
+     "end": 6.263
+    },
+    {
+     "word": "to",
+     "start": 6.263,
+     "end": 6.388
+    },
+    {
+     "word": "land.",
+     "start": 6.388,
+     "end": 7.038
+    }
+   ]
+  },
+  {
+   "text": "Take it, and smile.",
+   "cue": null,
+   "start": 7.361,
+   "end": 8.447,
+   "words": [
+    {
+     "word": "Take",
+     "start": 7.361,
+     "end": 7.611
+    },
+    {
+     "word": "it,",
+     "start": 7.611,
+     "end": 7.686
+    },
+    {
+     "word": "and",
+     "start": 7.724,
+     "end": 7.849
+    },
+    {
+     "word": "smile.",
+     "start": 7.849,
+     "end": 8.561
+    }
+   ]
+  },
+  {
+   "text": "Thank you. You make it easy.",
+   "cue": null,
+   "start": 9.347,
+   "end": 10.935,
+   "words": [
+    {
+     "word": "Thank",
+     "start": 9.388,
+     "end": 9.663
+    },
+    {
+     "word": "you.",
+     "start": 9.663,
+     "end": 9.913
+    },
+    {
+     "word": "You",
+     "start": 10.013,
+     "end": 10.125
+    },
+    {
+     "word": "make",
+     "start": 10.125,
+     "end": 10.3
+    },
+    {
+     "word": "it",
+     "start": 10.3,
+     "end": 10.388
+    },
+    {
+     "word": "easy.",
+     "start": 10.388,
+     "end": 11.038
+    }
+   ]
+  },
+  {
+   "text": "Confident, warm, and it gives her credit too.",
+   "cue": null,
+   "start": 11.335,
+   "end": 13.861,
+   "words": [
+    {
+     "word": "Confident,",
+     "start": 11.337,
+     "end": 11.912
+    },
+    {
+     "word": "warm,",
+     "start": 11.975,
+     "end": 12.537
+    },
+    {
+     "word": "and",
+     "start": 12.637,
+     "end": 12.75
+    },
+    {
+     "word": "it",
+     "start": 12.75,
+     "end": 12.825
+    },
+    {
+     "word": "gives",
+     "start": 12.825,
+     "end": 13.0
+    },
+    {
+     "word": "her",
+     "start": 13.0,
+     "end": 13.112
+    },
+    {
+     "word": "credit",
+     "start": 13.112,
+     "end": 13.425
+    },
+    {
+     "word": "too.",
+     "start": 13.425,
+     "end": 14.012
+    }
+   ]
+  },
+  {
+   "text": "Brushing it off pushes her away. Taking it shows you're at ease.",
+   "cue": null,
+   "start": 14.261,
+   "end": 17.514,
+   "words": [
+    {
+     "word": "Brushing",
+     "start": 14.227,
+     "end": 14.589
+    },
+    {
+     "word": "it",
+     "start": 14.589,
+     "end": 14.677
+    },
+    {
+     "word": "off",
+     "start": 14.677,
+     "end": 14.902
+    },
+    {
+     "word": "pushes",
+     "start": 14.902,
+     "end": 15.189
+    },
+    {
+     "word": "her",
+     "start": 15.189,
+     "end": 15.302
+    },
+    {
+     "word": "away.",
+     "start": 15.302,
+     "end": 15.827
+    },
+    {
+     "word": "Taking",
+     "start": 15.989,
+     "end": 16.377
+    },
+    {
+     "word": "it",
+     "start": 16.377,
+     "end": 16.539
+    },
+    {
+     "word": "shows",
+     "start": 16.539,
+     "end": 16.814
+    },
+    {
+     "word": "you're",
+     "start": 16.814,
+     "end": 16.914
+    },
+    {
+     "word": "at",
+     "start": 16.914,
+     "end": 17.002
+    },
+    {
+     "word": "ease.",
+     "start": 17.002,
+     "end": 17.627
+    }
+   ]
+  },
+  {
+   "text": "Don't argue with a compliment. Take it.",
+   "cue": null,
+   "start": 17.964,
+   "end": 20.08,
+   "words": [
+    {
+     "word": "Don't",
+     "start": 17.944,
+     "end": 18.169
+    },
+    {
+     "word": "argue",
+     "start": 18.169,
+     "end": 18.507
+    },
+    {
+     "word": "with",
+     "start": 18.507,
+     "end": 18.607
+    },
+    {
+     "word": "a",
+     "start": 18.607,
+     "end": 18.669
+    },
+    {
+     "word": "compliment.",
+     "start": 18.669,
+     "end": 19.294
+    },
+    {
+     "word": "Take",
+     "start": 19.407,
+     "end": 19.732
+    },
+    {
+     "word": "it.",
+     "start": 19.732,
+     "end": 20.169
+    }
+   ]
+  },
+  {
+   "text": "Follow for a new law every day.",
+   "cue": null,
+   "start": 20.43,
+   "end": 22.146,
+   "words": [
+    {
+     "word": "Follow",
+     "start": 20.462,
+     "end": 20.762
+    },
+    {
+     "word": "for",
+     "start": 20.762,
+     "end": 20.875
+    },
+    {
+     "word": "a",
+     "start": 20.875,
+     "end": 20.937
+    },
+    {
+     "word": "new",
+     "start": 20.937,
+     "end": 21.137
+    },
+    {
+     "word": "law",
+     "start": 21.137,
+     "end": 21.425
+    },
+    {
+     "word": "every",
+     "start": 21.425,
+     "end": 21.737
+    },
+    {
+     "word": "day.",
+     "start": 21.737,
+     "end": 22.262
+    }
+   ]
+  }
+ ]
+}

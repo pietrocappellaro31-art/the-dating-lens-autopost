@@ -1,0 +1,457 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+music: library jazz-566129
+{
+  "id": "TDL-F031",
+  "src_sha": "a9ca7ea086f91c14ace7264b33a88cbded8e7464e7a049e24d8be96720321684",
+  "duration": 25.8,
+  "lufs": -15.19,
+  "true_peak": -2.68,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "She asks: pineapple on pizza, yes or no?",
+      "cue": null,
+      "start": 0.1,
+      "end": 2.702,
+      "words": [
+        {
+          "word": "She",
+          "start": 0.128,
+          "end": 0.278
+        },
+        {
+          "word": "asks:",
+          "start": 0.278,
+          "end": 0.778
+        },
+        {
+          "word": "pineapple",
+          "start": 0.853,
+          "end": 1.315
+        },
+        {
+          "word": "on",
+          "start": 1.315,
+          "end": 1.428
+        },
+        {
+          "word": "pizza,",
+          "start": 1.428,
+          "end": 1.828
+        },
+        {
+          "word": "yes",
+          "start": 1.878,
+          "end": 2.203
+        },
+        {
+          "word": "or",
+          "start": 2.203,
+          "end": 2.328
+        },
+        {
+          "word": "no?",
+          "start": 2.328,
+          "end": 2.828
+        }
+      ]
+    },
+    {
+      "text": "Most men say: I don't mind, either is fine.",
+      "cue": null,
+      "start": 3.102,
+      "end": 5.599,
+      "words": [
+        {
+          "word": "Most",
+          "start": 3.106,
+          "end": 3.344
+        },
+        {
+          "word": "men",
+          "start": 3.344,
+          "end": 3.556
+        },
+        {
+          "word": "say:",
+          "start": 3.556,
+          "end": 3.956
+        },
+        {
+          "word": "I",
+          "start": 4.081,
+          "end": 4.194
+        },
+        {
+          "word": "don't",
+          "start": 4.194,
+          "end": 4.344
+        },
+        {
+          "word": "mind,",
+          "start": 4.344,
+          "end": 4.656
+        },
+        {
+          "word": "either",
+          "start": 4.706,
+          "end": 4.969
+        },
+        {
+          "word": "is",
+          "start": 4.969,
+          "end": 5.106
+        },
+        {
+          "word": "fine.",
+          "start": 5.106,
+          "end": 5.731
+        }
+      ]
+    },
+    {
+      "text": "Polite. And she learns nothing about you.",
+      "cue": null,
+      "start": 5.899,
+      "end": 8.0,
+      "words": [
+        {
+          "word": "Polite.",
+          "start": 5.889,
+          "end": 6.389
+        },
+        {
+          "word": "And",
+          "start": 6.464,
+          "end": 6.614
+        },
+        {
+          "word": "she",
+          "start": 6.614,
+          "end": 6.764
+        },
+        {
+          "word": "learns",
+          "start": 6.764,
+          "end": 7.077
+        },
+        {
+          "word": "nothing",
+          "start": 7.077,
+          "end": 7.377
+        },
+        {
+          "word": "about",
+          "start": 7.377,
+          "end": 7.664
+        },
+        {
+          "word": "you.",
+          "start": 7.664,
+          "end": 8.114
+        }
+      ]
+    },
+    {
+      "text": "Have an opinion.",
+      "cue": null,
+      "start": 8.45,
+      "end": 9.456,
+      "words": [
+        {
+          "word": "Have",
+          "start": 8.468,
+          "end": 8.655
+        },
+        {
+          "word": "an",
+          "start": 8.655,
+          "end": 8.743
+        },
+        {
+          "word": "opinion.",
+          "start": 8.743,
+          "end": 9.568
+        }
+      ]
+    },
+    {
+      "text": "No. And I will die on this hill.",
+      "cue": null,
+      "start": 10.356,
+      "end": 12.067,
+      "words": [
+        {
+          "word": "No.",
+          "start": 10.369,
+          "end": 10.719
+        },
+        {
+          "word": "And",
+          "start": 10.794,
+          "end": 10.932
+        },
+        {
+          "word": "I",
+          "start": 10.932,
+          "end": 11.032
+        },
+        {
+          "word": "will",
+          "start": 11.032,
+          "end": 11.169
+        },
+        {
+          "word": "die",
+          "start": 11.169,
+          "end": 11.407
+        },
+        {
+          "word": "on",
+          "start": 11.407,
+          "end": 11.507
+        },
+        {
+          "word": "this",
+          "start": 11.507,
+          "end": 11.669
+        },
+        {
+          "word": "hill.",
+          "start": 11.669,
+          "end": 12.194
+        }
+      ]
+    },
+    {
+      "text": "She says you're wrong. Now you're both laughing.",
+      "cue": null,
+      "start": 12.517,
+      "end": 14.842,
+      "words": [
+        {
+          "word": "She",
+          "start": 12.556,
+          "end": 12.682
+        },
+        {
+          "word": "says",
+          "start": 12.682,
+          "end": 12.894
+        },
+        {
+          "word": "you're",
+          "start": 12.894,
+          "end": 13.006
+        },
+        {
+          "word": "wrong.",
+          "start": 13.006,
+          "end": 13.481
+        },
+        {
+          "word": "Now",
+          "start": 13.619,
+          "end": 13.831
+        },
+        {
+          "word": "you're",
+          "start": 13.831,
+          "end": 13.956
+        },
+        {
+          "word": "both",
+          "start": 13.956,
+          "end": 14.256
+        },
+        {
+          "word": "laughing.",
+          "start": 14.256,
+          "end": 14.982
+        }
+      ]
+    },
+    {
+      "text": "Agreeing is polite. A real opinion, said lightly, makes you someone to know.",
+      "cue": null,
+      "start": 15.242,
+      "end": 19.492,
+      "words": [
+        {
+          "word": "Agreeing",
+          "start": 15.244,
+          "end": 15.744
+        },
+        {
+          "word": "is",
+          "start": 15.744,
+          "end": 15.894
+        },
+        {
+          "word": "polite.",
+          "start": 15.894,
+          "end": 16.644
+        },
+        {
+          "word": "A",
+          "start": 16.782,
+          "end": 16.894
+        },
+        {
+          "word": "real",
+          "start": 16.894,
+          "end": 17.144
+        },
+        {
+          "word": "opinion,",
+          "start": 17.144,
+          "end": 17.569
+        },
+        {
+          "word": "said",
+          "start": 17.619,
+          "end": 17.819
+        },
+        {
+          "word": "lightly,",
+          "start": 17.819,
+          "end": 18.319
+        },
+        {
+          "word": "makes",
+          "start": 18.419,
+          "end": 18.657
+        },
+        {
+          "word": "you",
+          "start": 18.657,
+          "end": 18.744
+        },
+        {
+          "word": "someone",
+          "start": 18.744,
+          "end": 18.994
+        },
+        {
+          "word": "to",
+          "start": 18.994,
+          "end": 19.082
+        },
+        {
+          "word": "know.",
+          "start": 19.082,
+          "end": 19.644
+        }
+      ]
+    },
+    {
+      "text": "Don't just agree.",
+      "cue": null,
+      "start": 19.942,
+      "end": 20.936,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 19.926,
+          "end": 20.176
+        },
+        {
+          "word": "just",
+          "start": 20.176,
+          "end": 20.388
+        },
+        {
+          "word": "agree.",
+          "start": 20.388,
+          "end": 21.026
+        }
+      ]
+    },
+    {
+      "text": "Have an opinion.",
+      "cue": null,
+      "start": 21.136,
+      "end": 22.142,
+      "words": [
+        {
+          "word": "Have",
+          "start": 21.154,
+          "end": 21.342
+        },
+        {
+          "word": "an",
+          "start": 21.342,
+          "end": 21.429
+        },
+        {
+          "word": "opinion.",
+          "start": 21.429,
+          "end": 22.254
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 22.492,
+      "end": 24.208,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 22.525,
+          "end": 22.825
+        },
+        {
+          "word": "for",
+          "start": 22.825,
+          "end": 22.937
+        },
+        {
+          "word": "a",
+          "start": 22.937,
+          "end": 23.0
+        },
+        {
+          "word": "new",
+          "start": 23.0,
+          "end": 23.2
+        },
+        {
+          "word": "law",
+          "start": 23.2,
+          "end": 23.487
+        },
+        {
+          "word": "every",
+          "start": 23.487,
+          "end": 23.8
+        },
+        {
+          "word": "day.",
+          "start": 23.8,
+          "end": 24.325
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "4e46550b6829b7797f9663fcfda25309b65807a1b4707b7ddb6cdbfb81d049f3",
+  "cover_sha": "2f53eb5ec5120407ac7ba3f05bda5ddafe24510672162b8be9b9bd1894039b61"
+}

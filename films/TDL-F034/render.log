@@ -1,0 +1,921 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+voice level 0.0794
+voice over bed while speaking, speech band: 9.2 dB, all: -1.7 dB
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+{
+  "id": "TDL-F034",
+  "src_sha": "05a601db9e98074dfd8eaf7cce385ebdeab9711d8de023c802bf04dce2a312c2",
+  "duration": 39.133333,
+  "lufs": -14.9,
+  "true_peak": -2.97,
+  "checks": {
+    "1920x1080": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "word times in order": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "If I wanted her to fall for me,",
+      "start": 0.12,
+      "end": 2.012,
+      "words": [
+        {
+          "w": "If",
+          "word": "If",
+          "page": 0,
+          "key": false,
+          "start": 0.12,
+          "end": 0.269
+        },
+        {
+          "w": "I",
+          "word": "I",
+          "page": 0,
+          "key": false,
+          "start": 0.269,
+          "end": 0.482
+        },
+        {
+          "w": "wanted",
+          "word": "wanted",
+          "page": 0,
+          "key": false,
+          "start": 0.482,
+          "end": 0.844
+        },
+        {
+          "w": "her",
+          "word": "her",
+          "page": 0,
+          "key": false,
+          "start": 0.844,
+          "end": 1.019
+        },
+        {
+          "w": "to",
+          "word": "to",
+          "page": 1,
+          "key": false,
+          "start": 1.019,
+          "end": 1.157
+        },
+        {
+          "w": "fall",
+          "word": "fall",
+          "page": 1,
+          "key": true,
+          "start": 1.157,
+          "end": 1.482
+        },
+        {
+          "w": "for",
+          "word": "for",
+          "page": 1,
+          "key": false,
+          "start": 1.482,
+          "end": 1.669
+        },
+        {
+          "w": "me,",
+          "word": "me,",
+          "page": 1,
+          "key": false,
+          "start": 1.669,
+          "end": 2.012
+        }
+      ]
+    },
+    {
+      "text": "I wouldn't plan one giant gesture.",
+      "start": 2.112,
+      "end": 4.088,
+      "words": [
+        {
+          "w": "I",
+          "word": "I",
+          "page": 0,
+          "key": false,
+          "start": 2.112,
+          "end": 2.198
+        },
+        {
+          "w": "wouldn't",
+          "word": "wouldn't",
+          "page": 0,
+          "key": false,
+          "start": 2.198,
+          "end": 2.423
+        },
+        {
+          "w": "plan",
+          "word": "plan",
+          "page": 1,
+          "key": false,
+          "start": 2.423,
+          "end": 2.811
+        },
+        {
+          "w": "one",
+          "word": "one",
+          "page": 1,
+          "key": false,
+          "start": 2.811,
+          "end": 3.086
+        },
+        {
+          "w": "giant",
+          "word": "giant",
+          "page": 2,
+          "key": true,
+          "start": 3.086,
+          "end": 3.461
+        },
+        {
+          "w": "gesture.",
+          "word": "gesture.",
+          "page": 2,
+          "key": false,
+          "start": 3.461,
+          "end": 4.088
+        }
+      ]
+    },
+    {
+      "text": "A band. A banner. Ninety-nine roses.",
+      "start": 4.588,
+      "end": 7.339,
+      "words": [
+        {
+          "w": "A",
+          "word": "A",
+          "page": 0,
+          "key": false,
+          "start": 4.594,
+          "end": 4.681
+        },
+        {
+          "w": "band.",
+          "word": "band.",
+          "page": 0,
+          "key": true,
+          "start": 4.681,
+          "end": 5.094
+        },
+        {
+          "w": "A",
+          "word": "A",
+          "page": 1,
+          "key": false,
+          "start": 5.131,
+          "end": 5.219
+        },
+        {
+          "w": "banner.",
+          "word": "banner.",
+          "page": 1,
+          "key": true,
+          "start": 5.219,
+          "end": 5.819
+        },
+        {
+          "w": "Ninety-nine",
+          "word": "Ninety-nine",
+          "page": 2,
+          "key": false,
+          "start": 5.956,
+          "end": 6.594
+        },
+        {
+          "w": "roses.",
+          "word": "roses.",
+          "page": 2,
+          "key": true,
+          "start": 6.594,
+          "end": 7.339
+        }
+      ]
+    },
+    {
+      "text": "On date two.",
+      "start": 7.839,
+      "end": 8.808,
+      "words": [
+        {
+          "w": "On",
+          "word": "On",
+          "page": 0,
+          "key": false,
+          "start": 7.839,
+          "end": 8.037
+        },
+        {
+          "w": "date",
+          "word": "date",
+          "page": 0,
+          "key": false,
+          "start": 8.037,
+          "end": 8.349
+        },
+        {
+          "w": "two.",
+          "word": "two.",
+          "page": 1,
+          "key": true,
+          "start": 8.349,
+          "end": 8.808
+        }
+      ]
+    },
+    {
+      "text": "I'd do small things. Often.",
+      "start": 9.358,
+      "end": 11.259,
+      "words": [
+        {
+          "w": "I'd",
+          "word": "I'd",
+          "page": 0,
+          "key": false,
+          "start": 9.358,
+          "end": 9.52
+        },
+        {
+          "w": "do",
+          "word": "do",
+          "page": 0,
+          "key": false,
+          "start": 9.52,
+          "end": 9.708
+        },
+        {
+          "w": "small",
+          "word": "small",
+          "page": 1,
+          "key": true,
+          "start": 9.708,
+          "end": 10.058
+        },
+        {
+          "w": "things.",
+          "word": "things.",
+          "page": 1,
+          "key": false,
+          "start": 10.058,
+          "end": 10.545
+        },
+        {
+          "w": "Often.",
+          "word": "Often.",
+          "page": 2,
+          "key": true,
+          "start": 10.658,
+          "end": 11.259
+        }
+      ]
+    },
+    {
+      "text": "I'd remember her coffee.",
+      "start": 11.709,
+      "end": 13.299,
+      "words": [
+        {
+          "w": "I'd",
+          "word": "I'd",
+          "page": 0,
+          "key": false,
+          "start": 11.709,
+          "end": 11.931
+        },
+        {
+          "w": "remember",
+          "word": "remember",
+          "page": 0,
+          "key": false,
+          "start": 11.931,
+          "end": 12.431
+        },
+        {
+          "w": "her",
+          "word": "her",
+          "page": 1,
+          "key": false,
+          "start": 12.431,
+          "end": 12.619
+        },
+        {
+          "w": "coffee.",
+          "word": "coffee.",
+          "page": 1,
+          "key": true,
+          "start": 12.619,
+          "end": 13.299
+        }
+      ]
+    },
+    {
+      "text": "Oat flat white, extra hot. Right?",
+      "start": 13.599,
+      "end": 15.772,
+      "words": [
+        {
+          "w": "Oat",
+          "word": "Oat",
+          "page": 0,
+          "key": true,
+          "start": 13.599,
+          "end": 13.791
+        },
+        {
+          "w": "flat",
+          "word": "flat",
+          "page": 0,
+          "key": false,
+          "start": 13.791,
+          "end": 14.116
+        },
+        {
+          "w": "white,",
+          "word": "white,",
+          "page": 0,
+          "key": false,
+          "start": 14.116,
+          "end": 14.366
+        },
+        {
+          "w": "extra",
+          "word": "extra",
+          "page": 1,
+          "key": false,
+          "start": 14.416,
+          "end": 14.816
+        },
+        {
+          "w": "hot.",
+          "word": "hot.",
+          "page": 1,
+          "key": true,
+          "start": 14.816,
+          "end": 15.166
+        },
+        {
+          "w": "Right?",
+          "word": "Right?",
+          "page": 2,
+          "key": false,
+          "start": 15.279,
+          "end": 15.772
+        }
+      ]
+    },
+    {
+      "text": "She mentions a big meeting on Friday.",
+      "start": 16.272,
+      "end": 18.644,
+      "words": [
+        {
+          "w": "She",
+          "word": "She",
+          "page": 0,
+          "key": false,
+          "start": 16.311,
+          "end": 16.436
+        },
+        {
+          "w": "mentions",
+          "word": "mentions",
+          "page": 0,
+          "key": false,
+          "start": 16.436,
+          "end": 16.911
+        },
+        {
+          "w": "a",
+          "word": "a",
+          "page": 1,
+          "key": false,
+          "start": 16.911,
+          "end": 17.023
+        },
+        {
+          "w": "big",
+          "word": "big",
+          "page": 1,
+          "key": false,
+          "start": 17.023,
+          "end": 17.323
+        },
+        {
+          "w": "meeting",
+          "word": "meeting",
+          "page": 1,
+          "key": true,
+          "start": 17.323,
+          "end": 17.736
+        },
+        {
+          "w": "on",
+          "word": "on",
+          "page": 2,
+          "key": false,
+          "start": 17.736,
+          "end": 17.961
+        },
+        {
+          "w": "Friday.",
+          "word": "Friday.",
+          "page": 2,
+          "key": false,
+          "start": 17.961,
+          "end": 18.644
+        }
+      ]
+    },
+    {
+      "text": "Friday morning, one text.",
+      "start": 18.994,
+      "end": 20.714,
+      "words": [
+        {
+          "w": "Friday",
+          "word": "Friday",
+          "page": 0,
+          "key": false,
+          "start": 19.028,
+          "end": 19.453
+        },
+        {
+          "w": "morning,",
+          "word": "morning,",
+          "page": 0,
+          "key": false,
+          "start": 19.453,
+          "end": 19.828
+        },
+        {
+          "w": "one",
+          "word": "one",
+          "page": 1,
+          "key": false,
+          "start": 19.878,
+          "end": 20.141
+        },
+        {
+          "w": "text.",
+          "word": "text.",
+          "page": 1,
+          "key": true,
+          "start": 20.141,
+          "end": 20.714
+        }
+      ]
+    },
+    {
+      "text": "Go get them. Tell me how it goes.",
+      "start": 21.014,
+      "end": 23.01,
+      "words": [
+        {
+          "w": "Go",
+          "word": "Go",
+          "page": 0,
+          "key": false,
+          "start": 21.037,
+          "end": 21.212
+        },
+        {
+          "w": "get",
+          "word": "get",
+          "page": 0,
+          "key": false,
+          "start": 21.212,
+          "end": 21.437
+        },
+        {
+          "w": "them.",
+          "word": "them.",
+          "page": 0,
+          "key": false,
+          "start": 21.437,
+          "end": 21.712
+        },
+        {
+          "w": "Tell",
+          "word": "Tell",
+          "page": 1,
+          "key": false,
+          "start": 21.825,
+          "end": 22.05
+        },
+        {
+          "w": "me",
+          "word": "me",
+          "page": 1,
+          "key": false,
+          "start": 22.05,
+          "end": 22.162
+        },
+        {
+          "w": "how",
+          "word": "how",
+          "page": 2,
+          "key": false,
+          "start": 22.162,
+          "end": 22.325
+        },
+        {
+          "w": "it",
+          "word": "it",
+          "page": 2,
+          "key": false,
+          "start": 22.325,
+          "end": 22.412
+        },
+        {
+          "w": "goes.",
+          "word": "goes.",
+          "page": 2,
+          "key": true,
+          "start": 22.412,
+          "end": 23.01
+        }
+      ]
+    },
+    {
+      "text": "And that night, I ask.",
+      "start": 23.51,
+      "end": 24.861,
+      "words": [
+        {
+          "w": "And",
+          "word": "And",
+          "page": 0,
+          "key": false,
+          "start": 23.51,
+          "end": 23.638
+        },
+        {
+          "w": "that",
+          "word": "that",
+          "page": 0,
+          "key": false,
+          "start": 23.638,
+          "end": 23.913
+        },
+        {
+          "w": "night,",
+          "word": "night,",
+          "page": 0,
+          "key": false,
+          "start": 23.913,
+          "end": 24.138
+        },
+        {
+          "w": "I",
+          "word": "I",
+          "page": 1,
+          "key": false,
+          "start": 24.175,
+          "end": 24.325
+        },
+        {
+          "w": "ask.",
+          "word": "ask.",
+          "page": 1,
+          "key": true,
+          "start": 24.325,
+          "end": 24.861
+        }
+      ]
+    },
+    {
+      "text": "So? Did they clap?",
+      "start": 25.161,
+      "end": 26.332,
+      "words": [
+        {
+          "w": "So?",
+          "word": "So?",
+          "page": 0,
+          "key": false,
+          "start": 25.245,
+          "end": 25.42
+        },
+        {
+          "w": "Did",
+          "word": "Did",
+          "page": 1,
+          "key": false,
+          "start": 25.458,
+          "end": 25.583
+        },
+        {
+          "w": "they",
+          "word": "they",
+          "page": 1,
+          "key": false,
+          "start": 25.583,
+          "end": 25.733
+        },
+        {
+          "w": "clap?",
+          "word": "clap?",
+          "page": 2,
+          "key": true,
+          "start": 25.733,
+          "end": 26.332
+        }
+      ]
+    },
+    {
+      "text": "She tells her friend, he remembers everything.",
+      "start": 26.882,
+      "end": 29.608,
+      "words": [
+        {
+          "w": "She",
+          "word": "She",
+          "page": 0,
+          "key": false,
+          "start": 26.922,
+          "end": 27.047
+        },
+        {
+          "w": "tells",
+          "word": "tells",
+          "page": 0,
+          "key": false,
+          "start": 27.047,
+          "end": 27.31
+        },
+        {
+          "w": "her",
+          "word": "her",
+          "page": 1,
+          "key": false,
+          "start": 27.31,
+          "end": 27.472
+        },
+        {
+          "w": "friend,",
+          "word": "friend,",
+          "page": 1,
+          "key": false,
+          "start": 27.472,
+          "end": 28.122
+        },
+        {
+          "w": "he",
+          "word": "he",
+          "page": 2,
+          "key": false,
+          "start": 28.222,
+          "end": 28.372
+        },
+        {
+          "w": "remembers",
+          "word": "remembers",
+          "page": 2,
+          "key": true,
+          "start": 28.372,
+          "end": 28.885
+        },
+        {
+          "w": "everything.",
+          "word": "everything.",
+          "page": 2,
+          "key": false,
+          "start": 28.885,
+          "end": 29.608
+        }
+      ]
+    },
+    {
+      "text": "A big gesture says, look at me.",
+      "start": 30.208,
+      "end": 32.091,
+      "words": [
+        {
+          "w": "A",
+          "word": "A",
+          "page": 0,
+          "key": false,
+          "start": 30.22,
+          "end": 30.307
+        },
+        {
+          "w": "big",
+          "word": "big",
+          "page": 0,
+          "key": false,
+          "start": 30.307,
+          "end": 30.582
+        },
+        {
+          "w": "gesture",
+          "word": "gesture",
+          "page": 0,
+          "key": false,
+          "start": 30.582,
+          "end": 31.032
+        },
+        {
+          "w": "says,",
+          "word": "says,",
+          "page": 1,
+          "key": false,
+          "start": 31.032,
+          "end": 31.395
+        },
+        {
+          "w": "look",
+          "word": "look",
+          "page": 2,
+          "key": true,
+          "start": 31.445,
+          "end": 31.67
+        },
+        {
+          "w": "at",
+          "word": "at",
+          "page": 2,
+          "key": false,
+          "start": 31.67,
+          "end": 31.795
+        },
+        {
+          "w": "me.",
+          "word": "me.",
+          "page": 2,
+          "key": false,
+          "start": 31.795,
+          "end": 32.091
+        }
+      ]
+    },
+    {
+      "text": "Small things say, I see you.",
+      "start": 32.491,
+      "end": 34.121,
+      "words": [
+        {
+          "w": "Small",
+          "word": "Small",
+          "page": 0,
+          "key": false,
+          "start": 32.528,
+          "end": 32.828
+        },
+        {
+          "w": "things",
+          "word": "things",
+          "page": 0,
+          "key": false,
+          "start": 32.828,
+          "end": 33.09
+        },
+        {
+          "w": "say,",
+          "word": "say,",
+          "page": 1,
+          "key": false,
+          "start": 33.09,
+          "end": 33.353
+        },
+        {
+          "w": "I",
+          "word": "I",
+          "page": 2,
+          "key": false,
+          "start": 33.403,
+          "end": 33.578
+        },
+        {
+          "w": "see",
+          "word": "see",
+          "page": 2,
+          "key": true,
+          "start": 33.578,
+          "end": 33.815
+        },
+        {
+          "w": "you.",
+          "word": "you.",
+          "page": 2,
+          "key": false,
+          "start": 33.815,
+          "end": 34.121
+        }
+      ]
+    },
+    {
+      "text": "Follow The Dating Lens for a new law every day.",
+      "start": 34.771,
+      "end": 37.637,
+      "words": [
+        {
+          "w": "Follow",
+          "word": "Follow",
+          "page": 0,
+          "key": false,
+          "start": 34.802,
+          "end": 35.127
+        },
+        {
+          "w": "The",
+          "word": "The",
+          "page": 1,
+          "key": true,
+          "start": 35.127,
+          "end": 35.264
+        },
+        {
+          "w": "Dating",
+          "word": "Dating",
+          "page": 1,
+          "key": true,
+          "start": 35.264,
+          "end": 35.739
+        },
+        {
+          "w": "Lens",
+          "word": "Lens",
+          "page": 1,
+          "key": true,
+          "start": 35.739,
+          "end": 36.152
+        },
+        {
+          "w": "for",
+          "word": "for",
+          "page": 2,
+          "key": false,
+          "start": 36.152,
+          "end": 36.264
+        },
+        {
+          "w": "a",
+          "word": "a",
+          "page": 2,
+          "key": false,
+          "start": 36.264,
+          "end": 36.352
+        },
+        {
+          "w": "new",
+          "word": "new",
+          "page": 2,
+          "key": false,
+          "start": 36.352,
+          "end": 36.589
+        },
+        {
+          "w": "law",
+          "word": "law",
+          "page": 2,
+          "key": false,
+          "start": 36.589,
+          "end": 36.939
+        },
+        {
+          "w": "every",
+          "word": "every",
+          "page": 3,
+          "key": true,
+          "start": 36.939,
+          "end": 37.277
+        },
+        {
+          "w": "day.",
+          "word": "day.",
+          "page": 3,
+          "key": true,
+          "start": 37.277,
+          "end": 37.637
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "74c2c99b8dda1eab3495acf4e96bab7f3b5568bf0ab66a567387e2981ad2b3d8",
+  "cover_sha": "a434604db27a598efe9a06cafe207bef742b508898e4d5d91a7c27a3e5fa4f95"
+}

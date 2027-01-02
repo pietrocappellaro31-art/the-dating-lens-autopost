@@ -1,0 +1,14 @@
+{
+  "id": "TDL-F037",
+  "of_mp4_sha": "144e4ccfc59f7a9936e1f10c6c2c4f73e42f5b9bec795f886dc0015273997258",
+  "mp4_sha": "7579db3dc1d867e75be578379d27b6618327f35c2cd66c10ba21deb842078c00",
+  "duration": 40.966667,
+  "lufs": -15.36,
+  "true_peak": -2.66,
+  "checks": {
+    "same length": true,
+    "loudness -16.5..-13.5 LUFS": true,
+    "true peak <= -1 dBTP": true
+  },
+  "pass": true
+}

@@ -1,0 +1,935 @@
+{
+ "voice": "am_michael",
+ "speed": 0.96,
+ "duration": 38.419,
+ "lines": [
+  {
+   "text": "If I wanted a second date,",
+   "start": 0.12,
+   "end": 1.672,
+   "words": [
+    {
+     "w": "If",
+     "word": "If",
+     "page": 0,
+     "key": false,
+     "start": 0.12,
+     "end": 0.283
+    },
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 0.283,
+     "end": 0.446
+    },
+    {
+     "w": "wanted",
+     "word": "wanted",
+     "page": 0,
+     "key": false,
+     "start": 0.446,
+     "end": 0.796
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 1,
+     "key": false,
+     "start": 0.796,
+     "end": 0.896
+    },
+    {
+     "w": "second",
+     "word": "second",
+     "page": 1,
+     "key": true,
+     "start": 0.896,
+     "end": 1.283
+    },
+    {
+     "w": "date,",
+     "word": "date,",
+     "page": 1,
+     "key": false,
+     "start": 1.283,
+     "end": 1.672
+    }
+   ]
+  },
+  {
+   "text": "I wouldn't send her an essay after the first.",
+   "start": 1.772,
+   "end": 4.196,
+   "words": [
+    {
+     "w": "I",
+     "word": "I",
+     "page": 0,
+     "key": false,
+     "start": 1.772,
+     "end": 1.884
+    },
+    {
+     "w": "wouldn't",
+     "word": "wouldn't",
+     "page": 0,
+     "key": false,
+     "start": 1.884,
+     "end": 2.122
+    },
+    {
+     "w": "send",
+     "word": "send",
+     "page": 1,
+     "key": false,
+     "start": 2.122,
+     "end": 2.372
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 2.372,
+     "end": 2.497
+    },
+    {
+     "w": "an",
+     "word": "an",
+     "page": 2,
+     "key": false,
+     "start": 2.497,
+     "end": 2.634
+    },
+    {
+     "w": "essay",
+     "word": "essay",
+     "page": 2,
+     "key": true,
+     "start": 2.634,
+     "end": 3.209
+    },
+    {
+     "w": "after",
+     "word": "after",
+     "page": 3,
+     "key": false,
+     "start": 3.209,
+     "end": 3.497
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 3,
+     "key": false,
+     "start": 3.497,
+     "end": 3.622
+    },
+    {
+     "w": "first.",
+     "word": "first.",
+     "page": 3,
+     "key": false,
+     "start": 3.622,
+     "end": 4.196
+    }
+   ]
+  },
+  {
+   "text": "Nine paragraphs. Two apologies. One poem.",
+   "start": 4.696,
+   "end": 7.602,
+   "words": [
+    {
+     "w": "Nine",
+     "word": "Nine",
+     "page": 0,
+     "key": false,
+     "start": 4.731,
+     "end": 5.006
+    },
+    {
+     "w": "paragraphs.",
+     "word": "paragraphs.",
+     "page": 0,
+     "key": true,
+     "start": 5.006,
+     "end": 5.631
+    },
+    {
+     "w": "Two",
+     "word": "Two",
+     "page": 1,
+     "key": false,
+     "start": 5.694,
+     "end": 5.906
+    },
+    {
+     "w": "apologies.",
+     "word": "apologies.",
+     "page": 1,
+     "key": true,
+     "start": 5.906,
+     "end": 6.681
+    },
+    {
+     "w": "One",
+     "word": "One",
+     "page": 2,
+     "key": false,
+     "start": 6.769,
+     "end": 7.044
+    },
+    {
+     "w": "poem.",
+     "word": "poem.",
+     "page": 2,
+     "key": true,
+     "start": 7.044,
+     "end": 7.602
+    }
+   ]
+  },
+  {
+   "text": "She's not even home yet.",
+   "start": 8.152,
+   "end": 9.568,
+   "words": [
+    {
+     "w": "She's",
+     "word": "She's",
+     "page": 0,
+     "key": false,
+     "start": 8.195,
+     "end": 8.395
+    },
+    {
+     "w": "not",
+     "word": "not",
+     "page": 0,
+     "key": false,
+     "start": 8.395,
+     "end": 8.583
+    },
+    {
+     "w": "even",
+     "word": "even",
+     "page": 1,
+     "key": false,
+     "start": 8.583,
+     "end": 8.883
+    },
+    {
+     "w": "home",
+     "word": "home",
+     "page": 1,
+     "key": true,
+     "start": 8.883,
+     "end": 9.27
+    },
+    {
+     "w": "yet.",
+     "word": "yet.",
+     "page": 1,
+     "key": false,
+     "start": 9.27,
+     "end": 9.568
+    }
+   ]
+  },
+  {
+   "text": "I'd pick one moment from the night.",
+   "start": 10.068,
+   "end": 11.915,
+   "words": [
+    {
+     "w": "I'd",
+     "word": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 10.068,
+     "end": 10.259
+    },
+    {
+     "w": "pick",
+     "word": "pick",
+     "page": 0,
+     "key": false,
+     "start": 10.259,
+     "end": 10.558
+    },
+    {
+     "w": "one",
+     "word": "one",
+     "page": 1,
+     "key": true,
+     "start": 10.558,
+     "end": 10.834
+    },
+    {
+     "w": "moment",
+     "word": "moment",
+     "page": 1,
+     "key": false,
+     "start": 10.834,
+     "end": 11.184
+    },
+    {
+     "w": "from",
+     "word": "from",
+     "page": 2,
+     "key": false,
+     "start": 11.184,
+     "end": 11.321
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 2,
+     "key": false,
+     "start": 11.321,
+     "end": 11.408
+    },
+    {
+     "w": "night.",
+     "word": "night.",
+     "page": 2,
+     "key": false,
+     "start": 11.408,
+     "end": 11.915
+    }
+   ]
+  },
+  {
+   "text": "The waiter who sang to the wrong table.",
+   "start": 12.265,
+   "end": 14.413,
+   "words": [
+    {
+     "w": "The",
+     "word": "The",
+     "page": 0,
+     "key": false,
+     "start": 12.265,
+     "end": 12.357
+    },
+    {
+     "w": "waiter",
+     "word": "waiter",
+     "page": 0,
+     "key": false,
+     "start": 12.357,
+     "end": 12.745
+    },
+    {
+     "w": "who",
+     "word": "who",
+     "page": 1,
+     "key": false,
+     "start": 12.745,
+     "end": 12.92
+    },
+    {
+     "w": "sang",
+     "word": "sang",
+     "page": 1,
+     "key": false,
+     "start": 12.92,
+     "end": 13.27
+    },
+    {
+     "w": "to",
+     "word": "to",
+     "page": 2,
+     "key": false,
+     "start": 13.27,
+     "end": 13.357
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 2,
+     "key": false,
+     "start": 13.357,
+     "end": 13.482
+    },
+    {
+     "w": "wrong",
+     "word": "wrong",
+     "page": 2,
+     "key": true,
+     "start": 13.482,
+     "end": 13.857
+    },
+    {
+     "w": "table.",
+     "word": "table.",
+     "page": 2,
+     "key": false,
+     "start": 13.857,
+     "end": 14.413
+    }
+   ]
+  },
+  {
+   "text": "And I'd send her that.",
+   "start": 14.863,
+   "end": 16.041,
+   "words": [
+    {
+     "w": "And",
+     "word": "And",
+     "page": 0,
+     "key": false,
+     "start": 14.863,
+     "end": 15.003
+    },
+    {
+     "w": "I'd",
+     "word": "I'd",
+     "page": 0,
+     "key": false,
+     "start": 15.003,
+     "end": 15.228
+    },
+    {
+     "w": "send",
+     "word": "send",
+     "page": 1,
+     "key": false,
+     "start": 15.228,
+     "end": 15.49
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 15.49,
+     "end": 15.653
+    },
+    {
+     "w": "that.",
+     "word": "that.",
+     "page": 2,
+     "key": true,
+     "start": 15.653,
+     "end": 16.041
+    }
+   ]
+  },
+  {
+   "text": "Home safe? Still laughing about that waiter.",
+   "start": 16.341,
+   "end": 19.032,
+   "words": [
+    {
+     "w": "Home",
+     "word": "Home",
+     "page": 0,
+     "key": true,
+     "start": 16.341,
+     "end": 16.641
+    },
+    {
+     "w": "safe?",
+     "word": "safe?",
+     "page": 0,
+     "key": false,
+     "start": 16.641,
+     "end": 17.166
+    },
+    {
+     "w": "Still",
+     "word": "Still",
+     "page": 1,
+     "key": false,
+     "start": 17.279,
+     "end": 17.591
+    },
+    {
+     "w": "laughing",
+     "word": "laughing",
+     "page": 1,
+     "key": false,
+     "start": 17.591,
+     "end": 18.004
+    },
+    {
+     "w": "about",
+     "word": "about",
+     "page": 2,
+     "key": false,
+     "start": 18.004,
+     "end": 18.266
+    },
+    {
+     "w": "that",
+     "word": "that",
+     "page": 2,
+     "key": false,
+     "start": 18.266,
+     "end": 18.516
+    },
+    {
+     "w": "waiter.",
+     "word": "waiter.",
+     "page": 2,
+     "key": true,
+     "start": 18.516,
+     "end": 19.032
+    }
+   ]
+  },
+  {
+   "text": "Then one plan.",
+   "start": 19.482,
+   "end": 20.561,
+   "words": [
+    {
+     "w": "Then",
+     "word": "Then",
+     "page": 0,
+     "key": false,
+     "start": 19.511,
+     "end": 19.736
+    },
+    {
+     "w": "one",
+     "word": "one",
+     "page": 1,
+     "key": true,
+     "start": 19.736,
+     "end": 19.999
+    },
+    {
+     "w": "plan.",
+     "word": "plan.",
+     "page": 1,
+     "key": false,
+     "start": 19.999,
+     "end": 20.561
+    }
+   ]
+  },
+  {
+   "text": "Round two, Thursday? No singing.",
+   "start": 20.861,
+   "end": 22.796,
+   "words": [
+    {
+     "w": "Round",
+     "word": "Round",
+     "page": 0,
+     "key": false,
+     "start": 20.875,
+     "end": 21.138
+    },
+    {
+     "w": "two,",
+     "word": "two,",
+     "page": 0,
+     "key": false,
+     "start": 21.138,
+     "end": 21.375
+    },
+    {
+     "w": "Thursday?",
+     "word": "Thursday?",
+     "page": 1,
+     "key": true,
+     "start": 21.425,
+     "end": 21.975
+    },
+    {
+     "w": "No",
+     "word": "No",
+     "page": 2,
+     "key": false,
+     "start": 22.075,
+     "end": 22.3
+    },
+    {
+     "w": "singing.",
+     "word": "singing.",
+     "page": 2,
+     "key": true,
+     "start": 22.3,
+     "end": 22.796
+    }
+   ]
+  },
+  {
+   "text": "She doesn't have to decode anything.",
+   "start": 23.346,
+   "end": 25.402,
+   "words": [
+    {
+     "w": "She",
+     "word": "She",
+     "page": 0,
+     "key": false,
+     "start": 23.382,
+     "end": 23.482
+    },
+    {
+     "w": "doesn't",
+     "word": "doesn't",
+     "page": 0,
+     "key": false,
+     "start": 23.482,
+     "end": 23.782
+    },
+    {
+     "w": "have",
+     "word": "have",
+     "page": 1,
+     "key": false,
+     "start": 23.782,
+     "end": 24.057
+    },
+    {
+     "w": "to",
+     "word": "to",
+     "page": 1,
+     "key": false,
+     "start": 24.057,
+     "end": 24.182
+    },
+    {
+     "w": "decode",
+     "word": "decode",
+     "page": 2,
+     "key": true,
+     "start": 24.182,
+     "end": 24.77
+    },
+    {
+     "w": "anything.",
+     "word": "anything.",
+     "page": 2,
+     "key": false,
+     "start": 24.77,
+     "end": 25.402
+    }
+   ]
+  },
+  {
+   "text": "She just replies.",
+   "start": 25.752,
+   "end": 26.993,
+   "words": [
+    {
+     "w": "She",
+     "word": "She",
+     "page": 0,
+     "key": false,
+     "start": 25.791,
+     "end": 25.941
+    },
+    {
+     "w": "just",
+     "word": "just",
+     "page": 0,
+     "key": false,
+     "start": 25.941,
+     "end": 26.166
+    },
+    {
+     "w": "replies.",
+     "word": "replies.",
+     "page": 1,
+     "key": true,
+     "start": 26.166,
+     "end": 26.993
+    }
+   ]
+  },
+  {
+   "text": "And on Thursday, the waiter sings to us.",
+   "start": 27.543,
+   "end": 30.03,
+   "words": [
+    {
+     "w": "And",
+     "word": "And",
+     "page": 0,
+     "key": false,
+     "start": 27.543,
+     "end": 27.63
+    },
+    {
+     "w": "on",
+     "word": "on",
+     "page": 0,
+     "key": false,
+     "start": 27.63,
+     "end": 27.842
+    },
+    {
+     "w": "Thursday,",
+     "word": "Thursday,",
+     "page": 0,
+     "key": false,
+     "start": 27.842,
+     "end": 28.517
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 1,
+     "key": false,
+     "start": 28.592,
+     "end": 28.717
+    },
+    {
+     "w": "waiter",
+     "word": "waiter",
+     "page": 1,
+     "key": false,
+     "start": 28.717,
+     "end": 29.105
+    },
+    {
+     "w": "sings",
+     "word": "sings",
+     "page": 2,
+     "key": false,
+     "start": 29.105,
+     "end": 29.48
+    },
+    {
+     "w": "to",
+     "word": "to",
+     "page": 2,
+     "key": false,
+     "start": 29.48,
+     "end": 29.667
+    },
+    {
+     "w": "us.",
+     "word": "us.",
+     "page": 2,
+     "key": true,
+     "start": 29.667,
+     "end": 30.03
+    }
+   ]
+  },
+  {
+   "text": "An essay makes her grade the night.",
+   "start": 30.78,
+   "end": 32.591,
+   "words": [
+    {
+     "w": "An",
+     "word": "An",
+     "page": 0,
+     "key": false,
+     "start": 30.793,
+     "end": 30.93
+    },
+    {
+     "w": "essay",
+     "word": "essay",
+     "page": 0,
+     "key": false,
+     "start": 30.93,
+     "end": 31.393
+    },
+    {
+     "w": "makes",
+     "word": "makes",
+     "page": 1,
+     "key": false,
+     "start": 31.393,
+     "end": 31.63
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 31.63,
+     "end": 31.78
+    },
+    {
+     "w": "grade",
+     "word": "grade",
+     "page": 2,
+     "key": true,
+     "start": 31.78,
+     "end": 32.18
+    },
+    {
+     "w": "the",
+     "word": "the",
+     "page": 2,
+     "key": false,
+     "start": 32.18,
+     "end": 32.268
+    },
+    {
+     "w": "night.",
+     "word": "night.",
+     "page": 2,
+     "key": false,
+     "start": 32.268,
+     "end": 32.591
+    }
+   ]
+  },
+  {
+   "text": "One line lets her live it again.",
+   "start": 32.991,
+   "end": 34.914,
+   "words": [
+    {
+     "w": "One",
+     "word": "One",
+     "page": 0,
+     "key": false,
+     "start": 33.012,
+     "end": 33.238
+    },
+    {
+     "w": "line",
+     "word": "line",
+     "page": 0,
+     "key": false,
+     "start": 33.238,
+     "end": 33.7
+    },
+    {
+     "w": "lets",
+     "word": "lets",
+     "page": 1,
+     "key": false,
+     "start": 33.7,
+     "end": 33.95
+    },
+    {
+     "w": "her",
+     "word": "her",
+     "page": 1,
+     "key": false,
+     "start": 33.95,
+     "end": 34.125
+    },
+    {
+     "w": "live",
+     "word": "live",
+     "page": 2,
+     "key": true,
+     "start": 34.125,
+     "end": 34.35
+    },
+    {
+     "w": "it",
+     "word": "it",
+     "page": 2,
+     "key": true,
+     "start": 34.35,
+     "end": 34.438
+    },
+    {
+     "w": "again.",
+     "word": "again.",
+     "page": 2,
+     "key": false,
+     "start": 34.438,
+     "end": 34.914
+    }
+   ]
+  },
+  {
+   "text": "Follow The Dating Lens for a new law every day.",
+   "start": 35.564,
+   "end": 38.419,
+   "words": [
+    {
+     "w": "Follow",
+     "word": "Follow",
+     "page": 0,
+     "key": false,
+     "start": 35.592,
+     "end": 35.917
+    },
+    {
+     "w": "The",
+     "word": "The",
+     "page": 1,
+     "key": true,
+     "start": 35.917,
+     "end": 36.054
+    },
+    {
+     "w": "Dating",
+     "word": "Dating",
+     "page": 1,
+     "key": true,
+     "start": 36.054,
+     "end": 36.529
+    },
+    {
+     "w": "Lens",
+     "word": "Lens",
+     "page": 1,
+     "key": true,
+     "start": 36.529,
+     "end": 36.942
+    },
+    {
+     "w": "for",
+     "word": "for",
+     "page": 2,
+     "key": false,
+     "start": 36.942,
+     "end": 37.054
+    },
+    {
+     "w": "a",
+     "word": "a",
+     "page": 2,
+     "key": false,
+     "start": 37.054,
+     "end": 37.142
+    },
+    {
+     "w": "new",
+     "word": "new",
+     "page": 2,
+     "key": false,
+     "start": 37.142,
+     "end": 37.379
+    },
+    {
+     "w": "law",
+     "word": "law",
+     "page": 2,
+     "key": false,
+     "start": 37.379,
+     "end": 37.729
+    },
+    {
+     "w": "every",
+     "word": "every",
+     "page": 3,
+     "key": true,
+     "start": 37.729,
+     "end": 38.067
+    },
+    {
+     "w": "day.",
+     "word": "day.",
+     "page": 3,
+     "key": true,
+     "start": 38.067,
+     "end": 38.419
+    }
+   ]
+  }
+ ]
+}

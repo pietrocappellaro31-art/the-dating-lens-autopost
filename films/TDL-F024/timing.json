@@ -1,0 +1,407 @@
+{
+ "duration": 23.205,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "text": "The conversation goes quiet.",
+   "cue": null,
+   "start": 0.1,
+   "end": 1.792,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.081,
+     "end": 0.156
+    },
+    {
+     "word": "conversation",
+     "start": 0.156,
+     "end": 0.906
+    },
+    {
+     "word": "goes",
+     "start": 0.906,
+     "end": 1.206
+    },
+    {
+     "word": "quiet.",
+     "start": 1.206,
+     "end": 1.906
+    }
+   ]
+  },
+  {
+   "text": "Most men panic and fill it: so, yeah, anyway, busy week.",
+   "cue": null,
+   "start": 2.192,
+   "end": 5.664,
+   "words": [
+    {
+     "word": "Most",
+     "start": 2.191,
+     "end": 2.428
+    },
+    {
+     "word": "men",
+     "start": 2.428,
+     "end": 2.641
+    },
+    {
+     "word": "panic",
+     "start": 2.641,
+     "end": 2.953
+    },
+    {
+     "word": "and",
+     "start": 2.953,
+     "end": 3.078
+    },
+    {
+     "word": "fill",
+     "start": 3.078,
+     "end": 3.291
+    },
+    {
+     "word": "it:",
+     "start": 3.291,
+     "end": 3.641
+    },
+    {
+     "word": "so,",
+     "start": 3.753,
+     "end": 4.041
+    },
+    {
+     "word": "yeah,",
+     "start": 4.116,
+     "end": 4.416
+    },
+    {
+     "word": "anyway,",
+     "start": 4.491,
+     "end": 4.891
+    },
+    {
+     "word": "busy",
+     "start": 4.941,
+     "end": 5.216
+    },
+    {
+     "word": "week.",
+     "start": 5.216,
+     "end": 5.791
+    }
+   ]
+  },
+  {
+   "text": "It sounds nervous, and she feels it.",
+   "cue": null,
+   "start": 6.014,
+   "end": 7.931,
+   "words": [
+    {
+     "word": "It",
+     "start": 5.985,
+     "end": 6.11
+    },
+    {
+     "word": "sounds",
+     "start": 6.11,
+     "end": 6.435
+    },
+    {
+     "word": "nervous,",
+     "start": 6.435,
+     "end": 6.96
+    },
+    {
+     "word": "and",
+     "start": 7.035,
+     "end": 7.16
+    },
+    {
+     "word": "she",
+     "start": 7.16,
+     "end": 7.31
+    },
+    {
+     "word": "feels",
+     "start": 7.31,
+     "end": 7.647
+    },
+    {
+     "word": "it.",
+     "start": 7.647,
+     "end": 8.06
+    }
+   ]
+  },
+  {
+   "text": "Let the silence sit.",
+   "cue": null,
+   "start": 8.381,
+   "end": 9.488,
+   "words": [
+    {
+     "word": "Let",
+     "start": 8.392,
+     "end": 8.529
+    },
+    {
+     "word": "the",
+     "start": 8.529,
+     "end": 8.629
+    },
+    {
+     "word": "silence",
+     "start": 8.629,
+     "end": 9.067
+    },
+    {
+     "word": "sit.",
+     "start": 9.067,
+     "end": 9.567
+    }
+   ]
+  },
+  {
+   "text": "Then share the moment: this is a good spot.",
+   "cue": null,
+   "start": 10.788,
+   "end": 13.1,
+   "words": [
+    {
+     "word": "Then",
+     "start": 10.789,
+     "end": 11.002
+    },
+    {
+     "word": "share",
+     "start": 11.002,
+     "end": 11.226
+    },
+    {
+     "word": "the",
+     "start": 11.226,
+     "end": 11.314
+    },
+    {
+     "word": "moment:",
+     "start": 11.314,
+     "end": 11.839
+    },
+    {
+     "word": "this",
+     "start": 11.939,
+     "end": 12.139
+    },
+    {
+     "word": "is",
+     "start": 12.139,
+     "end": 12.252
+    },
+    {
+     "word": "a",
+     "start": 12.252,
+     "end": 12.314
+    },
+    {
+     "word": "good",
+     "start": 12.314,
+     "end": 12.539
+    },
+    {
+     "word": "spot.",
+     "start": 12.539,
+     "end": 13.189
+    }
+   ]
+  },
+  {
+   "text": "Now she smiles, and leans in.",
+   "cue": null,
+   "start": 13.55,
+   "end": 15.288,
+   "words": [
+    {
+     "word": "Now",
+     "start": 13.551,
+     "end": 13.751
+    },
+    {
+     "word": "she",
+     "start": 13.751,
+     "end": 13.913
+    },
+    {
+     "word": "smiles,",
+     "start": 13.913,
+     "end": 14.426
+    },
+    {
+     "word": "and",
+     "start": 14.476,
+     "end": 14.601
+    },
+    {
+     "word": "leans",
+     "start": 14.601,
+     "end": 14.938
+    },
+    {
+     "word": "in.",
+     "start": 14.938,
+     "end": 15.426
+    }
+   ]
+  },
+  {
+   "text": "Nerves rush to fill a silence. Ease lets it breathe.",
+   "cue": null,
+   "start": 15.638,
+   "end": 18.683,
+   "words": [
+    {
+     "word": "Nerves",
+     "start": 15.671,
+     "end": 16.058
+    },
+    {
+     "word": "rush",
+     "start": 16.058,
+     "end": 16.346
+    },
+    {
+     "word": "to",
+     "start": 16.346,
+     "end": 16.446
+    },
+    {
+     "word": "fill",
+     "start": 16.446,
+     "end": 16.608
+    },
+    {
+     "word": "a",
+     "start": 16.608,
+     "end": 16.671
+    },
+    {
+     "word": "silence.",
+     "start": 16.671,
+     "end": 17.371
+    },
+    {
+     "word": "Ease",
+     "start": 17.508,
+     "end": 17.796
+    },
+    {
+     "word": "lets",
+     "start": 17.796,
+     "end": 18.008
+    },
+    {
+     "word": "it",
+     "start": 18.008,
+     "end": 18.096
+    },
+    {
+     "word": "breathe.",
+     "start": 18.096,
+     "end": 18.796
+    }
+   ]
+  },
+  {
+   "text": "Don't fill the silence.",
+   "cue": null,
+   "start": 19.133,
+   "end": 20.316,
+   "words": [
+    {
+     "word": "Don't",
+     "start": 19.108,
+     "end": 19.333
+    },
+    {
+     "word": "fill",
+     "start": 19.333,
+     "end": 19.521
+    },
+    {
+     "word": "the",
+     "start": 19.521,
+     "end": 19.646
+    },
+    {
+     "word": "silence.",
+     "start": 19.646,
+     "end": 20.383
+    }
+   ]
+  },
+  {
+   "text": "Share it.",
+   "cue": null,
+   "start": 20.516,
+   "end": 21.138,
+   "words": [
+    {
+     "word": "Share",
+     "start": 20.583,
+     "end": 20.808
+    },
+    {
+     "word": "it.",
+     "start": 20.808,
+     "end": 21.233
+    }
+   ]
+  },
+  {
+   "text": "Follow for a new law every day.",
+   "cue": null,
+   "start": 21.488,
+   "end": 23.205,
+   "words": [
+    {
+     "word": "Follow",
+     "start": 21.52,
+     "end": 21.82
+    },
+    {
+     "word": "for",
+     "start": 21.82,
+     "end": 21.932
+    },
+    {
+     "word": "a",
+     "start": 21.932,
+     "end": 21.995
+    },
+    {
+     "word": "new",
+     "start": 21.995,
+     "end": 22.195
+    },
+    {
+     "word": "law",
+     "start": 22.195,
+     "end": 22.482
+    },
+    {
+     "word": "every",
+     "start": 22.482,
+     "end": 22.795
+    },
+    {
+     "word": "day.",
+     "start": 22.795,
+     "end": 23.32
+    }
+   ]
+  }
+ ]
+}

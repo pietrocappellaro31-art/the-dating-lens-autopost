@@ -1,0 +1,88 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 98.1 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F003",
+  "src_sha": "156ad84bbbf45b23102cc4ae20396f84ddc12fceaa3ed6b6d110e5c20e0a7143",
+  "duration": 14.6,
+  "lufs": -15.1,
+  "true_peak": -2.95,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.543,
+      "text": "She replies: ok."
+    },
+    {
+      "t": 1.25,
+      "start": 1.663,
+      "end": 2.547,
+      "text": "What do you send?"
+    },
+    {
+      "t": 2.25,
+      "start": 2.667,
+      "end": 4.878,
+      "text": "The worried paragraph reads like pressure."
+    },
+    {
+      "t": 4.85,
+      "start": 4.998,
+      "end": 6.306,
+      "text": "Instead, answer light."
+    },
+    {
+      "t": 6.25,
+      "start": 6.426,
+      "end": 8.066,
+      "text": "Give her something fun to answer."
+    },
+    {
+      "t": 9.4,
+      "start": 9.4,
+      "end": 11.575,
+      "text": "Short and playful beats long and worried."
+    },
+    {
+      "t": 12.1,
+      "start": 12.1,
+      "end": 13.82,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "a6d951b82c28ef09543cd92153e70f66d4226a301b012c7ed48301d1434da9fb",
+  "cover_sha": "c5b3e8d6f09e57d3ff2bef3e7b23b1eec3a13e21849a677d9f6f6186db48a92e"
+}

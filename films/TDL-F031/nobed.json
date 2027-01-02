@@ -1,0 +1,16 @@
+{
+  "id": "TDL-F031",
+  "of_mp4_sha": "4e46550b6829b7797f9663fcfda25309b65807a1b4707b7ddb6cdbfb81d049f3",
+  "mp4_sha": "c9f5feae95c76bfb2687e357d961a4f318e4cb614f3cf921076c519ee80030fa",
+  "duration": 25.8,
+  "lufs": -15.13,
+  "true_peak": -2.9,
+  "voice_drift": 0.005,
+  "checks": {
+    "same picture": true,
+    "same length": true,
+    "loudness -16.5..-13.5 LUFS": true,
+    "true peak <= -1 dBTP": true
+  },
+  "pass": true
+}

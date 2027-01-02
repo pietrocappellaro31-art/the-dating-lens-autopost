@@ -1,0 +1,452 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+music: library lofi-585360
+{
+  "id": "TDL-F019",
+  "src_sha": "3a63e828454de59ec30487f66e446d4834b003cab6f35c7c784895cabf840ea0",
+  "duration": 24.633008,
+  "lufs": -15.32,
+  "true_peak": -2.8,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "I'm a terrible cook.",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.287,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 0.089,
+          "end": 0.252
+        },
+        {
+          "word": "a",
+          "start": 0.252,
+          "end": 0.314
+        },
+        {
+          "word": "terrible",
+          "start": 0.314,
+          "end": 0.789
+        },
+        {
+          "word": "cook.",
+          "start": 0.789,
+          "end": 1.364
+        }
+      ]
+    },
+    {
+      "text": "Most men reassure her: I'm sure you're not.",
+      "cue": null,
+      "start": 1.687,
+      "end": 4.001,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.703,
+          "end": 2.003
+        },
+        {
+          "word": "men",
+          "start": 2.003,
+          "end": 2.228
+        },
+        {
+          "word": "reassure",
+          "start": 2.228,
+          "end": 2.665
+        },
+        {
+          "word": "her:",
+          "start": 2.665,
+          "end": 2.953
+        },
+        {
+          "word": "I'm",
+          "start": 3.078,
+          "end": 3.278
+        },
+        {
+          "word": "sure",
+          "start": 3.278,
+          "end": 3.415
+        },
+        {
+          "word": "you're",
+          "start": 3.415,
+          "end": 3.515
+        },
+        {
+          "word": "not.",
+          "start": 3.515,
+          "end": 4.103
+        }
+      ]
+    },
+    {
+      "text": "Kind. Safe. And the spark goes flat.",
+      "cue": null,
+      "start": 4.301,
+      "end": 6.592,
+      "words": [
+        {
+          "word": "Kind.",
+          "start": 4.306,
+          "end": 4.606
+        },
+        {
+          "word": "Safe.",
+          "start": 4.669,
+          "end": 5.181
+        },
+        {
+          "word": "And",
+          "start": 5.244,
+          "end": 5.369
+        },
+        {
+          "word": "the",
+          "start": 5.369,
+          "end": 5.456
+        },
+        {
+          "word": "spark",
+          "start": 5.456,
+          "end": 5.806
+        },
+        {
+          "word": "goes",
+          "start": 5.806,
+          "end": 6.081
+        },
+        {
+          "word": "flat.",
+          "start": 6.081,
+          "end": 6.706
+        }
+      ]
+    },
+    {
+      "text": "Play with it instead.",
+      "cue": null,
+      "start": 7.042,
+      "end": 8.13,
+      "words": [
+        {
+          "word": "Play",
+          "start": 7.038,
+          "end": 7.251
+        },
+        {
+          "word": "with",
+          "start": 7.251,
+          "end": 7.376
+        },
+        {
+          "word": "it",
+          "start": 7.376,
+          "end": 7.463
+        },
+        {
+          "word": "instead.",
+          "start": 7.463,
+          "end": 8.213
+        }
+      ]
+    },
+    {
+      "text": "Then I'm bringing snacks. Just in case.",
+      "cue": null,
+      "start": 8.38,
+      "end": 10.504,
+      "words": [
+        {
+          "word": "Then",
+          "start": 8.356,
+          "end": 8.469
+        },
+        {
+          "word": "I'm",
+          "start": 8.469,
+          "end": 8.569
+        },
+        {
+          "word": "bringing",
+          "start": 8.569,
+          "end": 8.869
+        },
+        {
+          "word": "snacks.",
+          "start": 8.869,
+          "end": 9.456
+        },
+        {
+          "word": "Just",
+          "start": 9.569,
+          "end": 9.844
+        },
+        {
+          "word": "in",
+          "start": 9.844,
+          "end": 9.981
+        },
+        {
+          "word": "case.",
+          "start": 9.981,
+          "end": 10.581
+        }
+      ]
+    },
+    {
+      "text": "She laughs, and plays right back.",
+      "cue": null,
+      "start": 10.954,
+      "end": 12.715,
+      "words": [
+        {
+          "word": "She",
+          "start": 10.994,
+          "end": 11.119
+        },
+        {
+          "word": "laughs,",
+          "start": 11.119,
+          "end": 11.544
+        },
+        {
+          "word": "and",
+          "start": 11.582,
+          "end": 11.694
+        },
+        {
+          "word": "plays",
+          "start": 11.694,
+          "end": 12.019
+        },
+        {
+          "word": "right",
+          "start": 12.019,
+          "end": 12.244
+        },
+        {
+          "word": "back.",
+          "start": 12.244,
+          "end": 12.794
+        }
+      ]
+    },
+    {
+      "text": "In one survey, women ranked playful and fun-loving among the top traits they want in a man.",
+      "cue": null,
+      "start": 13.065,
+      "end": 18.224,
+      "words": [
+        {
+          "word": "In",
+          "start": 13.065,
+          "end": 13.19
+        },
+        {
+          "word": "one",
+          "start": 13.19,
+          "end": 13.428
+        },
+        {
+          "word": "survey,",
+          "start": 13.428,
+          "end": 14.065
+        },
+        {
+          "word": "women",
+          "start": 14.228,
+          "end": 14.54
+        },
+        {
+          "word": "ranked",
+          "start": 14.54,
+          "end": 14.853
+        },
+        {
+          "word": "playful",
+          "start": 14.853,
+          "end": 15.478
+        },
+        {
+          "word": "and",
+          "start": 15.478,
+          "end": 15.64
+        },
+        {
+          "word": "fun-loving",
+          "start": 15.64,
+          "end": 16.24
+        },
+        {
+          "word": "among",
+          "start": 16.24,
+          "end": 16.478
+        },
+        {
+          "word": "the",
+          "start": 16.478,
+          "end": 16.565
+        },
+        {
+          "word": "top",
+          "start": 16.565,
+          "end": 16.84
+        },
+        {
+          "word": "traits",
+          "start": 16.84,
+          "end": 17.19
+        },
+        {
+          "word": "they",
+          "start": 17.19,
+          "end": 17.34
+        },
+        {
+          "word": "want",
+          "start": 17.34,
+          "end": 17.603
+        },
+        {
+          "word": "in",
+          "start": 17.603,
+          "end": 17.678
+        },
+        {
+          "word": "a",
+          "start": 17.678,
+          "end": 17.74
+        },
+        {
+          "word": "man.",
+          "start": 17.74,
+          "end": 18.39
+        }
+      ]
+    },
+    {
+      "text": "Don't fix what she says.",
+      "cue": null,
+      "start": 18.674,
+      "end": 19.988,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 18.655,
+          "end": 18.93
+        },
+        {
+          "word": "fix",
+          "start": 18.93,
+          "end": 19.192
+        },
+        {
+          "word": "what",
+          "start": 19.192,
+          "end": 19.33
+        },
+        {
+          "word": "she",
+          "start": 19.33,
+          "end": 19.48
+        },
+        {
+          "word": "says.",
+          "start": 19.48,
+          "end": 20.055
+        }
+      ]
+    },
+    {
+      "text": "Play with it.",
+      "cue": null,
+      "start": 20.188,
+      "end": 20.974,
+      "words": [
+        {
+          "word": "Play",
+          "start": 20.189,
+          "end": 20.439
+        },
+        {
+          "word": "with",
+          "start": 20.439,
+          "end": 20.626
+        },
+        {
+          "word": "it.",
+          "start": 20.626,
+          "end": 21.089
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 21.324,
+      "end": 23.04,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 21.356,
+          "end": 21.656
+        },
+        {
+          "word": "for",
+          "start": 21.656,
+          "end": 21.768
+        },
+        {
+          "word": "a",
+          "start": 21.768,
+          "end": 21.831
+        },
+        {
+          "word": "new",
+          "start": 21.831,
+          "end": 22.031
+        },
+        {
+          "word": "law",
+          "start": 22.031,
+          "end": 22.318
+        },
+        {
+          "word": "every",
+          "start": 22.318,
+          "end": 22.631
+        },
+        {
+          "word": "day.",
+          "start": 22.631,
+          "end": 23.156
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "73e278677ad52d980e62fe079967c3b8beb241cb1591e2afdd2ae9b560df53c5",
+  "cover_sha": "eca058f69f641b576c49fb064d3fea8aa616cffaad9507503dc56da527207726"
+}

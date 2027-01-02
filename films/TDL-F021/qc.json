@@ -1,0 +1,429 @@
+{
+  "id": "TDL-F021",
+  "src_sha": "3467025df6b2ec35c9688d0e54a897fd7f2d8351617ae97f3315027e7a0f8c8b",
+  "duration": 23.73,
+  "lufs": -15.3,
+  "true_peak": -2.89,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "I already picked the place. And dessert.",
+      "cue": null,
+      "start": 0.1,
+      "end": 2.29,
+      "words": [
+        {
+          "word": "I",
+          "start": 0.092,
+          "end": 0.217
+        },
+        {
+          "word": "already",
+          "start": 0.217,
+          "end": 0.542
+        },
+        {
+          "word": "picked",
+          "start": 0.542,
+          "end": 0.78
+        },
+        {
+          "word": "the",
+          "start": 0.78,
+          "end": 0.867
+        },
+        {
+          "word": "place.",
+          "start": 0.867,
+          "end": 1.442
+        },
+        {
+          "word": "And",
+          "start": 1.542,
+          "end": 1.705
+        },
+        {
+          "word": "dessert.",
+          "start": 1.705,
+          "end": 2.367
+        }
+      ]
+    },
+    {
+      "text": "Most men tease down: bossy much?",
+      "cue": null,
+      "start": 2.69,
+      "end": 4.702,
+      "words": [
+        {
+          "word": "Most",
+          "start": 2.692,
+          "end": 2.929
+        },
+        {
+          "word": "men",
+          "start": 2.929,
+          "end": 3.142
+        },
+        {
+          "word": "tease",
+          "start": 3.142,
+          "end": 3.417
+        },
+        {
+          "word": "down:",
+          "start": 3.417,
+          "end": 3.767
+        },
+        {
+          "word": "bossy",
+          "start": 3.842,
+          "end": 4.217
+        },
+        {
+          "word": "much?",
+          "start": 4.217,
+          "end": 4.792
+        }
+      ]
+    },
+    {
+      "text": "It stings. Now she's defending herself.",
+      "cue": null,
+      "start": 5.002,
+      "end": 7.306,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.97,
+          "end": 5.145
+        },
+        {
+          "word": "stings.",
+          "start": 5.145,
+          "end": 5.745
+        },
+        {
+          "word": "Now",
+          "start": 5.858,
+          "end": 6.095
+        },
+        {
+          "word": "she's",
+          "start": 6.095,
+          "end": 6.295
+        },
+        {
+          "word": "defending",
+          "start": 6.295,
+          "end": 6.708
+        },
+        {
+          "word": "herself.",
+          "start": 6.708,
+          "end": 7.42
+        }
+      ]
+    },
+    {
+      "text": "Tease up instead.",
+      "cue": null,
+      "start": 7.756,
+      "end": 8.796,
+      "words": [
+        {
+          "word": "Tease",
+          "start": 7.755,
+          "end": 7.967
+        },
+        {
+          "word": "up",
+          "start": 7.967,
+          "end": 8.117
+        },
+        {
+          "word": "instead.",
+          "start": 8.117,
+          "end": 8.905
+        }
+      ]
+    },
+    {
+      "text": "So you're the trouble here. Noted.",
+      "cue": null,
+      "start": 9.046,
+      "end": 10.959,
+      "words": [
+        {
+          "word": "So",
+          "start": 9.087,
+          "end": 9.212
+        },
+        {
+          "word": "you're",
+          "start": 9.212,
+          "end": 9.349
+        },
+        {
+          "word": "the",
+          "start": 9.349,
+          "end": 9.437
+        },
+        {
+          "word": "trouble",
+          "start": 9.437,
+          "end": 9.812
+        },
+        {
+          "word": "here.",
+          "start": 9.812,
+          "end": 10.212
+        },
+        {
+          "word": "Noted.",
+          "start": 10.374,
+          "end": 11.037
+        }
+      ]
+    },
+    {
+      "text": "She laughs, and owns it.",
+      "cue": null,
+      "start": 11.409,
+      "end": 12.727,
+      "words": [
+        {
+          "word": "She",
+          "start": 11.457,
+          "end": 11.582
+        },
+        {
+          "word": "laughs,",
+          "start": 11.582,
+          "end": 11.957
+        },
+        {
+          "word": "and",
+          "start": 11.995,
+          "end": 12.12
+        },
+        {
+          "word": "owns",
+          "start": 12.12,
+          "end": 12.432
+        },
+        {
+          "word": "it.",
+          "start": 12.432,
+          "end": 12.832
+        }
+      ]
+    },
+    {
+      "text": "A tease that flatters says: I see you, and I like what I see.",
+      "cue": null,
+      "start": 13.077,
+      "end": 16.573,
+      "words": [
+        {
+          "word": "A",
+          "start": 13.078,
+          "end": 13.153
+        },
+        {
+          "word": "tease",
+          "start": 13.153,
+          "end": 13.44
+        },
+        {
+          "word": "that",
+          "start": 13.44,
+          "end": 13.578
+        },
+        {
+          "word": "flatters",
+          "start": 13.578,
+          "end": 14.028
+        },
+        {
+          "word": "says:",
+          "start": 14.028,
+          "end": 14.553
+        },
+        {
+          "word": "I",
+          "start": 14.678,
+          "end": 14.84
+        },
+        {
+          "word": "see",
+          "start": 14.84,
+          "end": 15.066
+        },
+        {
+          "word": "you,",
+          "start": 15.066,
+          "end": 15.378
+        },
+        {
+          "word": "and",
+          "start": 15.478,
+          "end": 15.59
+        },
+        {
+          "word": "I",
+          "start": 15.59,
+          "end": 15.703
+        },
+        {
+          "word": "like",
+          "start": 15.703,
+          "end": 15.89
+        },
+        {
+          "word": "what",
+          "start": 15.89,
+          "end": 16.016
+        },
+        {
+          "word": "I",
+          "start": 16.016,
+          "end": 16.166
+        },
+        {
+          "word": "see.",
+          "start": 16.166,
+          "end": 16.703
+        }
+      ]
+    },
+    {
+      "text": "Tease what you like about her.",
+      "cue": null,
+      "start": 17.023,
+      "end": 18.45,
+      "words": [
+        {
+          "word": "Tease",
+          "start": 17.027,
+          "end": 17.364
+        },
+        {
+          "word": "what",
+          "start": 17.364,
+          "end": 17.502
+        },
+        {
+          "word": "you",
+          "start": 17.502,
+          "end": 17.627
+        },
+        {
+          "word": "like",
+          "start": 17.627,
+          "end": 17.839
+        },
+        {
+          "word": "about",
+          "start": 17.839,
+          "end": 18.114
+        },
+        {
+          "word": "her.",
+          "start": 18.114,
+          "end": 18.552
+        }
+      ]
+    },
+    {
+      "text": "Never what she's unsure of.",
+      "cue": null,
+      "start": 18.65,
+      "end": 20.06,
+      "words": [
+        {
+          "word": "Never",
+          "start": 18.687,
+          "end": 18.949
+        },
+        {
+          "word": "what",
+          "start": 18.949,
+          "end": 19.087
+        },
+        {
+          "word": "she's",
+          "start": 19.087,
+          "end": 19.287
+        },
+        {
+          "word": "unsure",
+          "start": 19.287,
+          "end": 19.749
+        },
+        {
+          "word": "of.",
+          "start": 19.749,
+          "end": 20.162
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 20.41,
+      "end": 22.126,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 20.442,
+          "end": 20.742
+        },
+        {
+          "word": "for",
+          "start": 20.742,
+          "end": 20.854
+        },
+        {
+          "word": "a",
+          "start": 20.854,
+          "end": 20.917
+        },
+        {
+          "word": "new",
+          "start": 20.917,
+          "end": 21.117
+        },
+        {
+          "word": "law",
+          "start": 21.117,
+          "end": 21.404
+        },
+        {
+          "word": "every",
+          "start": 21.404,
+          "end": 21.717
+        },
+        {
+          "word": "day.",
+          "start": 21.717,
+          "end": 22.242
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "0f0e574fcf1cf2dceb45ef0de27e725d8d3fe8568f7bfac2d5f40f0b1c620b6b",
+  "cover_sha": "1851bb88328e66206205cb7ee81d3c5e6180e3f2dd952528d4b454a14dcb795a"
+}

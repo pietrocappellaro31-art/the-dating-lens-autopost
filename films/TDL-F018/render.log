@@ -1,0 +1,462 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+music: library jazz-566129
+{
+  "id": "TDL-F018",
+  "src_sha": "b1afefb5829b86b77f567c04256115b49ba6720a8ac190ec2f44381a10c09319",
+  "duration": 25.633008,
+  "lufs": -15.38,
+  "true_peak": -2.93,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "What are you terrible at?",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.312,
+      "words": [
+        {
+          "word": "What",
+          "start": 0.101,
+          "end": 0.213
+        },
+        {
+          "word": "are",
+          "start": 0.213,
+          "end": 0.301
+        },
+        {
+          "word": "you",
+          "start": 0.301,
+          "end": 0.463
+        },
+        {
+          "word": "terrible",
+          "start": 0.463,
+          "end": 0.963
+        },
+        {
+          "word": "at?",
+          "start": 0.963,
+          "end": 1.376
+        }
+      ]
+    },
+    {
+      "text": "Most men say: nothing, really.",
+      "cue": null,
+      "start": 1.712,
+      "end": 3.632,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.711,
+          "end": 1.949
+        },
+        {
+          "word": "men",
+          "start": 1.949,
+          "end": 2.161
+        },
+        {
+          "word": "say:",
+          "start": 2.161,
+          "end": 2.536
+        },
+        {
+          "word": "nothing,",
+          "start": 2.674,
+          "end": 3.061
+        },
+        {
+          "word": "really.",
+          "start": 3.111,
+          "end": 3.761
+        }
+      ]
+    },
+    {
+      "text": "It sounds perfect, and it keeps her out.",
+      "cue": null,
+      "start": 3.932,
+      "end": 6.053,
+      "words": [
+        {
+          "word": "It",
+          "start": 3.905,
+          "end": 4.03
+        },
+        {
+          "word": "sounds",
+          "start": 4.03,
+          "end": 4.355
+        },
+        {
+          "word": "perfect,",
+          "start": 4.355,
+          "end": 4.98
+        },
+        {
+          "word": "and",
+          "start": 5.055,
+          "end": 5.167
+        },
+        {
+          "word": "it",
+          "start": 5.167,
+          "end": 5.255
+        },
+        {
+          "word": "keeps",
+          "start": 5.255,
+          "end": 5.517
+        },
+        {
+          "word": "her",
+          "start": 5.517,
+          "end": 5.63
+        },
+        {
+          "word": "out.",
+          "start": 5.63,
+          "end": 6.155
+        }
+      ]
+    },
+    {
+      "text": "Tell her one small true thing.",
+      "cue": null,
+      "start": 6.503,
+      "end": 8.035,
+      "words": [
+        {
+          "word": "Tell",
+          "start": 6.5,
+          "end": 6.687
+        },
+        {
+          "word": "her",
+          "start": 6.687,
+          "end": 6.825
+        },
+        {
+          "word": "one",
+          "start": 6.825,
+          "end": 7.05
+        },
+        {
+          "word": "small",
+          "start": 7.05,
+          "end": 7.35
+        },
+        {
+          "word": "true",
+          "start": 7.35,
+          "end": 7.587
+        },
+        {
+          "word": "thing.",
+          "start": 7.587,
+          "end": 8.15
+        }
+      ]
+    },
+    {
+      "text": "I failed my driving test. Twice.",
+      "cue": null,
+      "start": 8.285,
+      "end": 10.473,
+      "words": [
+        {
+          "word": "I",
+          "start": 8.261,
+          "end": 8.386
+        },
+        {
+          "word": "failed",
+          "start": 8.386,
+          "end": 8.648
+        },
+        {
+          "word": "my",
+          "start": 8.648,
+          "end": 8.786
+        },
+        {
+          "word": "driving",
+          "start": 8.786,
+          "end": 9.211
+        },
+        {
+          "word": "test.",
+          "start": 9.211,
+          "end": 9.711
+        },
+        {
+          "word": "Twice.",
+          "start": 9.848,
+          "end": 10.536
+        }
+      ]
+    },
+    {
+      "text": "Now she's laughing, and leaning in.",
+      "cue": null,
+      "start": 10.923,
+      "end": 12.74,
+      "words": [
+        {
+          "word": "Now",
+          "start": 10.93,
+          "end": 11.13
+        },
+        {
+          "word": "she's",
+          "start": 11.13,
+          "end": 11.33
+        },
+        {
+          "word": "laughing,",
+          "start": 11.33,
+          "end": 11.855
+        },
+        {
+          "word": "and",
+          "start": 11.93,
+          "end": 12.055
+        },
+        {
+          "word": "leaning",
+          "start": 12.055,
+          "end": 12.355
+        },
+        {
+          "word": "in.",
+          "start": 12.355,
+          "end": 12.855
+        }
+      ]
+    },
+    {
+      "text": "In a classic study, a highly capable person who spilled his coffee was liked more, not less.",
+      "cue": null,
+      "start": 13.09,
+      "end": 18.555,
+      "words": [
+        {
+          "word": "In",
+          "start": 13.078,
+          "end": 13.166
+        },
+        {
+          "word": "a",
+          "start": 13.166,
+          "end": 13.228
+        },
+        {
+          "word": "classic",
+          "start": 13.228,
+          "end": 13.628
+        },
+        {
+          "word": "study,",
+          "start": 13.628,
+          "end": 14.228
+        },
+        {
+          "word": "a",
+          "start": 14.366,
+          "end": 14.491
+        },
+        {
+          "word": "highly",
+          "start": 14.491,
+          "end": 14.878
+        },
+        {
+          "word": "capable",
+          "start": 14.878,
+          "end": 15.328
+        },
+        {
+          "word": "person",
+          "start": 15.328,
+          "end": 15.766
+        },
+        {
+          "word": "who",
+          "start": 15.766,
+          "end": 15.916
+        },
+        {
+          "word": "spilled",
+          "start": 15.916,
+          "end": 16.241
+        },
+        {
+          "word": "his",
+          "start": 16.241,
+          "end": 16.403
+        },
+        {
+          "word": "coffee",
+          "start": 16.403,
+          "end": 16.853
+        },
+        {
+          "word": "was",
+          "start": 16.853,
+          "end": 17.028
+        },
+        {
+          "word": "liked",
+          "start": 17.028,
+          "end": 17.303
+        },
+        {
+          "word": "more,",
+          "start": 17.303,
+          "end": 17.728
+        },
+        {
+          "word": "not",
+          "start": 17.853,
+          "end": 18.053
+        },
+        {
+          "word": "less.",
+          "start": 18.053,
+          "end": 18.678
+        }
+      ]
+    },
+    {
+      "text": "Perfect keeps her at a distance.",
+      "cue": null,
+      "start": 19.005,
+      "end": 20.654,
+      "words": [
+        {
+          "word": "Perfect",
+          "start": 18.998,
+          "end": 19.473
+        },
+        {
+          "word": "keeps",
+          "start": 19.473,
+          "end": 19.736
+        },
+        {
+          "word": "her",
+          "start": 19.736,
+          "end": 19.848
+        },
+        {
+          "word": "at",
+          "start": 19.848,
+          "end": 19.936
+        },
+        {
+          "word": "a",
+          "start": 19.936,
+          "end": 19.998
+        },
+        {
+          "word": "distance.",
+          "start": 19.998,
+          "end": 20.748
+        }
+      ]
+    },
+    {
+      "text": "Honest lets her in.",
+      "cue": null,
+      "start": 20.854,
+      "end": 21.976,
+      "words": [
+        {
+          "word": "Honest",
+          "start": 20.865,
+          "end": 21.215
+        },
+        {
+          "word": "lets",
+          "start": 21.215,
+          "end": 21.428
+        },
+        {
+          "word": "her",
+          "start": 21.428,
+          "end": 21.565
+        },
+        {
+          "word": "in.",
+          "start": 21.565,
+          "end": 22.065
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 22.326,
+      "end": 24.042,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 22.358,
+          "end": 22.658
+        },
+        {
+          "word": "for",
+          "start": 22.658,
+          "end": 22.77
+        },
+        {
+          "word": "a",
+          "start": 22.77,
+          "end": 22.833
+        },
+        {
+          "word": "new",
+          "start": 22.833,
+          "end": 23.033
+        },
+        {
+          "word": "law",
+          "start": 23.033,
+          "end": 23.32
+        },
+        {
+          "word": "every",
+          "start": 23.32,
+          "end": 23.633
+        },
+        {
+          "word": "day.",
+          "start": 23.633,
+          "end": 24.158
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "bce10e7225e972d85224d38ddaf52d7ad1425e11d9457c6ae76aaf58b3a829cb",
+  "cover_sha": "f9a4f9ade8843e7f5f732e606347c4acdcffc30f36411e57cfdd14d01ad64e35"
+}

@@ -1,0 +1,94 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 188.3 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+{
+  "id": "TDL-F005",
+  "src_sha": "975db3d5fc86c5d2937ab5b7f3fef2ab568a444127329ca52e70768ccfbf6779",
+  "duration": 14.2,
+  "lufs": -15.18,
+  "true_peak": -2.9,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice lines on cue (<=0.6 s late)": true,
+    "voice ends before the film": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "t": 0.1,
+      "start": 0.12,
+      "end": 1.259,
+      "text": "She asks where to go."
+    },
+    {
+      "t": 1.4,
+      "start": 1.4,
+      "end": 2.779,
+      "text": "I don't mind. You choose."
+    },
+    {
+      "t": 3.65,
+      "start": 3.65,
+      "end": 5.097,
+      "text": "And the evening goes nowhere."
+    },
+    {
+      "t": 5.4,
+      "start": 5.4,
+      "end": 6.621,
+      "text": "Lead the plan instead."
+    },
+    {
+      "t": 6.75,
+      "start": 6.75,
+      "end": 9.62,
+      "text": "I know a little wine bar, ten minutes away. Shall we?"
+    },
+    {
+      "t": 9.8,
+      "start": 9.8,
+      "end": 10.862,
+      "text": "Suggest the place."
+    },
+    {
+      "t": 10.95,
+      "start": 10.982,
+      "end": 11.985,
+      "text": "Let her say yes."
+    },
+    {
+      "t": 12.05,
+      "start": 12.105,
+      "end": 13.826,
+      "text": "Follow for more laws of attraction."
+    }
+  ],
+  "mp4_sha": "54ef6624c6138ae7e95956d045c6aae2e3d3790d043e9d9aa231815200553fa6",
+  "cover_sha": "ea9a63238807d9106e4eb0ec8a04ca7442f033cbc4ad7a97982da74a6263d849"
+}

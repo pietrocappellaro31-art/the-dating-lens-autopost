@@ -1,0 +1,459 @@
+{
+  "id": "TDL-F020",
+  "src_sha": "6eba82c32fb2997060497b5b9990293814dcfd2f09f867be4fbba7b38be2af35",
+  "duration": 24.86,
+  "lufs": -15.29,
+  "true_peak": -2.93,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "So, what are you looking for?",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.576,
+      "words": [
+        {
+          "word": "So,",
+          "start": 0.165,
+          "end": 0.465
+        },
+        {
+          "word": "what",
+          "start": 0.54,
+          "end": 0.678
+        },
+        {
+          "word": "are",
+          "start": 0.678,
+          "end": 0.753
+        },
+        {
+          "word": "you",
+          "start": 0.753,
+          "end": 0.84
+        },
+        {
+          "word": "looking",
+          "start": 0.84,
+          "end": 1.165
+        },
+        {
+          "word": "for?",
+          "start": 1.165,
+          "end": 1.665
+        }
+      ]
+    },
+    {
+      "text": "Most men dodge it: just seeing where it goes.",
+      "cue": null,
+      "start": 1.976,
+      "end": 4.41,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.987,
+          "end": 2.262
+        },
+        {
+          "word": "men",
+          "start": 2.262,
+          "end": 2.487
+        },
+        {
+          "word": "dodge",
+          "start": 2.487,
+          "end": 2.812
+        },
+        {
+          "word": "it:",
+          "start": 2.812,
+          "end": 3.087
+        },
+        {
+          "word": "just",
+          "start": 3.187,
+          "end": 3.362
+        },
+        {
+          "word": "seeing",
+          "start": 3.362,
+          "end": 3.612
+        },
+        {
+          "word": "where",
+          "start": 3.612,
+          "end": 3.749
+        },
+        {
+          "word": "it",
+          "start": 3.749,
+          "end": 3.837
+        },
+        {
+          "word": "goes.",
+          "start": 3.837,
+          "end": 4.512
+        }
+      ]
+    },
+    {
+      "text": "It sounds safe. It says nothing.",
+      "cue": null,
+      "start": 4.71,
+      "end": 6.581,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.683,
+          "end": 4.833
+        },
+        {
+          "word": "sounds",
+          "start": 4.833,
+          "end": 5.133
+        },
+        {
+          "word": "safe.",
+          "start": 5.133,
+          "end": 5.558
+        },
+        {
+          "word": "It",
+          "start": 5.633,
+          "end": 5.808
+        },
+        {
+          "word": "says",
+          "start": 5.808,
+          "end": 6.033
+        },
+        {
+          "word": "nothing.",
+          "start": 6.033,
+          "end": 6.708
+        }
+      ]
+    },
+    {
+      "text": "Answer it calmly instead.",
+      "cue": null,
+      "start": 7.031,
+      "end": 8.43,
+      "words": [
+        {
+          "word": "Answer",
+          "start": 7.031,
+          "end": 7.319
+        },
+        {
+          "word": "it",
+          "start": 7.319,
+          "end": 7.406
+        },
+        {
+          "word": "calmly",
+          "start": 7.406,
+          "end": 7.806
+        },
+        {
+          "word": "instead.",
+          "start": 7.806,
+          "end": 8.531
+        }
+      ]
+    },
+    {
+      "text": "Something real. No rush to get there.",
+      "cue": null,
+      "start": 8.68,
+      "end": 10.839,
+      "words": [
+        {
+          "word": "Something",
+          "start": 8.716,
+          "end": 9.066
+        },
+        {
+          "word": "real.",
+          "start": 9.066,
+          "end": 9.516
+        },
+        {
+          "word": "No",
+          "start": 9.628,
+          "end": 9.891
+        },
+        {
+          "word": "rush",
+          "start": 9.891,
+          "end": 10.166
+        },
+        {
+          "word": "to",
+          "start": 10.166,
+          "end": 10.266
+        },
+        {
+          "word": "get",
+          "start": 10.266,
+          "end": 10.441
+        },
+        {
+          "word": "there.",
+          "start": 10.441,
+          "end": 10.941
+        }
+      ]
+    },
+    {
+      "text": "She smiles. Now she knows where she stands.",
+      "cue": null,
+      "start": 11.289,
+      "end": 13.692,
+      "words": [
+        {
+          "word": "She",
+          "start": 11.319,
+          "end": 11.457
+        },
+        {
+          "word": "smiles.",
+          "start": 11.457,
+          "end": 12.144
+        },
+        {
+          "word": "Now",
+          "start": 12.244,
+          "end": 12.444
+        },
+        {
+          "word": "she",
+          "start": 12.444,
+          "end": 12.569
+        },
+        {
+          "word": "knows",
+          "start": 12.569,
+          "end": 12.807
+        },
+        {
+          "word": "where",
+          "start": 12.807,
+          "end": 12.944
+        },
+        {
+          "word": "she",
+          "start": 12.944,
+          "end": 13.094
+        },
+        {
+          "word": "stands.",
+          "start": 13.094,
+          "end": 13.819
+        }
+      ]
+    },
+    {
+      "text": "It reads as confident: you know what you want, and you don't need it tonight.",
+      "cue": null,
+      "start": 14.042,
+      "end": 17.958,
+      "words": [
+        {
+          "word": "It",
+          "start": 14.01,
+          "end": 14.197
+        },
+        {
+          "word": "reads",
+          "start": 14.197,
+          "end": 14.535
+        },
+        {
+          "word": "as",
+          "start": 14.535,
+          "end": 14.685
+        },
+        {
+          "word": "confident:",
+          "start": 14.685,
+          "end": 15.585
+        },
+        {
+          "word": "you",
+          "start": 15.722,
+          "end": 15.835
+        },
+        {
+          "word": "know",
+          "start": 15.835,
+          "end": 15.997
+        },
+        {
+          "word": "what",
+          "start": 15.997,
+          "end": 16.135
+        },
+        {
+          "word": "you",
+          "start": 16.135,
+          "end": 16.26
+        },
+        {
+          "word": "want,",
+          "start": 16.26,
+          "end": 16.66
+        },
+        {
+          "word": "and",
+          "start": 16.735,
+          "end": 16.86
+        },
+        {
+          "word": "you",
+          "start": 16.86,
+          "end": 16.947
+        },
+        {
+          "word": "don't",
+          "start": 16.947,
+          "end": 17.135
+        },
+        {
+          "word": "need",
+          "start": 17.135,
+          "end": 17.322
+        },
+        {
+          "word": "it",
+          "start": 17.322,
+          "end": 17.41
+        },
+        {
+          "word": "tonight.",
+          "start": 17.41,
+          "end": 18.06
+        }
+      ]
+    },
+    {
+      "text": "Vague keeps her guessing.",
+      "cue": null,
+      "start": 18.408,
+      "end": 19.727,
+      "words": [
+        {
+          "word": "Vague",
+          "start": 18.442,
+          "end": 18.742
+        },
+        {
+          "word": "keeps",
+          "start": 18.742,
+          "end": 19.005
+        },
+        {
+          "word": "her",
+          "start": 19.005,
+          "end": 19.117
+        },
+        {
+          "word": "guessing.",
+          "start": 19.117,
+          "end": 19.842
+        }
+      ]
+    },
+    {
+      "text": "Clear lets her choose you.",
+      "cue": null,
+      "start": 19.927,
+      "end": 21.189,
+      "words": [
+        {
+          "word": "Clear",
+          "start": 19.926,
+          "end": 20.201
+        },
+        {
+          "word": "lets",
+          "start": 20.201,
+          "end": 20.388
+        },
+        {
+          "word": "her",
+          "start": 20.388,
+          "end": 20.538
+        },
+        {
+          "word": "choose",
+          "start": 20.538,
+          "end": 20.851
+        },
+        {
+          "word": "you.",
+          "start": 20.851,
+          "end": 21.276
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 21.539,
+      "end": 23.255,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 21.572,
+          "end": 21.872
+        },
+        {
+          "word": "for",
+          "start": 21.872,
+          "end": 21.984
+        },
+        {
+          "word": "a",
+          "start": 21.984,
+          "end": 22.047
+        },
+        {
+          "word": "new",
+          "start": 22.047,
+          "end": 22.247
+        },
+        {
+          "word": "law",
+          "start": 22.247,
+          "end": 22.534
+        },
+        {
+          "word": "every",
+          "start": 22.534,
+          "end": 22.847
+        },
+        {
+          "word": "day.",
+          "start": 22.847,
+          "end": 23.372
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "5998e2a8d01dacec5a29074fe6f757c1196b547ae1b76f1277dbbad983204aa2",
+  "cover_sha": "fddddb0ad8ef5110a5d5a80f26ff094ba605262535b1c5f12e32d6e5af2bdb5b"
+}

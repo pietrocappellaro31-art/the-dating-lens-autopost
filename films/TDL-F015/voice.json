@@ -1,0 +1,50 @@
+[
+  {
+    "t": 0.1,
+    "start": 0.12,
+    "end": 0.75,
+    "text": "You say:"
+  },
+  {
+    "t": 0.8,
+    "start": 0.87,
+    "end": 2.375,
+    "text": "I'll be there around eight-ish."
+  },
+  {
+    "t": 3.4,
+    "start": 3.4,
+    "end": 5.002,
+    "text": "Eight-ish becomes twenty to nine."
+  },
+  {
+    "t": 5.5,
+    "start": 5.5,
+    "end": 6.8,
+    "text": "Say a time, and keep it:"
+  },
+  {
+    "t": 6.8,
+    "start": 6.92,
+    "end": 8.333,
+    "text": "Eight o'clock. See you there."
+  },
+  {
+    "t": 9.2,
+    "start": 9.2,
+    "end": 10.45,
+    "text": "Vague feels casual."
+  },
+  {
+    "t": 10.4,
+    "start": 10.57,
+    "end": 12.197,
+    "text": "Keeping your word is attractive."
+  },
+  {
+    "t": 12.4,
+    "start": 12.4,
+    "end": 14.12,
+    "text": "Follow for more laws of attraction."
+  }
+]

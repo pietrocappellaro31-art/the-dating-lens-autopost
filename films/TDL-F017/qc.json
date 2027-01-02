@@ -1,0 +1,449 @@
+{
+  "id": "TDL-F017",
+  "src_sha": "a46f0c8ca1094ec266b976bba1e9a9d4902ba4d9b861edcadd4b798ab12392ec",
+  "duration": 23.9,
+  "lufs": -15.35,
+  "true_peak": -2.26,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "So, what do you do?",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.105,
+      "words": [
+        {
+          "word": "So,",
+          "start": 0.155,
+          "end": 0.305
+        },
+        {
+          "word": "what",
+          "start": 0.343,
+          "end": 0.468
+        },
+        {
+          "word": "do",
+          "start": 0.468,
+          "end": 0.568
+        },
+        {
+          "word": "you",
+          "start": 0.568,
+          "end": 0.655
+        },
+        {
+          "word": "do?",
+          "start": 0.655,
+          "end": 1.155
+        }
+      ]
+    },
+    {
+      "text": "Most men answer with their CV: analyst, logistics, nine to six.",
+      "cue": null,
+      "start": 1.505,
+      "end": 5.706,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.533,
+          "end": 1.833
+        },
+        {
+          "word": "men",
+          "start": 1.833,
+          "end": 2.058
+        },
+        {
+          "word": "answer",
+          "start": 2.058,
+          "end": 2.345
+        },
+        {
+          "word": "with",
+          "start": 2.345,
+          "end": 2.445
+        },
+        {
+          "word": "their",
+          "start": 2.445,
+          "end": 2.62
+        },
+        {
+          "word": "CV:",
+          "start": 2.62,
+          "end": 3.333
+        },
+        {
+          "word": "analyst,",
+          "start": 3.52,
+          "end": 4.108
+        },
+        {
+          "word": "logistics,",
+          "start": 4.158,
+          "end": 4.758
+        },
+        {
+          "word": "nine",
+          "start": 4.808,
+          "end": 5.058
+        },
+        {
+          "word": "to",
+          "start": 5.058,
+          "end": 5.183
+        },
+        {
+          "word": "six.",
+          "start": 5.183,
+          "end": 5.808
+        }
+      ]
+    },
+    {
+      "text": "Her eyes drift to the lake.",
+      "cue": null,
+      "start": 6.006,
+      "end": 7.479,
+      "words": [
+        {
+          "word": "Her",
+          "start": 6.009,
+          "end": 6.172
+        },
+        {
+          "word": "eyes",
+          "start": 6.172,
+          "end": 6.509
+        },
+        {
+          "word": "drift",
+          "start": 6.509,
+          "end": 6.809
+        },
+        {
+          "word": "to",
+          "start": 6.809,
+          "end": 6.897
+        },
+        {
+          "word": "the",
+          "start": 6.897,
+          "end": 6.984
+        },
+        {
+          "word": "lake.",
+          "start": 6.984,
+          "end": 7.559
+        }
+      ]
+    },
+    {
+      "text": "Tell her what you love instead.",
+      "cue": null,
+      "start": 7.929,
+      "end": 9.375,
+      "words": [
+        {
+          "word": "Tell",
+          "start": 7.929,
+          "end": 8.116
+        },
+        {
+          "word": "her",
+          "start": 8.116,
+          "end": 8.216
+        },
+        {
+          "word": "what",
+          "start": 8.216,
+          "end": 8.354
+        },
+        {
+          "word": "you",
+          "start": 8.354,
+          "end": 8.516
+        },
+        {
+          "word": "love",
+          "start": 8.516,
+          "end": 8.766
+        },
+        {
+          "word": "instead.",
+          "start": 8.766,
+          "end": 9.479
+        }
+      ]
+    },
+    {
+      "text": "I'm learning to sail.",
+      "cue": null,
+      "start": 9.625,
+      "end": 10.775,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 9.602,
+          "end": 9.777
+        },
+        {
+          "word": "learning",
+          "start": 9.777,
+          "end": 10.127
+        },
+        {
+          "word": "to",
+          "start": 10.127,
+          "end": 10.264
+        },
+        {
+          "word": "sail.",
+          "start": 10.264,
+          "end": 10.902
+        }
+      ]
+    },
+    {
+      "text": "Now she's the one asking questions.",
+      "cue": null,
+      "start": 11.225,
+      "end": 13.15,
+      "words": [
+        {
+          "word": "Now",
+          "start": 11.252,
+          "end": 11.539
+        },
+        {
+          "word": "she's",
+          "start": 11.539,
+          "end": 11.764
+        },
+        {
+          "word": "the",
+          "start": 11.764,
+          "end": 11.852
+        },
+        {
+          "word": "one",
+          "start": 11.852,
+          "end": 12.052
+        },
+        {
+          "word": "asking",
+          "start": 12.052,
+          "end": 12.427
+        },
+        {
+          "word": "questions.",
+          "start": 12.427,
+          "end": 13.277
+        }
+      ]
+    },
+    {
+      "text": "Excitement is contagious: when you light up, she feels it too.",
+      "cue": null,
+      "start": 13.5,
+      "end": 16.989,
+      "words": [
+        {
+          "word": "Excitement",
+          "start": 13.509,
+          "end": 14.084
+        },
+        {
+          "word": "is",
+          "start": 14.084,
+          "end": 14.234
+        },
+        {
+          "word": "contagious:",
+          "start": 14.234,
+          "end": 15.109
+        },
+        {
+          "word": "when",
+          "start": 15.209,
+          "end": 15.346
+        },
+        {
+          "word": "you",
+          "start": 15.346,
+          "end": 15.434
+        },
+        {
+          "word": "light",
+          "start": 15.434,
+          "end": 15.646
+        },
+        {
+          "word": "up,",
+          "start": 15.646,
+          "end": 15.884
+        },
+        {
+          "word": "she",
+          "start": 15.959,
+          "end": 16.121
+        },
+        {
+          "word": "feels",
+          "start": 16.121,
+          "end": 16.409
+        },
+        {
+          "word": "it",
+          "start": 16.409,
+          "end": 16.546
+        },
+        {
+          "word": "too.",
+          "start": 16.546,
+          "end": 17.109
+        }
+      ]
+    },
+    {
+      "text": "Your job is what you do.",
+      "cue": null,
+      "start": 17.439,
+      "end": 18.781,
+      "words": [
+        {
+          "word": "Your",
+          "start": 17.433,
+          "end": 17.595
+        },
+        {
+          "word": "job",
+          "start": 17.595,
+          "end": 17.958
+        },
+        {
+          "word": "is",
+          "start": 17.958,
+          "end": 18.095
+        },
+        {
+          "word": "what",
+          "start": 18.095,
+          "end": 18.233
+        },
+        {
+          "word": "you",
+          "start": 18.233,
+          "end": 18.383
+        },
+        {
+          "word": "do.",
+          "start": 18.383,
+          "end": 18.883
+        }
+      ]
+    },
+    {
+      "text": "What you love is who you are.",
+      "cue": null,
+      "start": 18.981,
+      "end": 20.247,
+      "words": [
+        {
+          "word": "What",
+          "start": 18.973,
+          "end": 19.098
+        },
+        {
+          "word": "you",
+          "start": 19.098,
+          "end": 19.248
+        },
+        {
+          "word": "love",
+          "start": 19.248,
+          "end": 19.486
+        },
+        {
+          "word": "is",
+          "start": 19.486,
+          "end": 19.598
+        },
+        {
+          "word": "who",
+          "start": 19.598,
+          "end": 19.748
+        },
+        {
+          "word": "you",
+          "start": 19.748,
+          "end": 19.911
+        },
+        {
+          "word": "are.",
+          "start": 19.911,
+          "end": 20.348
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 20.597,
+      "end": 22.313,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 20.629,
+          "end": 20.929
+        },
+        {
+          "word": "for",
+          "start": 20.929,
+          "end": 21.042
+        },
+        {
+          "word": "a",
+          "start": 21.042,
+          "end": 21.104
+        },
+        {
+          "word": "new",
+          "start": 21.104,
+          "end": 21.304
+        },
+        {
+          "word": "law",
+          "start": 21.304,
+          "end": 21.592
+        },
+        {
+          "word": "every",
+          "start": 21.592,
+          "end": 21.904
+        },
+        {
+          "word": "day.",
+          "start": 21.904,
+          "end": 22.429
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "8b9436c3a3e36de6b3a98f4587ef954bf0033acdedc7d818f93ced2c56093647",
+  "cover_sha": "cbb9f9381f026aa254216a613c3985c352c2b969fc97be18f6e0af70d9aec368"
+}

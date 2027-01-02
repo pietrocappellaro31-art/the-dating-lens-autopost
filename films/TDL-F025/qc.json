@@ -1,0 +1,391 @@
+{
+  "id": "TDL-F025",
+  "src_sha": "80b3a79c8f40132ed85c275706c3e9c26232df9c9d373f6dd850169635e56181",
+  "duration": 22.966016,
+  "lufs": -15.29,
+  "true_peak": -2.93,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "She says: I can't Saturday.",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.736,
+      "words": [
+        {
+          "word": "She",
+          "start": 0.131,
+          "end": 0.281
+        },
+        {
+          "word": "says:",
+          "start": 0.281,
+          "end": 0.631
+        },
+        {
+          "word": "I",
+          "start": 0.706,
+          "end": 0.856
+        },
+        {
+          "word": "can't",
+          "start": 0.856,
+          "end": 1.106
+        },
+        {
+          "word": "Saturday.",
+          "start": 1.106,
+          "end": 1.856
+        }
+      ]
+    },
+    {
+      "text": "Most men push: Sunday? Monday? Tuesday?",
+      "cue": null,
+      "start": 2.086,
+      "end": 4.646,
+      "words": [
+        {
+          "word": "Most",
+          "start": 2.084,
+          "end": 2.321
+        },
+        {
+          "word": "men",
+          "start": 2.321,
+          "end": 2.534
+        },
+        {
+          "word": "push:",
+          "start": 2.534,
+          "end": 2.909
+        },
+        {
+          "word": "Sunday?",
+          "start": 2.984,
+          "end": 3.409
+        },
+        {
+          "word": "Monday?",
+          "start": 3.459,
+          "end": 3.909
+        },
+        {
+          "word": "Tuesday?",
+          "start": 4.021,
+          "end": 4.784
+        }
+      ]
+    },
+    {
+      "text": "It feels like pressure.",
+      "cue": null,
+      "start": 4.946,
+      "end": 6.23,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.919,
+          "end": 5.094
+        },
+        {
+          "word": "feels",
+          "start": 5.094,
+          "end": 5.406
+        },
+        {
+          "word": "like",
+          "start": 5.406,
+          "end": 5.619
+        },
+        {
+          "word": "pressure.",
+          "start": 5.619,
+          "end": 6.319
+        }
+      ]
+    },
+    {
+      "text": "Take the no lightly.",
+      "cue": null,
+      "start": 6.68,
+      "end": 7.764,
+      "words": [
+        {
+          "word": "Take",
+          "start": 6.677,
+          "end": 6.89
+        },
+        {
+          "word": "the",
+          "start": 6.89,
+          "end": 6.965
+        },
+        {
+          "word": "no",
+          "start": 6.965,
+          "end": 7.177
+        },
+        {
+          "word": "lightly.",
+          "start": 7.177,
+          "end": 7.877
+        }
+      ]
+    },
+    {
+      "text": "No worries. If another night works, tell me.",
+      "cue": null,
+      "start": 8.764,
+      "end": 11.218,
+      "words": [
+        {
+          "word": "No",
+          "start": 8.798,
+          "end": 9.023
+        },
+        {
+          "word": "worries.",
+          "start": 9.023,
+          "end": 9.623
+        },
+        {
+          "word": "If",
+          "start": 9.723,
+          "end": 9.86
+        },
+        {
+          "word": "another",
+          "start": 9.86,
+          "end": 10.173
+        },
+        {
+          "word": "night",
+          "start": 10.173,
+          "end": 10.36
+        },
+        {
+          "word": "works,",
+          "start": 10.36,
+          "end": 10.623
+        },
+        {
+          "word": "tell",
+          "start": 10.673,
+          "end": 10.91
+        },
+        {
+          "word": "me.",
+          "start": 10.91,
+          "end": 11.348
+        }
+      ]
+    },
+    {
+      "text": "Now the choice is hers, and it's easy.",
+      "cue": null,
+      "start": 11.618,
+      "end": 13.611,
+      "words": [
+        {
+          "word": "Now",
+          "start": 11.625,
+          "end": 11.812
+        },
+        {
+          "word": "the",
+          "start": 11.812,
+          "end": 11.9
+        },
+        {
+          "word": "choice",
+          "start": 11.9,
+          "end": 12.2
+        },
+        {
+          "word": "is",
+          "start": 12.2,
+          "end": 12.325
+        },
+        {
+          "word": "hers,",
+          "start": 12.325,
+          "end": 12.775
+        },
+        {
+          "word": "and",
+          "start": 12.85,
+          "end": 12.962
+        },
+        {
+          "word": "it's",
+          "start": 12.962,
+          "end": 13.1
+        },
+        {
+          "word": "easy.",
+          "start": 13.1,
+          "end": 13.75
+        }
+      ]
+    },
+    {
+      "text": "Pushing makes her defend her no. Ease lets her choose.",
+      "cue": null,
+      "start": 14.011,
+      "end": 16.949,
+      "words": [
+        {
+          "word": "Pushing",
+          "start": 13.988,
+          "end": 14.363
+        },
+        {
+          "word": "makes",
+          "start": 14.363,
+          "end": 14.601
+        },
+        {
+          "word": "her",
+          "start": 14.601,
+          "end": 14.713
+        },
+        {
+          "word": "defend",
+          "start": 14.713,
+          "end": 15.026
+        },
+        {
+          "word": "her",
+          "start": 15.026,
+          "end": 15.126
+        },
+        {
+          "word": "no.",
+          "start": 15.126,
+          "end": 15.588
+        },
+        {
+          "word": "Ease",
+          "start": 15.751,
+          "end": 16.013
+        },
+        {
+          "word": "lets",
+          "start": 16.013,
+          "end": 16.226
+        },
+        {
+          "word": "her",
+          "start": 16.226,
+          "end": 16.376
+        },
+        {
+          "word": "choose.",
+          "start": 16.376,
+          "end": 17.063
+        }
+      ]
+    },
+    {
+      "text": "Hear the no. Leave the door open.",
+      "cue": null,
+      "start": 17.399,
+      "end": 19.305,
+      "words": [
+        {
+          "word": "Hear",
+          "start": 17.42,
+          "end": 17.632
+        },
+        {
+          "word": "the",
+          "start": 17.632,
+          "end": 17.72
+        },
+        {
+          "word": "no.",
+          "start": 17.72,
+          "end": 18.095
+        },
+        {
+          "word": "Leave",
+          "start": 18.207,
+          "end": 18.507
+        },
+        {
+          "word": "the",
+          "start": 18.507,
+          "end": 18.595
+        },
+        {
+          "word": "door",
+          "start": 18.595,
+          "end": 18.795
+        },
+        {
+          "word": "open.",
+          "start": 18.795,
+          "end": 19.42
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 19.655,
+      "end": 21.371,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 19.687,
+          "end": 19.987
+        },
+        {
+          "word": "for",
+          "start": 19.987,
+          "end": 20.099
+        },
+        {
+          "word": "a",
+          "start": 20.099,
+          "end": 20.162
+        },
+        {
+          "word": "new",
+          "start": 20.162,
+          "end": 20.362
+        },
+        {
+          "word": "law",
+          "start": 20.362,
+          "end": 20.649
+        },
+        {
+          "word": "every",
+          "start": 20.649,
+          "end": 20.962
+        },
+        {
+          "word": "day.",
+          "start": 20.962,
+          "end": 21.487
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "d4fcfcd2eca0b4560c707c162defb4d550fb0caa216f6df8bf262ce7327dfa86",
+  "cover_sha": "dd47c86676c8ae7f7e3dd312f15de857eb7dad4bee8f6e8759002b4e0af920b0"
+}

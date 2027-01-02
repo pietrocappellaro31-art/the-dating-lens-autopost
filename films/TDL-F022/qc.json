@@ -1,0 +1,404 @@
+{
+  "id": "TDL-F022",
+  "src_sha": "e8f49e48823f5b9876e88db4fc4191203002692d965d292a477781adeb1a079a",
+  "duration": 22.8,
+  "lufs": -15.17,
+  "true_peak": -2.91,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "Her profile says: I'd fight you for the last dumpling.",
+      "cue": null,
+      "start": 0.1,
+      "end": 2.968,
+      "words": [
+        {
+          "word": "Her",
+          "start": 0.082,
+          "end": 0.207
+        },
+        {
+          "word": "profile",
+          "start": 0.207,
+          "end": 0.707
+        },
+        {
+          "word": "says:",
+          "start": 0.707,
+          "end": 1.182
+        },
+        {
+          "word": "I'd",
+          "start": 1.282,
+          "end": 1.482
+        },
+        {
+          "word": "fight",
+          "start": 1.482,
+          "end": 1.682
+        },
+        {
+          "word": "you",
+          "start": 1.682,
+          "end": 1.832
+        },
+        {
+          "word": "for",
+          "start": 1.832,
+          "end": 1.945
+        },
+        {
+          "word": "the",
+          "start": 1.945,
+          "end": 2.032
+        },
+        {
+          "word": "last",
+          "start": 2.032,
+          "end": 2.382
+        },
+        {
+          "word": "dumpling.",
+          "start": 2.382,
+          "end": 3.107
+        }
+      ]
+    },
+    {
+      "text": "Most men send: hey.",
+      "cue": null,
+      "start": 3.368,
+      "end": 4.824,
+      "words": [
+        {
+          "word": "Most",
+          "start": 3.396,
+          "end": 3.634
+        },
+        {
+          "word": "men",
+          "start": 3.634,
+          "end": 3.846
+        },
+        {
+          "word": "send:",
+          "start": 3.846,
+          "end": 4.221
+        },
+        {
+          "word": "hey.",
+          "start": 4.334,
+          "end": 4.871
+        }
+      ]
+    },
+    {
+      "text": "Nothing to answer. She scrolls on.",
+      "cue": null,
+      "start": 5.174,
+      "end": 7.176,
+      "words": [
+        {
+          "word": "Nothing",
+          "start": 5.21,
+          "end": 5.535
+        },
+        {
+          "word": "to",
+          "start": 5.535,
+          "end": 5.66
+        },
+        {
+          "word": "answer.",
+          "start": 5.66,
+          "end": 6.185
+        },
+        {
+          "word": "She",
+          "start": 6.285,
+          "end": 6.41
+        },
+        {
+          "word": "scrolls",
+          "start": 6.41,
+          "end": 6.785
+        },
+        {
+          "word": "on.",
+          "start": 6.785,
+          "end": 7.31
+        }
+      ]
+    },
+    {
+      "text": "Answer her profile instead.",
+      "cue": null,
+      "start": 7.626,
+      "end": 9.147,
+      "words": [
+        {
+          "word": "Answer",
+          "start": 7.627,
+          "end": 7.889
+        },
+        {
+          "word": "her",
+          "start": 7.889,
+          "end": 8.002
+        },
+        {
+          "word": "profile",
+          "start": 8.002,
+          "end": 8.502
+        },
+        {
+          "word": "instead.",
+          "start": 8.502,
+          "end": 9.252
+        }
+      ]
+    },
+    {
+      "text": "Bold claim. Which place is worth the fight?",
+      "cue": null,
+      "start": 9.397,
+      "end": 11.786,
+      "words": [
+        {
+          "word": "Bold",
+          "start": 9.363,
+          "end": 9.688
+        },
+        {
+          "word": "claim.",
+          "start": 9.688,
+          "end": 10.213
+        },
+        {
+          "word": "Which",
+          "start": 10.313,
+          "end": 10.513
+        },
+        {
+          "word": "place",
+          "start": 10.513,
+          "end": 10.825
+        },
+        {
+          "word": "is",
+          "start": 10.825,
+          "end": 10.963
+        },
+        {
+          "word": "worth",
+          "start": 10.963,
+          "end": 11.175
+        },
+        {
+          "word": "the",
+          "start": 11.175,
+          "end": 11.3
+        },
+        {
+          "word": "fight?",
+          "start": 11.3,
+          "end": 11.888
+        }
+      ]
+    },
+    {
+      "text": "Now she has something to answer.",
+      "cue": null,
+      "start": 12.236,
+      "end": 13.759,
+      "words": [
+        {
+          "word": "Now",
+          "start": 12.268,
+          "end": 12.493
+        },
+        {
+          "word": "she",
+          "start": 12.493,
+          "end": 12.618
+        },
+        {
+          "word": "has",
+          "start": 12.618,
+          "end": 12.793
+        },
+        {
+          "word": "something",
+          "start": 12.793,
+          "end": 13.068
+        },
+        {
+          "word": "to",
+          "start": 13.068,
+          "end": 13.193
+        },
+        {
+          "word": "answer.",
+          "start": 13.193,
+          "end": 13.868
+        }
+      ]
+    },
+    {
+      "text": "It says: I noticed you, not just your photos.",
+      "cue": null,
+      "start": 14.109,
+      "end": 16.725,
+      "words": [
+        {
+          "word": "It",
+          "start": 14.077,
+          "end": 14.227
+        },
+        {
+          "word": "says:",
+          "start": 14.227,
+          "end": 14.677
+        },
+        {
+          "word": "I",
+          "start": 14.777,
+          "end": 14.902
+        },
+        {
+          "word": "noticed",
+          "start": 14.902,
+          "end": 15.252
+        },
+        {
+          "word": "you,",
+          "start": 15.252,
+          "end": 15.477
+        },
+        {
+          "word": "not",
+          "start": 15.552,
+          "end": 15.752
+        },
+        {
+          "word": "just",
+          "start": 15.752,
+          "end": 15.915
+        },
+        {
+          "word": "your",
+          "start": 15.915,
+          "end": 16.027
+        },
+        {
+          "word": "photos.",
+          "start": 16.027,
+          "end": 16.827
+        }
+      ]
+    },
+    {
+      "text": "Open with her.",
+      "cue": null,
+      "start": 17.175,
+      "end": 18.076,
+      "words": [
+        {
+          "word": "Open",
+          "start": 17.176,
+          "end": 17.526
+        },
+        {
+          "word": "with",
+          "start": 17.526,
+          "end": 17.676
+        },
+        {
+          "word": "her.",
+          "start": 17.676,
+          "end": 18.176
+        }
+      ]
+    },
+    {
+      "text": "Not with hey.",
+      "cue": null,
+      "start": 18.276,
+      "end": 19.141,
+      "words": [
+        {
+          "word": "Not",
+          "start": 18.306,
+          "end": 18.493
+        },
+        {
+          "word": "with",
+          "start": 18.493,
+          "end": 18.656
+        },
+        {
+          "word": "hey.",
+          "start": 18.656,
+          "end": 19.256
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 19.491,
+      "end": 21.207,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 19.523,
+          "end": 19.823
+        },
+        {
+          "word": "for",
+          "start": 19.823,
+          "end": 19.936
+        },
+        {
+          "word": "a",
+          "start": 19.936,
+          "end": 19.998
+        },
+        {
+          "word": "new",
+          "start": 19.998,
+          "end": 20.198
+        },
+        {
+          "word": "law",
+          "start": 20.198,
+          "end": 20.486
+        },
+        {
+          "word": "every",
+          "start": 20.486,
+          "end": 20.798
+        },
+        {
+          "word": "day.",
+          "start": 20.798,
+          "end": 21.323
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "84580ce49106aa5cb6056c910cc4d69ba3874e6c0bd135da0a9da9deb31e032c",
+  "cover_sha": "ddc86b4e0b189c38aa67c4a23c8546610654ebc7a1dc810e96c189ac5d352139"
+}

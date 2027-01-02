@@ -1,0 +1,38 @@
+{
+ "id": "TDL-P002",
+ "src_sha": "f60a951530365598dcc63d84edc4d4eafbf0743e7f1b982dd34fbad9554f038b",
+ "pass": true,
+ "checks": {
+  "TDL-P002_1.jpg": true,
+  "TDL-P002_2.jpg": true,
+  "TDL-P002_3.jpg": true,
+  "TDL-P002_4.jpg": true,
+  "TDL-P002_5.jpg": true,
+  "TDL-P002_6.jpg": true,
+  "TDL-P002_story.jpg": true,
+  "all text fits": true,
+  "2-10 slides": true,
+  "ends on the offer": true,
+  "caption": true
+ },
+ "caption_problems": [],
+ "overflow": [],
+ "slides": [
+  "TDL-P002_1.jpg",
+  "TDL-P002_2.jpg",
+  "TDL-P002_3.jpg",
+  "TDL-P002_4.jpg",
+  "TDL-P002_5.jpg",
+  "TDL-P002_6.jpg"
+ ],
+ "story": "TDL-P002_story.jpg",
+ "files": {
+  "TDL-P002_1.jpg": "90cef93ae365fe600ca595eba2ae96c1d6c7fea0802524d9c30355b6387c4039",
+  "TDL-P002_2.jpg": "dd5ce31f641410e1edce655fe06a8c7143edecd6ca589bdd42777979545d6ad4",
+  "TDL-P002_3.jpg": "710ffefbb025337c78ea75acc5032f5d311f79cbf1e097adc06a4fc8006c91d3",
+  "TDL-P002_4.jpg": "e19255646b00f015f954daaf06ae650c726bcfc926204060267b675381c68d2e",
+  "TDL-P002_5.jpg": "20be21f777dd9e569cac5dcd263c160c374983d0e50088f9c6cd3051c4d64551",
+  "TDL-P002_6.jpg": "21778692c90ad4b328c9333ac1bc0cea60c3bf4048f455a47997f00075ff63dd",
+  "TDL-P002_story.jpg": "c586d08ddc11fdf974a3c691991e197abbe7e8422e3c5f803225ceb76058703f"
+ }
+}

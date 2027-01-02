@@ -1,0 +1,429 @@
+{
+  "id": "TDL-F029",
+  "src_sha": "c2060e0d846e218d0cb3af6d42759ad9dfcfb5b38edcfa8a47d1a72f2cc530a4",
+  "duration": 24.566016,
+  "lufs": -15.29,
+  "true_peak": -2.89,
+  "checks": {
+    "1080x1920": true,
+    "30 fps": true,
+    "H.264 yuv420p": true,
+    "Rec.709": true,
+    "AAC 48 kHz stereo": true,
+    "duration 6-60 s": true,
+    "loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "voice ends before the film": true,
+    "voice lines on cue": true
+  },
+  "pass": true,
+  "voice": [
+    {
+      "text": "Your joke falls flat.",
+      "cue": null,
+      "start": 0.1,
+      "end": 1.295,
+      "words": [
+        {
+          "word": "Your",
+          "start": 0.097,
+          "end": 0.222
+        },
+        {
+          "word": "joke",
+          "start": 0.222,
+          "end": 0.497
+        },
+        {
+          "word": "falls",
+          "start": 0.497,
+          "end": 0.772
+        },
+        {
+          "word": "flat.",
+          "start": 0.772,
+          "end": 1.372
+        }
+      ]
+    },
+    {
+      "text": "Most men say: sorry, that was dumb. I'm bad at this.",
+      "cue": null,
+      "start": 1.745,
+      "end": 4.744,
+      "words": [
+        {
+          "word": "Most",
+          "start": 1.746,
+          "end": 1.984
+        },
+        {
+          "word": "men",
+          "start": 1.984,
+          "end": 2.196
+        },
+        {
+          "word": "say:",
+          "start": 2.196,
+          "end": 2.521
+        },
+        {
+          "word": "sorry,",
+          "start": 2.634,
+          "end": 2.971
+        },
+        {
+          "word": "that",
+          "start": 3.009,
+          "end": 3.159
+        },
+        {
+          "word": "was",
+          "start": 3.159,
+          "end": 3.321
+        },
+        {
+          "word": "dumb.",
+          "start": 3.321,
+          "end": 3.721
+        },
+        {
+          "word": "I'm",
+          "start": 3.821,
+          "end": 3.996
+        },
+        {
+          "word": "bad",
+          "start": 3.996,
+          "end": 4.234
+        },
+        {
+          "word": "at",
+          "start": 4.234,
+          "end": 4.321
+        },
+        {
+          "word": "this.",
+          "start": 4.321,
+          "end": 4.846
+        }
+      ]
+    },
+    {
+      "text": "Now she has to comfort you.",
+      "cue": null,
+      "start": 5.044,
+      "end": 6.453,
+      "words": [
+        {
+          "word": "Now",
+          "start": 5.081,
+          "end": 5.306
+        },
+        {
+          "word": "she",
+          "start": 5.306,
+          "end": 5.431
+        },
+        {
+          "word": "has",
+          "start": 5.431,
+          "end": 5.631
+        },
+        {
+          "word": "to",
+          "start": 5.631,
+          "end": 5.731
+        },
+        {
+          "word": "comfort",
+          "start": 5.731,
+          "end": 6.131
+        },
+        {
+          "word": "you.",
+          "start": 6.131,
+          "end": 6.556
+        }
+      ]
+    },
+    {
+      "text": "Laugh at it instead.",
+      "cue": null,
+      "start": 6.903,
+      "end": 8.021,
+      "words": [
+        {
+          "word": "Laugh",
+          "start": 6.95,
+          "end": 7.225
+        },
+        {
+          "word": "at",
+          "start": 7.225,
+          "end": 7.312
+        },
+        {
+          "word": "it",
+          "start": 7.312,
+          "end": 7.387
+        },
+        {
+          "word": "instead.",
+          "start": 7.387,
+          "end": 8.125
+        }
+      ]
+    },
+    {
+      "text": "Okay, that one died. Moment of silence.",
+      "cue": null,
+      "start": 8.921,
+      "end": 11.438,
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 8.898,
+          "end": 9.298
+        },
+        {
+          "word": "that",
+          "start": 9.336,
+          "end": 9.486
+        },
+        {
+          "word": "one",
+          "start": 9.486,
+          "end": 9.673
+        },
+        {
+          "word": "died.",
+          "start": 9.673,
+          "end": 10.198
+        },
+        {
+          "word": "Moment",
+          "start": 10.336,
+          "end": 10.661
+        },
+        {
+          "word": "of",
+          "start": 10.661,
+          "end": 10.761
+        },
+        {
+          "word": "silence.",
+          "start": 10.761,
+          "end": 11.523
+        }
+      ]
+    },
+    {
+      "text": "She laughs, and the moment is yours again.",
+      "cue": null,
+      "start": 11.938,
+      "end": 14.038,
+      "words": [
+        {
+          "word": "She",
+          "start": 11.977,
+          "end": 12.102
+        },
+        {
+          "word": "laughs,",
+          "start": 12.102,
+          "end": 12.577
+        },
+        {
+          "word": "and",
+          "start": 12.627,
+          "end": 12.74
+        },
+        {
+          "word": "the",
+          "start": 12.74,
+          "end": 12.827
+        },
+        {
+          "word": "moment",
+          "start": 12.827,
+          "end": 13.152
+        },
+        {
+          "word": "is",
+          "start": 13.152,
+          "end": 13.302
+        },
+        {
+          "word": "yours",
+          "start": 13.302,
+          "end": 13.59
+        },
+        {
+          "word": "again.",
+          "start": 13.59,
+          "end": 14.177
+        }
+      ]
+    },
+    {
+      "text": "Apologising makes the slip bigger. Laughing at it makes it charming.",
+      "cue": null,
+      "start": 14.438,
+      "end": 18.148,
+      "words": [
+        {
+          "word": "Apologising",
+          "start": 14.439,
+          "end": 15.214
+        },
+        {
+          "word": "makes",
+          "start": 15.214,
+          "end": 15.477
+        },
+        {
+          "word": "the",
+          "start": 15.477,
+          "end": 15.564
+        },
+        {
+          "word": "slip",
+          "start": 15.564,
+          "end": 15.839
+        },
+        {
+          "word": "bigger.",
+          "start": 15.839,
+          "end": 16.389
+        },
+        {
+          "word": "Laughing",
+          "start": 16.564,
+          "end": 17.027
+        },
+        {
+          "word": "at",
+          "start": 17.027,
+          "end": 17.152
+        },
+        {
+          "word": "it",
+          "start": 17.152,
+          "end": 17.252
+        },
+        {
+          "word": "makes",
+          "start": 17.252,
+          "end": 17.502
+        },
+        {
+          "word": "it",
+          "start": 17.502,
+          "end": 17.589
+        },
+        {
+          "word": "charming.",
+          "start": 17.589,
+          "end": 18.289
+        }
+      ]
+    },
+    {
+      "text": "Laugh off the slip.",
+      "cue": null,
+      "start": 18.598,
+      "end": 19.718,
+      "words": [
+        {
+          "word": "Laugh",
+          "start": 18.645,
+          "end": 18.895
+        },
+        {
+          "word": "off",
+          "start": 18.895,
+          "end": 19.082
+        },
+        {
+          "word": "the",
+          "start": 19.082,
+          "end": 19.207
+        },
+        {
+          "word": "slip.",
+          "start": 19.207,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "text": "Then keep going.",
+      "cue": null,
+      "start": 19.918,
+      "end": 20.907,
+      "words": [
+        {
+          "word": "Then",
+          "start": 19.921,
+          "end": 20.096
+        },
+        {
+          "word": "keep",
+          "start": 20.096,
+          "end": 20.346
+        },
+        {
+          "word": "going.",
+          "start": 20.346,
+          "end": 21.021
+        }
+      ]
+    },
+    {
+      "text": "Follow for a new law every day.",
+      "cue": null,
+      "start": 21.257,
+      "end": 22.973,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 21.289,
+          "end": 21.589
+        },
+        {
+          "word": "for",
+          "start": 21.589,
+          "end": 21.702
+        },
+        {
+          "word": "a",
+          "start": 21.702,
+          "end": 21.764
+        },
+        {
+          "word": "new",
+          "start": 21.764,
+          "end": 21.964
+        },
+        {
+          "word": "law",
+          "start": 21.964,
+          "end": 22.252
+        },
+        {
+          "word": "every",
+          "start": 22.252,
+          "end": 22.564
+        },
+        {
+          "word": "day.",
+          "start": 22.564,
+          "end": 23.089
+        }
+      ]
+    }
+  ],
+  "mp4_sha": "fa891165094c264643128ae069e75a92bd8de22552a1b254ebea4acb7e54945e",
+  "cover_sha": "89ba468201555bc56ebd97008a704069011165ac4f8e189af3d204b8eb974158"
+}
