@@ -264,25 +264,29 @@ def dr9(c, t):
     lk = dict(look=(.8, .3), seed=0, talk=t0 < t < e(8))
     pr = max(0, osc(t, 3)) * (tn < t < tn + .6)
     fig(c, "him", 360, Y, 1.08, t, arm="hips", arm2=((-46, 128), (170, 230), 1, -1), k=eo(u(t, tn - .3, .3)), eyes="smug", mouth="smirk", brow="cocky", **lk)
-    key_btn(c, 600, 800, .8, "DELETE", pr)
+    key_btn(c, 620, 820, 1.05, "DELETE", pr)
     pill(c, "STEP 3", 380, 200, t, t0 + .1, 56, hot=True, rot=-3)
     pill(c, "NO HAHA", 700, 360, t, tn, 50, rot=3); pill(c, "FULL STOP", 700, 500, t, tf + .1, 56, hot=True, rot=-2)
-S9 = Scene(e(7) + .3, bg3, dr9, [(e(7) + .25, (960, 560, 1.1, -1.2)), (w(8, 2), (1000, 540, 1.04, .6)), (w(8, 5), (1040, 560, 1.06, -.6)), (e(8) + .3, (1020, 540, 1.08, .6))], into="zoom", depth=.4)
+S9 = Scene(e(7) + .3, bg8, dr9, [(e(7) + .25, (960, 560, 1.1, -1.2)), (w(8, 2), (1000, 540, 1.04, .6)), (w(8, 5), (1040, 560, 1.06, -.6)), (e(8) + .3, (1020, 540, 1.08, .6))], into="zoom", depth=.4)
 
 # ================================================================== 10. ramen on fifth, thursday at eight? I'd love to see you.
 def dr10(c, t):
     t0, tr, tt, tl = S10.t0, w(9, 0), w(9, 3), w(9, 6)
-    bigphone(c, 1240, 520, 580, 680)
-    X = 1505
+    bigphone(c, 700, 520, 580, 680)
+    X = 965
     chat(c, "Ramen on Fifth,", X, 480, t, tr - .05, "r", hot=True, size=36, typed=True)
     chat(c, "Thursday at eight?", X, 570, t, tt - .05, "r", hot=True, size=36, typed=True)
     chat(c, "I'd love to see you.", X, 660, t, tl - .05, "r", hot=True, size=36, typed=True)
     sent = t > e(9) - .1
     if sent: text(c, "Sent", X - 10, 740, 28, G5, "bold", "r")
-    lk = dict(look=(.8, .1), seed=0, talk=t0 < t < e(9))
-    fig(c, "him", 470, Y, 1.08, t, arm="phone", arm2="cheer", k=eo(u(t, e(9) - .2, .3)), eyes="happy", mouth="smile" if not sent else "grin", brow="up", hold=held_phone, **lk)
-    pill(c, "PLAIN", 470, 260, t, tt, 54, hot=True, rot=-3)
-S10 = Scene(e(8) + .3, bg3, dr10, [(e(8) + .25, (1100, 520, 1.1, 1.4)), (w(9, 3), (1160, 500, 1.02, -.6)), (w(9, 6), (1100, 520, 1.02, .6)), (e(9) + .3, (1000, 520, 1.06, -.6))], into="up", depth=.4)
+    lk = dict(look=(-.8, .1), seed=0, talk=t0 < t < e(9))
+    fig(c, "him", 1450, Y, 1.08, t, arm="phone", arm2="cheer", k=eo(u(t, e(9) - .2, .3)), eyes="happy", mouth="smile" if not sent else "grin", brow="up", hold=held_phone, **lk)
+    pill(c, "PLAIN", 1450, 260, t, tt, 54, hot=True, rot=3)
+    if sent:
+        q = u(t, e(9) - .1, .6)
+        if q < 1:
+            with at(c, lerp(980, 1700, eo(q)), lerp(700, 180, eo(q)), 1, -30, 1 - q): c.drawPath(path([(-40, -20), (50, 0), (-40, 20), (-20, 0)]), F(GOLD))
+S10 = Scene(e(8) + .3, bg2, dr10, [(e(8) + .25, (820, 520, 1.1, 1.4)), (w(9, 3), (800, 500, 1.02, -.6)), (w(9, 6), (900, 520, 1.02, .6)), (e(9) + .3, (980, 520, 1.06, -.6))], into="up", depth=.4)
 
 # ================================================================== 11. she answers in a minute. yes! I'm starving.
 def bg11(c):
@@ -318,7 +322,7 @@ def dr12(c, t):
         bubble(c, "haha no pressure lol", 1450, 300, t, th, 40, tail=0, cps=30)
     pill(c, "SCARED", 1440, 800, t, tsc, 56, rot=3)
     line(c, 960, 140, 960, 1700, S(IVORY, 5))
-S12 = Scene(e(10) + .3, bg12, dr12, [(e(10) + .25, (760, 540, 1.1, 1.4)), (w(11, 4), (760, 520, 1.04, -.6)), (w(11, 5), (1160, 520, 1.04, .6)), (e(11) + .3, (1120, 520, 1.1, -.8))], into="whip", d=-1, depth=.4)
+S12 = Scene(e(10) + .3, bg12, dr12, [(e(10) + .25, (880, 540, 1.08, 1.4)), (w(11, 4), (900, 530, 1.02, -.6)), (w(11, 5), (1020, 530, 1.02, .6)), (e(11) + .3, (1000, 530, 1.06, -.8))], into="whip", d=-1, depth=.4)
 
 # ================================================================== 13. cut the haha. ask like you mean it.
 def bg13(c):
@@ -331,7 +335,7 @@ def dr13(c, t):
         c.save(); c.clipRect(skia.Rect.MakeLTRB(-300, -300, 0, 300)); haha(c, 0, 0, 1.6, 0); c.restore()
     with at(c, 600 + 60 * cut, 420 + 120 * cut * cut, 1.6, 25 * cut, 1 - .6 * cut):
         c.save(); c.clipRect(skia.Rect.MakeLTRB(0, -300, 300, 300)); haha(c, 0, 0, 1.6, 0); c.restore()
-    sx = key(t, [(t0, 260.0), (tc + .1, 560.0)], lambda q: eo(q)); scissors(c, sx, 420, 1.0, .8 * abs(osc(t, 2.2)) if t < tc + .2 else 0)
+    sx = key(t, [(t0, 160.0), (tc + .1, 420.0)], lambda q: eo(q)); scissors(c, sx, 420, 1.4, .8 * abs(osc(t, 2.2)) if t < tc + .2 else 0)
     pill(c, "CUT THE HAHA", 560, 210, t, tc, 52, rot=-3)
     m = pop(t, tm - .05, .35)
     if m > .01:

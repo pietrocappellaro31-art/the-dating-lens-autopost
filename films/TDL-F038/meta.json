@@ -92,6 +92,10 @@
     {
       "date": "2027-01-02",
       "note": "draft, LENS standard (from TDL-F032). New law (bank: light physical intent, always with her clear yes): offer your hand in the open and let her choose, never sneak it. No study: none fits closely enough to cite."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "round 1 review of the GitHub render (42.13 s, QC pass, nobed pass, voice 8.8 dB over the bed): pictures match the words, captions and meter clear; the split 'question / guess' scene panned so far that A QUESTION was cut at the left edge, so the camera moves less. timing.json copied from the media branch."
     }
   ]
 }
