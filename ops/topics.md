@@ -43,6 +43,8 @@ how to make her fall for you. Since 2026-12-30 each film is one law told in the 
 | 34 | TDL-F035 Law 34: Say it slower | What to say in person: skip the double-speed ramble (nine jokes, two stories, zero breaths); half the speed, one idea, a pause before the point, eyes on hers, then the line slowly ("I've got a plan for Saturday. ... You're in it.") | approved 2027-01-01 |
 | 35 | TDL-F036 Law 35: Plan two stops | First date: skip the four-hour dinner; a drink for forty minutes, then "Let's walk. I know a place." and something to do two streets away (mini golf); new things done together bond people (Aron et al., 2000, couples, not first dates) | approved 2027-01-01 |
 | 36 | TDL-F037 Law 36: Agree and exaggerate | She teases you ("Nice bike, grandpa."): skip the defence (vintage, a gift, good for my knees); agree ("You're right."), make it bigger ("This bike has seen two wars."), toss it back ("Be nice, or I bring the matching helmet.") | approved 2027-01-01 |
+| 37 | TDL-F038 Law 37: Offer your hand | First date, holding her hand: skip the slow creep, the fake yawn and the accidental brush; pick a moment (a curb, a crowd), palm up, "Come on. This way.", and let her choose; if not, keep walking, no fuss | approved 2027-01-02 |
+| 38 | TDL-F039 Law 38: Cut the haha | Asking her out by text: skip "Drinks sometime? haha no pressure lol"; one plan, one time, no haha, a full stop ("Ramen on Fifth, Thursday at eight? I'd love to see you.") | approved 2027-01-02 |
 
 ## Bank (pick, then move to Used)
 Texting and replies
@@ -52,7 +54,7 @@ What to say, in person
 - (Slow down your words: used by Law 34, 2027-01-01.)
 
 Building attraction ("how to make her fall for you")
-- Light physical intent shown respectfully, and always with her clear yes.
+- (Light physical intent with her clear yes: used by Law 37, 2027-01-02.)
 - Handle a full no gracefully (not just a rain check): it is the most attractive thing a rejected man can do (partly used by Law 24).
 
 Never (CLAUDE.md "Content focus"): negging, jealousy games, making her anxious or insecure on purpose, lying, guilt,

@@ -87,7 +87,7 @@
     "#datingadvice",
     "#datingtips"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2027-01-02",
@@ -96,6 +96,11 @@
     {
       "date": "2027-01-02",
       "note": "round 1 review of the GitHub render (42.13 s, QC pass, nobed pass, voice 8.8 dB over the bed): pictures match the words, captions and meter clear; the split 'question / guess' scene panned so far that A QUESTION was cut at the left edge, so the camera moves less. timing.json copied from the media branch."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "approved after 2 review rounds of the GitHub render (real voice, 42.13 s, QC pass, nobed pass, voice 8.8 dB over the bed in the speech band). 14 scenes, three lens cuts plus whip, up and zoom; the jokes are on me (spy outfit, the bench creep, the fake yawn, my hand as a spy with a fedora, she thinks it's a spider). Consent is the point: palm up, 'Come on. This way.', let her choose; if not, I keep walking, no fuss. Meter HER COMFORT falls with each sneaky move and climbs with the open offer. Captions and meter never covered. Cover: minimal open hand, key word 'offer'. src cf150093c0cf"
     }
-  ]
+  ],
+  "approved_src_sha": "cf150093c0cfd54866b1db95cbba10f7e4bb78e21e53b71405b008979dae5b52"
 }

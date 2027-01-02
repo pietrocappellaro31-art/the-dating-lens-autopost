@@ -87,7 +87,7 @@
     "#datingadvice",
     "#askingherout"
   ],
-  "status": "draft",
+  "status": "approved",
   "history": [
     {
       "date": "2027-01-02",
@@ -96,6 +96,11 @@
     {
       "date": "2027-01-02",
       "note": "round 1 review of the GitHub render (42.6 s, QC pass, nobed pass, voice 7.1 dB over the bed): four phone scenes looked alike (room, me left, phone right), so 'full stop' moves to a dark stage with a bigger DELETE key and the plain text goes outside under the moon with the phone left, me right and a sent arrow; the sure/scared split panned too far (bubble cut at the edge); bigger scissors. timing.json copied from the media branch."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "approved after 2 review rounds of the GitHub render (real voice, 42.63 s, QC pass, nobed pass, voice 7.1 dB over the bed in the speech band). 14 scenes, three lens cuts plus whip, up and zoom; the jokes are on me (hiding behind a hedge, the haha avalanche, asking her out in bubble wrap). The exact text: 'Ramen on Fifth, Thursday at eight? I'd love to see you.' Meter HER INTEREST falls with each hedge and climbs with each plain step. Captions and meter never covered. Cover: minimal scissors, key word 'haha'. src c9683a2be3f7"
     }
-  ]
+  ],
+  "approved_src_sha": "c9683a2be3f730a766715b3a9dac961fdef0c0aaa95de115b790500a302d081f"
 }
