@@ -2885,7 +2885,7 @@
       ],
       "cover": "films/TDL-F031/TDL-F031_cover.jpg",
       "caption_file": "build/captions/TDL-F031.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-30-TDL-F031",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2896,7 +2896,40 @@
         "caption": "1cc04f8455ed92b3de78838b405ebc43551f65616e33df31a4fd02845a80d8f5",
         "films/TDL-F031/TDL-F031_nobed.mp4": "c9f5feae95c76bfb2687e357d961a4f318e4cb614f3cf921076c519ee80030fa"
       },
-      "nobed": "films/TDL-F031/TDL-F031_nobed.mp4"
+      "nobed": "films/TDL-F031/TDL-F031_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-02T13:02:01+00:00",
+      "container_id": "18131465779755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "1652488768210767",
+        "title": "Outro",
+        "artist": "M83",
+        "audio_type": "music",
+        "duration": 247.0,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 18,
+        "genres": [
+          "dream pop",
+          "electronic music",
+          "electronic rock",
+          "synth-pop"
+        ],
+        "known": 37,
+        "tier": "trending",
+        "score": 0.7374,
+        "parts": {
+          "trend": 0.638,
+          "relevance": 0.807,
+          "emotion": 0.74,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-P003-v1-carousel",

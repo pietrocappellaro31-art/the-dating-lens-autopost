@@ -2,24 +2,24 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2027-01-02T00:01:41+00:00",
+   "fetched_utc": "2027-01-02T13:02:02+00:00",
    "tracks": [
     {
-     "audio_id": "1823943161243641",
-     "title": "L'anno che verrà",
-     "artist": "Lucio Dalla",
+     "audio_id": "1569361427996417",
+     "title": "Happy New Year",
+     "artist": "ABBA",
      "audio_type": "music",
-     "duration": 266.2,
+     "duration": 264.1,
      "is_ads_eligible": false,
      "rank": 1,
      "source": "trending"
     },
     {
-     "audio_id": "3066000936878288",
-     "title": "is it new years yet?",
-     "artist": "Sabrina Carpenter",
+     "audio_id": "1830986458218570",
+     "title": "Bye Bye 2026",
+     "artist": "Bradley McFly, The Christmas Collective",
      "audio_type": "music",
-     "duration": 158.6,
+     "duration": 161.9,
      "is_ads_eligible": false,
      "rank": 2,
      "source": "trending"
@@ -35,33 +35,13 @@
      "source": "trending"
     },
     {
-     "audio_id": "3771442676501811",
-     "title": "Training Season (Live from the Royal Albert Hall)",
-     "artist": "Dua Lipa",
+     "audio_id": "1823943161243641",
+     "title": "L'anno che verrà",
+     "artist": "Lucio Dalla",
      "audio_type": "music",
-     "duration": 220.9,
+     "duration": 266.2,
      "is_ads_eligible": false,
      "rank": 4,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1569361427996417",
-     "title": "Happy New Year",
-     "artist": "ABBA",
-     "audio_type": "music",
-     "duration": 264.1,
-     "is_ads_eligible": false,
-     "rank": 5,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1614697563446126",
-     "title": "Skit",
-     "artist": "The Lekhak, Bad Junkie",
-     "audio_type": "music",
-     "duration": 63.0,
-     "is_ads_eligible": false,
-     "rank": 6,
      "source": "trending"
     },
     {
@@ -71,57 +51,27 @@
      "audio_type": "music",
      "duration": 423.6,
      "is_ads_eligible": false,
+     "rank": 5,
+     "source": "trending"
+    },
+    {
+     "audio_id": "377362316223945",
+     "title": "Happiest Year",
+     "artist": "Jaymes Young",
+     "audio_type": "music",
+     "duration": 228.4,
+     "is_ads_eligible": false,
+     "rank": 6,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1998343634170914",
+     "title": "Happy New Year 2027",
+     "artist": "Jafray Music",
+     "audio_type": "music",
+     "duration": 124.5,
+     "is_ads_eligible": false,
      "rank": 7,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1429941891605044",
-     "title": "I Lived",
-     "artist": "OneRepublic",
-     "audio_type": "music",
-     "duration": 234.9,
-     "is_ads_eligible": false,
-     "rank": 8,
-     "source": "trending"
-    },
-    {
-     "audio_id": "281949936023356",
-     "title": "Celebration",
-     "artist": "Kool & The Gang",
-     "audio_type": "music",
-     "duration": 222.5,
-     "is_ads_eligible": false,
-     "rank": 9,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1198704012730343",
-     "title": "Black and white",
-     "artist": "Kusmanto Chalay",
-     "audio_type": "music",
-     "duration": 241.0,
-     "is_ads_eligible": false,
-     "rank": 10,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2261645517401537",
-     "title": "Hasta siempre comandante Che Guevara",
-     "artist": "César et le Groupe Temoignage",
-     "audio_type": "music",
-     "duration": 197.0,
-     "is_ads_eligible": false,
-     "rank": 11,
-     "source": "trending"
-    },
-    {
-     "audio_id": "922731251234261",
-     "title": "Bitter Sweet Symphony",
-     "artist": "The Verve",
-     "audio_type": "music",
-     "duration": 358.7,
-     "is_ads_eligible": false,
-     "rank": 12,
      "source": "trending"
     },
     {
@@ -131,17 +81,57 @@
      "audio_type": "music",
      "duration": 159.2,
      "is_ads_eligible": false,
-     "rank": 13,
+     "rank": 8,
      "source": "trending"
     },
     {
-     "audio_id": "929702656684530",
-     "title": "Free Bird",
-     "artist": "MOONLGHT",
+     "audio_id": "1429941891605044",
+     "title": "I Lived",
+     "artist": "OneRepublic",
      "audio_type": "music",
-     "duration": 114.5,
+     "duration": 234.9,
      "is_ads_eligible": false,
-     "rank": 14,
+     "rank": 9,
+     "source": "trending"
+    },
+    {
+     "audio_id": "281949936023356",
+     "title": "Celebration",
+     "artist": "Kool & The Gang",
+     "audio_type": "music",
+     "duration": 222.5,
+     "is_ads_eligible": false,
+     "rank": 10,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2000549006866276",
+     "title": "The Final Countdown",
+     "artist": "Europe",
+     "audio_type": "music",
+     "duration": 309.0,
+     "is_ads_eligible": false,
+     "rank": 11,
+     "source": "trending"
+    },
+    {
+     "audio_id": "3066000936878288",
+     "title": "is it new years yet?",
+     "artist": "Sabrina Carpenter",
+     "audio_type": "music",
+     "duration": 158.6,
+     "is_ads_eligible": false,
+     "rank": 12,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1192660043177099",
+     "title": "Happy New Year, Darling",
+     "artist": "Peaceful Reveries",
+     "audio_type": "music",
+     "duration": 175.7,
+     "is_ads_eligible": false,
+     "rank": 13,
      "source": "trending"
     },
     {
@@ -151,77 +141,7 @@
      "audio_type": "music",
      "duration": 219.8,
      "is_ads_eligible": false,
-     "rank": 15,
-     "source": "trending"
-    },
-    {
-     "audio_id": "296928131130166",
-     "title": "The Months of the Year",
-     "artist": "The Kiboomers",
-     "audio_type": "music",
-     "duration": 89.7,
-     "is_ads_eligible": false,
-     "rank": 16,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2141197403260645",
-     "title": "What's Up - Deep house",
-     "artist": "HARDMAX",
-     "audio_type": "music",
-     "duration": 515.5,
-     "is_ads_eligible": false,
-     "rank": 17,
-     "source": "trending"
-    },
-    {
-     "audio_id": "452443500573853",
-     "title": "Chan Chan (2021 Remaster)",
-     "artist": "Buena Vista Social Club",
-     "audio_type": "music",
-     "duration": 258.3,
-     "is_ads_eligible": false,
-     "rank": 18,
-     "source": "trending"
-    },
-    {
-     "audio_id": "834026479668975",
-     "title": "Unstoppable",
-     "artist": "Sia",
-     "audio_type": "music",
-     "duration": 217.7,
-     "is_ads_eligible": false,
-     "rank": 19,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1157578668836108",
-     "title": "Angel Of My Dreams",
-     "artist": "JADE",
-     "audio_type": "music",
-     "duration": 197.6,
-     "is_ads_eligible": false,
-     "rank": 20,
-     "source": "trending"
-    },
-    {
-     "audio_id": "2163538184479393",
-     "title": "Solace",
-     "artist": "Txmy",
-     "audio_type": "music",
-     "duration": 140.6,
-     "is_ads_eligible": false,
-     "rank": 21,
-     "source": "trending"
-    },
-    {
-     "audio_id": "1830986458218570",
-     "title": "Bye Bye 2026",
-     "artist": "Bradley McFly, The Christmas Collective",
-     "audio_type": "music",
-     "duration": 161.9,
-     "is_ads_eligible": false,
-     "rank": 22,
+     "rank": 14,
      "source": "trending"
     },
     {
@@ -231,47 +151,77 @@
      "audio_type": "music",
      "duration": 112.8,
      "is_ads_eligible": false,
-     "rank": 23,
+     "rank": 15,
      "source": "trending"
     },
     {
-     "audio_id": "2172957566799532",
-     "title": "Extraordinary Moment",
-     "artist": "Chilløut, D'Michel Leb",
+     "audio_id": "3771442676501811",
+     "title": "Training Season (Live from the Royal Albert Hall)",
+     "artist": "Dua Lipa",
      "audio_type": "music",
-     "duration": 64.2,
+     "duration": 220.9,
      "is_ads_eligible": false,
-     "rank": 24,
+     "rank": 16,
      "source": "trending"
     },
     {
-     "audio_id": "370698360073920",
-     "title": "Viva La Vida",
+     "audio_id": "1430093373531127",
+     "title": "Now Welcome 2027 Goodbye 2026",
+     "artist": "LaL vai",
+     "audio_type": "music",
+     "duration": 60.6,
+     "is_ads_eligible": false,
+     "rank": 17,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1652488768210767",
+     "title": "Outro",
+     "artist": "M83",
+     "audio_type": "music",
+     "duration": 247.0,
+     "is_ads_eligible": false,
+     "rank": 18,
+     "source": "trending"
+    },
+    {
+     "audio_id": "590147091701900",
+     "title": "Clocks",
      "artist": "Coldplay",
      "audio_type": "music",
-     "duration": 241.4,
+     "duration": 308.0,
      "is_ads_eligible": false,
-     "rank": 25,
+     "rank": 19,
      "source": "trending"
     },
     {
-     "audio_id": "1123789570166824",
-     "title": "Walking On A Dream",
-     "artist": "Empire Of The Sun",
+     "audio_id": "296928131130166",
+     "title": "The Months of the Year",
+     "artist": "The Kiboomers",
      "audio_type": "music",
-     "duration": 196.2,
+     "duration": 89.7,
      "is_ads_eligible": false,
-     "rank": 26,
+     "rank": 20,
      "source": "trending"
     },
     {
-     "audio_id": "1213759944403168",
-     "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-     "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+     "audio_id": "304471490349512",
+     "title": "Maracaibo",
+     "artist": "Lu Colombo",
      "audio_type": "music",
-     "duration": 296.7,
+     "duration": 228.4,
      "is_ads_eligible": false,
-     "rank": 27,
+     "rank": 21,
+     "source": "trending"
+    },
+    {
+     "audio_id": "981890369595494",
+     "title": "Fix You (Cover)",
+     "artist": "Pablo Adame",
+     "audio_type": "music",
+     "duration": 300.9,
+     "is_ads_eligible": false,
+     "rank": 22,
      "source": "trending"
     },
     {
@@ -281,67 +231,137 @@
      "audio_type": "music",
      "duration": 166.3,
      "is_ads_eligible": false,
+     "rank": 23,
+     "source": "trending"
+    },
+    {
+     "audio_id": "974503647936539",
+     "title": "BAILE INoLVIDABLE",
+     "artist": "Bad Bunny",
+     "audio_type": "music",
+     "duration": 367.7,
+     "is_ads_eligible": false,
+     "rank": 24,
+     "source": "trending"
+    },
+    {
+     "audio_id": "922731251234261",
+     "title": "Bitter Sweet Symphony",
+     "artist": "The Verve",
+     "audio_type": "music",
+     "duration": 358.7,
+     "is_ads_eligible": false,
+     "rank": 25,
+     "source": "trending"
+    },
+    {
+     "audio_id": "604730753279462",
+     "title": "Firework",
+     "artist": "Katy Perry",
+     "audio_type": "music",
+     "duration": 30.2,
+     "is_ads_eligible": false,
+     "rank": 26,
+     "source": "trending"
+    },
+    {
+     "audio_id": "1614697563446126",
+     "title": "Skit",
+     "artist": "The Lekhak, Bad Junkie",
+     "audio_type": "music",
+     "duration": 63.0,
+     "is_ads_eligible": false,
+     "rank": 27,
+     "source": "trending"
+    },
+    {
+     "audio_id": "834026479668975",
+     "title": "Unstoppable",
+     "artist": "Sia",
+     "audio_type": "music",
+     "duration": 217.7,
+     "is_ads_eligible": false,
      "rank": 28,
      "source": "trending"
     },
     {
-     "audio_id": "1416558626810690",
-     "title": "Runaway (Piano Version)",
-     "artist": "Piano Glow",
+     "audio_id": "387173047619581",
+     "title": "Capodanno",
+     "artist": "Nino D'Angelo",
      "audio_type": "music",
-     "duration": 80.5,
+     "duration": 215.9,
      "is_ads_eligible": false,
      "rank": 29,
      "source": "trending"
     },
     {
-     "audio_id": "1155747540078034",
-     "title": "Can't Stop",
-     "artist": "Bare Up",
+     "audio_id": "929702656684530",
+     "title": "Free Bird",
+     "artist": "MOONLGHT",
      "audio_type": "music",
-     "duration": 212.6,
+     "duration": 114.5,
      "is_ads_eligible": false,
      "rank": 30,
      "source": "trending"
     },
     {
-     "audio_id": "1183886391162658",
-     "title": "Geeked",
-     "artist": "West Coast 4 Life",
+     "audio_id": "2141197403260645",
+     "title": "What's Up - Deep house",
+     "artist": "HARDMAX",
      "audio_type": "music",
-     "duration": 194.1,
+     "duration": 515.5,
      "is_ads_eligible": false,
      "rank": 31,
      "source": "trending"
     },
     {
-     "audio_id": "515214156369024",
-     "title": "Cuba No Está Sola (2021 Remastered Version)",
-     "artist": "Carlos Puebla Y Sus Tradicionales",
+     "audio_id": "2163538184479393",
+     "title": "Solace",
+     "artist": "Txmy",
      "audio_type": "music",
-     "duration": 161.7,
+     "duration": 140.6,
      "is_ads_eligible": false,
      "rank": 32,
      "source": "trending"
     },
     {
-     "audio_id": "1060424295655488",
-     "title": "Let's Go",
-     "artist": "Jaden Bojsen, David Guetta, Sami Brielle",
+     "audio_id": "370698360073920",
+     "title": "Viva La Vida",
+     "artist": "Coldplay",
      "audio_type": "music",
-     "duration": 159.6,
+     "duration": 241.4,
      "is_ads_eligible": false,
      "rank": 33,
      "source": "trending"
     },
     {
-     "audio_id": "2093573184244327",
-     "title": "The Invisibility Cloak and the Library Scene",
-     "artist": "John Williams",
+     "audio_id": "325803754670147",
+     "title": "The Winner Takes It All (Arr. C. Davis for Orchestra)",
+     "artist": "Philharmonia Orchestra",
      "audio_type": "music",
-     "duration": 196.2,
+     "duration": 301.9,
      "is_ads_eligible": false,
      "rank": 34,
+     "source": "trending"
+    },
+    {
+     "audio_id": "451386549069832",
+     "title": "L'anno Che Verrà (Live Stadio Dall'Ara / 2018)",
+     "artist": "Cesare Cremonini",
+     "audio_type": "music",
+     "duration": 299.8,
+     "is_ads_eligible": false,
+     "rank": 35,
+     "source": "trending"
+    },
+    {
+     "audio_id": "2172957566799532",
+     "title": "Extraordinary Moment",
+     "artist": "Chilløut, D'Michel Leb",
+     "audio_type": "music",
+     "duration": 64.2,
+     "is_ads_eligible": false,
+     "rank": 36,
      "source": "trending"
     },
     {
@@ -351,155 +371,135 @@
      "audio_type": "music",
      "duration": 252.9,
      "is_ads_eligible": false,
-     "rank": 35,
-     "source": "trending"
-    },
-    {
-     "audio_id": "596041699747104",
-     "title": "Gangsta's Paradise",
-     "artist": "Coolio, L.V.",
-     "audio_type": "music",
-     "duration": 242.0,
-     "is_ads_eligible": false,
-     "rank": 36,
-     "source": "trending"
-    },
-    {
-     "audio_id": "3079937549009756",
-     "title": "Photograph in Time",
-     "artist": "Sandy Knox",
-     "audio_type": "music",
-     "duration": 254.0,
-     "is_ads_eligible": false,
      "rank": 37,
      "source": "trending"
     },
     {
-     "audio_id": "1752659651707815",
-     "title": "In The Mood",
-     "artist": "Glenn Miller Orchestra",
+     "audio_id": "992245886339598",
+     "title": "A New Discovery",
+     "artist": "TRC Orchestral, Vestevent",
      "audio_type": "music",
-     "duration": 220.7,
-     "is_ads_eligible": false,
+     "duration": 142.7,
+     "is_ads_eligible": null,
      "rank": 38,
      "source": "trending"
     },
     {
-     "audio_id": "1670535227978184",
-     "title": "vintage vuitton",
-     "artist": "earfzilla",
+     "audio_id": "1486484549339804",
+     "title": "Confessions (Instrumental)",
+     "artist": "Ross Lara",
      "audio_type": "music",
-     "duration": 87.0,
-     "is_ads_eligible": false,
+     "duration": 205.6,
+     "is_ads_eligible": null,
      "rank": 39,
      "source": "trending"
     },
     {
-     "audio_id": "472269787264806",
-     "title": "Patria y Vida (feat. Maykel Osorbo, El Funky)",
-     "artist": "Yotuel, Gente de Zona, Descemer Bueno",
+     "audio_id": "2168061606956451",
+     "title": "Need U Now (Instrumental)",
+     "artist": "Giulio Cercato",
      "audio_type": "music",
-     "duration": 245.1,
-     "is_ads_eligible": false,
+     "duration": 145.9,
+     "is_ads_eligible": null,
      "rank": 40,
      "source": "trending"
     },
     {
-     "audio_id": "992884343737188",
-     "title": "Isle Seven",
-     "artist": "Auralux",
+     "audio_id": "325343796705855",
+     "title": "Morning Light (Instrumental)",
+     "artist": "Sugartapes",
      "audio_type": "music",
-     "duration": 61.8,
+     "duration": 150.0,
      "is_ads_eligible": null,
      "rank": 41,
      "source": "trending"
     },
     {
-     "audio_id": "1271148784476428",
-     "title": "Tribute",
-     "artist": "Otis McDonald",
+     "audio_id": "923515477131739",
+     "title": "It's A Trap",
+     "artist": "Lightbox Music",
      "audio_type": "music",
-     "duration": 137.7,
+     "duration": 64.1,
      "is_ads_eligible": null,
      "rank": 42,
      "source": "trending"
     },
     {
-     "audio_id": "1781205306528226",
-     "title": "Get Meow Ta Here",
-     "artist": "erloom",
+     "audio_id": "1319124309324174",
+     "title": "Imagination",
+     "artist": "TRC Orchestral",
      "audio_type": "music",
-     "duration": 68.0,
+     "duration": 153.3,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "3165498857080076",
-     "title": "Festival Adventure",
-     "artist": "bbox",
+     "audio_id": "511458438620653",
+     "title": "Blessings Follow Me Remix (Afro Sound Machine)",
+     "artist": "Sleeping Lion",
      "audio_type": "music",
-     "duration": 199.2,
+     "duration": 200.4,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "1413646416075009",
-     "title": "Machan",
-     "artist": "Debbie Pari",
+     "audio_id": "1304845957992881",
+     "title": "Que Será",
+     "artist": "Daza",
      "audio_type": "music",
-     "duration": 178.6,
+     "duration": 151.8,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "982069826495980",
-     "title": "Do You Feel Alright 10s",
-     "artist": "ampoff",
+     "audio_id": "2222376367966820",
+     "title": "Dog Days (feat. Plum Soul)",
+     "artist": "Jumbo",
      "audio_type": "music",
-     "duration": 10.5,
+     "duration": 155.5,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "759454131829685",
-     "title": "Mougou (feat. Azah)",
-     "artist": "Afro Sound Machine",
+     "audio_id": "1848735909086080",
+     "title": "Rich And Funky",
+     "artist": "Global Genius",
      "audio_type": "music",
-     "duration": 208.8,
+     "duration": 192.9,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "873920756997122",
-     "title": "The Beast",
-     "artist": "Apesaw",
+     "audio_id": "1056942156692718",
+     "title": "First To Wake",
+     "artist": "cloud cover",
      "audio_type": "music",
-     "duration": 268.1,
+     "duration": 62.9,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "1431501521348163",
-     "title": "Cool Plucks (Reels Sound - Photo Dump)",
-     "artist": "POTG",
+     "audio_id": "2002233977078129",
+     "title": "We Always Do This",
+     "artist": "Auralux",
      "audio_type": "music",
-     "duration": 12.8,
+     "duration": 64.1,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "958698495688369",
-     "title": "If It Smells Like Baloney",
-     "artist": "Global Genius",
+     "audio_id": "769596065435629",
+     "title": "Lifetime (Instrumental)",
+     "artist": "Beni Haze",
      "audio_type": "music",
-     "duration": 196.4,
+     "duration": 144.1,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -1121,6 +1121,110 @@
    "genres": []
   },
   "apesaw": {
+   "known": 0,
+   "genres": []
+  },
+  "jaymes young": {
+   "known": 0,
+   "genres": []
+  },
+  "jafray music": {
+   "known": 0,
+   "genres": []
+  },
+  "europe": {
+   "known": 60,
+   "genres": [
+    "glam metal",
+    "hard rock",
+    "heavy metal music",
+    "speed metal"
+   ]
+  },
+  "peaceful reveries": {
+   "known": 0,
+   "genres": []
+  },
+  "lal vai": {
+   "known": 0,
+   "genres": []
+  },
+  "m83": {
+   "known": 37,
+   "genres": [
+    "dream pop",
+    "electronic music",
+    "electronic rock",
+    "synth-pop"
+   ]
+  },
+  "lu colombo": {
+   "known": 0,
+   "genres": []
+  },
+  "pablo adame": {
+   "known": 0,
+   "genres": []
+  },
+  "bad bunny": {
+   "known": 69,
+   "genres": [
+    "Latin trap",
+    "reggaeton"
+   ]
+  },
+  "katy perry": {
+   "known": 139,
+   "genres": [
+    "dance music",
+    "electropop",
+    "gospel music",
+    "pop music",
+    "pop rock",
+    "rock music",
+    "synth-pop"
+   ]
+  },
+  "nino d'angelo": {
+   "known": 17,
+   "genres": [
+    "folk-pop",
+    "pop music"
+   ]
+  },
+  "philharmonia orchestra": {
+   "known": 25,
+   "genres": [
+    "classical music",
+    "popular music",
+    "soundtrack"
+   ]
+  },
+  "cesare cremonini": {
+   "known": 16,
+   "genres": [
+    "pop music"
+   ]
+  },
+  "trc orchestral": {
+   "known": 0,
+   "genres": []
+  },
+  "ross lara": {
+   "known": 0,
+   "genres": []
+  },
+  "daza": {
+   "known": 0,
+   "genres": []
+  },
+  "jumbo": {
+   "known": 11,
+   "genres": [
+    "children's film"
+   ]
+  },
+  "beni haze": {
    "known": 0,
    "genres": []
   }
