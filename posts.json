@@ -2823,7 +2823,7 @@
       ],
       "cover": "films/TDL-F030/TDL-F030_cover.jpg",
       "caption_file": "build/captions/TDL-F030.txt",
-      "status": "approved",
+      "status": "container_created",
       "approval_id": "claude-film-gate-2026-12-30-TDL-F030",
       "ai_generated": true,
       "audio_kind": "synthetic_narration",
@@ -2834,7 +2834,39 @@
         "caption": "3c9cd0f13e8e37633fe71fc55f34d456bc8ac21796b673b2103f24abebe74d92",
         "films/TDL-F030/TDL-F030_nobed.mp4": "d4f8cdef41d5ae03dd1e4b809161e3c276c90ed1d8767aed50035fedefff5ba8"
       },
-      "nobed": "films/TDL-F030/TDL-F030_nobed.mp4"
+      "nobed": "films/TDL-F030/TDL-F030_nobed.mp4",
+      "attempts": 1,
+      "last_attempt_utc": "2027-01-02T00:01:41+00:00",
+      "container_id": "18131312731755953",
+      "music": {
+        "attached": true,
+        "profile": "dating_attraction",
+        "style": null,
+        "audio_id": "1530170644279159",
+        "title": "That’s So True",
+        "artist": "Gracie Abrams",
+        "audio_type": "music",
+        "duration": 166.3,
+        "is_ads_eligible": false,
+        "source": "trending",
+        "rank": 28,
+        "genres": [
+          "bedroom pop",
+          "folk-pop",
+          "pop music"
+        ],
+        "known": 54,
+        "tier": "trending",
+        "score": 0.7689,
+        "parts": {
+          "trend": 0.68,
+          "relevance": 0.68,
+          "emotion": 1.0,
+          "variety": 1.0
+        },
+        "audio_volume": 15,
+        "video_volume": 100
+      }
     },
     {
       "id": "TDL-F031-v1",

@@ -2,7 +2,7 @@
  "trending": {
   "music": {
    "account": "thedatinglens_",
-   "fetched_utc": "2027-01-01T17:01:41+00:00",
+   "fetched_utc": "2027-01-02T00:01:41+00:00",
    "tracks": [
     {
      "audio_id": "1823943161243641",
@@ -405,101 +405,101 @@
      "source": "trending"
     },
     {
-     "audio_id": "858009425724088",
-     "title": "Biswas",
-     "artist": "Somchanda Bhattacharya",
+     "audio_id": "992884343737188",
+     "title": "Isle Seven",
+     "artist": "Auralux",
      "audio_type": "music",
-     "duration": 196.4,
+     "duration": 61.8,
      "is_ads_eligible": null,
      "rank": 41,
      "source": "trending"
     },
     {
-     "audio_id": "1368317635366404",
-     "title": "Mystery Machina",
-     "artist": "Auralux",
+     "audio_id": "1271148784476428",
+     "title": "Tribute",
+     "artist": "Otis McDonald",
      "audio_type": "music",
-     "duration": 64.1,
+     "duration": 137.7,
      "is_ads_eligible": null,
      "rank": 42,
      "source": "trending"
     },
     {
-     "audio_id": "890304085594053",
-     "title": "Ser Yo América Latina (Being Me Latin America) (feat. Ripoll Bro)",
-     "artist": "Last Jerónimo",
+     "audio_id": "1781205306528226",
+     "title": "Get Meow Ta Here",
+     "artist": "erloom",
      "audio_type": "music",
-     "duration": 216.5,
+     "duration": 68.0,
      "is_ads_eligible": null,
      "rank": 43,
      "source": "trending"
     },
     {
-     "audio_id": "1904427700970831",
-     "title": "Haha (feat. Nikal Fieldz) (Instrumental)",
-     "artist": "ill Think in ink",
+     "audio_id": "3165498857080076",
+     "title": "Festival Adventure",
+     "artist": "bbox",
      "audio_type": "music",
-     "duration": 144.7,
+     "duration": 199.2,
      "is_ads_eligible": null,
      "rank": 44,
      "source": "trending"
     },
     {
-     "audio_id": "905767703865645",
-     "title": "Workday 10s",
-     "artist": "Scott Dugdale",
+     "audio_id": "1413646416075009",
+     "title": "Machan",
+     "artist": "Debbie Pari",
      "audio_type": "music",
-     "duration": 10.1,
+     "duration": 178.6,
      "is_ads_eligible": null,
      "rank": 45,
      "source": "trending"
     },
     {
-     "audio_id": "1262167058628047",
-     "title": "Titan",
-     "artist": "Chela Rivas",
+     "audio_id": "982069826495980",
+     "title": "Do You Feel Alright 10s",
+     "artist": "ampoff",
      "audio_type": "music",
-     "duration": 145.2,
+     "duration": 10.5,
      "is_ads_eligible": null,
      "rank": 46,
      "source": "trending"
     },
     {
-     "audio_id": "2008625336357636",
-     "title": "Sodalicious Remix (Melody The Superstar) (Instrumental)",
-     "artist": "Sleeping Lion",
+     "audio_id": "759454131829685",
+     "title": "Mougou (feat. Azah)",
+     "artist": "Afro Sound Machine",
      "audio_type": "music",
-     "duration": 174.9,
+     "duration": 208.8,
      "is_ads_eligible": null,
      "rank": 47,
      "source": "trending"
     },
     {
-     "audio_id": "1177540581037461",
-     "title": "Breathe In, Breathe Out",
-     "artist": "Julia Gartha",
+     "audio_id": "873920756997122",
+     "title": "The Beast",
+     "artist": "Apesaw",
      "audio_type": "music",
-     "duration": 143.0,
+     "duration": 268.1,
      "is_ads_eligible": null,
      "rank": 48,
      "source": "trending"
     },
     {
-     "audio_id": "923515477131739",
-     "title": "It's A Trap",
-     "artist": "Lightbox Music",
+     "audio_id": "1431501521348163",
+     "title": "Cool Plucks (Reels Sound - Photo Dump)",
+     "artist": "POTG",
      "audio_type": "music",
-     "duration": 64.1,
+     "duration": 12.8,
      "is_ads_eligible": null,
      "rank": 49,
      "source": "trending"
     },
     {
-     "audio_id": "1358926618589772",
-     "title": "Reckoning",
-     "artist": "Cameron Rasmussen",
+     "audio_id": "958698495688369",
+     "title": "If It Smells Like Baloney",
+     "artist": "Global Genius",
      "audio_type": "music",
-     "duration": 155.9,
+     "duration": 196.4,
      "is_ads_eligible": null,
      "rank": 50,
      "source": "trending"
@@ -1101,6 +1101,26 @@
    "genres": []
   },
   "cameron rasmussen": {
+   "known": 0,
+   "genres": []
+  },
+  "otis mcdonald": {
+   "known": 0,
+   "genres": []
+  },
+  "erloom": {
+   "known": 0,
+   "genres": []
+  },
+  "debbie pari": {
+   "known": 0,
+   "genres": []
+  },
+  "ampoff": {
+   "known": 0,
+   "genres": []
+  },
+  "apesaw": {
    "known": 0,
    "genres": []
   }
