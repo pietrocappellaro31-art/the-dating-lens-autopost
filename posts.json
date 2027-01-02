@@ -3221,6 +3221,60 @@
         "promos/TDL-P005/TDL-P005_story.jpg": "398c5830ac1027567bc970400a2855eda64749f3606a6a5d3975aac0e38d9fe1",
         "caption": "f43de3d3ca65d979d9e5c77c7bcbfa6a1f0e9724f8628e8391218dc43e6d977e"
       }
+    },
+    {
+      "id": "TDL-P006-v1-carousel",
+      "type": "carousel",
+      "content_id": "TDL-P006",
+      "title": "One chapter a week",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-05T15:00:00Z",
+      "media": [
+        "promos/TDL-P006/TDL-P006_1.jpg",
+        "promos/TDL-P006/TDL-P006_2.jpg",
+        "promos/TDL-P006/TDL-P006_3.jpg",
+        "promos/TDL-P006/TDL-P006_4.jpg",
+        "promos/TDL-P006/TDL-P006_5.jpg",
+        "promos/TDL-P006/TDL-P006_6.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P006.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2027-01-02-TDL-P006",
+      "ai_generated": true,
+      "src_sha": "f3ea0d421a5e9fecc87f7b1e0e733242af4068e03106acb1fd5014a84ccda413",
+      "asset_hashes": {
+        "promos/TDL-P006/TDL-P006_1.jpg": "fb9f2161fadba1b01b8da611b72cc158ac0c8eca9fa7423d154dc21b786def16",
+        "promos/TDL-P006/TDL-P006_2.jpg": "37408b9f11cc957df2e3172bc5a78c1cc5b73f74d1d705065c6060eaec2ae32a",
+        "promos/TDL-P006/TDL-P006_3.jpg": "9f5bf5185bcc94c00b715c3d5a6d087b8f7f554998f2847cf954b7d01dbffbae",
+        "promos/TDL-P006/TDL-P006_4.jpg": "f50cf677fac361c6e832b1eb22cbc25ada81d600ad26c03b139786a7eb791d98",
+        "promos/TDL-P006/TDL-P006_5.jpg": "7a7610254a3daf4555ca5cf958cfcfb42dde13076dd6cd3dfc2691d3ed800ac4",
+        "promos/TDL-P006/TDL-P006_6.jpg": "8ff9f2a23eca7d7086fafca53908d21b0e3bf7e24ab82b0b4bdfccc148998234",
+        "caption": "29b39cfed7e7e385cd8b57f5487fbacab5702b4903eee1e60c566cc07c079155"
+      }
+    },
+    {
+      "id": "TDL-P006-v1-story",
+      "type": "story",
+      "content_id": "TDL-P006",
+      "title": "One chapter a week",
+      "series": "Promo",
+      "experiment": "promo",
+      "product": "book",
+      "scheduled_utc": "2027-01-05T22:00:00Z",
+      "media": [
+        "promos/TDL-P006/TDL-P006_story.jpg"
+      ],
+      "caption_file": "build/captions/TDL-P006.txt",
+      "status": "approved",
+      "approval_id": "promo-gate-2027-01-02-TDL-P006",
+      "ai_generated": true,
+      "src_sha": "f3ea0d421a5e9fecc87f7b1e0e733242af4068e03106acb1fd5014a84ccda413",
+      "asset_hashes": {
+        "promos/TDL-P006/TDL-P006_story.jpg": "6a988c246b497c443325c5c76027ebd9c8fa66e7a78f31f57df5cbdeb16372be",
+        "caption": "29b39cfed7e7e385cd8b57f5487fbacab5702b4903eee1e60c566cc07c079155"
+      }
     }
   ]
 }
